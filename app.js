@@ -168,8 +168,7 @@ function bolgeIsaretleri() {
     ctx.beginPath(); ctx.arc(x, y, r, 0, 7);
     ctx.fillStyle = kayit ? 'rgba(29,120,115,.92)' : 'rgba(25,29,30,.8)';
     ctx.fill();
-    ctx.strokeStyle = sec ? '#5cc4ba' : 'rgba(12,14,15,.75)';
-    ctx.lineWidth = sec ? 2.5 : 1.5; ctx.stroke();
+    if (sec) { ctx.strokeStyle = '#5cc4ba'; ctx.lineWidth = 2; ctx.stroke(); }
     ctx.fillStyle = kayit ? '#eaf5f4' : '#8b9698';
     ctx.fillText(String(b.id), x, y + .5);
   });
@@ -215,6 +214,7 @@ const ROTA_STIL = {
   nabiz:         { renk: '#bda87c', kesik: [14, 8],    kalin: 2.2 },
   sondu:         { renk: '#b8827b', kesik: [7, 7],     kalin: 2.2 },
   cekildi:       { renk: '#a494b0', kesik: [9, 6],     kalin: 2.2 },
+  parcalandi:    { renk: '#8fa0a2', kesik: [1, 5],     kalin: 2 },
   durdu:         { renk: '#7d8788', kesik: [4, 6],     kalin: 1.9 },
 };
 
@@ -357,6 +357,7 @@ function rotaGoster(rt, px, py) {
   const s = SP[rt.tur], k = kapi(rt.kapi), n = $('#rota-etiket');
   const sonucAd = { yerlesti: 'yerleşti', 'kaynak-kuyu': 'kaynak-kuyu (yerleşik değil)',
     nabiz: 'M5 nabız', sondu: 'söndü', cekildi: 'çekildi — bölgeyi kaybetti',
+    parcalandi: 'parçalandı — refugia cebine sıkıştı',
     durdu: 'geçemedi — kapıda durdu' }[rt.sonuc] || rt.sonuc;
   n.innerHTML = '<span class="kapat">✕</span><b>' + esc(s ? s.ad : rt.tur) + '</b><br>'
     + '<span style="color:var(--kag2);font-size:12px">' + esc(k ? k.ad : rt.kapi) + ' · ' + esc(rt.mod || '')
@@ -553,6 +554,7 @@ function anahtarKur() {
     + sat(ROTA_STIL.nabiz.renk, 1, 'M5 nabız', 'çevrimin bir yarısında girer, diğerinde çekilir')
     + sat(ROTA_STIL.sondu.renk, 1, 'söndü', 'vardı, tutunamadı')
     + sat(ROTA_STIL.cekildi.renk, 1, 'çekildi', 'bölgeyi kaybetti, başka bölgeye kilitlendi')
+    + sat(ROTA_STIL.parcalandi.renk, 1, 'parçalandı', 'habitatı bölündü, refugia cebine sıkıştı')
     + sat(ROTA_STIL.durdu.renk, 1, 'geçemedi', 'kapıya ulaştı, filtreyi aşamadı')
     + '<div class="an-ayrac"></div>'
     + '<div class="an-sat"><u class="an-r dolu">5</u>bu fazda kayıt var</div>'

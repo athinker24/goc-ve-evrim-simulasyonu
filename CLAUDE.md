@@ -292,5 +292,5 @@ Kullanıcının baştan beri tercih ettiği tarz: **yavaş, sıra sıra, bir kon
 
    **Uygulama:** HTML/CSS/JS, bağımlılıksız, PWA. `baslat.bat` → `http://localhost:8777`. GitHub'a **private** repo olarak gidecek (henüz gönderilmedi).
    **Doğrulama:** `python tools/dogrula.py` — tür/görünüm/faz dosyalarının çapraz bütünlüğünü denetler. Her faz dosyasından sonra çalıştırılmalı.
-   **Veri doldurma durumu:** Faz 1 ✅ · Faz 2 ✅ · Faz 3 ✅ · Faz 4-12 bekliyor. Tür kataloğu 107 (Faz 2'de `14-H` perissodaktil orman tarayıcısı eklendi — kararlar-10-13.md:83'te karara bağlanmış ama kataloğa girmemişti). Görünüm anlığı: 32.
+   **Veri doldurma durumu:** **PERDE I TAMAM** (Faz 1-4 ✅) · Faz 5-12 bekliyor. Tür kataloğu 107 (Faz 2'de `14-H` perissodaktil orman tarayıcısı eklendi — kararlar-10-13.md:83'te karara bağlanmış ama kataloğa girmemişti). Görünüm anlığı: 39.
    ⚠️ **Türleşme ürünlerinin `ilk_faz`'ı sıfır değil.** `vulpes-13` (Faz 12), `dev-leporid-guney`, `palaeocastor-kuzey/guney` (Faz 11) gibi türler erken faz dosyalarında KULLANILAMAZ. `dogrula.py` bunu yakalıyor.

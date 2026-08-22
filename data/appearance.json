@@ -858,5 +858,203 @@
   "en": "The same grazer, now inside another continent's network. 130-215 kg — 10-15% smaller. The cause is not an island but a PENINSULA: limited area, the weak form of the island rule. The legs have also shortened slightly relative to the body, because long-distance migration has ended; there is nowhere to go here. Herds are smaller and stay in the same valley system year-round. The most interesting change is in seasonal rhythm: the savanna it came from was summer-wet, this land is winter-wet, so the rhythm INVERTED. It now lays down a conspicuous fat store over the rump and tail base during the winter rains and has spent it by the end of the dry summer. The short tropical coat has given way to a slightly longer, coarser one for winter damp and cool nights. The ground colour has faded from warm sand-brown to ASH-BEIGE, and the faint vertical flank striping has almost disappeared — vertical stripes do nothing in scrub and rock. Rump patch and horns unchanged. Standing in a small group in rocky maquis at the end of a dry summer, hard white light. Photorealistic wildlife photography, full body side view.",
   "negatif": "NOT a deer, antelope or goat: keep the FORKED forward-pointing NASAL bony projection and the short conical pair above the eyes. No branching antlers, no spiral or sheathed horns. NOT a pronghorn, NOT a rhinoceros. Do not restore the tropical warm colour or the flank stripes. No savanna grass, no umbrella trees, no forest — Mediterranean scrub and bare rock.",
   "kaynak": "faz-03.md#§6.2"
+ },
+ "mamut@0@4": {
+  "tur": "mamut",
+  "faz": 0,
+  "bolge": 4,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    330,
+    375
+   ],
+   "kutle_kg": [
+    6000,
+    8000
+   ],
+   "govde": "Yüksek omuzlu, sırt hattı omuzdan sağrıya doğru **belirgin eğimli** — bir Afrika filinin düz sırtı DEĞİL. Omuz üstünde yağ ve kas kütlesinden bir kambur",
+   "kafa": "Yüksek ve kubbeli; tepede ikinci bir yağ kubbesi. Kafa gövdeye göre küçük ve öne eğik durur",
+   "hortum": "Uzun; ucunda **iki parmak** (üst ve alt), üsttekiler geniş ve yassı — kar altındaki otu tutmak için. Hortumda kalın yağlı kıl örtüsü",
+   "dis_boynuz": "Uzun, **spiral kıvrımlı** dişler: önce aşağı, sonra dışa, sonra yukarı ve içe. Uçları birbirine yaklaşıyor. Kar süpürme aşınması dişlerin alt yüzünde parlak bir yüzey bırakıyor",
+   "kulak": "**ÇOK KÜÇÜK** — bir fil kulağının onda biri, yuvarlak, tamamen kıllı. Allen kuralı",
+   "kurk": "ÜÇ KATMAN: kısa yünlü alt kat, orta kat, ve **omuzdan dizlere kadar sarkan 60-90 cm dış kıllar.** Kuyruk kısa ve tamamen kıl içinde",
+   "renk": "Koyu tarçın-kahve alt kat üstünde açık devetüyü sarkan kıllar; omuz kamburu ve tepe kubbesi daha koyu",
+   "kuyruk": "Kısa ve kalın, ucunda yoğun kıl demeti — donmayı önlemek için kısaltılmış",
+   "durus": "Karlı bir açık çalı-tundrada, hortumuyla kar örtüsünü yandan süpürürken"
+  },
+  "ortam": "Boreal-ılıman ile tundra arası mozaik; alçak çalı, kar lekeleri, seyrek ladin, uzun gölgeler",
+  "tr": "Altı-sekiz tonluk, üç buçuk metre omuz yüksekliğinde yünlü bir hortumlu. Bir Afrika filine benzemiyor: sırt hattı omuzdan sağrıya doğru belirgin eğimli, omzunun üstünde yağ ve kastan bir kambur var, kafası yüksek ve kubbeli, tepesinde ikinci bir yağ kubbesi taşıyor. Kulakları çok küçük — bir fil kulağının onda biri kadar, yuvarlak ve tamamen kıllı; kuyruğu kısa ve kalın. İkisi de Allen kuralının işi: donan her çıkıntı kısalmış. Kürkü üç katmanlı, en dışta omzundan dizlerine kadar sarkan altmış-doksan santimlik kıllar var; alt katı koyu tarçın-kahve, sarkan kılları açık devetüyü. Dişleri uzun ve spiral kıvrımlı: önce aşağı, sonra dışa, sonra yukarı ve içe dönüyor, uçları birbirine yaklaşıyor. Dişlerin alt yüzünde kar süpürmekten kalan parlak bir aşınma yüzeyi var. Hortumunun ucunda iki parmak var; üsttekiler geniş ve yassı, kar altındaki otu tutmak için. Karlı bir açık çalı-tundrada, hortumuyla kar örtüsünü yandan süpürüyor.",
+  "en": "A woolly proboscidean of 6-8 tonnes standing 3.3-3.7 m at the shoulder. It does not read as an African elephant: the back slopes markedly from shoulder to rump, a hump of fat and muscle sits over the shoulders, the head is tall and domed with a second fat dome on the crown. The EARS ARE VERY SMALL — a tenth the size of an elephant's, rounded and fully furred — and the tail is short and thick; both are Allen's rule at work, every freezable extremity shortened. The coat has three layers, the outermost a curtain of 60-90 cm guard hairs hanging from shoulder to knee; the undercoat is dark cinnamon-brown, the hanging hair pale fawn. The tusks are long and SPIRALLY CURVED — down, then out, then up and inward, tips converging — and carry a polished wear facet on the underside from sweeping snow. The trunk tip has two \"fingers\", the upper one broad and flattened for gripping grass under snow. Sweeping snow sideways with its trunk on an open shrub-tundra mosaic, low shrubs, snow patches, sparse spruce, long shadows. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT an African elephant: the ears must be TINY and furred, never large fans, and the back must SLOPE from a shoulder hump, never be level or saddle-backed. NOT an Asian elephant either — the head is domed with a distinct crown knob and the whole animal is covered in long hair. The tusks must SPIRAL with converging tips, not sweep out in simple arcs. No bare grey skin anywhere except the trunk tip. No savanna, no forest, no warm setting.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 4"
+ },
+ "mamut@4@3": {
+  "tur": "mamut",
+  "faz": 4,
+  "bolge": 3,
+  "onceki": "mamut@0@4",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    345,
+    395
+   ],
+   "kutle_kg": [
+    6600,
+    9200
+   ],
+   "govde": "+%10-15. Bölge 3'ün EE'si (13) Bölge 4'ünkinin (6) iki katı — kambur ve gövde derinliği belirgin arttı",
+   "kurk": "🔴 YÜNLÜ KÜRK İNCELİYOR. Sarkan dış kıllar 60-90 cm'den **35-50 cm**'ye düştü ve seyrekleşti; alt yün katmanı belirgin inceldi. Sebep sıcaklık kadar NEM: ıslak yün yalıtım değil yük",
+   "deri": "Kürk açıldığı için omuz, sağrı ve kaburga hattında koyu kurşuni deri **görünür oldu** — Bölge 4 formunda hiç görünmüyordu",
+   "hortum": "İki parmaklı uç korunuyor ama **kullanımı değişti**: kar süpürmek yerine dal kırmak ve kabuk soymak. Hortum tabanı kaslanıyor",
+   "dis_boynuz": "Spiral kıvrım aynı, ama **aşınma deseni değişti**: alt yüzdeki kar süpürme parlaklığı yerini ön yüzde ağaç gövdesine dayanmaktan gelen çentik ve çiziklere bırakıyor",
+   "kulak": "Hâlâ küçük ama biraz büyüdü ve kıl örtüsü seyrekleşti — ılıman bölgede fazla ısıyı atmak gerekiyor",
+   "renk": "Alt kat aynı tarçın-kahve; sarkan kıllar kısaldığı için genel ton **koyulaştı** (açık devetüyü perde inceldi)",
+   "durus": "Galeri ormanı kenarında, hortumuyla bir dalı çekip kırarken"
+  },
+  "ortam": "Nemli kıta ovası; orman-step ekotonu, nehir boyu galeri ormanı, yaz sonu, ılık ve nemli hava",
+  "tr": "Aynı yünlü hortumlu, bir bölge güneyde ve ilk kez ılık bir yerde. Altı buçuk-dokuz ton — yüzde on-on beş irileşti, çünkü Bölge 3'ün enerji endeksi Bölge 4'ünkinin iki katı; kamburu ve gövde derinliği belirgin arttı. Ama asıl değişim kürkte, ve ters yönde: yünlü post inceliyor. Omzundan dizlerine sarkan altmış-doksan santimlik kıllar otuz beş-elli santime düştü ve seyrekleşti, alt yün katmanı belirgin inceldi. Sebep sadece sıcaklık değil, nem — ıslak yün yalıtım sağlamaz, yük olur. Kürk açıldığı için omzunda, sağrısında ve kaburga hattında koyu kurşuni derisi ilk kez görünür oldu; kuzeydeki hâlinde hiç görünmüyordu. Kulakları hâlâ küçük ama biraz büyüdü ve kıl örtüsü seyreldi. Hortumunun iki parmaklı ucu duruyor ama işi değişti: kar süpürmek yerine dal kırıyor ve kabuk soyuyor, hortum tabanı bunun için kaslanıyor. Dişlerinin spiral kıvrımı aynı, ama aşınma deseni değişti — alt yüzdeki kar parlaklığı yerini ön yüzdeki çentik ve çiziklere bırakıyor. Sarkan kıllar kısaldığı için genel tonu koyulaştı. Nemli bir ovada, galeri ormanının kenarında bir dalı çekip kırıyor.",
+  "en": "The same woolly proboscidean, one region south and warm for the first time. 6.6-9.2 tonnes — 10-15% larger, because this region's energy index is double its homeland's, and both the shoulder hump and body depth have grown. But the real change is in the coat, and it runs the other way: the wool is THINNING. The curtain of guard hairs has dropped from 60-90 cm to 35-50 cm and grown sparse, and the woolly undercoat has thinned markedly. The cause is not only warmth but HUMIDITY — wet wool does not insulate, it burdens. With the coat opened up, dark slate skin is now VISIBLE over the shoulders, rump and along the ribs, where the northern form showed none. The ears are still small but slightly larger with thinner hair. The two-fingered trunk tip is unchanged but its job is not: instead of sweeping snow it now breaks branches and strips bark, and the trunk base is thickening with muscle. The tusks keep their spiral curve, but the wear pattern has shifted — the polished snow-sweeping facet underneath is giving way to nicks and scores on the front face from levering against trunks. With the pale hanging curtain reduced, the overall tone has DARKENED. Pulling and snapping a branch at the edge of a gallery forest on a humid continental plain, late summer. Photorealistic wildlife photography, full body side view.",
+  "negatif": "Still NOT an African or Asian elephant: ears stay SMALL, the back SLOPES from a shoulder hump, the head is domed with a crown knob, tusks SPIRAL with converging tips. Thinner wool does NOT mean bare — it is a reduced, sparser coat with skin showing through in patches, never a naked elephant. Do not lengthen the ears into fans. No snow, no tundra — humid temperate plain with gallery forest.",
+  "kaynak": "faz-04.md#§1.4"
+ },
+ "elasmotherium@0@4": {
+  "tur": "elasmotherium",
+  "faz": 0,
+  "bolge": 4,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    200,
+    230
+   ],
+   "kutle_kg": [
+    3500,
+    4500
+   ],
+   "govde": "Devasa, uzun ve at gibi derin gövdeli bir gergedan — modern gergedanların tıknaz kütlesinden çok daha **uzun bacaklı ve koşucu**. Omuz üstünde belirgin bir kas kamburu",
+   "boynuz": "**TEK, DEVASA ALIN BOYNUZU.** Burunda değil ALINDA, gözlerin arasında. Tabanı kafatasında geniş ve kaba bir kubbe olarak oturuyor. Uzun, hafif geriye kavisli",
+   "kafa": "Çok uzun ve dar; alt çene aşağı doğru derin. Baş sürekli aşağıda taşınıyor — otlayıcı duruşu",
+   "disler_boynuzlar": "Kesici diş yok. Azı dişleri **aşırı yüksek taçlı** ve sürekli büyüyen — sert, silisli step otu için",
+   "uzuvlar": "Uzun ve sütun gibi; ön ayak üç toynaklı. Bir gergedan için alışılmadık şekilde koşucu oranlarda",
+   "kurk": "Uzun, kaba, keçeleşmiş kahverengi kıl örtüsü — özellikle omuz, boyun ve kalçada uzun",
+   "renk": "Koyu kurşuni-kahve; boynuz kirli sarı-gri, ucu aşınmadan parlak",
+   "durus": "Kuru step otlağında, başı aşağıda, otlarken"
+  },
+  "ortam": "Kuru soğuk step; sarı sert ot, rüzgâr, düşük gri gökyüzü, ufka kadar açıklık",
+  "tr": "Üç buçuk-dört buçuk tonluk, iki metre yirmi omuz yüksekliğinde devasa bir gergedan — ama modern gergedanların tıknaz kütlesine benzemiyor. Uzun bacaklı, derin ve at gibi gövdeli, koşucu oranlarında; omzunun üstünde belirgin bir kas kamburu var. En çarpıcı yeri boynuzu: tek ve devasa, ve burnunda değil ALNINDA, gözlerin arasında duruyor. Tabanı kafatasında geniş ve kaba bir kubbe olarak oturuyor, boynuzun kendisi uzun ve hafifçe geriye kavisli. Kafası çok uzun ve dar, alt çenesi derin, ve başını sürekli aşağıda taşıyor — bir otlayıcının duruşu. Kesici dişi yok; azı dişleri aşırı yüksek taçlı ve sürekli büyüyor, çünkü yediği şey sert ve silisli step otu. Kürkü uzun, kaba ve keçeleşmiş, özellikle omuz, boyun ve kalçada uzun. Rengi koyu kurşuni-kahve, boynuzu kirli sarı-gri ve ucu aşınmadan parlak. Rüzgârlı, sarı, ufka kadar açık bir kuru step otlağında başı aşağıda otluyor.",
+  "en": "A gigantic rhinoceros of 3.5-4.5 tonnes standing 2.0-2.3 m at the shoulder — but nothing like the squat mass of a living rhino. It is long-legged, deep and horse-like in the body, with cursorial proportions and a pronounced muscular hump over the shoulders. Its most striking feature is the horn: a SINGLE ENORMOUS horn set not on the nose but on the FOREHEAD, between the eyes, rising from a broad rough dome of bone on the skull, long and slightly recurved. The head is very long and narrow with a deep lower jaw and is carried permanently low — a grazer's posture. There are no incisors; the molars are EXTREMELY high-crowned and ever-growing, because its food is hard silica-rich steppe grass. The coat is long, coarse and matted, longest over shoulders, neck and haunches. Colour dark slate-brown; the horn a dirty yellow-grey polished at the tip by wear. Grazing head-down on a windswept dry steppe, yellow hard grass, low grey sky, open to the horizon. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a modern white/black/Indian rhino: it is LONG-LEGGED and deep-bodied, never squat, and it has NO nasal horn at all. The single horn sits on the FOREHEAD between the eyes — do not place it on the nose, and do not add a second horn. NOT a woolly rhinoceros with two horns. No armour plating or skin folds like an Indian rhino. No forest, no water, no mud wallow — dry open steppe.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 4"
+ },
+ "bataklik-geyigi@0@1": {
+  "tur": "bataklik-geyigi",
+  "faz": 0,
+  "bolge": 1,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    185,
+    205
+   ],
+   "kutle_kg": [
+    800,
+    1000
+   ],
+   "govde": "Çok iri, derin göğüslü, uzun bacaklı — bataklıkta yürüyen bir hayvanın oranları. Omuz kalçadan yüksek",
+   "boynuz": "**ÇOK GENİŞ, YATAY PALMAT** — açıklığı 250-330 cm. Uçlar öne ve yana uzanıyor, palet düz ve geniş. Sadece erkekte, yılda bir dökülüyor",
+   "ayak": "🔴 **AŞIRI GENİŞ, YAYILABİLEN TOYNAKLAR** ve çok büyük yan toynaklar. Turba bataklığında batmamak için tabanın yüzey alanı iki katına çıkabiliyor",
+   "uzuvlar": "Uzun; ön bacaklar arka bacaklardan biraz uzun. Bilek ve diz eklemleri iri",
+   "kafa": "Uzun ve dar, burun geniş ve etli; boyun kalın, boğazda uzun bir kıl sakalı",
+   "kurk": "Kalın, kaba, içi boş kıllardan — yalıtım ve yüzdürme. Boyun ve omuzda belirgin uzun",
+   "renk": "Koyu kestane-gri; bacakların alt yarısı belirgin daha açık (kirli krem), boğaz sakalı koyu",
+   "durus": "Diz boyu turba bataklığında, boynuzları geniş, başı kaldırılmış"
+  },
+  "ortam": "Ağaçsız turba bataklığı ve fundalık; sis, durgun kahverengi su gölcükleri, arkada uzakta orman şeridi",
+  "tr": "Sekiz yüz-bin kiloluk, iki metreye yakın omuz yüksekliğinde devasa bir geyik. Derin göğüslü, uzun bacaklı, omzu kalçasından yüksek — bataklıkta yürüyen bir hayvanın oranları. Boynuzları çok geniş ve yatay palmat, açıklığı iki buçuk-üç buçuk metre; paleti düz ve geniş, uçları öne ve yana uzanıyor. Ama asıl tanımlayıcı özelliği ayakları: toynakları aşırı geniş ve yayılabiliyor, yan toynakları çok büyük, ve bastığında tabanının yüzey alanı neredeyse iki katına çıkıyor. Turba bataklığında batmamak için. Kafası uzun ve dar, burnu geniş ve etli, boynu kalın, boğazında uzun bir kıl sakalı var. Kürkü kalın ve kaba, kılları içi boş — hem yalıtım hem yüzdürme sağlıyor. Rengi koyu kestane-gri, bacaklarının alt yarısı belirgin daha açık, kirli krem. Sisli, ağaçsız bir turba bataklığında diz boyu suda duruyor.",
+  "en": "A colossal deer of 800-1000 kg standing nearly two metres at the shoulder: deep-chested, long-legged, shoulders higher than hips — the proportions of an animal that walks in bog. The antlers are broad and HORIZONTALLY PALMATE with a 250-330 cm span, the palms flat and wide, tines reaching forward and outward. But its defining feature is the FEET: the hooves are extremely broad and SPLAYABLE with very large lateral dew hooves, so that under load the bearing surface nearly doubles — the adaptation that keeps it from sinking in peat. The head is long and narrow with a broad fleshy muzzle, the neck thick, and a long hair beard hangs from the throat. The coat is thick and coarse with hollow hairs that both insulate and add buoyancy. Colour is dark chestnut-grey with the lower half of the legs conspicuously paler, a dirty cream. Standing knee-deep in a misty treeless peat bog, still brown pools, a distant forest edge behind. Photorealistic wildlife photography, full body three-quarter view.",
+  "negatif": "NOT a moose: the antlers are HORIZONTAL and broadly palmate with a huge span, not upswept moose paddles, and there is no overhanging moose muzzle or pendulous bell — the throat carries a hair beard instead. NOT a reindeer or caribou (no forward-curving brow tines). NOT an elk/red deer (not a branching rack). The splayed broad hooves must be clearly visible. No snow, no dense forest — open peat bog.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 1"
+ },
+ "bataklik-geyigi@4@1": {
+  "tur": "bataklik-geyigi",
+  "faz": 4,
+  "bolge": 1,
+  "onceki": "bataklik-geyigi@0@1",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    192,
+    215
+   ],
+   "kutle_kg": [
+    880,
+    1100
+   ],
+   "govde": "+%10 — saf **B4 serbestleşme**: ağaç sınırı düştü, turba bataklığı ve fundalık genişledi, habitatın kendisi büyüdü. Gövde daha derin ve daha ağır",
+   "boynuz": "Açıklık büyüdü: 250-330 → **280-360 cm.** Açık arazide gösteriş için daha geniş palet mümkün — orman kenarına bağımlılık kalmadığı için takılma maliyeti de yok",
+   "sosyal": "🔄 Sürüler büyüdü ve mevsimsel hareket kısaldı — artık her yer uygun habitat, orman kenarını takip etmeye gerek yok",
+   "ayak": "Aşırı geniş yayılabilen toynaklar korunuyor; kullanım oranı arttı (yıl boyu açık bataklıkta)",
+   "kurk": "Değişmedi — kalın, kaba, içi boş kıllar",
+   "renk": "Değişmedi",
+   "durus": "Geniş açık bir fundalık-bataklık düzlüğünde, birkaç bireylik bir grubun içinde"
+  },
+  "ortam": "Genişlemiş ağaçsız turba bataklığı ve fundalık; ağaç sınırı çok alçak, uzakta parçalanmış orman cepleri, soğuk berrak ışık",
+  "tr": "Aynı dev geyik, ve bu fazın kazananı. Sekiz yüz seksen-bin yüz kilo — yüzde on irileşti, ve sebebi bir göç ya da bir rakip değil: soğuma ağaç sınırını düşürdü, turba bataklığı ve fundalık genişledi, yani habitatının kendisi büyüdü. Saf serbestleşme. Boynuz açıklığı da büyüdü, iki buçuk-üç buçuk metreden iki seksen-üç altmışa çıktı; artık orman kenarına bağımlı olmadığı için daha geniş bir palet taşımanın takılma maliyeti yok. Sürüleri büyüdü ve mevsimsel hareketi kısaldı — her yer uygun habitat olduğu için orman kenarını takip etmeye gerek kalmadı. Aşırı geniş yayılabilen toynakları, kalın içi boş kılları ve koyu kestane-gri rengi değişmedi. Ağaç sınırının çok alçaldığı geniş bir fundalık-bataklık düzlüğünde, birkaç bireylik bir grubun içinde; uzakta parçalanmış orman cepleri görünüyor — aynı iklim olayı orada başka bir türü üç ayrı popülasyona bölüyor.",
+  "en": "The same colossal deer, and this phase's winner. 880-1100 kg — 10% larger, and the cause is neither a migration nor a rival: cooling dropped the treeline, peat bog and heath expanded, and its habitat itself grew. Pure release. The antler span grew with it, from 250-330 to 280-360 cm; with no dependence on forest edge there is no longer a snagging cost to carrying a wider palm. Herds are larger and seasonal movement shorter — with suitable habitat everywhere there is no forest edge to follow. The extremely broad splayable hooves, the thick hollow-haired coat and the dark chestnut-grey colour are unchanged. Standing in a group of several animals on a wide heath-and-bog plain under a very low treeline, with fragmented forest pockets visible in the distance — where the same climate event is splitting another species into three isolated populations. Photorealistic wildlife photography, full body three-quarter view, cold clear light.",
+  "negatif": "NOT a moose: HORIZONTAL broadly palmate antlers with an enormous span, no upswept paddles, no overhanging muzzle, no pendulous bell — a hair beard on the throat instead. NOT a reindeer, NOT an elk/red deer. Broad splayed hooves must be visible. No snow field and no closed forest — open expanded heath and bog.",
+  "kaynak": "faz-04.md#§3.2"
+ },
+ "leptomeryx@0@1": {
+  "tur": "leptomeryx",
+  "faz": 0,
+  "bolge": 1,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    48,
+    58
+   ],
+   "kutle_kg": [
+    10,
+    15
+   ],
+   "govde": "Küçük, ince, aşırı hafif yapılı. Sırt hattı hafifçe kamburlu, sağrı omuzdan yüksek — çömelmiş bir yay gibi. Ani yön değiştirmek için tasarlanmış bir gövde",
+   "boynuz": "🔴 **BOYNUZ YOK.** Ne erkekte ne dişide. Bunun yerine erkekte hafifçe uzamış üst köpek dişleri — kapalı ormanda boynuz bir yükümlülük",
+   "uzuvlar": "Çok ince ve uzun; ayaklar minik ve dar iki toynaklı. Distal segmentler abartılı ince",
+   "kafa": "Küçük, kısa ve sivri; iri koyu gözler, gövdeye göre büyük ve hareketli kulaklar",
+   "kuyruk": "Kısa, altı beyaz — kaçarken kaldırılıyor",
+   "kurk": "Kısa, düz, sıkı yatan",
+   "renk": "Zeytin-kahve zemin; sırt boyunca **soluk krem benek sıraları ve kısa kesikler**, orman tabanındaki ışık lekesi kamuflajı. Karın ve boğaz beyaz",
+   "durus": "Kapalı orman tabanında, eğreltiler arasında, yarı çömelmiş ve kaçmaya hazır"
+  },
+  "ortam": "Korunaklı iç vadi ormanı; meşe ve kayın, kalın yaprak döküntüsü, yoğun alt çalı, dağınık ışık huzmeleri",
+  "tr": "On-on beş kiloluk, elli santim omuz yüksekliğinde küçük ve aşırı hafif yapılı bir artiodaktil. Sırt hattı hafifçe kamburlu, sağrısı omzundan yüksek — çömelmiş bir yay gibi duruyor. Bacakları çok ince ve uzun, ayakları minik ve dar iki toynaklı. Bu gövde tek bir iş için tasarlanmış: kapalı ormanda ani yön değiştirerek kaçmak. Ve bunun bir sonucu var — boynuzu yok. Ne erkekte ne dişide; sık örtüde boynuz bir yükümlülük, dallara takılır. Bunun yerine erkeğin üst köpek dişleri hafifçe uzamış. Kafası küçük, kısa ve sivri; gözleri iri ve koyu, kulakları gövdeye göre büyük ve sürekli hareket hâlinde. Kuyruğu kısa ve altı beyaz, kaçarken kaldırılıyor. Kürkü kısa ve sıkı yatan, rengi zeytin-kahve; sırtı boyunca soluk krem benek sıraları ve kısa kesikler var — orman tabanındaki ışık lekelerine karışan bir desen. Korunaklı bir iç vadi ormanında, eğreltiler arasında yarı çömelmiş ve kaçmaya hazır.",
+  "en": "A small, extremely lightly built artiodactyl of 10-15 kg standing about 50 cm at the shoulder. The back arches slightly with the rump higher than the shoulder, like a crouched spring. The legs are very slender and long, the feet tiny with narrow cloven hooves. This body is built for one job: escaping through closed forest by changing direction instantly. And that has a consequence — it has NO HORNS, in either sex, because in dense cover horns are a liability that catch on branches. Instead the male carries slightly elongated upper canines. The head is small, short and pointed with large dark eyes and large, constantly moving ears. The tail is short and white beneath, raised in flight. The coat is short and close-lying, olive-brown, with rows of pale cream spots and short dashes along the back — a pattern that dissolves into the dappled light of the forest floor. Half-crouched among ferns on a sheltered inner-valley forest floor, ready to bolt. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NO HORNS and NO ANTLERS of any kind — this is essential. NOT a deer fawn (it is an adult, and the spots are permanent rows, not juvenile blotches). NOT a duiker, NOT a musk deer with long protruding tusks — the upper canines are only slightly elongated and barely visible. NOT a chevrotain in build: it is longer-legged and more cursorial. No open ground, no grassland — closed forest interior only.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 1"
+ },
+ "homotherium@4@3": {
+  "tur": "homotherium",
+  "faz": 4,
+  "bolge": 3,
+  "onceki": "homotherium@3@5",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    132,
+    145
+   ],
+   "kutle_kg": [
+    240,
+    310
+   ],
+   "disler_boynuzlar": "✅ TAMAMLANDI. Pala dişler tam uzunluğuna ve son geometrisine ulaştı: geniş, yassı, keskin kenarlı, iri ve düzenli testere dişli. Kesitte bir hançer değil bir **bıçak** — kalınlık yerine kenar",
+   "boyun": "✅ Boyun-omuz kütlesi oturdu. Ense hattı kafatasının tepesiyle neredeyse aynı hizada; profilden bakıldığında baş ile gövde arasında boyun görünmüyor",
+   "on_uzuv": "✅ Ön kol tutuş gücü tamamlandı: bilek kalın, pençeler geniş ve tam geri çekilebilir, ön kol kası gövdeden ayrı bir kütle olarak okunuyor",
+   "kurk": "Bölge 3 Bölge 5'ten nemli ve daha ılıman: mevsimsel salınım **yumuşadı**, kış postu biraz daha hafif",
+   "renk": "Zemin kum-sarıdan **zeytin-griye** kaydı; solmuş lekeler orman-step ekotonunda hâlâ kırıcı",
+   "uzuvlar": "Eğik sırt hattı ve uzun distal segmentler korunuyor",
+   "durus": "Orman-step ekotonunda, alçak bir sırtta, aşağıda otlayan bir sürüye bakarken"
+  },
+  "ortam": "Nemli kıta ovası; orman-step ekotonu, huş adacıkları, uzakta bir megaherbivor sürüsü, yumuşak gri ışık",
+  "tr": "Aynı pala dişli kedi, ve üç fazlık dönüşümün kapanışı — kovulduğu bölgeye geri dönmüş hâlde. Kütle değişmedi, iki yüz kırk-üç yüz on kilo. Bu fazda tamamlanan şey diş, boyun ve ön kol. Pala dişler tam uzunluğuna ve son geometrisine ulaştı: geniş, yassı, keskin kenarlı, iri ve düzenli testere dişli. Kesitte bir hançer değil bir bıçak — kalınlık değil kenar. Boyun ve omuz kütlesi oturdu; ense hattı kafatasının tepesiyle neredeyse aynı hizada, profilden bakıldığında baş ile gövde arasında boyun görünmüyor. Ön kol tutuş gücü tamamlandı: bileği kalın, pençeleri geniş, ön kol kası gövdeden ayrı bir kütle olarak okunuyor. Kürkünde tek fark iklimden: Bölge 3 daha nemli ve daha ılıman, mevsimsel salınımı yumuşadı, kış postu biraz daha hafif. Rengi kum-sarıdan zeytin-griye kaydı; solmuş lekeleri orman-step ekotonunda hâlâ siluetini kırıyor. Bir orman-step ekotonunda, alçak bir sırtta durmuş, aşağıda otlayan bir sürüye bakıyor.",
+  "en": "The same scimitar-toothed cat, closing a three-phase transformation — and standing in the region that expelled it. Mass unchanged at 240-310 kg. What completed this phase are the teeth, the neck and the forelimb. The scimitar canines have reached full length and final geometry: broad, flat, keen-edged, with large regular serrations. In cross-section this is a BLADE, not a dagger — edge rather than thickness. The neck and shoulder mass has settled; the nape now stands almost level with the top of the skull, so in profile there is no visible neck between head and body. Forearm grip strength is finished: thick wrist, broad paws, and the forearm musculature reading as a separate mass from the chest. The only difference in the coat comes from climate — this region is wetter and milder, so the seasonal swing has softened and the winter pelage is a little lighter. The ground colour has shifted from sandy-yellow to OLIVE-GREY, the faded blotches still breaking its outline in a forest-steppe mosaic. Standing on a low ridge in forest-steppe, watching a herd graze below, soft grey light. Photorealistic wildlife photography, full body side view.",
+  "negatif": "Still NOT Smilodon: BROAD, FLAT, SERRATED scimitars — a blade profile, never thin round-sectioned sabres, never reaching far below the jawline. NOT a lion, NOT a cheetah: no mane, no tear stripes, and the tail stays SHORT. The back MUST slope from high shoulders to low hips, and the neck must read as continuous with the skull, not as a separate slim neck. Only the FOREBODY is heavy; hindquarters and distal limbs stay long and lean. No steppe dust, no snow — humid forest-steppe.",
+  "kaynak": "faz-04.md#§2.3"
  }
 }

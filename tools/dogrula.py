@@ -13,7 +13,7 @@ KAPI = {k['id'] for k in W['kapilar']}
 FAZ = {f['no'] for f in W['fazlar']}
 OZEL = {'@ortu', '@taban', '@kiyi', '@deniz'}
 TIP = {'avlanma', 'les', 'rekabet', 'habitat-etkisi', 'kleptoparazitizm'}
-SONUC = {'yerlesti', 'kaynak-kuyu', 'nabiz', 'sondu', 'cekildi', 'durdu'}
+SONUC = {'yerlesti', 'kaynak-kuyu', 'nabiz', 'sondu', 'cekildi', 'parcalandi', 'durdu'}
 
 hata, uyari = [], []
 def H(m): hata.append(m)
@@ -58,10 +58,12 @@ for yol in fazlar:
             mevcut.setdefault(g['bolge'], set()).add(g['tur'])
             if g.get('kaynak_kalir') is False:
                 mevcut.get(g['kaynak_bolge'], set()).discard(g['tur'])
+    ayrilan = set()                           # bu fazda cikan/sonen — hucre kaydi hala mesru
     for c in P.get('cikis', []) + P.get('sondu', []):
         if c['tur'] not in mevcut.get(c['bolge'], set()):
             H('%s cikis/sondu: %s zaten Bolge %s\'te yok' % (ad, c['tur'], c['bolge']))
         mevcut.get(c['bolge'], set()).discard(c['tur'])
+        ayrilan.add((c['bolge'], c['tur']))
     for t in TUR:
         if SP[t]['ilk_faz'] == n and SP[t].get('ayrilma_bolgesi'):
             mevcut.setdefault(SP[t]['ayrilma_bolgesi'], set()).add(t)
@@ -69,7 +71,8 @@ for yol in fazlar:
     for h in P.get('hucreler', []):
         yer = '%s hucre %s@%s' % (ad, h['tur'], h['bolge'])
         if h['tur'] not in TUR: H(yer + ': tur katalogda yok')
-        elif h['tur'] not in mevcut.get(h['bolge'], set()): H(yer + ': tur o bolgede mevcut degil')
+        elif h['tur'] not in mevcut.get(h['bolge'], set()) and (h['bolge'], h['tur']) not in ayrilan:
+            H(yer + ': tur o bolgede mevcut degil')
         if h.get('gorunum') and h['gorunum'] not in AP: H(yer + ': gorunum anligi yok -> ' + h['gorunum'])
         if not h.get('evrim') and not h.get('degisim_yok'): H(yer + ': ne evrim ne degisim_yok')
         e = h.get('evrim')
