@@ -181,19 +181,24 @@ function bolgeIsaretleri() {
   ctx.restore();
 }
 
-/** Seçili bölgeyi maskeden okuyup üstünü boyar. */
+/** Seçili bölgeyi maskeden okuyup üstünü boyar. Piksel taraması pahalı —
+    sadece seçim değiştiğinde bir kez yapılır, sonuç kaydedilip her karede yeniden kullanılır. */
+let vurguBid = null, vurguCanvas = null;
 function bolgeVurgula(bid) {
   if (!maskeCtx) return;
-  const im = maskeCtx.getImageData(0, 0, maskeBoy, maskeBoy), d = im.data;
-  const o = document.createElement('canvas'); o.width = o.height = maskeBoy;
-  const oc = o.getContext('2d'), od = oc.createImageData(maskeBoy, maskeBoy);
-  for (let i = 0, p = 0; i < d.length; i += 4, p += 4) {
-    const hit = renkBolge(d[i], d[i + 1], d[i + 2]) === bid;
-    od.data[p] = 56; od.data[p + 1] = 164; od.data[p + 2] = 156; od.data[p + 3] = hit ? 58 : 0;
+  if (vurguBid !== bid) {
+    const im = maskeCtx.getImageData(0, 0, maskeBoy, maskeBoy), d = im.data;
+    const o = document.createElement('canvas'); o.width = o.height = maskeBoy;
+    const oc = o.getContext('2d'), od = oc.createImageData(maskeBoy, maskeBoy);
+    for (let i = 0, p = 0; i < d.length; i += 4, p += 4) {
+      const hit = renkBolge(d[i], d[i + 1], d[i + 2]) === bid;
+      od.data[p] = 56; od.data[p + 1] = 164; od.data[p + 2] = 156; od.data[p + 3] = hit ? 58 : 0;
+    }
+    oc.putImageData(od, 0, 0);
+    vurguBid = bid; vurguCanvas = o;
   }
-  oc.putImageData(od, 0, 0);
   ctx.save(); ctx.imageSmoothingEnabled = false;
-  ctx.drawImage(o, vx, vy, HB * vw, HB * vw);
+  ctx.drawImage(vurguCanvas, vx, vy, HB * vw, HB * vw);
   ctx.restore();
 }
 
@@ -302,7 +307,7 @@ function olaylar() {
     if (ptr.size === 1) {
       vx += e.clientX - on[0]; vy += e.clientY - on[1];
       if (Math.abs(e.clientX - bas[0]) + Math.abs(e.clientY - bas[1]) > 8) tasindi = true;
-      ciz();
+      cizIste();
     } else if (ptr.size === 2) {
       const d = ikiMesafe(ptr), c = ikiOrta(ptr);
       if (pd > 0) yakinlas(d / pd, c[0], c[1]);
@@ -326,9 +331,17 @@ const ikiMesafe = m => { const v = [...m.values()]; return Math.hypot(v[0][0] - 
 const ikiOrta = m => { const v = [...m.values()], r = tuval.getBoundingClientRect();
   return [(v[0][0] + v[1][0]) / 2 - r.left, (v[0][1] + v[1][1]) / 2 - r.top]; };
 
+/** Sürekli pan/pinch sırasında art arda gelen ciz() çağrılarını tek kareye toplar. */
+let cizBekliyor = false;
+function cizIste() {
+  if (cizBekliyor) return;
+  cizBekliyor = true;
+  requestAnimationFrame(() => { cizBekliyor = false; ciz(); });
+}
+
 function yakinlas(k, cx, cy) {
   const y = Math.max(0.15, Math.min(6, vw * k)); k = y / vw;
-  vx = cx - (cx - vx) * k; vy = cy - (cy - vy) * k; vw = y; ciz();
+  vx = cx - (cx - vx) * k; vy = cy - (cy - vy) * k; vw = y; cizIste();
 }
 
 function dokun(px, py) {
@@ -596,18 +609,26 @@ function turAc(id) {
   g.appendChild(el('h3', null, '12 fazlık kayıt'));
   const tl = el('div', null, '');
   tl.style.cssText = 'display:flex;gap:3px;margin:4px 0 10px';
+  const aktifStil = 'outline:2px solid var(--vur3);outline-offset:1px';
   W.fazlar.forEach(f => {
     const hs = hucreler(id, f.no);
     const dolu = hs.some(h => h.evrim);
     const yok = !dolu && hs.some(h => h.degisim_yok);
     const c = el('div', null, String(f.no));
+    c.dataset.faz = f.no;
     c.style.cssText = 'flex:1;text-align:center;padding:7px 0;border-radius:6px;font:11px system-ui,sans-serif;cursor:pointer;'
       + (dolu ? 'background:var(--vur);color:#eaf5f4;font-weight:700'
         : yok ? 'background:var(--yuz);color:var(--kag2);border:1px dashed var(--ciz)'
-        : 'background:var(--alt2);color:var(--sol)');
+        : 'background:var(--alt2);color:var(--sol)')
+      + (f.no === S.faz ? ';' + aktifStil : '');
     c.title = (dolu ? 'evrim epizodu' : (yok ? 'değişim yok — gerekçeli' : 'kayıt yok'))
       + (hs.length > 1 ? ' · ' + hs.length + ' bölgede kayıt' : '');
-    c.onclick = () => { S.faz = f.no; fazSerit(); turAc(id); };
+    c.onclick = () => {
+      S.faz = f.no; fazSerit();
+      [...tl.children].forEach(x => x.style.outline = Number(x.dataset.faz) === f.no ? '2px solid var(--vur3)' : 'none');
+      const hedef = g.querySelector('[data-epizot-faz="' + f.no + '"]');
+      if (hedef) hedef.scrollIntoView({ behavior: 'auto', block: 'center' });
+    };
     tl.appendChild(c);
   });
   g.appendChild(tl);
@@ -616,12 +637,14 @@ function turAc(id) {
 
   // epizotlar
   W.fazlar.forEach(f => hucreler(id, f.no).forEach(h => {
-    if (h.evrim) g.appendChild(epizotKarti(h, f));
-    else if (h.degisim_yok) g.appendChild(el('div', 'evrim',
+    let kart;
+    if (h.evrim) kart = epizotKarti(h, f);
+    else if (h.degisim_yok) kart = el('div', 'evrim',
       '<div class="bas"><span class="rozet"><b>Faz ' + f.no + '</b> Bölge ' + h.bolge + '</span>'
       + '<span class="rozet">değişim yok</span></div><p style="margin:0;font-size:14px">'
       + md(h.degisim_yok.gerekce) + '</p><span class="kay" style="display:block;margin-top:7px;font:10px system-ui;color:var(--sol)">'
-      + esc(h.degisim_yok.kural) + '</span>'));
+      + esc(h.degisim_yok.kural) + '</span>');
+    if (kart) { kart.dataset.epizotFaz = f.no; g.appendChild(kart); }
   }));
 
   // görünüm zinciri

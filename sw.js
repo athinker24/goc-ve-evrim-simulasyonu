@@ -8,7 +8,7 @@
    internet/PC hic gerekmez, tek bir ziyaret her seyi tohumluyor.
    Faz listesi world.json'dan dinamik okunuyor; yeni faz eklendiginde bu
    dosyada degisiklik gerekmez. */
-const AD = 'goc-sim-v6';   // v6: evrim var/gorunum yok 33 hucre kapatildi (7 yeni anlik + 13 capraz referans)
+const AD = 'goc-sim-v7';   // v7: tur sayfasi 12-faz seridi calisiyor + harita zoom lag duzeltmesi
 const ONBELLEK_ONCE = /\.(webp|png|jpg|woff2?)$/i;
 const KABUK = [
   './', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest',
