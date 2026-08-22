@@ -2210,5 +2210,864 @@
   "en": "Very close to the northern branch (the Bölge 9 night primate) but now a separate species — the interglacial isolation of the driest, most fragmented southern oases (roughly 20,000 generations, right at the threshold) crossed the breaking point. 0.45-0.55 kg, smaller and leaner than the northern branch. The same enormous night eyes, but they look proportionally even larger on the shrunken body. The tail stays fully prehensile. Diet has shifted almost entirely to invertebrates and lizards — fruit is nearly absent in the driest oases. Incisors are sharper-tipped, the crushing molar surface reduced. Coat thin, shifted to a pale sand tone. Watching a lizard at night in a dry scrub patch, tail wrapped around a taut branch. Photorealistic wildlife photography, full body side view.",
   "negatif": "NOT a lemur, NOT a galago, NOT a tarsier — broad nose, no toothcomb. No lush vegetation — the driest, sparsest oasis scrub, almost bare rocky ground, heavy night fog. Eyes must read huge even at this smaller body size.",
   "kaynak": "faz-12.md#§5.2"
+ },
+ "b1-kucuk-kus@0@1": {
+  "tur": "b1-kucuk-kus",
+  "faz": 0,
+  "bolge": 1,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    0.05,
+    0.08
+   ],
+   "govde": "Küçük, tıknaz ötücü kuş gövdesi",
+   "gaga": "Kalın, konik, uçları hafif çapraz kapanan — kozalak pulunu zorla açan bir alet",
+   "kanat": "Kısa-yuvarlak, çalılık içinde manevra için",
+   "renk": "Erkek kiremit-kızıl, dişi zeytin-yeşil; kanatta belirgin çizgi yok"
+  },
+  "ortam": "Nemli-soğuk iğne yapraklı orman ve turba kenarı, kozalaklı dal",
+  "tr": "Küçük, tıknaz bir orman kuşu — beş-sekiz gramlık. Gagası kalın ve konik, uçları hafifçe çapraz kapanıyor; bu çapraz uç kozalağın pulunu zorlayıp açan bir alet. Erkek kiremit-kızıl, dişi zeytin-yeşil. Kanatları kısa ve yuvarlak, sık çalılıkta hızlı manevra için. Nemli-soğuk bir iğne yapraklı ormanın kenarında, turba moor'una yakın, bir kozalaklı dalın üzerinde, gagasıyla bir kozalağı zorlarken.",
+  "en": "A small, stocky forest songbird, only 50-80 grams. Its beak is thick and conical with tips that cross slightly at the point — a built-in tool for prying open conifer cone scales. Male brick-red plumage, female olive-green, no strong wing bars. Short rounded wings for quick manoeuvring in dense scrub. Perched on a conifer branch at the edge of a cold, damp needle-leaf forest bordering peat moorland, beak wedged into a cone. Photorealistic wildlife photography, natural daylight, close-up perched pose.",
+  "negatif": "Ordinary crossbill silhouette is fine as a functional template, but keep it a fictional form: do not render it as a real Loxia species with real-world field-guide markings; no red wing bars, no obvious species-specific eye-ring.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 1"
+ },
+ "pelagornis-b1@0@1": {
+  "tur": "pelagornis-b1",
+  "faz": 0,
+  "bolge": 1,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    20,
+    30
+   ],
+   "kanat_acikligi_m": [
+    4.5,
+    5.5
+   ],
+   "govde": "Uzun, hafif, deniz süzülme kuşu gövdesi — bugünkü albatrostan çok daha iri",
+   "gaga": "Uzun, ince, kenarlarında düzenli aralıklı KEMİKTEN DİŞ ÇIKINTILARI — gerçek diş değil, gaganın kendisinden büyüyen sivri kemik pulcuklar",
+   "kanat": "Çok uzun ve dar, termalsiz okyanus rüzgarında saatlerce süzülmeye uyarlı",
+   "renk": "Üstte koyu gri-kahve, altta beyaza yakın — açık okyanus kamuflajı"
+  },
+  "ortam": "Kuzey Atlantik tipi soğuk kıyı, sarp kayalık burun, açık deniz üzerinde süzülme",
+  "tr": "Devasa bir deniz avcısı kuşu — kanat açıklığı beş metreye yaklaşıyor, bugünkü hiçbir albatrostan çok daha iri. Gagası uzun ve ince, kenarları boyunca düzenli aralıklarla sivri kemik çıkıntılar diziliyor; bunlar gerçek diş değil, gaganın kendi kemiğinden büyüyen pulcuklar — kaygan balığı tutmak için mükemmel bir kanca sırası. Kanatları çok uzun ve dar, okyanus rüzgarında saatlerce hiç çırpmadan süzülüyor. Üstü koyu gri-kahve, altı beyaza yakın. Soğuk kuzey kıyısında sarp bir kayalık burnun üzerinde, açık denize doğru süzülürken.",
+  "en": "A massive seabird with a wingspan approaching 5.5 metres, far larger than any living albatross. Its long, slender beak carries rows of evenly spaced bony tooth-like spikes along both edges — not true teeth but sharp projections of the beak bone itself, an efficient hooking array for gripping slippery fish. Extremely long, narrow wings built for hours of dynamic soaring over open ocean without flapping. Dark grey-brown above, near-white below. Gliding low over the sea off a rugged rocky headland on a cold northern coast. Photorealistic wildlife photography, natural daylight, wide wingspan in flight.",
+  "negatif": "NOT an albatross: the beak edges show bony tooth-like serrations no living bird has; beak is straighter and more slender than an albatross's hooked bill. No visible nostril tubes typical of true albatrosses.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 1"
+ },
+ "sarkastodon@0@1": {
+  "tur": "sarkastodon",
+  "faz": 0,
+  "bolge": 1,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    250,
+    300
+   ],
+   "govde": "Uzun ve alçak, ağır kaslı — ayı ile kedi arası bir gövde mantığı, omuzlar çok güçlü",
+   "kafa": "Geniş, ağır, kısa burunlu; güçlü çene kasları belirgin şakak çıkıntısı yaratıyor",
+   "uzuvlar": "Kısa-güçlü, pençeler geniş ve kısmen geri çekilemez — hem tutma hem darbe için",
+   "kurk": "Kalın, uzun kış kürkü; nemli-soğuk iklime uyarlı",
+   "renk": "Koyu kahve-siyah, omuzlarda hafif daha açık kürk"
+  },
+  "ortam": "Nemli-soğuk orman ve turba bataklığı kenarı, alacakaranlık, sisli ışık",
+  "tr": "İki yüz elli-üç yüz kiloluk bir pusu avcısı — ayı ile kedi arası bir gövde mantığında, ne o ne bu. Gövdesi uzun ve alçak, omuzları aşırı güçlü kaslı. Kafası geniş ve ağır, burnu kısa; çene kasları o kadar güçlü ki şakaklarında belirgin bir kemik çıkıntı oluşturuyor. Bacakları kısa ve kalın, pençeleri geniş ve tam geri çekilmiyor — hem av tutmak hem güçlü darbe indirmek için. Kürkü kalın ve uzun, koyu kahve-siyah. Nemli-soğuk bir ormanın kenarında, turba bataklığına yakın, alacakaranlık sisli ışıkta, gövdesi bir ağaç gövdesine yaslanmış halde bekliyor.",
+  "en": "A 250-300 kg ambush predator with a body plan between a bear and a cat, resembling neither cleanly. Long, low torso with exceptionally powerful shoulder muscling. Broad, heavy, short-muzzled skull with jaw muscles so strong they create a visible bony ridge at the temples. Short, thick limbs and broad claws that don't fully retract, built for both gripping prey and delivering a heavy blow. Thick, long winter coat, dark brown-black with slightly paler fur across the shoulders. At the edge of a damp, cold forest bordering peat bog, in misty dusk light, body braced against a tree trunk, waiting. Photorealistic wildlife photography, natural daylight, three-quarter view.",
+  "negatif": "NOT a bear: torso is longer and lower, head is more cat-like with a shorter muzzle. NOT a big cat: build is heavier and more bear-like, claws are broader and less retractable. No modern brown bear or lion silhouette.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 1 · fauna-duzeltmeleri-bolum6-sonrasi.md#Düzeltme 2"
+ },
+ "bathornis@0@2": {
+  "tur": "bathornis",
+  "faz": 0,
+  "bolge": 2,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    25,
+    40
+   ],
+   "boy_m": [
+    1.2,
+    1.5
+   ],
+   "govde": "Dik duruşlu, uzun bacaklı kara kuşu; kanatlar küçülmüş, uçuş yeteneği kısıtlı/yok",
+   "gaga": "Derin, yandan basık, ucu hafif kancalı — darbe ve parçalama için",
+   "bacak": "Uzun ve güçlü, hızlı koşucu",
+   "renk": "Toprak-kahve, göğüste açık krem, kayan güneşte kamufle"
+  },
+  "ortam": "Akdeniz geçişli açık step ve makilik, kuru ot arasında koşarken",
+  "tr": "Uzun bacaklı, dik duruşlu bir kara avcı kuşu — kanatları küçülmüş, uçamıyor ya da çok sınırlı uçuyor. Gagası derin, yandan basık, ucu hafifçe kancalı; darbe indirip parçalayan bir alet. Yirmi beş-kırk kilo, bir buçuk metreye yakın boyda. Toprak-kahve tüyler, göğsünde açık krem. Bacakları uzun ve çok güçlü, hızlı koşucu. Kuzey İspanya tipi açık stepte, kuru otlar arasında, gagasıyla küçük bir avın peşinde koşarken.",
+  "en": "A tall, upright-standing flightless (or nearly so) ground bird with long, powerful running legs and greatly reduced wings. Its beak is deep, laterally compressed, with a slightly hooked tip built for striking and tearing. 25-40 kg, up to 1.5 m tall. Earth-brown plumage with pale cream on the chest. Running through dry grass on an open steppe in a northern-Iberia-type landscape, low golden light. Photorealistic wildlife photography, natural daylight, dynamic running pose.",
+  "negatif": "NOT a modern ostrich or rhea: beak is deep and hook-tipped like a predator's, not a flat grazing bill. NOT a true 'terror bird' (Phorusrhacidae) in strict lineage — a convergent but distinct family; keep the silhouette recognisable as a predatory ground bird without borrowing a specific real species' head shape.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 2 · fauna-kucuk-kita-atasal-stok.md#0"
+ },
+ "hyaenodon@0@2": {
+  "tur": "hyaenodon",
+  "faz": 0,
+  "bolge": 2,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    60,
+    90
+   ],
+   "govde": "Uzun gövdeli, orta yükseklikte, sırtlanınkinden daha az eğik bir sırt hattı",
+   "kafa": "Çok uzun ve dar kafatası — göz boşluğundan burun ucuna kadar orantısız uzun; güçlü çene",
+   "uzuvlar": "Orta-uzun, koşucu ama sürü avcısı için dayanıklılığa uyarlı",
+   "kurk": "Kısa-orta, toz-kahve",
+   "renk": "Homojen kahve-gri, hafif koyu sırt çizgisi"
+  },
+  "ortam": "Akdeniz geçişli iç kesim step, sürü halinde koşarken, açık ufuk",
+  "tr": "Altmış-doksan kiloluk bir sürü avcısı — kafatası dikkat çekici derecede uzun ve dar, göz boşluğundan burun ucuna kadar bir tilkininkinden çok daha uzun bir mesafe kat ediyor. Çenesi güçlü ama diş yapısı bir kedi ya da köpekten farklı, daha ilkel bir kesici düzeni taşıyor. Gövdesi uzun, sırt hattı bir sırtlan kadar eğik değil. Bacakları orta-uzun, dayanıklı koşucu. Kürkü kısa-orta, toz-kahve, homojen renkli. Beş-on bireylik bir grup halinde, Kuzey İspanya tipi açık bir stepte, ufka doğru koşarken.",
+  "en": "A pack-hunting predator, 60-90 kg, with a strikingly long and narrow skull — the distance from eye socket to nose tip is disproportionately long compared to any modern carnivore. Powerful jaw with a more primitive shearing dentition than a cat or dog. Elongated body, a back line less arched than a hyena's. Mid-length legs built for endurance running rather than sprinting. Short-to-medium dust-brown fur, uniform colour. A group of five to ten running across an open steppe landscape in a northern-Iberia-type terrain, wide horizon. Photorealistic wildlife photography, natural daylight, pack running pose.",
+  "negatif": "NOT a hyena or wolf: skull is proportionally longer and narrower than either, with a distinct primitive tooth shearing pattern instead of a hyena's bone-crushing molars or a wolf's carnassials. No spotted or striped hyena coat pattern.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 2 · fauna-son-kalemler.md#2"
+ },
+ "pachyrukhos@0@2": {
+  "tur": "pachyrukhos",
+  "faz": 0,
+  "bolge": 2,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    8,
+    12
+   ],
+   "govde": "Tavşan ile geyik arası, boynuzsuz, kompakt",
+   "uzuvlar": "Arka bacaklar belirgin uzun ve güçlü, ön bacaklar kısa — asimetrik sıçrama mekaniği",
+   "kafa": "Küçük, geniş gözlü, kısa kulaklı",
+   "renk": "Kum-gri, karın beyaza yakın"
+  },
+  "ortam": "Akdeniz geçişli açık maki ve kayalık yamaç, sıçrarken",
+  "tr": "Sekiz-on iki kiloluk, boynuzsuz bir otobur — tavşan ile geyik arası bir gövde. Arka bacakları belirgin şekilde uzun ve güçlü, ön bacakları kısa; bu asimetri onu sıçrayarak hareket ettiriyor, koşarak değil. Kafası küçük, gözleri geniş, kulakları kısa. Kum-gri kürk, karnı beyaza yakın. Akdeniz geçişli açık bir makilikte, kayalık bir yamaçta, arka bacaklarıyla itilip havaya sıçrarken.",
+  "en": "An 8-12 kg hornless herbivore, a body plan between a hare and a small deer. Its hind legs are markedly long and powerful while the forelegs are short — an asymmetric build driving a bounding, rabbit-like leap rather than a running gait. Small head, wide-set eyes, short ears. Sand-grey coat, near-white underside. On a rocky slope in Mediterranean-transition scrubland, mid-leap, hindquarters driving off the ground. Photorealistic wildlife photography, natural daylight, action leaping pose.",
+  "negatif": "NOT a hare or rabbit: no long rabbit ears, no rabbit face; legs are proportioned more like a small ungulate's. NOT a deer: entirely hornless, more compact body, bounding gait rather than running.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 2"
+ },
+ "spirocerus@0@2": {
+  "tur": "spirocerus",
+  "faz": 0,
+  "bolge": 2,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    500,
+    600
+   ],
+   "govde": "Sığır-antilop arası, öküz boyutunda, dik omuzlu",
+   "boynuz": "Uzun, İNCE, SARMAL-BURGU biçimli — düz değil, iki boynuz da kendi ekseni etrafında dönerek yükseliyor",
+   "uzuvlar": "Orta-uzun, sağlam toynaklı",
+   "kurk": "Kısa-orta, kışın yoğunlaşan boyun yelesi",
+   "renk": "Koyu kahve-gri, boynuzlar açık boynuzsu sarı"
+  },
+  "ortam": "Akdeniz geçişli iç kesim soğuk step, açık ufuk, sürü halinde",
+  "tr": "Beş yüz-altı yüz kiloluk, öküz boyutunda bir otobur — ama sığırdan çok bir antiloba yakın orantılı. En dikkat çekici özelliği boynuzları: uzun, ince, ve düz değil, tam bir sarmal burgu gibi kendi ekseni etrafında dönerek yükseliyor. Gövdesi dik omuzlu, bacakları orta-uzun ve sağlam toynaklı. Kürkü koyu kahve-gri, kışın boynunda kalın bir yele yoğunlaşıyor. Kuzey İspanya tipi soğuk step iç kesiminde, geniş bir sürü halinde, açık ufka karşı otlarken.",
+  "en": "A 500-600 kg ox-sized herbivore, proportioned more like an antelope than cattle. Its most striking feature is a pair of long, slender, spiral-twisted horns that corkscrew upward along their own axis rather than curving in a single plane. Upright-shouldered build, mid-length legs with solid hooves. Dark brown-grey coat that thickens into a neck mane in winter. In a large mixed herd on the open horizon of a cold interior steppe in a northern-Iberia-type landscape, grazing. Photorealistic wildlife photography, natural daylight, herd grazing scene.",
+  "negatif": "NOT a modern bison or gazelle: no shoulder hump, horns are a true tight corkscrew spiral rather than a gazelle's simple curve or a bison's short hooks. Build is leaner than domestic cattle.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 2"
+ },
+ "uc-parmakli-at@0@2": {
+  "tur": "uc-parmakli-at",
+  "faz": 0,
+  "bolge": 2,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    150,
+    200
+   ],
+   "omuz_yuksekligi_cm": [
+    110,
+    130
+   ],
+   "govde": "Modern attan küçük ve narin",
+   "ayak": "HER AYAKTA ÜÇ PARMAK — ortadaki taşıyıcı ve büyük, yanlardakiler küçük ve yerden hafif yüksek",
+   "dis": "Yüksek taçlı",
+   "yele": "Kısa, dik",
+   "renk": "Doru-kahve, karın açık"
+  },
+  "ortam": "İç kesim soğuk-kuru step, yumuşak zemin, sürü halinde koşarken",
+  "tr": "Yüz elli-iki yüz kiloluk, modern bir attan belirgin küçük ve narin bir at akrabası. En ayırt edici özelliği ayakları: her ayakta üç parmak var — ortadaki büyük ve taşıyıcı, yanlardaki küçük ve yerden hafifçe yüksek, sadece yumuşak zeminde tam basıyorlar. Dişleri yüksek taçlı, kaba otu işlemeye uygun. Yelesi kısa ve dik. Doru-kahve kürk, karnı açık renkli. On beş-otuz bireylik bir sürü halinde, iç kesim soğuk-kuru bir stepte, yumuşak zeminde koşarken.",
+  "en": "A small, slender horse relative, notably smaller than a modern horse at 150-200 kg. Its most distinctive feature: each foot has three toes — a large central weight-bearing toe flanked by two smaller side toes held slightly off the ground, engaging only on soft terrain for extra balance. High-crowned teeth for processing coarse grass. Short, upright mane. Bay-brown coat, paler underside. In a herd of fifteen to thirty running across a cold, dry interior steppe with soft ground. Photorealistic wildlife photography, natural daylight, herd running scene.",
+  "negatif": "NOT a modern single-toed horse: the side toes must be visible and distinct, especially on soft ground contact. Build is leaner and smaller than any living horse breed.",
+  "kaynak": "fauna-son-kalemler.md#2a"
+ },
+ "gyps-melitensis@0@3": {
+  "tur": "gyps-melitensis",
+  "faz": 0,
+  "bolge": 3,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    8,
+    12
+   ],
+   "kanat_acikligi_m": [
+    2.6,
+    3.0
+   ],
+   "govde": "Büyütülmüş griffon akbabası gövdesi",
+   "kafa_boyun": "Tüysüz-seyrek tüylü kafa ve boyun — leşe dalarken temiz kalıyor",
+   "kanat": "Geniş ve uzun, termal yükselen havada süzülmeye uyarlı",
+   "renk": "Koyu kahve gövde tüyü, kafa-boyun pembe-gri çıplak deri"
+  },
+  "ortam": "Kuzey iç ova açık step, termal hava akımında yüksekte süzülürken",
+  "tr": "Sekiz-on iki kiloluk, bugünkü griffon akbabasından büyütülmüş bir leş yiyici. Kanat açıklığı üç metreye yaklaşıyor; geniş ve uzun kanatları termal yükselen hava akımında saatlerce süzülmeye uyarlı. Kafası ve boyun bölgesi tüysüz ya da çok seyrek tüylü — leşin içine daldığında temiz kalıyor. Gövde tüyleri koyu kahve, çıplak deri pembe-gri. Kuzey iç ovanın açık stepinde, yükselen sıcak hava akımında, çok yükseklerde süzülürken.",
+  "en": "A scaled-up griffon vulture, 8-12 kg with a wingspan approaching 3 metres. Broad, long wings adapted to hours of thermal soaring. The head and neck are bare or very sparsely feathered, keeping them clean when plunging into a carcass. Dark brown body plumage, pink-grey bare skin on the head and neck. Soaring high on a rising thermal over an open steppe in a northern interior plain. Photorealistic wildlife photography, natural daylight, soaring in flight.",
+  "negatif": "A recognisable griffon vulture body plan is the intended template; keep proportions plausibly scaled up rather than inventing an unrelated silhouette.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 3"
+ },
+ "soguk-step-ati@0@3": {
+  "tur": "soguk-step-ati",
+  "faz": 0,
+  "bolge": 3,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    300,
+    400
+   ],
+   "omuz_yuksekligi_cm": [
+    135,
+    150
+   ],
+   "govde": "Bölge 2'nin üç parmaklı atından belirgin iri ve masif",
+   "ayak": "TEK PARMAKLI — yan parmaklar tamamen kaybolmuş, sert donmuş zeminde hız için",
+   "kulak": "Kısa (Allen eğilimi, ısı kaybını azaltıyor)",
+   "kurk": "Kalın kış kürkü, belirgin yağ deposu",
+   "renk": "Koyu doru-kahve, kışın daha koyu ve kalın"
+  },
+  "ortam": "Kuzey iç ova soğuk-sert zemin, büyük sürü, kış ışığı",
+  "tr": "Üç yüz-dört yüz kiloluk, masif bir at — Bölge 2'nin üç parmaklı akrabasından belirgin iri. Ayakları tamamen tek parmaklı; yan parmaklar tümüyle kaybolmuş, çünkü sert donmuş zeminde hız için gereken bu. Kulakları kısa, ısı kaybını azaltmak için. Kalın kış kürkü ve belirgin yağ deposuyla, koyu doru-kahve renkte, kışın daha da koyulaşan. Büyük bir sürü halinde, kuzey iç ovanın soğuk ve sert zemininde, kış ışığında koşarken.",
+  "en": "A massive horse, 300-400 kg, clearly larger and stockier than the three-toed form found further west. Fully single-toed — the side toes are entirely lost, an adaptation for speed on hard frozen ground. Short ears reducing heat loss in the cold. Thick winter coat with visible fat reserves, dark bay-brown, darkening further in winter. In a large herd running across a cold, hard-frozen interior plain under low winter light. Photorealistic wildlife photography, natural daylight, herd running scene.",
+  "negatif": "Larger and stockier than the three-toed Bölge 2 horse form, with no visible side toes at all. Not a modern domestic horse breed silhouette.",
+  "kaynak": "fauna-son-kalemler.md#2b"
+ },
+ "puma-pardoides@0@4": {
+  "tur": "puma-pardoides",
+  "faz": 0,
+  "bolge": 4,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    80,
+    110
+   ],
+   "govde": "Avrasya puma hattının irileşmiş varyantı, uzun-esnek",
+   "kafa": "Kısa-yuvarlak, güçlü çene, modern pumadan biraz daha masif",
+   "sosyal": "Sürü halinde yaşayan varyant — yalnız avcı değil",
+   "kurk": "Kalın kış kürkü, arktik uzman",
+   "renk": "Krem-beyaza yakın, hafif gri gölgeleme, kışın neredeyse beyaz"
+  },
+  "ortam": "Kuzey arktik-permafrost şerit, kar üzerinde sürü halinde",
+  "tr": "Seksen-yüz on kiloluk, Avrasya puma hattının irileşmiş ve sürü halinde yaşayan bir varyantı — modern pumanın yalnız yaşayan alışkanlığından farklı olarak grup halinde avlanıyor. Gövdesi uzun ve esnek, kafası kısa-yuvarlak, çenesi güçlü. Kürkü kalın, arktik kışa tam uyarlı; kışın neredeyse beyaza dönen krem-gri bir renk. Kuzey arktik-permafrost şeritte, kar üzerinde bir grup halinde hareket ederken.",
+  "en": "An 80-110 kg enlarged Eurasian puma-lineage cat that hunts in social groups rather than alone like a modern cougar. Long, supple body, short rounded head, powerful jaw. Thick winter coat fully adapted to arctic cold, cream-grey that turns near-white in winter. A group moving together across snow in a northern arctic-permafrost landscape. Photorealistic wildlife photography, natural daylight, pack moving across snow.",
+  "negatif": "NOT a solitary modern cougar/puma in behaviour — must read as a social group. Coat is paler and thicker than a temperate puma's tawny colouring.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 4"
+ },
+ "b5-step-kusu@0@5": {
+  "tur": "b5-step-kusu",
+  "faz": 0,
+  "bolge": 5,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    3,
+    5
+   ],
+   "govde": "Sekreter kuşu gövdesi/bacak yapısı ile kartal gövde gücünün hibriti",
+   "bacak": "Uzun, ince, yerde yürüyerek avlanmaya uyarlı — sekreter kuşu mantığı",
+   "bas_tuy": "Harpy kartalının kafa tüyü mekaniği, ölçülü/az yoğun versiyon — heyecanlandığında dikilen tüy tacı",
+   "renk": "Gri-kahve gövde, siyah kanat ucu, sarı-turuncu yüz derisi"
+  },
+  "ortam": "Açık step platosu, yerde yürüyerek avlanırken, uzak ufuk",
+  "tr": "Üç-beş kiloluk, iki farklı avcı kuş mantığının birleşimi bir tasarım. Bacakları sekreter kuşu gibi uzun ve ince — yerde yürüyerek küçük avı ürkütüp yakalıyor. Ama kafasında harpy kartalının tüy tacı mekaniğinin ölçülü bir versiyonu var: heyecanlandığında ense tüyleri dikiliyor. Gövde gücü bir kartalınki kadar. Gri-kahve gövde, siyah kanat ucu, sarı-turuncu çıplak yüz derisi. Açık step platosunda, uzun bacaklarıyla yürüyerek avını kovalarken, ufuk çok uzakta.",
+  "en": "A 3-5 kg raptor combining two hunting logics. Long, slender secretary-bird-style legs for stalking and flushing small prey on foot. A restrained version of a harpy eagle's head-crest mechanism — nape feathers rise into a crown when alert. Eagle-grade body strength. Grey-brown body, black wingtips, yellow-orange bare facial skin. Striding across an open steppe plateau after prey, distant horizon. Photorealistic wildlife photography, natural daylight, walking hunting pose.",
+  "negatif": "NOT a pure secretary bird (no black 'shorts' leg plumage pattern) and NOT a harpy eagle silhouette (crest is subtler, legs are longer and thinner than a harpy's).",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 5"
+ },
+ "dev-deve@0@5": {
+  "tur": "dev-deve",
+  "faz": 0,
+  "bolge": 5,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    900,
+    1100
+   ],
+   "govde": "Bugünkü Baktriyan devesinden belirgin daha iri ve uzun bacaklı",
+   "hörgüç": "Çift hörgüçlü",
+   "boyun": "Uzun, dikey erişim için — çalı ve dikenli bitkiye ulaşma",
+   "ayak": "Geniş taban, kar ve gevşek lös zeminde batmaz",
+   "kurk": "Kalın, kahverengi-toz rengi, kışın daha yoğun"
+  },
+  "ortam": "Dağ eteği çalı geçiş kuşağı, dikenli bitki arasında, geniş ufuk",
+  "tr": "Dokuz yüz-bin yüz kiloluk dev bir deve — bugünkü Baktriyan devesinden belirgin daha iri ve uzun bacaklı. Çift hörgüçlü, uzun boynu dikenli çalıların üstüne dikey olarak erişmesini sağlıyor. Ayakları geniş tabanlı, kar üstünde ve gevşek toprakta batmıyor. Kürkü kalın, kahverengi-toz rengi, kışın daha yoğunlaşıyor. Dağ eteği çalı geçiş kuşağında, dikenli bitkiler arasında, geniş bir ufka karşı yürürken.",
+  "en": "A giant camel, 900-1100 kg, noticeably larger and longer-legged than a modern Bactrian camel. Twin humps, a long neck reaching vertically up into thorny scrub. Broad-based feet that don't sink into snow or loose loess soil. Thick brown-dust coloured coat, denser in winter. Walking through a foothill scrub transition zone among thorny bushes, wide open horizon behind. Photorealistic wildlife photography, natural daylight, walking pose.",
+  "negatif": "Noticeably larger and longer-legged than any living Bactrian or dromedary camel — avoid a simple modern-camel proportions copy.",
+  "kaynak": "fauna-duzeltmeleri-bolum6-sonrasi.md#Düzeltme 1, 5-B"
+ },
+ "step-ati-b5@0@5": {
+  "tur": "step-ati-b5",
+  "faz": 0,
+  "bolge": 5,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    300,
+    400
+   ],
+   "omuz_yuksekligi_cm": [
+    135,
+    145
+   ],
+   "govde": "Tek parmaklı doğu at kolu, Bölge 3'ün soğuk step atıyla aynı hat",
+   "ayak": "Tek parmaklı, sert kuru/donmuş zeminde hız için",
+   "kurk": "Orta-kalın, mevsimsel",
+   "renk": "Doru-kahve"
+  },
+  "ortam": "Açık yüksek plato step, büyük sürü, aşırı gündüz-gece sıcaklık farkı",
+  "tr": "Üç yüz-dört yüz kiloluk, tek parmaklı bir at — Bölge 3'ün soğuk step atıyla aynı doğu kolundan, kuru/donmuş zeminde hız için yan parmakları tamamen kaybolmuş. Orta-kalın mevsimsel kürk, doru-kahve renkte. Yüksek plato stepin açık arazisinde, büyük bir sürü halinde, gündüz ile gece arasındaki aşırı sıcaklık farkına dayanarak otlarken.",
+  "en": "A 300-400 kg single-toed horse, part of the same eastern lineage as the cold steppe horse further north — side toes fully lost for speed on hard, dry or frozen ground. Medium-thick seasonal coat, bay-brown. Grazing in a large herd on an open high-plateau steppe, enduring extreme day-to-night temperature swings. Photorealistic wildlife photography, natural daylight, herd grazing scene.",
+  "negatif": "Not a modern domestic horse breed silhouette; side toes fully absent, matching the single-toed eastern lineage.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 5"
+ },
+ "toplu-otlayici@0@5": {
+  "tur": "toplu-otlayici",
+  "faz": 0,
+  "bolge": 5,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    600,
+    800
+   ],
+   "govde": "Sığır-antilop arası, HÖRGÜÇSÜZ, sırt hattı düz — bizon değil",
+   "boynuz": "Uzun, düz, öne-yana açılan — kıvrımsız, spiralsiz, neredeyse mızrak gibi",
+   "uzuvlar": "İnce-uzun (bir sığıra göre), gövde nispeten dar",
+   "kurk": "Kışın omuz-boyun bölgesinde yoğunlaşan kalın kürk",
+   "renk": "Koyu kahve-gri"
+  },
+  "ortam": "Açık yüksek plato step, büyük karma sürü, geniş ufuk",
+  "tr": "Altı yüz-sekiz yüz kiloluk kaba ot toplu otlayıcısı — sığır ile antilop arası ama hörgüçsüz, sırt hattı düz. Boynuzları uzun, dümdüz, öne-yana açılıyor; kıvrım yok, spiral yok, neredeyse mızrak gibi duruyor. Bacakları bir sığıra göre ince ve uzun, gövdesi nispeten dar. Kışın omuz-boyun bölgesinde kalınlaşan kürk, koyu kahve-gri. Yüksek plato stepin açık arazisinde, büyük karma yaş-cinsiyet sürüsü halinde, geniş ufka karşı otlarken.",
+  "en": "A 600-800 kg coarse-grass grazer, a body plan between cattle and antelope but hornless-humped — flat-backed, no shoulder hump like a bison. Long, dead-straight, forward-and-outward-spreading horns with no curl or spiral, almost spear-like. Legs slender and long relative to a cow's, torso relatively narrow. Thick coat that concentrates around the shoulders and neck in winter, dark brown-grey. Grazing in a large mixed-age herd on the open high-plateau steppe, wide horizon. Photorealistic wildlife photography, natural daylight, herd grazing scene.",
+  "negatif": "NOT a bison: no shoulder hump, no massive foreparts. NOT domestic cattle: leaner build, and the horns are perfectly straight rather than curved.",
+  "kaynak": "fauna-duzeltmeleri-bolum6-sonrasi.md#Düzeltme 1, 5-A"
+ },
+ "tossunnoria-b5@0@5": {
+  "tur": "tossunnoria-b5",
+  "faz": 0,
+  "bolge": 5,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    60,
+    90
+   ],
+   "govde": "Koyun ile keçi arasındaki ayrışmamış ortak ata gövdesi, orta boy dağ tırmanıcısı",
+   "boynuz": "Kısa-orta, geriye kavisli, her iki cinsiyette de var",
+   "uzuvlar": "Sağlam, kısa, kayalık zeminde tutunmaya uyarlı toynak",
+   "kurk": "Orta-kalın, gri-kahve"
+  },
+  "ortam": "Yüksek plato kayalık kenar ve dağ eteği, dik yamaç",
+  "tr": "Altmış-doksan kiloluk, koyun ile keçinin henüz ayrışmamış ortak atası — dik kayalık yamaçların orta boy tırmanıcısı. Boynuzları kısa-orta, geriye kavisli, iki cinsiyette de var. Bacakları sağlam ve kısa, toynakları kayalık zeminde tutunmaya uyarlı. Kürkü orta-kalın, gri-kahve. Yüksek platonun kayalık kenarlarında, dik bir yamaçta, tırmanırken.",
+  "en": "A 60-90 kg mid-size mountain-slope climber — the undifferentiated common ancestor body plan of sheep and goats. Short-to-medium, backward-curving horns present in both sexes. Sturdy, short legs with hooves adapted for gripping rocky terrain. Medium-thick grey-brown coat. Climbing a steep rocky slope at the edge of a high plateau. Photorealistic wildlife photography, natural daylight, climbing pose on rock.",
+  "negatif": "Neither a clean modern sheep nor a clean modern goat — an intermediate, undifferentiated caprine form; avoid obvious breed-specific markings of either.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 5, 10"
+ },
+ "dev-eagle-owl@0@10": {
+  "tur": "dev-eagle-owl",
+  "faz": 0,
+  "bolge": 10,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    4,
+    7
+   ],
+   "kanat_acikligi_m": [
+    1.8,
+    2.1
+   ],
+   "govde": "Bugünkü Bubo bubo'dan belirgin daha iri",
+   "gozler": "Çok büyük, turuncu-kırmızı, gece görüşü uzman",
+   "kulak_tuy": "Belirgin uzun kulak püskülleri",
+   "renk": "Kayalık kamuflajlı gri-kahve-benekli"
+  },
+  "ortam": "Kayalık-dağlık iç vadi, gece, kaya çıkıntısında",
+  "tr": "Dört-yedi kiloluk, bugünkü puhu kuşundan belirgin daha iri bir gece avcısı. Gözleri çok büyük, turuncu-kırmızı, mükemmel gece görüşlü. Kulak püsküllüleri uzun ve belirgin. Kayalık zeminle kamufle olan gri-kahve-benekli tüyler. İki dağ silsilesi arasındaki kuru iç vadinin kayalık-dağlık kesiminde, gece, bir kaya çıkıntısında otururken.",
+  "en": "A giant eagle-owl, 4-7 kg, notably larger than a modern Eurasian eagle-owl. Huge orange-red eyes adapted for exceptional night vision. Long, prominent ear tufts. Grey-brown mottled plumage that camouflages against rock. Perched on a rocky outcrop at night in the rugged mountainous stretch of a dry interior valley between two ranges. Photorealistic wildlife photography, night scene, perched pose.",
+  "negatif": "A recognisable eagle-owl body plan is the intended template; keep proportions plausibly scaled up rather than inventing an unrelated silhouette.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 10"
+ },
+ "karakulak@0@10": {
+  "tur": "karakulak",
+  "faz": 0,
+  "bolge": 10,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    8,
+    19
+   ],
+   "govde": "Uzun bacaklı, çevik, ince gövdeli",
+   "kulak": "Uzun, siyah püsküllü uçlar",
+   "uzuvlar": "Uzun, güçlü sıçrama kası",
+   "kurk": "Kısa, kum-kızıl"
+  },
+  "ortam": "Kuru iç vadi, kayalık kenar, alacakaranlık pusu",
+  "tr": "Sekiz-on dokuz kiloluk, uzun bacaklı ve çevik bir pusu avcısı. Kulakları uzun, siyah püsküllü uçlu. Bacakları uzun ve güçlü sıçrama kaslı. Kürkü kısa, kum-kızıl. Kuru iç vadinin kayalık kenarında, alacakaranlıkta, pusu pozisyonunda çömelmiş halde.",
+  "en": "An 8-19 kg long-legged, agile ambush hunter. Long ears with distinctive black tufted tips. Long legs with powerful leaping muscle. Short sand-red coat. Crouched in ambush position at the rocky edge of a dry interior valley at dusk. Photorealistic wildlife photography, natural daylight, crouched ambush pose.",
+  "negatif": "A recognisable caracal body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 10"
+ },
+ "plesiogulo@0@10": {
+  "tur": "plesiogulo",
+  "faz": 0,
+  "bolge": 10,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    25,
+    40
+   ],
+   "govde": "Kompakt-güçlü, wolverine'in doğrudan atası",
+   "uzuvlar": "Kısa-kalın, tırmanıcı-kazıcı pençeler",
+   "kurk": "Kalın, koyu kahve, omuzlarda açık renk bant",
+   "durus": "Alçak, güçlü, yer bağımlı hareket"
+  },
+  "ortam": "Kuru iç vadi, kayalık-toprak zemin, gündüz aktif",
+  "tr": "Yirmi beş-kırk kiloluk, kompakt ve aşırı güçlü bir kazıcı-tırmanıcı hiperkarnivor — bugünkü kurt-porsuğunun doğrudan atası. Bacakları kısa ve kalın, pençeleri hem kazmaya hem tırmanmaya uyarlı. Kürkü kalın, koyu kahve, omuzlarında açık renk bir bant var. Alçak ve güçlü duruşuyla, kuru iç vadinin kayalık-toprak zemininde, gündüz avlanırken.",
+  "en": "A 25-40 kg compact, exceptionally powerful digging-and-climbing hypercarnivore, the direct ancestor of the modern wolverine. Short, thick limbs with claws adapted for both digging and climbing. Thick dark brown coat with a pale band across the shoulders. Low, powerful stance, moving across the rocky-earth ground of a dry interior valley in daylight. Photorealistic wildlife photography, natural daylight, low prowling pose.",
+  "negatif": "A recognisable wolverine-ancestor body plan is the intended template; keep the pale shoulder band as the distinguishing mark.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 10"
+ },
+ "procapra@0@10": {
+  "tur": "procapra",
+  "faz": 0,
+  "bolge": 10,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    18,
+    25
+   ],
+   "govde": "Bugünkünden küçük ve kısa-masif bacaklı bir fosil gazal formu",
+   "boynuz": "Kısa, lir biçimli, sadece erkeklerde",
+   "uzuvlar": "Kısa-masif (bugünkü Moğol gazalinden farklı)",
+   "renk": "Kum-sarı, karın beyaz"
+  },
+  "ortam": "Kuru iç vadi açık ova, sürü halinde, geniş ufuk",
+  "tr": "On sekiz-yirmi beş kiloluk bir gazal — bugünkü Moğol gazalinden küçük ve bacakları belirgin daha kısa-masif. Boynuzları kısa, lir biçimli, sadece erkeklerde. Kum-sarı kürk, karnı beyaz. Kuru iç vadinin açık ovasında, bir sürü halinde, geniş ufka karşı otlarken.",
+  "en": "An 18-25 kg gazelle, smaller and shorter-legged than the modern Mongolian gazelle, with a stockier fossil build. Short lyre-shaped horns present only on males. Sand-yellow coat, white underside. Grazing in a herd on the open plain of a dry interior valley, wide horizon. Photorealistic wildlife photography, natural daylight, herd grazing scene.",
+  "negatif": "Shorter-legged and stockier than a modern Mongolian gazelle — avoid the sleek modern proportions.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 10"
+ },
+ "tossunnoria@0@10": {
+  "tur": "tossunnoria",
+  "faz": 0,
+  "bolge": 10,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    60,
+    90
+   ],
+   "govde": "Koyun ile keçinin henüz ayrışmamış ortak ata gövdesi — Bölge 5 kolunun kaynak popülasyonu",
+   "boynuz": "Kısa-orta, geriye kavisli, her iki cinsiyette de var",
+   "uzuvlar": "Sağlam, dik-kayalık vadi kenarına uyarlı orta boy tırmanıcı",
+   "kurk": "Orta-kalın, gri-kahve"
+  },
+  "ortam": "İç kuru vadi, dik-kayalık vadi kenarı, foehn-kurutmalı iklim",
+  "tr": "Altmış-doksan kiloluk, koyun ile keçinin henüz ayrışmamış ortak atası — bu türün kaynak popülasyonu, Bölge 5'e giden kol buradan çıktı. Boynuzları kısa-orta, geriye kavisli, iki cinsiyette de var. Bacakları sağlam, dik-kayalık vadi kenarlarında orta boy bir tırmanıcı için uyarlı. Kürkü orta-kalın, gri-kahve. İki dağ silsilesi arasındaki kuru iç vadinin dik-kayalık kenarında, foehn rüzgarının kuruttuğu ışıkta.",
+  "en": "A 60-90 kg mid-size mountain-slope climber — the undifferentiated common ancestor body plan of sheep and goats, the source population for the lineage's other branch. Short-to-medium backward-curving horns present in both sexes. Sturdy legs adapted to steep rocky valley margins. Medium-thick grey-brown coat. On the steep rocky edge of a dry interior valley between two mountain ranges, in the dry foehn-wind light. Photorealistic wildlife photography, natural daylight, standing on rocky slope.",
+  "negatif": "Neither a clean modern sheep nor a clean modern goat — an intermediate, undifferentiated caprine form.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 10"
+ },
+ "boselaphin-b7@0@7": {
+  "tur": "boselaphin-b7",
+  "faz": 0,
+  "bolge": 7,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    400,
+    500
+   ],
+   "govde": "Yüksek omuzlu, öne eğimli sırt hattı",
+   "boynuz": "Erkeklerde kısa, düz, öne dönük çift; dişilerde boynuzsuz",
+   "uzuvlar": "Orta-uzun, sürü koşusuna uyarlı",
+   "renk": "Gri-kahve, erkekte daha koyu"
+  },
+  "ortam": "Alüvyal ova açık otlağı, sürü halinde, muson sonrası yeşil zemin",
+  "tr": "Dört yüz-beş yüz kiloluk bir açık ova otlayıcısı — omuzları yüksek, sırt hattı öne doğru eğimli. Erkeklerde kısa, düz, öne dönük bir boynuz çifti var; dişiler boynuzsuz. Bacakları orta-uzun, sürü halinde koşuya uyarlı. Kürkü gri-kahve, erkeklerde daha koyu. Yirmi-elli bireylik sürüler halinde, bereketli alüvyal ovanın açık otlağında, muson sonrası yeşil zeminde otlarken.",
+  "en": "A 400-500 kg open-plain grazer with high shoulders and a forward-sloping back line. Males carry a short, straight, forward-angled pair of horns; females are hornless. Mid-length legs built for herd running. Grey-brown coat, darker in males. In herds of twenty to fifty on the open grassland of a fertile alluvial floodplain, lush post-monsoon ground. Photorealistic wildlife photography, natural daylight, herd grazing scene.",
+  "negatif": "A recognisable boselaphine antelope body plan is the intended template; keep it distinct from a nilgai's blue-grey modern colouring.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 7, 7-B"
+ },
+ "dev-nehir-timsahi@0@7": {
+  "tur": "dev-nehir-timsahi",
+  "faz": 0,
+  "bolge": 7,
+  "onceki": null,
+  "yapisal": {
+   "uzunluk_m": [
+    8,
+    11
+   ],
+   "govde": "Devasa, ağır, gharial-benzeri ama çok daha masif",
+   "burun": "Uzun ve dar — balık ağırlıklı beslenmeyi gösteriyor ama su kenarına gelen büyük otoburu da alabilecek güçte",
+   "dis": "İnce-uzun, çok sayıda, kavrayıcı",
+   "renk": "Koyu zeytin-kahve, çamurlu nehir suyu kamuflajı"
+  },
+  "ortam": "Bereketli alüvyal ovanın geniş taşkın nehri, sığ kıyıda yarı batık",
+  "tr": "Sekiz-on bir metrelik devasa bir nehir timsahı — uzun ve dar burunlu, gharial'ı andırıyor ama çok daha masif gövdeli. İnce ve çok sayıda dişi balık tutmaya uygun ama bu ölçekte su kenarına gelen büyük bir otoburu da alabilecek güçte. Koyu zeytin-kahve rengi, çamurlu nehir suyunda mükemmel kamuflaj. Bereketli alüvyal ovanın geniş taşkın nehrinde, sığ kıyıda yarı batık halde beklerken.",
+  "en": "A massive 8-11 metre river crocodile, gharial-like with a long, narrow snout but far heavier bodied. Numerous slender, gripping teeth suited to fish but powerful enough at this scale to take a large herbivore at the water's edge. Dark olive-brown, near-invisible in muddy river water. Lying half-submerged at the shallow edge of a wide floodplain river on a fertile alluvial plain. Photorealistic wildlife photography, natural daylight, half-submerged ambush pose.",
+  "negatif": "A recognisable long-snouted gharial-type crocodilian is the intended template, scaled to a much larger and heavier body than any living gharial.",
+  "kaynak": "fauna-ekleri-primatlar-ve-sürüngenler.md#İstisna 1"
+ },
+ "dorcatherium@0@7": {
+  "tur": "dorcatherium",
+  "faz": 0,
+  "bolge": 7,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    15,
+    25
+   ],
+   "govde": "Boynuzsuz, kompakt, chevrotain gövde mantığı",
+   "dis": "Sivri, uzamış üst köpek dişleri (erkek)",
+   "uzuvlar": "İnce, kısa — suya dalıp kaçmaya uyarlı",
+   "renk": "Koyu kahve, açık benekli çizgiler"
+  },
+  "ortam": "Nehir kenarı galeri ormanı, su kenarında, dalışa hazır duruş",
+  "tr": "On beş-yirmi beş kiloluk, boynuzsuz bir küçük otobur — chevrotain gövde mantığında, sivri uzamış köpek dişleri var. İnce ve kısa bacakları, tehdit anında suya dalıp kaçmasına uyarlı. Kürkü koyu kahve, üzerinde açık renk benekli çizgiler. Nehir kenarındaki galeri ormanının su kıyısında, dalmaya hazır bir duruşta.",
+  "en": "A 15-25 kg hornless small herbivore with a chevrotain body plan and sharp, elongated upper canine tusks in males. Thin, short legs adapted for diving into water to escape danger. Dark brown coat with pale spotted stripes. At the water's edge in a riverine gallery forest, poised ready to dive. Photorealistic wildlife photography, natural daylight, alert riverside pose.",
+  "negatif": "A recognisable chevrotain/mouse-deer body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 7"
+ },
+ "hexaprotodon-b7@0@7": {
+  "tur": "hexaprotodon-b7",
+  "faz": 0,
+  "bolge": 7,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    800,
+    1200
+   ],
+   "govde": "Fıçı gövdeli, çok kısa bacaklı, devasa ağız açıklığı",
+   "kafa": "Gözler-kulaklar-burun deliği aynı düzlemde, kafanın en üstünde",
+   "uzuvlar": "Çok kısa, güçlü",
+   "renk": "Gri-kahve, çıplağa yakın deri"
+  },
+  "ortam": "Alüvyal taşkın ovası, sığ su, gündüz suda yarı batık",
+  "tr": "Sekiz yüz-bin iki yüz kiloluk, yarı-sucul bir megaherbivor — fıçı gövdeli, bacakları çok kısa, ağız açıklığı devasa. Gözleri, kulakları ve burun delikleri aynı düzlemde, kafanın en üstünde toplanmış — suyun altına neredeyse tamamen batabiliyor ve yine de nefes alıp görebiliyor. Bacakları çok kısa ama güçlü. Derisi gri-kahve, çıplağa yakın. Alüvyal taşkın ovasının sığ suyunda, gündüz vakti gövdesinin çoğu suya batmış halde, gruplar halinde.",
+  "en": "An 800-1200 kg semi-aquatic megaherbivore with a barrel-shaped body, very short legs, and an enormous gape. Eyes, ears and nostrils are aligned on top of the skull, allowing near-total submersion while still breathing and watching. Very short but powerful legs. Grey-brown, near-hairless skin. Submerged to the shoulders in the shallow water of an alluvial floodplain by day, in a group. Photorealistic wildlife photography, natural daylight, semi-submerged in water.",
+  "negatif": "A recognisable hippo-like semi-aquatic body plan is the intended template; keep eyes/ears/nostrils visibly aligned on the skull top as the key distinguishing detail.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 7, 7-A"
+ },
+ "kolobin-primat@0@7": {
+  "tur": "kolobin-primat",
+  "faz": 0,
+  "bolge": 7,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    5,
+    8
+   ],
+   "govde": "Kolobinden daha karasal ve masif, çift modlu lokomosyon (ağaç sıçrama + yerde dört ayak)",
+   "kafa": "Güçlü çene, kalın mine — tohum kırmaya uyarlı",
+   "kurk": "Kısa-orta, gri-kahve",
+   "kuyruk": "Uzun ama katarrin tipi kavrayıcı olmayan"
+  },
+  "ortam": "Orman-ova mozaiği, yerde beslenirken, alçak dal ve zemin arası",
+  "tr": "Beş-sekiz kiloluk, yarı-karasal bir kolobin primat — ağaçta sıçrayan ve yerde dört ayak yürüyen çift modlu bir lokomosyona sahip. Çenesi güçlü, dişleri kalın mineli, tam yaprakçıl değil, tohum kıran bir varyant. Kürkü kısa-orta, gri-kahve. Kuyruğu uzun ama kavrayıcı değil. Orman-ova mozaiğinde, yerde beslenirken, alçak bir dal ile zemin arasında hareket ederken.",
+  "en": "A 5-8 kg semi-terrestrial colobine primate with dual-mode locomotion — leaping through trees and walking quadrupedally on the ground. Powerful jaw and thick tooth enamel, a seed-cracking rather than pure leaf-eating variant. Short-to-medium grey-brown coat. Long but non-prehensile tail (Old-World type). Foraging on the ground at the edge of a forest-savanna mosaic, moving between a low branch and the ground. Photorealistic wildlife photography, natural daylight, foraging on ground.",
+  "negatif": "NOT purely arboreal like a modern colobus monkey — must show clear ground-walking behaviour and a stockier, more terrestrial build.",
+  "kaynak": "fauna-ekleri-primatlar-ve-sürüngenler.md#B.1, Bölge 7"
+ },
+ "leptoptilos@0@7": {
+  "tur": "leptoptilos",
+  "faz": 0,
+  "bolge": 7,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    15,
+    20
+   ],
+   "govde": "Dev leylek/marabu gövdesi",
+   "kafa_boyun": "Tüysüz baş-boyun",
+   "gaga": "Devasa, uzun, kalın, güçlü",
+   "renk": "Siyah-beyaz gövde tüyü, pembe-gri çıplak deri"
+  },
+  "ortam": "Alüvyal ova sulak alanı, sığ suda avlanırken",
+  "tr": "On beş-yirmi kiloluk dev bir leylek-marabu — başı ve boynu tüysüz. Gagası devasa, uzun, kalın ve çok güçlü; hem sulak alanda avlanıyor hem leş yiyor. Gövde tüyleri siyah-beyaz, çıplak deri pembe-gri. Alüvyal ovanın sulak alanında, sığ suda gagasıyla avını ararken.",
+  "en": "A giant 15-20 kg stork-marabou with a bald head and neck. Massive, long, thick, powerful bill used for both wetland hunting and scavenging. Black-and-white body plumage, pink-grey bare skin. Wading through shallow water in an alluvial floodplain wetland, probing for prey. Photorealistic wildlife photography, natural daylight, wading hunting pose.",
+  "negatif": "A recognisable giant marabou-stork body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 7"
+ },
+ "sivatherium@0@7": {
+  "tur": "sivatherium",
+  "faz": 0,
+  "bolge": 7,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    1200,
+    3000
+   ],
+   "govde": "Devasa zürafagil, okapi-benzeri ama çok daha masif",
+   "boynuz": "DÖRT ossicone — arka çift palmiye gibi dallanan, ön çift basit",
+   "boyun": "Uzun ama modern zürafadan belirgin kısa ve kalın",
+   "renk": "Koyu kahve-siyah, boyunda açık renk yama"
+  },
+  "ortam": "Alüvyal ova, yüksek yaprak tabakasında beslenirken",
+  "tr": "Bin iki yüz-üç bin kiloluk devasa bir zürafagil — okapi'yi andırıyor ama çok daha masif. Dört ossicone boynuzu var: arka çift palmiye gibi dallanıyor, ön çift basit ve düz. Boynu uzun ama modern zürafadan belirgin kısa ve kalın. Kürkü koyu kahve-siyah, boynunda açık renk bir yama. Bereketli alüvyal ovada, iki-dört metre yükseklikteki yaprak tabakasında beslenirken.",
+  "en": "A massive 1.2-3 tonne giraffid, okapi-like in pattern but far more heavily built. Four ossicone horns: the rear pair branches like a palm, the front pair simple and straight. Neck long but noticeably shorter and thicker than a modern giraffe's. Dark brown-black coat with a pale patch on the neck. Browsing the 2-4 metre leaf layer on a fertile alluvial plain. Photorealistic wildlife photography, natural daylight, browsing pose.",
+  "negatif": "NOT a modern giraffe: neck is shorter and thicker, four ossicones rather than two simple horn knobs, much heavier okapi-like build.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 7"
+ },
+ "boynuzgaga@0@8": {
+  "tur": "boynuzgaga",
+  "faz": 0,
+  "bolge": 8,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    2,
+    4
+   ],
+   "govde": "Miğferli boynuzgaga (Rhinoplax ızgarası) gövdesi",
+   "gaga_migfer": "Devasa, sağlam kaska benzer boynuz çıkıntı, gaganın üstünde",
+   "kanat": "Kısa-geniş, orman içi kısa uçuş",
+   "renk": "Siyah gövde, beyaz kuyruk ucu, kırmızı-sarı migfer"
+  },
+  "ortam": "Delta-mangrov yağmur ormanı kanopisi, dalda otururken",
+  "tr": "İki-dört kiloluk, muhteşem görünümlü bir orman kuşu — gagasının üstünde sağlam, kaska benzer devasa bir boynuz çıkıntı taşıyor. Kanatları kısa-geniş, orman içi kısa uçuşlara uyarlı. Gövdesi siyah, kuyruk ucu beyaz, migferi kırmızı-sarı. Delta-mangrov yağmur ormanının kanopisinde, kalın bir dalın üzerinde otururken.",
+  "en": "A 2-4 kg spectacular forest bird carrying a massive, solid, helmet-like horn projection above its bill. Short, broad wings for quick flight within dense forest. Black body, white tail tip, red-yellow casque. Perched on a thick branch in the canopy of a delta-mangrove rainforest. Photorealistic wildlife photography, natural daylight, perched pose.",
+  "negatif": "A recognisable helmeted-hornbill body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 8"
+ },
+ "mangrov-chevrotain@0@8": {
+  "tur": "mangrov-chevrotain",
+  "faz": 0,
+  "bolge": 8,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    8,
+    14
+   ],
+   "govde": "Chevrotain hattının tamamen yarı-sucul, uç noktaya taşınmış kolu",
+   "uzuvlar": "Kısa, perdeli-yakın parmaklar — su içinde yürümeye uyarlı",
+   "dis": "Sivri, uzamış üst köpek dişleri (erkek)",
+   "renk": "Koyu kahve, mangrov çamuruna yakın ton"
+  },
+  "ortam": "Delta-mangrov, çamurlu sığ suda yarı batık, kök arası",
+  "tr": "Sekiz-on dört kiloluk, chevrotain hattının tamamen yarı-sucul bir kolu — Bölge 7'nin akrabasından çok daha suya bağımlı. Bacakları kısa, parmakları su içinde yürümeye uyarlı. Sivri, uzamış üst köpek dişleri var. Kürkü koyu kahve, mangrov çamuruna yakın bir ton. Delta-mangrovun çamurlu sığ suyunda, kök arasında, gövdesinin yarısı suya batmış halde.",
+  "en": "An 8-14 kg fully semi-aquatic chevrotain, far more water-dependent than its mainland relative. Short legs with feet adapted for wading through mud and shallow water. Sharp, elongated upper canine tusks. Dark brown coat close to the colour of mangrove mud. Half-submerged among prop roots in the muddy shallow water of a delta mangrove. Photorealistic wildlife photography, natural daylight, half-submerged among mangrove roots.",
+  "negatif": "A recognisable chevrotain/mouse-deer body plan is the intended template, pushed toward a fully water-adapted extreme.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 8 · fauna-ekleri-primatlar-ve-sürüngenler.md#Karar Dorcatherium"
+ },
+ "paradolichopithecus@0@8": {
+  "tur": "paradolichopithecus",
+  "faz": 0,
+  "bolge": 8,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    30,
+    60
+   ],
+   "govde": "Büyük-babun benzeri, tamamen karasal, güçlü gövde",
+   "kafa": "Uzun burunlu, güçlü köpek dişli",
+   "kurk": "Orta-uzun, gri-kahve",
+   "sosyal": "Büyük grup, karasal hepçil"
+  },
+  "ortam": "Delta-mangrov ormanı zemini, grup halinde yerde",
+  "tr": "Otuz-altmış kiloluk, tamamen karasal, büyük-babun benzeri bir primat. Burnu uzun, köpek dişleri güçlü, hepçil beslenme. Boyu doğrudan çoklu yırtıcı baskısına bir cevap — küçük kalmak burada ölümcül. Kürkü orta-uzun, gri-kahve. Delta-mangrov ormanının zemininde, büyük bir grup halinde hareket ederken.",
+  "en": "A 30-60 kg fully terrestrial, large baboon-like primate with a long muzzle and powerful canines, omnivorous. Its large body size is a direct response to heavy multi-predator pressure — staying small would be lethal here. Medium-long grey-brown coat. Moving across the forest floor of a delta-mangrove rainforest in a large group. Photorealistic wildlife photography, natural daylight, group moving on ground.",
+  "negatif": "A recognisable large ground-dwelling baboon-like body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 8 · fauna-ekleri-primatlar-ve-sürüngenler.md#B.1"
+ },
+ "pithecophaga@0@8": {
+  "tur": "pithecophaga",
+  "faz": 0,
+  "bolge": 8,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    5,
+    8
+   ],
+   "govde": "Filipin kartalı gövdesi, güçlü avcı yapı",
+   "bas_tuy": "Belirgin ense tacı tüyleri, heyecanlandığında dikiliyor",
+   "kanat": "Geniş, kısa, sık orman içi manevraya uyarlı",
+   "renk": "Kahverengi sırt, beyaz-krem baş ve alt"
+  },
+  "ortam": "Delta-mangrov yağmur ormanı kanopisi, dalda otururken",
+  "tr": "Beş-sekiz kiloluk, gösterişli bir orman avcı kuşu. Ense tüyleri belirgin bir taç oluşturuyor, heyecanlandığında dikiliyor. Kanatları geniş ve kısa, sık orman içinde manevraya uyarlı. Sırtı kahverengi, başı ve altı beyaz-krem. Delta-mangrov yağmur ormanının kanopisinde, bir dalın üzerinde otururken.",
+  "en": "A 5-8 kg spectacular forest raptor. Prominent nape feathers form a crest that rises when alert. Broad, short wings for manoeuvring within dense forest. Brown back, white-cream head and underside. Perched on a branch in the canopy of a delta-mangrove rainforest. Photorealistic wildlife photography, natural daylight, perched pose.",
+  "negatif": "A recognisable Philippine-eagle-type body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 8"
+ },
+ "prodolichotis@0@9": {
+  "tur": "prodolichotis",
+  "faz": 0,
+  "bolge": 9,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    6,
+    10
+   ],
+   "govde": "Mara-tipi, tavşan-benzeri kemirgen",
+   "uzuvlar": "Uzun ve ince bacaklar, koşucu",
+   "kulak": "Büyük",
+   "renk": "Kum-gri, karın açık"
+  },
+  "ortam": "Kıyı çölü, dağınık lomas sis-vahası, açık zemin",
+  "tr": "Altı-on kiloluk, tavşan-benzeri bir kemirgen — uzun ince bacaklı, hızlı koşucu, büyük kulaklı. Kum-gri kürk, karnı açık renkli. Dağınık lomas sis-vahalarını takip ederek, kıyı çölünün açık zemininde koşarken.",
+  "en": "A 6-10 kg hare-like rodent with long, slender legs built for running and large ears. Sand-grey coat, pale underside. Running across the open ground of a coastal desert, tracking scattered fog-oasis vegetation patches. Photorealistic wildlife photography, natural daylight, running pose.",
+  "negatif": "A recognisable mara/cavy-type body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 9"
+ },
+ "palaeolama@0@9": {
+  "tur": "palaeolama",
+  "faz": 0,
+  "bolge": 9,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    200,
+    300
+   ],
+   "govde": "Uzun boyunlu, ince bacaklı deve-lama gövdesi — 'eski llama'",
+   "kafa": "Uzun, dar, tarayıcı-browser dişleri",
+   "kurk": "Kısa-orta, kum-kahve",
+   "durus": "Dik, çalı/yaprak yemeye uyarlı boyun açısı"
+  },
+  "ortam": "Kıyı çölü kenarı, dağınık çalılık, birey ya da küçük grup",
+  "tr": "İki yüz-üç yüz kiloluk bir deve-lama akrabası — 'eski llama'. Uzun boynu ve ince bacaklarıyla çalı ve yaprak yiyen bir tarayıcı. Kürkü kısa-orta, kum-kahve. Kıyı çölünün kenarındaki dağınık çalılıkta, birey ya da küçük bir grup halinde, boynunu yukarı uzatarak beslenirken.",
+  "en": "A 200-300 kg camelid, an 'old llama' browser with a long neck and slender legs for reaching shrub and leaf vegetation. Short-to-medium sand-brown coat. Alone or in a small group at the edge of a coastal desert among scattered scrub, neck stretched up to feed. Photorealistic wildlife photography, natural daylight, browsing pose.",
+  "negatif": "A recognisable llama-like camelid body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 9"
+ },
+ "toxodon@0@9": {
+  "tur": "toxodon",
+  "faz": 0,
+  "bolge": 9,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    900,
+    2000
+   ],
+   "govde": "Gine domuzu-gergedan-hipo arası tuhaf gövde, kısa bacaklı, ağır",
+   "kafa": "Geniş, ağır, gözler yüksekte",
+   "dis": "Sürekli büyüyen, esnek mixed-feeder dişleri",
+   "renk": "Gri-kahve, kalın deri"
+  },
+  "ortam": "Kıyı çölü ve iç deniz kıyısı ince yeşil şerit, tek başına",
+  "tr": "Dokuz yüz-iki bin kiloluk, tuhaf bir notoungulate gövdesi — gine domuzu, gergedan ve hipo arası bir şey. Bacakları kısa, gövdesi ağır. Kafası geniş, gözleri yukarıda konumlanmış. Dişleri sürekli büyüyor, hem otu hem yaprağı işleyebilen esnek bir beslenmeye uyarlı. Derisi kalın, gri-kahve. Kıyı çölü ile iç deniz kıyısındaki ince yeşil şeritte, tek başına dolaşırken.",
+  "en": "A massive 0.9-2 tonne notoungulate with a strange body plan between a capybara, rhino and hippo. Short legs, heavy barrel body. Broad, heavy head with high-set eyes. Ever-growing teeth suited to a flexible mixed diet of grass and browse. Thick grey-brown hide. Alone, moving along the thin green strip where coastal desert meets the inland sea shore. Photorealistic wildlife photography, natural daylight, standing profile.",
+  "negatif": "NOT a rhino or hippo cleanly: proportions are a genuine in-between — shorter-legged and stranger than either, with a wide low-slung head.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 9"
+ },
+ "lycalopex@0@9": {
+  "tur": "lycalopex",
+  "faz": 0,
+  "bolge": 9,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    3,
+    6
+   ],
+   "govde": "Gerçek tilki değil — Güney Amerika'ya özgü canid dalı, ince-çevik",
+   "kafa": "Sivri burunlu, büyük kulaklı",
+   "kurk": "Kısa, gri-kum",
+   "kuyruk": "Orta uzunlukta, kabarık"
+  },
+  "ortam": "Kıyı çölü, gelgit hattı, fırsatçı dolaşırken",
+  "tr": "Üç-altı kiloluk, ince ve çevik bir canid — gerçek tilki değil, Güney Amerika'ya özgü ayrı bir hat. Burnu sivri, kulakları büyük. Kürkü kısa, gri-kum renkli. Kuyruğu orta uzunlukta ve kabarık. Kıyı çölünün gelgit hattında, kurak mevsimde yengeç ve deniz kuşu ararken, fırsatçı bir şekilde dolaşırken.",
+  "en": "A 3-6 kg slender, agile canid — not a true fox, but a distinct South-American lineage. Sharp muzzle, large ears. Short grey-sand coat. Medium-length bushy tail. Moving opportunistically along the tideline of a coastal desert, searching for crabs and seabirds during the dry season. Photorealistic wildlife photography, natural daylight, alert walking pose along shoreline.",
+  "negatif": "NOT a true Vulpes fox despite superficial resemblance — build is leaner and more South-American-canid in proportion.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 9"
+ },
+ "arctotherium@0@9": {
+  "tur": "arctotherium",
+  "faz": 0,
+  "bolge": 9,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    250,
+    400
+   ],
+   "govde": "Kısa yüzlü ayı, geniş ölçek yelpazesi",
+   "kafa": "Kısa, geniş, güçlü çene",
+   "uzuvlar": "Uzun, hem avcı hem leş yiyici hıza uyarlı",
+   "kurk": "Orta-kalın, koyu kahve-siyah"
+  },
+  "ortam": "Kıyı çölü ve lomas sis-vahası geçiş kuşağı, tek başına",
+  "tr": "İki yüz elli-dört yüz kiloluk, kısa yüzlü bir ayı — hem avcı hem leş yiyici olarak geniş bir ölçek yelpazesinde besleniyor. Kafası kısa ve geniş, çenesi güçlü. Bacakları uzun, hıza uyarlı. Kürkü orta-kalın, koyu kahve-siyah. Kıyı çölü ile lomas sis-vahası arasındaki geçiş kuşağında, tek başına dolaşırken.",
+  "en": "A 250-400 kg short-faced bear with a broad feeding range spanning active hunting to scavenging. Short, broad head, powerful jaw. Long legs built for speed. Medium-to-thick dark brown-black coat. Alone, moving through the transition zone between coastal desert and fog-oasis lomas vegetation. Photorealistic wildlife photography, natural daylight, walking pose.",
+  "negatif": "A recognisable short-faced bear body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 9"
+ },
+ "protocyon@0@9": {
+  "tur": "protocyon",
+  "faz": 0,
+  "bolge": 9,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    20,
+    25
+   ],
+   "govde": "Güney Amerika'ya özgü sürü halinde avlanan canid",
+   "kafa": "Orta uzunlukta burun, kurt-çakal arası",
+   "kurk": "Kısa-orta, sarı-kahve",
+   "sosyal": "Sürü halinde avlanan"
+  },
+  "ortam": "Kıyı çölü açık zemin, sürü halinde koşarken",
+  "tr": "Yirmi-yirmi beş kiloluk, Güney Amerika'ya özgü bir canid — sürü halinde avlanıyor. Burnu orta uzunlukta, kurt ile çakal arası bir görünüm. Kürkü kısa-orta, sarı-kahve. Kıyı çölünün açık zemininde, bir sürü halinde koşarken.",
+  "en": "A 20-25 kg South-American-lineage pack-hunting canid. Medium-length muzzle, a look between a wolf and a jackal. Short-to-medium yellow-brown coat. Running in a pack across the open ground of a coastal desert. Photorealistic wildlife photography, natural daylight, pack running pose.",
+  "negatif": "A recognisable mid-size pack canid body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 9"
+ },
+ "pelagornis-chilensis@0@9": {
+  "tur": "pelagornis-chilensis",
+  "faz": 0,
+  "bolge": 9,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    25,
+    35
+   ],
+   "kanat_acikligi_m": [
+    5.0,
+    5.2
+   ],
+   "govde": "Dev deniz süzülme kuşu gövdesi",
+   "gaga": "Uzun, ince, kenarlarında düzenli aralıklı KEMİKTEN DİŞ ÇIKINTILARI",
+   "kanat": "Çok uzun ve dar, upwelling üzerinde süzülmeye uyarlı",
+   "renk": "Üstte koyu gri-kahve, altta beyaza yakın"
+  },
+  "ortam": "Peru/Şili tipi soğuk upwelling kıyısı, açık deniz üzerinde süzülürken",
+  "tr": "Yirmi beş-otuz beş kiloluk, kanat açıklığı beş metriyi aşan devasa bir deniz avcısı. Gagası uzun ve ince, kenarlarında düzenli aralıklarla sivri kemik diş çıkıntıları sıralı. Kanatları çok uzun ve dar, soğuk upwelling akıntısının üzerinde saatlerce süzülmeye uyarlı. Üstü koyu gri-kahve, altı beyaza yakın. Kıyı çölünün açığındaki zengin soğuk akıntı üzerinde, alçaktan süzülürken.",
+  "en": "A giant seabird, 25-35 kg with a wingspan just over 5 metres. Long, slender beak with rows of sharp bony tooth-like projections along both edges. Extremely long, narrow wings built for hours of soaring over the rich cold upwelling current. Dark grey-brown above, near-white below. Gliding low over the cold, fish-rich waters off a coastal desert. Photorealistic wildlife photography, natural daylight, low gliding flight over ocean.",
+  "negatif": "NOT an albatross: beak edges show bony tooth-like serrations no living bird has.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 9"
  }
 }
