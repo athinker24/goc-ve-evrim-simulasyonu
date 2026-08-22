@@ -1,298 +1,731 @@
 {
  "faz": 6,
  "not": "DELTA dosyasi. Kaynak: faz-06.md. 41 kyr ritmi yerlesti.",
-
  "bolgeler": {
-  "3": {"durum": "duraklama", "notlar": []},
-
+  "3": {
+   "durum": "duraklama",
+   "notlar": []
+  },
   "13": {
    "durum": "biriken-kuyu",
    "ee": 10,
    "ortu": "Csa/Csb Akdeniz; yarımada.",
    "notlar": [
-    {"baslik": "🔴 KOLONİLER ÜST ÜSTE BİNİYOR",
+    {
+     "baslik": "🔴 KOLONİLER ÜST ÜSTE BİNİYOR",
      "metin": "Faz 5'te kurucu koloninin ~50-100 bin yılda söneceğini hesaplamıştım. Şimdi ikinci sayı: çevrim periyodu **41 bin yıl.** Sönme süresi > varış aralığı → ikinci dalga birincisi daha ölmeden geliyor. Faz 6'da 3-4 yeni geçiş oldu. **Faz 6 sonu: Bölge 13'te ~20-30 birey.** MVP eşiği (N>1.000) hâlâ çok uzakta ama sıfır da değil — ve bir daha sıfır olmayacak.",
-     "kaynak": "faz-06.md#§2.2"},
-    {"baslik": "🔴 Bölüm 5'e eklenen kural: DENİZ AŞIRI KAYNAK-KUYU",
+     "kaynak": "faz-06.md#§2.2"
+    },
+    {
+     "baslik": "🔴 Bölüm 5'e eklenen kural: DENİZ AŞIRI KAYNAK-KUYU",
      "metin": "Faz 2'nin kaynak-kuyu kuralı kara komşusu iki bölge için yazılmıştı. **Aynı ilişki bir SU KAPISI üzerinden de kurulabilir.** Koşulu tek: kurucu popülasyonun sönme süresi, varış aralığından uzun olmalı. Sağlanırsa dalgalar örtüşür ve ortaya **kalıcı ama hiçbir zaman bağımsız olmayan** bir popülasyon çıkar — yerleşik sayılmaz, ayrışamaz, sıfır evrim alır.",
-     "kaynak": "faz-06.md#§2.3"},
-    {"baslik": "M5'ten farkı",
+     "kaynak": "faz-06.md#§2.3"
+    },
+    {
+     "baslik": "M5'ten farkı",
      "metin": "M5'te **tek popülasyon** yayılıp çekiliyor (Bölge 4'ün mamutu ve leporidi gibi). Burada **her seferinde yeni bir kurucu grup** geliyor. Sonuç aynı — evrim yok — ama mekanizma farklı.",
-     "kaynak": "faz-06.md#§2.3"},
-    {"baslik": "Simülasyonun en tuhaf kaydı",
+     "kaynak": "faz-06.md#§2.3"
+    },
+    {
+     "baslik": "Simülasyonun en tuhaf kaydı",
      "metin": "Bir tür başka bir kıtada, kesintisiz olarak, iki faz boyunca var — ve **tek bir evrim satırı almıyor.** Çünkü orada olan hayvan hâlâ Bölge 2'nin hayvanı. Karar 2 üçüncü kez korunuyor: temas var, alışveriş yok.",
-     "kaynak": "faz-06.md#§2.4"},
-    {"baslik": "Öngörü: birikim eşiği aşabilir",
+     "kaynak": "faz-06.md#§2.4"
+    },
+    {
+     "baslik": "Öngörü: birikim eşiği aşabilir",
      "metin": "Faz 8'de deniz −95 m'ye iniyor, boşluk daha da daralıyor, dalga sıklığı artabilir. Takvimin Faz 8 için yazdığı \"ilk kalıcı kıtalararası yerleşim\" öngörüsünün mekanizması bu birikim.",
-     "kaynak": "faz-06.md#§2.4"}
+     "kaynak": "faz-06.md#§2.4"
+    }
    ]
   },
-
   "7": {
    "durum": "kirildi",
-   "ee": 40, "tur_ee": 0.25,
+   "ee": 40,
+   "tur_ee": 0.25,
    "ortu": "Cfa/Cfb alüvyal taşkın ovası, galeri orman. *Stegodon* girdiği için **yer yer seyreliyor**.",
    "notlar": [
-    {"baslik": "🔴 Dört fazlık sessizliğin sebebi anlaşıldı",
+    {
+     "baslik": "🔴 Dört fazlık sessizliğin sebebi anlaşıldı",
      "metin": "Bölge 7 hareketsiz değildi — **DIŞARI hareketsizdi.** Kuzeyi K1 ile mühürlü, batısı iç deniz, doğusu Bölge 8'in muson kıyısı. Zengin, kapalı, kendi kendine yeten. `insan_oncesi_ve_fiziksel_tipler.md`'nin tanımıyla tutarlı: **\"hikâyenin ana sahnesi\"** — ana sahne, oradan çıkılmayan yerdir.",
-     "kaynak": "faz-06.md#§3.1"},
-    {"baslik": "🔴 Faz 5'in değerlendirmesi yanlıştı — daralma ile doluluk aynı şey değil",
+     "kaynak": "faz-06.md#§3.1"
+    },
+    {
+     "baslik": "🔴 Faz 5'in değerlendirmesi yanlıştı — daralma ile doluluk aynı şey değil",
      "metin": "Faz 5'te Bölge 7'yi \"o da sıkışık\" diye elemiştim. Tür/EE: Bölge 8 **0,62**, Bölge 7 **0,23**. Bölge 7 daralıyor ama **dolu değil** — dünyanın en fazla boş kapasiteli bölgesi, tam yanında dünyanın en sıkışık bölgesi var.",
-     "kaynak": "faz-06.md#§3.2"},
-    {"baslik": "Stegodon girdi — beş aday arasından tek kazanan",
+     "kaynak": "faz-06.md#§3.2"
+    },
+    {
+     "baslik": "Stegodon girdi — beş aday arasından tek kazanan",
      "metin": "D:10 ile en yüksek skor. Diğerleri elendi: mangrov-chevrotain K2'de (mangrov süreksiz), dev Asya civeti ve *Paradolichopithecus* Bölge 7'nin dolu kademeleriyle örtüşüyordu, *Huracan* Bölge 7 zaten iki dominant yırtıcı taşıyordu.",
-     "kaynak": "faz-06.md#§3.3"},
-    {"baslik": "🔴 Bir megaherbivorun girişi mimari bir olay",
+     "kaynak": "faz-06.md#§3.3"
+    },
+    {
+     "baslik": "🔴 Bir megaherbivorun girişi mimari bir olay",
      "metin": "*Stegodon* dal kıran, ağaç deviren bir hortumlu — kapalı ormanı açıyor. Bölge 7'nin megaherbivor katmanı üçe çıktı ve D1 denetimi geçiyor (üçü de farklı yükseklik kullanıyor: *Sivatherium* 4-6m, *Hexaprotodon* yarı-sucul, *Stegodon* 1-3m karma). Ama açılan orman **dört fazdır *Megantereon*'u tutan örtüyü** aşındırıyor.",
-     "kaynak": "faz-06.md#§3.4"},
-    {"baslik": "⚠️ Otobur → habitat → yırtıcı — üçüncü bir dolaylı zincir",
+     "kaynak": "faz-06.md#§3.4"
+    },
+    {
+     "baslik": "⚠️ Otobur → habitat → yırtıcı — üçüncü bir dolaylı zincir",
      "metin": "Bölüm 5.6'nın karakter yer değiştirmesi yırtıcı-yırtıcı için yazılmıştı; burada **otobur → habitat → yırtıcı** üzerinden dolaylı işliyor. Faz 3'te *Megantereon*'u Bölge 7'de tutan şey tam olarak örtüydü (D5 tutabilirlik). Faz 7 için izlenecek: uyum sağlar mı, yoksa Bölge 3 yolunu (Faz 2'de *Pachycrocuta* açmıştı) kullanır mı.",
-     "kaynak": "faz-06.md#§3.4"}
+     "kaynak": "faz-06.md#§3.4"
+    }
    ]
   },
-
   "8": {
    "durum": "hafifledi",
    "tur_ee": 0.54,
    "ortu": "Aw/Cwa delta-mangrov, muson kıyısı.",
    "notlar": [
-    {"baslik": "Basınç boşaldı — ama kalkmadı",
+    {
+     "baslik": "Basınç boşaldı — ama kalkmadı",
      "metin": "*Stegodon* çıktı, Tür/EE 0,62 → 0,54. Dört fazlık kapan hafifledi. Diğer üç tür (mangrov-chevrotain, dev Asya civeti, *Paradolichopithecus*) hâlâ içeride ve üç kara çıkışı hâlâ ya kapalı ya tıkalı.",
-     "kaynak": "faz-06.md#Bölüm 6 denetimi"},
-    {"baslik": "Yanlış deniz diye bir şey var",
+     "kaynak": "faz-06.md#Bölüm 6 denetimi"
+    },
+    {
+     "baslik": "Yanlış deniz diye bir şey var",
      "metin": "*Stegodon* beş faz boyunca Bölge 16'ya gidemedi — yüzebildiği hâlde. Sebep yetenek değil, **hangi kıyıda durduğuydu**: Bölge 8 doğu okyanusuna bakıyor, Bölge 16'nın iç denizine değil. **Kapı komşuluğu ≠ kapı erişimi.**",
-     "kaynak": "faz-06.md#Perde II'nin ikinci fazının öğrettiği"}
+     "kaynak": "faz-06.md#Perde II'nin ikinci fazının öğrettiği"
+    }
    ]
   },
-
   "16": {
    "durum": "kirildi",
    "ee": 4,
    "ortu": "Volkanik ada; nemli batı yamaç, kurak doğu yamaç. Deniz seviyesi buzulda −80 m'ye inince iç deniz küçülüyor, ada büyüyor, boşluk daralıyor.",
    "notlar": [
-    {"baslik": "🔴 BEŞ FAZLIK MÜZE AÇILDI",
+    {
+     "baslik": "🔴 BEŞ FAZLIK MÜZE AÇILDI",
      "metin": "Bölge 16, 50-80 milyon yıldır izole, beş faz boyunca hiç değişmedi. Faz 6'da ilk kez bir kara memelisi ayak bastı. *Stegodon* Bölge 8'den Bölge 7'ye geçtiğinde **doğru denizin kıyısına ulaştı** (iç deniz) — Bölüm 1'in kanıt cümlesi tam bunun için yazılmıştı: *\"Stegodon derin su bariyerleriyle ayrılmış Flores, Timor ve Luzon'a kara köprüsü olmadan ulaşmış.\"*",
-     "kaynak": "faz-06.md#§4.1, §4.2"},
-    {"baslik": "🔴 Bölüm 5.8'e eklenen kural: ADA KURALINDA SON KÜTLEYİ EE BELİRLER",
+     "kaynak": "faz-06.md#§4.1, §4.2"
+    },
+    {
+     "baslik": "🔴 Bölüm 5.8'e eklenen kural: ADA KURALINDA SON KÜTLEYİ EE BELİRLER",
      "metin": "Cüceleşme keyfi bir noktada durmuyor. **Durduğu nokta, adanın enerji endeksinin MVP'yi sağlayan bir popülasyonu taşıyabildiği kütledir:** hedef kütle ≈ (ada EE × erişilebilir pay) / MVP. 2.500 kg'lık bir hayvandan 1.000 birey EE 4'lük bir adada barınamaz — kütle popülasyon MVP'yi karşılayana kadar düşüyor. Aynı tür farklı adada farklı boyda durur, ve bu hesaplanabilir. Devleşme yönünde de aynı mantık (Bölge 16'nın dev kemirgeni).",
-     "kaynak": "faz-06.md#§4.3"},
-    {"baslik": "Cüceleşme fazın ilk yüzde birinde tamamlandı",
+     "kaynak": "faz-06.md#§4.3"
+    },
+    {
+     "baslik": "Cüceleşme fazın ilk yüzde birinde tamamlandı",
      "metin": "Sicilya cüce fili −%85 kütle, ~40 nesilde. Faz ölçeği 330 bin yıl, bir hortumlu için ~15-20 bin nesil. 2.500 → 200-300 kg, **−%88**, değişim bütçesinin üst sınırında (%40-85) — ada kuralı bunu meşrulaştıran tek koşul. Bacaklar kısalıp kalınlaştı (dik yamaçta denge), dişler orantısız kaldı (kafatası gövdeden yavaş küçülür), taç yüksekliği arttı (silis yüklü maki), üreme hızlandı (E-skoru yükseliyor).",
-     "kaynak": "faz-06.md#§4.3"},
-    {"baslik": "✓ Göze yabancılık denetimi geçti",
+     "kaynak": "faz-06.md#§4.3"
+    },
+    {
+     "baslik": "✓ Göze yabancılık denetimi geçti",
      "metin": "Bugün yaşayan hiçbir file benzemiyor — bir file, minyatürleştirilmiş bir file gibi görünmüyor: kafası fazla büyük, bacakları fazla kısa, duruşu fazla dağ keçisi. Mutlak Kural 3 ✓.",
-     "kaynak": "faz-06.md#§4.3"},
-    {"baslik": "Rekabet ve yeni av — iki zincir aynı anda",
+     "kaynak": "faz-06.md#§4.3"
+    },
+    {
+     "baslik": "Rekabet ve yeni av — iki zincir aynı anda",
      "metin": "16-A (beş boynuzlu cüce artiodaktil) ile aynı yamaşları paylaşıyor ama D1'in 4. ekseni (avın/bitkinin farklı parçası) devrede: cüce hortumlu dal kırıp yükseklerden (1-2m) yiyor, 16-A yerden. Tam etkisi Faz 7'de görülecek. Ve karasal ada timsahı ilk kez **büyük** bir av kaynağı buldu — erişkin hortumluyu alamaz ama yavrularını alabilir. Timsah popülasyonu artıyor.",
-     "kaynak": "faz-06.md#§4.4"},
-    {"baslik": "⚠️ Dolaylı tehdit — Faz 7'ye taşınan kırılganlık",
+     "kaynak": "faz-06.md#§4.4"
+    },
+    {
+     "baslik": "⚠️ Dolaylı tehdit — Faz 7'ye taşınan kırılganlık",
      "metin": "16-B (dev ada kemirgeni) için önceden yazılmış uyarı: \"yavaş + ürkek değil + küçük ada popülasyonu → dışarıdan bir yırtıcı gelirse anında yok olur.\" Gelen bir yırtıcı değil bir otobur — 16-B doğrudan tehlikede değil. Ama büyüyen timsah popülasyonu er ya da geç ağaç dibindeki yavaş kemirgeni de bulacak.",
-     "kaynak": "faz-06.md#§4.4"},
-    {"baslik": "Volkanik saatin yönü tersine döndü",
+     "kaynak": "faz-06.md#§4.4"
+    },
+    {
+     "baslik": "Volkanik saatin yönü tersine döndü",
      "metin": "Bölge 16 beş faz boyunca sadece kaybedebilirdi — kara bağlantısı yok, giren yok. Şimdi bir giriş kanalı var: iç deniz + hortumlu. Artık \"eriyen bölge\" değil, **eriyen ve nadiren yeniden tohumlanan bölge.** Tohumlayan her seferinde aynı şey olacak: yüzebilen bir hortumlu.",
-     "kaynak": "faz-06.md#§4.5"}
+     "kaynak": "faz-06.md#§4.5"
+    }
    ]
   },
-
   "2": {
    "durum": "yerlesti",
    "ee": 13,
    "ortu": "Csb/Csa Akdeniz batı + BSk iç step.",
    "notlar": [
-    {"baslik": "Bir faz gecikmeli karakter yer değiştirmesi tam zamanında geldi",
+    {
+     "baslik": "Bir faz gecikmeli karakter yer değiştirmesi tam zamanında geldi",
      "metin": "Bölüm 5: karakter yer değiştirmesi rekabet kurulduğu fazda değil, sonrakinde ölçülebilir hâle gelir. Mamut Faz 5'te girdi, gecikme Faz 6'da doldu. Dört otobur EE 13'te sınırda ama geçiyor — bir megaherbivorun eklenmesi payı zorluyor.",
-     "kaynak": "faz-06.md#§5"},
-    {"baslik": "İlginç sonuç: bir tür otlayıcılıktan geriye gidiyor",
+     "kaynak": "faz-06.md#§5"
+    },
+    {
+     "baslik": "İlginç sonuç: bir tür otlayıcılıktan geriye gidiyor",
      "metin": "*Spirocerus*, mamutun kaba beslenmesinin yıprattığı iç stepten Akdeniz makisine çekildi ve diş taç yüksekliği **azaldı** — daha çok yaprak/sürgün, daha az silis yüklü ot. Bölüm 5'in merdiveni tek yönlü değil: rekabet bir türü daha uzmanlaşmaya zorlayabildiği gibi, **bıraktığı yöne** de itebilir.",
-     "kaynak": "faz-06.md#§5.3"},
-    {"baslik": "Üç parmaklı at küçülerek ve kalabalıklaşarak yer açtı",
+     "kaynak": "faz-06.md#§5.3"
+    },
+    {
+     "baslik": "Üç parmaklı at küçülerek ve kalabalıklaşarak yer açtı",
      "metin": "Sürü boyu 15-20'den 30-40'a büyüdü (mamutun açtığı otlakta beslenmek daha rekabetçi), kütle −%10 (aynı otlağı paylaşırken küçük olan daha az yiyor).",
-     "kaynak": "faz-06.md#§5.3"},
-    {"baslik": "Hyaenodon yeni bir av sınıfı kazandı",
+     "kaynak": "faz-06.md#§5.3"
+    },
+    {
+     "baslik": "Hyaenodon yeni bir av sınıfı kazandı",
      "metin": "Mamut yavrusu — sürü avcılığı bunun için gerekli koşul (Bölüm 6, D5 tutabilirlik). Sürü boyu büyüdü. *Bathornis* etkilenmedi (av aralığı örtüşmüyor). *Proailurus* bu fazda sekiz kez daha bölünüp birleşti — sayaç yine 0.",
-     "kaynak": "faz-06.md#§5.4"}
+     "kaynak": "faz-06.md#§5.4"
+    }
    ]
   },
-
   "9": {
    "durum": "duraklama-gerekceli",
-   "ee": 2, "tur_ee": 3.0,
+   "ee": 2,
+   "tur_ee": 3.0,
    "ortu": "Kıyı çölü + lomas vahaları. Buzul çevrimlerinde soğuk akıntı güçleniyor, sis yoğunlaşıyor, vahalar genişliyor.",
    "notlar": [
-    {"baslik": "🔴 Girilemez değil, girilmeye değmez",
+    {
+     "baslik": "🔴 Girilemez değil, girilmeye değmez",
      "metin": "EE 2'de altı tür zaten kapasitenin üstünde (Tür/EE 3,0 — dünyanın en yüksek doluluk oranı). Bölüm 2'nin T5'i (ekolojik fırsat) burada hiç doğmuyor: boş niş yok. Kuzey kapısı nem duvarıyla kapalı, kara kapısı kurak vadi filtresiyle kapalı, deniz kapısı sweepstakes ve buzul yardımı yetmiyor (eşik −200 m). **Simülasyonun en durgun bölgesi, ve durgunluğunun sebebi zenginlik değil yoksulluk.**",
-     "kaynak": "faz-06.md#§7.1"},
-    {"baslik": "Sıfır evrim — ama artık gerekçeli",
+     "kaynak": "faz-06.md#§7.1"
+    },
+    {
+     "baslik": "Sıfır evrim — ama artık gerekçeli",
      "metin": "Sis yoğunlaşması *Prodolichotis* ve *Palaeolama* için hafif bir rahatlama sağladı ama kademe yapısı aynı kaldı.",
-     "kaynak": "faz-06.md#§7.1"}
+     "kaynak": "faz-06.md#§7.1"
+    }
    ]
   },
-
   "10": {
    "durum": "duraklama-gerekceli",
    "ee": 5,
    "ortu": "İç kuru vadi, çift yönlü kurak vadi filtresi.",
    "notlar": [
-    {"baslik": "Filtrenin İÇİNDE yaşıyor",
+    {
+     "baslik": "Filtrenin İÇİNDE yaşıyor",
      "metin": "Komşuları (7, 8, 9) nemli ya da çorak; kurak-step toleranslı bir tür üretebilecek tek komşu yok. Dışarıdan gelen elenirken, içerdekinin gidecek yeri yok. Bölge 9'dan farklı bir durgunluk türü — biri doymuş ve yoksul, diğeri bir filtrenin içinde.",
-     "kaynak": "faz-06.md#§7.2"},
-    {"baslik": "⏰ Ama saati Faz 7'de çalacak",
+     "kaynak": "faz-06.md#§7.2"
+    },
+    {
+     "baslik": "⏰ Ama saati Faz 7'de çalacak",
      "metin": "Altı faz boyunca sessiz kaldı çünkü orada bir soy hattı, vadinin içinde kimse girip çıkmadan, insanı üretecek yolu yürüyordu. Bölüm 2: göç etmemenin beş meşru sebebinden dördüncüsü — izolasyon içinde kendi yolunu yürümek. Aynı vadi hem insanın hem koyun/keçinin kökeni. **İnsan katmanı ~2 My'de (Faz 7) burada başlıyor** (Karar 14).",
-     "kaynak": "faz-06.md#§7.2"}
+     "kaynak": "faz-06.md#§7.2"
+    }
    ]
   },
-
-  "4": {"durum": "nabiz", "notlar": [
-    {"baslik": "Nabız rejimi sürüyor — sekiz çevrim",
+  "4": {
+   "durum": "nabiz",
+   "notlar": [
+    {
+     "baslik": "Nabız rejimi sürüyor — sekiz çevrim",
      "metin": "*Elasmotherium* ve dev leporid buzul-buzularası salınımına devam ediyor. Ama *Elasmotherium* için yeni bir uyarı: iki darboğaz gördü, hâlâ dar bir kuru-step uzmanı, ve §6.2'nin 41 kyr ön elemesi ona karşı çalışıyor.",
-     "kaynak": "faz-06.md#§6.3"}]},
-
-  "1": {"durum": "refugia-cevrim", "notlar": [
-    {"baslik": "Sayaç yine 0 — ama artık bir kural olarak anlaşıldı",
+     "kaynak": "faz-06.md#§6.3"
+    }
+   ]
+  },
+  "1": {
+   "durum": "refugia-cevrim",
+   "notlar": [
+    {
+     "baslik": "Sayaç yine 0 — ama artık bir kural olarak anlaşıldı",
      "metin": "Üç *Leptomeryx* cebi bu fazda da sekiz kez ayrılıp birleşti. 41 kyr rejiminin tür üretmediği artık kesin: ürettiği şey esneklik.",
-     "kaynak": "faz-06.md#§6.1"}]}
+     "kaynak": "faz-06.md#§6.1"
+    }
+   ]
+  }
  },
-
  "giris": [
-  {"bolge": 7,  "tur": "stegodon", "kaynak_bolge": 8,  "kaynak_kalir": true, "not": "Kaynak popülasyon Bölge 8'de kalıyor."},
-  {"bolge": 16, "tur": "stegodon", "kaynak_bolge": 7,  "kaynak_kalir": true, "ayrilma": true,
-   "not": "🔴 Cüce hortumlu — 2.500'den 200-300 kg'a düştü. Aynı türün adacıl formu; ayrı tür ilan edilmedi ama yapısal olarak tanınmaz."},
-  {"bolge": 13, "tur": "mamut", "kaynak_bolge": 2, "kaynak_kalir": true,
-   "not": "🔴 İkinci ve üçüncü dalga — birincisi (Faz 5) tam sönmeden geldi. Deniz aşırı kaynak-kuyu kuruldu."}
+  {
+   "bolge": 7,
+   "tur": "stegodon",
+   "kaynak_bolge": 8,
+   "kaynak_kalir": true,
+   "not": "Kaynak popülasyon Bölge 8'de kalıyor."
+  },
+  {
+   "bolge": 16,
+   "tur": "stegodon",
+   "kaynak_bolge": 7,
+   "kaynak_kalir": true,
+   "ayrilma": true,
+   "not": "🔴 Cüce hortumlu — 2.500'den 200-300 kg'a düştü. Aynı türün adacıl formu; ayrı tür ilan edilmedi ama yapısal olarak tanınmaz."
+  },
+  {
+   "bolge": 13,
+   "tur": "mamut",
+   "kaynak_bolge": 2,
+   "kaynak_kalir": true,
+   "not": "🔴 İkinci ve üçüncü dalga — birincisi (Faz 5) tam sönmeden geldi. Deniz aşırı kaynak-kuyu kuruldu."
+  }
  ],
  "cikis": [],
  "sondu": [],
-
  "hucreler": [
-  {"bolge": 7, "tur": "stegodon", "durum": "yerlesik",
-   "form_adi": "taşkın ovası formu", "kutle_kg": [2400, 3750], "gorunum": "stegodon@6@7",
+  {
+   "bolge": 7,
+   "tur": "stegodon",
+   "durum": "yerlesik",
+   "form_adi": "taşkın ovası formu",
+   "kutle_kg": [
+    2400,
+    3750
+   ],
+   "gorunum": "stegodon@6@7",
    "evrim": {
-    "tetikleyici": ["T6", "T5"], "kapi": "b7-b8", "mod": "M1", "baski": "orta",
-    "butce": "%10-25", "epizot_tipi": ["B1", "B4"],
+    "tetikleyici": [
+     "T6",
+     "T5"
+    ],
+    "kapi": "b7-b8",
+    "mod": "M1",
+    "baski": "orta",
+    "butce": "%10-25",
+    "epizot_tipi": [
+     "B1",
+     "B4"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "Mangrov-kıyı beslenmesinden **taşkın ovası mevsimselliğine.** Yazın taşkın otlağı, kışın galeri orman — Bölge 8'de hiç yaşamadığı bir mevsimsellik."},
-     {"no": 2, "ad": "Esneklik", "metin": "Mevsimsel diyet geçişi: yaz otlayıcı, kış tarayıcı."},
-     {"no": 3, "ad": "Vücut boyu", "metin": "**+%20-25.** Bölge 8'in yoğunluk baskısı altında sürü boyu ve birey küçülmüştü (Faz 5); Bölge 7'nin EE 40'ı bu kısıtı kaldırıyor."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "Mangrov-kıyı beslenmesinden **taşkın ovası mevsimselliğine.** Yazın taşkın otlağı, kışın galeri orman — Bölge 8'de hiç yaşamadığı bir mevsimsellik."
+     },
+     {
+      "no": 2,
+      "ad": "Esneklik",
+      "metin": "Mevsimsel diyet geçişi: yaz otlayıcı, kış tarayıcı."
+     },
+     {
+      "no": 3,
+      "ad": "Vücut boyu",
+      "metin": "**+%20-25.** Bölge 8'in yoğunluk baskısı altında sürü boyu ve birey küçülmüştü (Faz 5); Bölge 7'nin EE 40'ı bu kısıtı kaldırıyor."
+     }
     ],
     "besin_zinciri_etkisi": "🔴 Bölge 7'nin megaherbivor katmanı üçe çıktı (*Sivatherium* yüksek tarayıcı, *Hexaprotodon* yarı-sucul, *Stegodon* orta yükseklik karma) — D1 geçiyor, örtüşme yok. Ama dal kırıp ağaç devirerek galeri ormanını seyreltiyor: *Megantereon*'un örtüsü azalıyor, boselaphin ve *Sivatherium* için yeni yaprak/otlak açılıyor.",
-    "not": "Dört fazlık dolaylı bir zincirin sonucu: Bölge 8'in kapanı dört faz basınç biriktirdi, Bölge 7 EE 40'la dünyanın en boş kapasiteli bölgesiydi (Tür/EE 0,23) ve Faz 5'in 'hedef de sıkışık' değerlendirmesi yanlıştı."}},
-
-  {"bolge": 16, "tur": "stegodon", "durum": "yerlesik",
-   "form_adi": "cüce ada formu", "kutle_kg": [200, 300], "gorunum": "stegodon@6@16",
+    "not": "Dört fazlık dolaylı bir zincirin sonucu: Bölge 8'in kapanı dört faz basınç biriktirdi, Bölge 7 EE 40'la dünyanın en boş kapasiteli bölgesiydi (Tür/EE 0,23) ve Faz 5'in 'hedef de sıkışık' değerlendirmesi yanlıştı."
+   }
+  },
+  {
+   "bolge": 16,
+   "tur": "stegodon",
+   "durum": "yerlesik",
+   "form_adi": "cüce ada formu",
+   "kutle_kg": [
+    200,
+    300
+   ],
+   "gorunum": "stegodon@6@16",
    "evrim": {
-    "tetikleyici": ["T5"], "kapi": "b16", "mod": "M2", "baski": "asiri",
-    "butce": "%40-85", "epizot_tipi": ["B2", "B4"],
+    "tetikleyici": [
+     "T5"
+    ],
+    "kapi": "b16",
+    "mod": "M2",
+    "baski": "asiri",
+    "butce": "%40-85",
+    "epizot_tipi": [
+     "B2",
+     "B4"
+    ],
     "basamaklar": [
-     {"no": 2, "ad": "Esneklik", "metin": "İki yamaç arasında mevsimsel hareket: nemli batı yazın, kurak doğu kışın."},
-     {"no": 3, "ad": "Vücut boyu", "metin": "🔴 **2.500 kg → 200-300 kg. −%88.** Değişim bütçesinin üst sınırında — ada kuralı bunu meşrulaştıran tek koşul. Duracağı nokta keyfi değil: Bölge 16'nın EE'sinin (4) MVP'yi sağlayan bir popülasyonu taşıyabildiği kütle."},
-     {"no": 4, "ad": "Oranlar", "metin": "Bacaklar gövdeye oranla **kısalıyor ve kalınlaşıyor** — ada dağlık, hız değil dik yamaçta denge. Ayak tabanı genişliyor, kaya üstünde tutuş. Ve **dişler orantısız kalıyor**: cüceleşmede kafatası ve diş gövdeden daha yavaş küçülür, kafa gövdeye göre kocaman görünüyor."},
-     {"no": 5, "ad": "Diş/bağırsak", "metin": "Kaba, silis yüklü ada bitki örtüsü (maki + kurak doğu yamacı) → taç yüksekliği artıyor."},
-     {"no": 6, "ad": "Üreme", "metin": "Gebelik kısalıyor, üreme yaşı düşüyor. Küçük gövde + yırtıcısızlık = hızlı döngü. **E-skoru yükseliyor.**"}
+     {
+      "no": 2,
+      "ad": "Esneklik",
+      "metin": "İki yamaç arasında mevsimsel hareket: nemli batı yazın, kurak doğu kışın."
+     },
+     {
+      "no": 3,
+      "ad": "Vücut boyu",
+      "metin": "🔴 **2.500 kg → 200-300 kg. −%88.** Değişim bütçesinin üst sınırında — ada kuralı bunu meşrulaştıran tek koşul. Duracağı nokta keyfi değil: Bölge 16'nın EE'sinin (4) MVP'yi sağlayan bir popülasyonu taşıyabildiği kütle."
+     },
+     {
+      "no": 4,
+      "ad": "Oranlar",
+      "metin": "Bacaklar gövdeye oranla **kısalıyor ve kalınlaşıyor** — ada dağlık, hız değil dik yamaçta denge. Ayak tabanı genişliyor, kaya üstünde tutuş. Ve **dişler orantısız kalıyor**: cüceleşmede kafatası ve diş gövdeden daha yavaş küçülür, kafa gövdeye göre kocaman görünüyor."
+     },
+     {
+      "no": 5,
+      "ad": "Diş/bağırsak",
+      "metin": "Kaba, silis yüklü ada bitki örtüsü (maki + kurak doğu yamacı) → taç yüksekliği artıyor."
+     },
+     {
+      "no": 6,
+      "ad": "Üreme",
+      "metin": "Gebelik kısalıyor, üreme yaşı düşüyor. Küçük gövde + yırtıcısızlık = hızlı döngü. **E-skoru yükseliyor.**"
+     }
     ],
     "besin_zinciri_etkisi": "🔴 16-A (beş boynuzlu cüce artiodaktil) ile aynı yamaçları paylaşıyor ama D1'in 4. ekseniyle (bitkinin farklı parçası) ayrışma mümkün: hortumlu dal kırıp 1-2m'den yiyor, 16-A yerden. Tam etkisi Faz 7'de. Ve karasal ada timsahı ilk kez büyük bir av kaynağı buldu — yavrular alınabiliyor, timsah popülasyonu artıyor.",
-    "not": "🔒 Beş fazlık müzenin ilk ziyaretçisi. Omuz yüksekliği ~1,1-1,3 m, ağır kafalı, kısa kalın bacaklı, geniş tabanlı bir dağ hortumlusu. Sürüler küçük (6-10 birey). Göze yabancılık denetimi ✓ — bugünkü hiçbir file benzemiyor."}},
-
-  {"bolge": 2, "tur": "spirocerus", "durum": "yerlesik",
+    "not": "🔒 Beş fazlık müzenin ilk ziyaretçisi. Omuz yüksekliği ~1,1-1,3 m, ağır kafalı, kısa kalın bacaklı, geniş tabanlı bir dağ hortumlusu. Sürüler küçük (6-10 birey). Göze yabancılık denetimi ✓ — bugünkü hiçbir file benzemiyor."
+   }
+  },
+  {
+   "bolge": 2,
+   "tur": "spirocerus",
+   "durum": "yerlesik",
    "evrim": {
-    "tetikleyici": ["T3"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B2"],
+    "tetikleyici": [
+     "T3"
+    ],
+    "baski": "orta",
+    "butce": "%10-25",
+    "epizot_tipi": [
+     "B2"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "**Batıya, Akdeniz makisine daha sıkı bağlanma.** Mamutun kaba beslenmesi iç step otlağını yıpratıyor."},
-     {"no": 5, "ad": "Diş", "metin": "⚠️ **TERS YÖN** — taç yüksekliği azalıyor. Daha çok yaprak/sürgün, daha az silis yüklü ot."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "**Batıya, Akdeniz makisine daha sıkı bağlanma.** Mamutun kaba beslenmesi iç step otlağını yıpratıyor."
+     },
+     {
+      "no": 5,
+      "ad": "Diş",
+      "metin": "⚠️ **TERS YÖN** — taç yüksekliği azalıyor. Daha çok yaprak/sürgün, daha az silis yüklü ot."
+     }
     ],
     "besin_zinciri_etkisi": "Mamutla besin ekseninde ayrıştı (kaba/karma vs seçici orta kalite), ama ayrışma bir bölge içi çekilme pahasına oldu.",
-    "not": "🔴 Karakter yer değiştirmesi bir faz gecikmeli — rekabet Faz 5'te kuruldu, ölçülebilir sonuç Faz 6'da. Ve bir tür otlayıcılıktan GERİYE gidebiliyor: merdiven tek yönlü değil."}},
-
-  {"bolge": 2, "tur": "uc-parmakli-at", "durum": "yerlesik",
+    "not": "🔴 Karakter yer değiştirmesi bir faz gecikmeli — rekabet Faz 5'te kuruldu, ölçülebilir sonuç Faz 6'da. Ve bir tür otlayıcılıktan GERİYE gidebiliyor: merdiven tek yönlü değil."
+   },
+   "gorunum": "spirocerus@6@2"
+  },
+  {
+   "bolge": 2,
+   "tur": "uc-parmakli-at",
+   "durum": "yerlesik",
    "evrim": {
-    "tetikleyici": ["T3"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B1"],
+    "tetikleyici": [
+     "T3"
+    ],
+    "baski": "orta",
+    "butce": "%10-25",
+    "epizot_tipi": [
+     "B1"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "Sürü boyu **büyüyor** (15-20 → 30-40). Mamutun açtığı otlakta beslenmek daha güvenli değil, daha rekabetçi."},
-     {"no": 3, "ad": "Vücut boyu", "metin": "−%10. Aynı otlağı paylaşırken küçük olan daha az yiyor."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "Sürü boyu **büyüyor** (15-20 → 30-40). Mamutun açtığı otlakta beslenmek daha güvenli değil, daha rekabetçi."
+     },
+     {
+      "no": 3,
+      "ad": "Vücut boyu",
+      "metin": "−%10. Aynı otlağı paylaşırken küçük olan daha az yiyor."
+     }
     ],
     "besin_zinciri_etkisi": "İç stepte mamutla besin ekseniyle ayrışıyor (saf ot vs kaba/karma), ama alan hâlâ paylaşılıyor.",
-    "not": "Bir faz gecikmeli karakter yer değiştirmesinin ikinci örneği, aynı bölge, aynı fazda."}},
-
-  {"bolge": 2, "tur": "hyaenodon", "durum": "yerlesik",
+    "not": "Bir faz gecikmeli karakter yer değiştirmesinin ikinci örneği, aynı bölge, aynı fazda."
+   },
+   "gorunum": "uc-parmakli-at@6@2"
+  },
+  {
+   "bolge": 2,
+   "tur": "hyaenodon",
+   "durum": "yerlesik",
    "evrim": {
-    "tetikleyici": ["T5"], "baski": "zayif", "butce": "%5-15", "epizot_tipi": ["B1"],
+    "tetikleyici": [
+     "T5"
+    ],
+    "baski": "zayif",
+    "butce": "%5-15",
+    "epizot_tipi": [
+     "B1"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "Sürü boyu büyüyor. Mamut yavrusu yeni bir av sınıfı — ama sürü avcılığı bunun için gerekli koşul (Bölüm 6, D5 tutabilirlik)."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "Sürü boyu büyüyor. Mamut yavrusu yeni bir av sınıfı — ama sürü avcılığı bunun için gerekli koşul (Bölüm 6, D5 tutabilirlik)."
+     }
     ],
     "besin_zinciri_etkisi": "Bölge 2'nin apex yırtıcısı ilk kez megaherbivor kademesine dokunuyor — sadece yavrular, ama bu kademe daha önce hiç avcı görmemişti.",
-    "not": "*Bathornis* etkilenmedi; av aralığı (10-30 kg) örtüşmüyor."}},
-
-  {"bolge": 2, "tur": "proailurus", "durum": "yerlesik",
+    "not": "*Bathornis* etkilenmedi; av aralığı (10-30 kg) örtüşmüyor."
+   }
+  },
+  {
+   "bolge": 2,
+   "tur": "proailurus",
+   "durum": "yerlesik",
    "evrim": null,
-   "degisim_yok": {"gerekce": "Refugia'da bölünmüş popülasyon bu fazda sekiz kez daha ayrılıp birleşti. Yerel formlar korunuyor ama sayaç yine 0 — 41 kyr rejiminde tür bölünmesi olmuyor.",
-    "kural": "Bölüm 5.12 — izolasyon kırılırsa sayaç sıfırlanır"}},
-
-  {"bolge": 13, "tur": "mamut", "durum": "kaynak-kuyu",
+   "degisim_yok": {
+    "gerekce": "Refugia'da bölünmüş popülasyon bu fazda sekiz kez daha ayrılıp birleşti. Yerel formlar korunuyor ama sayaç yine 0 — 41 kyr rejiminde tür bölünmesi olmuyor.",
+    "kural": "Bölüm 5.12 — izolasyon kırılırsa sayaç sıfırlanır"
+   }
+  },
+  {
+   "bolge": 13,
+   "tur": "mamut",
+   "durum": "kaynak-kuyu",
    "evrim": null,
-   "degisim_yok": {"gerekce": "🔴 3-4 yeni dalga geldi ve öncekiler tamamen sönmeden üst üste bindi (sönme süresi 50-100 kyr > varış aralığı 41 kyr). Bölge 13'te ~20-30 birey birikti — MVP'nin (N>1.000) çok altında ama artık sıfır da değil. Orada olan hayvan hâlâ Bölge 2'nin hayvanı; yerel seçilim hiç başlamadı.",
-    "kural": "Bölüm 5 (Faz 6'da eklendi) — deniz aşırı kaynak-kuyu: sönme süresi > varış aralığı → dalgalar örtüşür, kalıcı ama hiçbir zaman bağımsız olmayan popülasyon"}},
-
-  {"bolge": 9, "tur": "prodolichotis", "durum": "yerlesik",
+   "degisim_yok": {
+    "gerekce": "🔴 3-4 yeni dalga geldi ve öncekiler tamamen sönmeden üst üste bindi (sönme süresi 50-100 kyr > varış aralığı 41 kyr). Bölge 13'te ~20-30 birey birikti — MVP'nin (N>1.000) çok altında ama artık sıfır da değil. Orada olan hayvan hâlâ Bölge 2'nin hayvanı; yerel seçilim hiç başlamadı.",
+    "kural": "Bölüm 5 (Faz 6'da eklendi) — deniz aşırı kaynak-kuyu: sönme süresi > varış aralığı → dalgalar örtüşür, kalıcı ama hiçbir zaman bağımsız olmayan popülasyon"
+   }
+  },
+  {
+   "bolge": 9,
+   "tur": "prodolichotis",
+   "durum": "yerlesik",
    "evrim": null,
-   "degisim_yok": {"gerekce": "Soğuk akıntı güçlendi, lomas vahaları genişledi — hafif bir rahatlama, ama kademe yapısı ve popülasyon aynı kaldı. Tür/EE zaten 3,0; genişleyen kaynak sadece mevcut baskıyı hafifletti, yeni niş açmadı.",
-    "kural": "Bölüm 2 — T5 (ekolojik fırsat) boş niş gerektirir; kapasitenin üstündeki bir bölgede doğmaz"}},
-
-  {"bolge": 9, "tur": "palaeolama", "durum": "yerlesik",
+   "degisim_yok": {
+    "gerekce": "Soğuk akıntı güçlendi, lomas vahaları genişledi — hafif bir rahatlama, ama kademe yapısı ve popülasyon aynı kaldı. Tür/EE zaten 3,0; genişleyen kaynak sadece mevcut baskıyı hafifletti, yeni niş açmadı.",
+    "kural": "Bölüm 2 — T5 (ekolojik fırsat) boş niş gerektirir; kapasitenin üstündeki bir bölgede doğmaz"
+   }
+  },
+  {
+   "bolge": 9,
+   "tur": "palaeolama",
+   "durum": "yerlesik",
    "evrim": null,
-   "degisim_yok": {"gerekce": "Aynı sebep — lomas genişlemesi hafif bir rahatlama, yapısal değişim yok.",
-    "kural": "Bölüm 2 — T5 boş niş gerektirir"}}
+   "degisim_yok": {
+    "gerekce": "Aynı sebep — lomas genişlemesi hafif bir rahatlama, yapısal değişim yok.",
+    "kural": "Bölüm 2 — T5 boş niş gerektirir"
+   }
+  }
  ],
-
  "trofik": {
   "7": [
-   {"a": "megantereon", "b": "sivatherium", "tip": "avlanma", "siddet": "orta", "not": "yavrular"},
-   {"a": "megantereon", "b": "boselaphin-b7", "tip": "avlanma", "siddet": "guclu"},
-   {"a": "megantereon", "b": "dorcatherium", "tip": "avlanma", "siddet": "orta"},
-   {"a": "pachycrocuta", "b": "hexaprotodon-b7", "tip": "avlanma", "siddet": "zayif", "not": "yavrular"},
-   {"a": "pachycrocuta", "b": "stegodon", "tip": "les", "siddet": "guclu", "not": "🔴 yeni ve büyük — yavrular ve yaşlılar"},
-   {"a": "dev-nehir-timsahi", "b": "hexaprotodon-b7", "tip": "avlanma", "siddet": "orta", "not": "yavrular, su kenarında"},
-   {"a": "leptoptilos", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
-   {"a": "leptoptilos", "b": "megantereon", "tip": "les", "siddet": "zayif"},
-   {"a": "megantereon", "b": "pachycrocuta", "tip": "rekabet", "siddet": "orta", "not": "⚠️ örtü azalıyor — Megantereon'un D5 avantajı aşınıyor"},
-   {"a": "kolobin-primat", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif"},
-   {"a": "stegodon", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "🔴 dal kırıp ağaç devirerek galeri ormanını seyreltiyor — ORMAN MİMARI"},
-   {"a": "sivatherium", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta", "not": "yüksek tarayıcı, 4-6m"},
-   {"a": "hexaprotodon-b7", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta", "not": "yarı-sucul"},
-   {"a": "boselaphin-b7", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "✅ açılan otlakta sürüleri büyüyor"}
+   {
+    "a": "megantereon",
+    "b": "sivatherium",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "yavrular"
+   },
+   {
+    "a": "megantereon",
+    "b": "boselaphin-b7",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "megantereon",
+    "b": "dorcatherium",
+    "tip": "avlanma",
+    "siddet": "orta"
+   },
+   {
+    "a": "pachycrocuta",
+    "b": "hexaprotodon-b7",
+    "tip": "avlanma",
+    "siddet": "zayif",
+    "not": "yavrular"
+   },
+   {
+    "a": "pachycrocuta",
+    "b": "stegodon",
+    "tip": "les",
+    "siddet": "guclu",
+    "not": "🔴 yeni ve büyük — yavrular ve yaşlılar"
+   },
+   {
+    "a": "dev-nehir-timsahi",
+    "b": "hexaprotodon-b7",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "yavrular, su kenarında"
+   },
+   {
+    "a": "leptoptilos",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "leptoptilos",
+    "b": "megantereon",
+    "tip": "les",
+    "siddet": "zayif"
+   },
+   {
+    "a": "megantereon",
+    "b": "pachycrocuta",
+    "tip": "rekabet",
+    "siddet": "orta",
+    "not": "⚠️ örtü azalıyor — Megantereon'un D5 avantajı aşınıyor"
+   },
+   {
+    "a": "kolobin-primat",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif"
+   },
+   {
+    "a": "stegodon",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "guclu",
+    "not": "🔴 dal kırıp ağaç devirerek galeri ormanını seyreltiyor — ORMAN MİMARI"
+   },
+   {
+    "a": "sivatherium",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta",
+    "not": "yüksek tarayıcı, 4-6m"
+   },
+   {
+    "a": "hexaprotodon-b7",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta",
+    "not": "yarı-sucul"
+   },
+   {
+    "a": "boselaphin-b7",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif",
+    "not": "✅ açılan otlakta sürüleri büyüyor"
+   }
   ],
   "16": [
-   {"a": "ada-timsahi", "b": "16-C", "tip": "avlanma", "siddet": "orta"},
-   {"a": "ada-timsahi", "b": "stegodon", "tip": "avlanma", "siddet": "zayif", "not": "🔴 yeni — sadece yavrular, ama adanın dominant yırtıcısına ilk büyük av kaynağı"},
-   {"a": "stegodon", "b": "16-A", "tip": "rekabet", "siddet": "orta", "not": "⚠️ aynı yamaçlar — D1'in 4. ekseni (yükseklik) ile kısmen ayrışıyor, tam etkisi Faz 7'de"},
-   {"a": "stegodon", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta", "not": "dal kırma, 1-2m yükseklik"},
-   {"a": "16-A", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta", "not": "yerden otlama"},
-   {"a": "16-B", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "ağaçsıl, gececi — doğrudan etkilenmedi"}
+   {
+    "a": "ada-timsahi",
+    "b": "16-C",
+    "tip": "avlanma",
+    "siddet": "orta"
+   },
+   {
+    "a": "ada-timsahi",
+    "b": "stegodon",
+    "tip": "avlanma",
+    "siddet": "zayif",
+    "not": "🔴 yeni — sadece yavrular, ama adanın dominant yırtıcısına ilk büyük av kaynağı"
+   },
+   {
+    "a": "stegodon",
+    "b": "16-A",
+    "tip": "rekabet",
+    "siddet": "orta",
+    "not": "⚠️ aynı yamaçlar — D1'in 4. ekseni (yükseklik) ile kısmen ayrışıyor, tam etkisi Faz 7'de"
+   },
+   {
+    "a": "stegodon",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta",
+    "not": "dal kırma, 1-2m yükseklik"
+   },
+   {
+    "a": "16-A",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta",
+    "not": "yerden otlama"
+   },
+   {
+    "a": "16-B",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif",
+    "not": "ağaçsıl, gececi — doğrudan etkilenmedi"
+   }
   ],
   "2": [
-   {"a": "hyaenodon", "b": "uc-parmakli-at", "tip": "avlanma", "siddet": "guclu"},
-   {"a": "hyaenodon", "b": "spirocerus", "tip": "avlanma", "siddet": "orta", "not": "yavrular"},
-   {"a": "hyaenodon", "b": "mamut", "tip": "avlanma", "siddet": "orta", "not": "🔴 yeni av sınıfı — mamut yavrusu, sürü avcılığı gerekli koşul"},
-   {"a": "hyaenodon", "b": "pachyrukhos", "tip": "avlanma", "siddet": "zayif"},
-   {"a": "proailurus", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
-   {"a": "bathornis", "b": "pachyrukhos", "tip": "avlanma", "siddet": "orta"},
-   {"a": "bathornis", "b": "@taban", "tip": "avlanma", "siddet": "orta"},
-   {"a": "mamut", "b": "uc-parmakli-at", "tip": "rekabet", "siddet": "orta", "not": "iç stepte çakışma — besin ekseniyle ayrışıyorlar"},
-   {"a": "mamut", "b": "spirocerus", "tip": "rekabet", "siddet": "zayif", "not": "🔴 Spirocerus geri çekildi — karakter yer değiştirmesi bir faz gecikmeyle tamamlandı"},
-   {"a": "mamut", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "iç step otlağını yıpratıyor"},
-   {"a": "spirocerus", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta", "not": "batıya çekildi"},
-   {"a": "uc-parmakli-at", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"},
-   {"a": "pachyrukhos", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif"}
+   {
+    "a": "hyaenodon",
+    "b": "uc-parmakli-at",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "hyaenodon",
+    "b": "spirocerus",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "yavrular"
+   },
+   {
+    "a": "hyaenodon",
+    "b": "mamut",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "🔴 yeni av sınıfı — mamut yavrusu, sürü avcılığı gerekli koşul"
+   },
+   {
+    "a": "hyaenodon",
+    "b": "pachyrukhos",
+    "tip": "avlanma",
+    "siddet": "zayif"
+   },
+   {
+    "a": "proailurus",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "bathornis",
+    "b": "pachyrukhos",
+    "tip": "avlanma",
+    "siddet": "orta"
+   },
+   {
+    "a": "bathornis",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "orta"
+   },
+   {
+    "a": "mamut",
+    "b": "uc-parmakli-at",
+    "tip": "rekabet",
+    "siddet": "orta",
+    "not": "iç stepte çakışma — besin ekseniyle ayrışıyorlar"
+   },
+   {
+    "a": "mamut",
+    "b": "spirocerus",
+    "tip": "rekabet",
+    "siddet": "zayif",
+    "not": "🔴 Spirocerus geri çekildi — karakter yer değiştirmesi bir faz gecikmeyle tamamlandı"
+   },
+   {
+    "a": "mamut",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "guclu",
+    "not": "iç step otlağını yıpratıyor"
+   },
+   {
+    "a": "spirocerus",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta",
+    "not": "batıya çekildi"
+   },
+   {
+    "a": "uc-parmakli-at",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta"
+   },
+   {
+    "a": "pachyrukhos",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif"
+   }
   ]
  },
-
  "rotalar": [
-  {"id": "r06-stegodon-b7", "tur": "stegodon",
-   "yol": ["n-b8", "n-kapi-78", "n-b7"], "kapi": "b7-b8", "mod": "M1",
-   "sonuc": "yerlesti", "not": "Dört fazlık kapan basıncı boşaldı. Bölge 7 dünyanın en boş kapasiteli bölgesiydi (Tür/EE 0,23) — Faz 5'in 'hedef de sıkışık' değerlendirmesi yanlıştı."},
-  {"id": "r06-stegodon-b16", "tur": "stegodon",
-   "yol": ["n-b7", "n-b16-bati"], "kapi": "b16", "mod": "M2",
-   "sonuc": "yerlesti", "not": "🔴 Beş fazlık müzenin ilk ziyaretçisi. Bölge 7'ye girdiğinde doğru denizin (iç deniz) kıyısına ulaştı — Bölge 8'deyken yanlış denizdeydi. 2.500 kg'dan 200-300 kg'a cüceleşti, fazın ilk yüzde birinde."},
-  {"id": "r06-mamut-b13-dalga2", "tur": "mamut",
-   "yol": ["n-b2", "n-kapi-koprusu", "n-b13"], "kapi": "kara-koprusu", "mod": "M2",
-   "sonuc": "kaynak-kuyu", "not": "🔴 İkinci ve üçüncü dalga, birincisi (Faz 5) daha sönmeden geldi. Deniz aşırı kaynak-kuyu kuruldu: ~20-30 birey birikti, MVP'nin çok altında ama artık kalıcı olarak mevcut."}
+  {
+   "id": "r06-stegodon-b7",
+   "tur": "stegodon",
+   "yol": [
+    "n-b8",
+    "n-kapi-78",
+    "n-b7"
+   ],
+   "kapi": "b7-b8",
+   "mod": "M1",
+   "sonuc": "yerlesti",
+   "not": "Dört fazlık kapan basıncı boşaldı. Bölge 7 dünyanın en boş kapasiteli bölgesiydi (Tür/EE 0,23) — Faz 5'in 'hedef de sıkışık' değerlendirmesi yanlıştı."
+  },
+  {
+   "id": "r06-stegodon-b16",
+   "tur": "stegodon",
+   "yol": [
+    "n-b7",
+    "n-b16-bati"
+   ],
+   "kapi": "b16",
+   "mod": "M2",
+   "sonuc": "yerlesti",
+   "not": "🔴 Beş fazlık müzenin ilk ziyaretçisi. Bölge 7'ye girdiğinde doğru denizin (iç deniz) kıyısına ulaştı — Bölge 8'deyken yanlış denizdeydi. 2.500 kg'dan 200-300 kg'a cüceleşti, fazın ilk yüzde birinde."
+  },
+  {
+   "id": "r06-mamut-b13-dalga2",
+   "tur": "mamut",
+   "yol": [
+    "n-b2",
+    "n-kapi-koprusu",
+    "n-b13"
+   ],
+   "kapi": "kara-koprusu",
+   "mod": "M2",
+   "sonuc": "kaynak-kuyu",
+   "not": "🔴 İkinci ve üçüncü dalga, birincisi (Faz 5) daha sönmeden geldi. Deniz aşırı kaynak-kuyu kuruldu: ~20-30 birey birikti, MVP'nin çok altında ama artık kalıcı olarak mevcut."
+  }
  ]
 }

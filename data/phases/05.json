@@ -1,367 +1,979 @@
 {
  "faz": 5,
  "not": "DELTA dosyasi. Kaynak: faz-05.md. PERDE II ACILIYOR — NHG, 41 kyr ritmi.",
-
  "bolgeler": {
   "2": {
    "durum": "kirildi",
    "ee": 13,
    "ortu": "Csb/Csa Akdeniz batı + BSk iç step. Buzul çevrimlerinde sert yapraklı orman **üç dağ silsilesi arasındaki vadilere** çekiliyor.",
    "notlar": [
-    {"baslik": "Beş fazlık duraklama kırıldı — ve bir megaherbivor geldi",
+    {
+     "baslik": "Beş fazlık duraklama kırıldı — ve bir megaherbivor geldi",
      "metin": "Mamut Bölge 3'ten girdi. Buzul çevrimlerinde kuşaklar güneye kayıyor (T1) ve Bölge 3'ün kuzeyi sıkışıyor (T6); mamut ikisiyle birlikte güneye ötelendi. EE 13'lük bir bölgede *Spirocerus* (500-600 kg) ve üç parmaklı at (200-300 kg) ile yeni bir üst kademe kuruldu.",
-     "kaynak": "faz-05.md#§1.3"},
-    {"baslik": "🔴 Ve bu, dört bölgelik bir birikimin üçüncü halkası",
+     "kaynak": "faz-05.md#§1.3"
+    },
+    {
+     "baslik": "🔴 Ve bu, dört bölgelik bir birikimin üçüncü halkası",
      "metin": "**Bölge 4 (Faz 0):** dev yünlü mamut — arktik, kalın yün, küçük kulak. **Bölge 3 (Faz 4):** yün incelmiş, +%10-15 kütle. **Bölge 2 (Faz 5):** yün gitmiş, −%15-20 kütle, kulaklar büyümüş. Bölüm 5'in \"evrim silinmez, üstüne yazılır\" kuralı burada **nüanslanıyor**: bazı katmanlar geri alınabiliyor (yün, kulak boyu) çünkü onları tutan seçilim kalktı — Faz 3'ün **gevşemiş seçilim** kuralı. Kütle geçmişi ve yapısal değişiklikler duruyor.",
-     "kaynak": "faz-05.md#§1.3"},
-    {"baslik": "Proailurus refugia'ya bölündü",
+     "kaynak": "faz-05.md#§1.3"
+    },
+    {
+     "baslik": "Proailurus refugia'ya bölündü",
      "metin": "Sert yapraklı orman üç dağ silsilesi arasındaki vadilere çekildi ve *Proailurus* — \"ağaca tırmanabilen\" orman uzmanı ilk kedi — üç ayrı popülasyona ayrıldı. Bölge 1'in *Leptomeryx*'iyle aynı mekanizma, aynı fazda, iki ayrı bölgede.",
-     "kaynak": "faz-05.md#§2.1"}
+     "kaynak": "faz-05.md#§2.1"
+    }
    ]
   },
-
   "13": {
    "durum": "temas",
    "ee": 10,
    "ortu": "Csa/Csb Akdeniz; yarımada. Güney etek karışık ormanı buzullarda iki zayıf cebe bölünüyor.",
    "notlar": [
-    {"baslik": "🔴 SİMÜLASYONUN İLK KITALARARASI TEMASI — ve köprüden değil",
+    {
+     "baslik": "🔴 SİMÜLASYONUN İLK KITALARARASI TEMASI — ve köprüden değil",
      "metin": "**~−2,5 My. Bir hortumlu grubu Bölge 2'den Bölge 13'e YÜZDÜ.** 1,5 milyon yıl ve beş faz sonra iki kıta ilk kez birbirine dokundu. Kara köprüsü açılmadı — Faz 5'in en derin buzul deniz seviyesi −70 m, eşik −100 m, arada hâlâ 30 m su var.",
-     "kaynak": "faz-05.md#§1.4"},
-    {"baslik": "K3'ün üçüncü kapısı: HORTUMLU",
+     "kaynak": "faz-05.md#§1.4"
+    },
+    {
+     "baslik": "K3'ün üçüncü kapısı: HORTUMLU",
      "metin": "Bölüm 1'in kanıtı: *\"Proboscidea okyanus aşırı kolonizasyonda istisnai derecede başarılı. Hortum şnorkel işlevi görüyor, sindirim sistemi gaz üreterek yüzdürme sağlıyor, koku alma duyusu uzaktaki bitki örtüsünü tespit ediyor.\"* Sığ sahanlık −70 m'de büyük ölçüde kara oldu; kalan su boşluğu onlarca kilometreye indi ve gerçek filler rutin olarak 30-50 km yüzüyor.",
-     "kaynak": "faz-05.md#§1.2"},
-    {"baslik": "⚠️ Ama yerleşemedi — ve bu Karar 2'yi BOZMUYOR, güçlendiriyor",
+     "kaynak": "faz-05.md#§1.2"
+    },
+    {
+     "baslik": "⚠️ Ama yerleşemedi — ve bu Karar 2'yi BOZMUYOR, güçlendiriyor",
      "metin": "Kurucu grup 5-15 birey; yavaş üreyen bir megaherbivor için gerekli MVP **N > 1.000.** Propagül baskısının kritik aralığı 10-100 birey ve bu grup **alt sınırda**. Üstelik Bölge 13 EE 10, bir yarımada, ve Faz 3'te giren savan otlayıcısı açık arazi kademesini zaten tutuyor. **Kurucu popülasyon ~50-100 bin yıl içinde söndü.**",
-     "kaynak": "faz-05.md#§1.5"},
-    {"baslik": "İki kıta temas etti ama fauna alışverişi olmadı",
+     "kaynak": "faz-05.md#§1.5"
+    },
+    {
+     "baslik": "İki kıta temas etti ama fauna alışverişi olmadı",
      "metin": "Karar 2 fiilen korunuyor. Değişen tek şey: artık **kanıt var** — Bölge 13'ün jeolojik kaydında hiçbir yere bağlanmayan bir hortumlu izi. Bölüm 3'ün M2 mantığı: *\"nadir uzun atlamalar köprübaşı kolonileri kurar\"* — ve sweepstakes bir piyango, ilk bilet kazanmıyor.",
-     "kaynak": "faz-05.md#§1.5"},
-    {"baslik": "Öngörü: tekrarlar başladı",
+     "kaynak": "faz-05.md#§1.5"
+    },
+    {
+     "baslik": "Öngörü: tekrarlar başladı",
      "metin": "Deniz seviyesi her buzulda −70 m'ye iniyor ve fazda ~8 çevrim var — yani **her fazda ~8 geçiş fırsatı.** Bölüm 1: kalıcı kolonizasyon tekrarlanan geçişler gerektirir.",
-     "kaynak": "faz-05.md#§1.5"}
+     "kaynak": "faz-05.md#§1.5"
+    }
    ]
   },
-
   "1": {
    "durum": "refugia",
    "ee": 10,
    "ortu": "🔴 **Gerçek buzul çevrimleri.** Meşe-kayın ormanı korunaklı iç vadilere çekiliyor — Faz 4'ün \"kısmi ve dalgalı\" parçalanması artık tam.",
    "notlar": [
-    {"baslik": "Üç cep gerçekten ayrıldı — ama fazda sekiz kez birleştiler",
+    {
+     "baslik": "Üç cep gerçekten ayrıldı — ama fazda sekiz kez birleştiler",
      "metin": "41 bin yıllık çevrimin buzul kısmı ~20-25 bin yıl, buzularası ~15-20 bin yıl. Bir *Leptomeryx* için 20 bin yıl ≈ **5.000-7.000 nesil** — ciddi bir ayrışma birikimi. Ama sonra orman geri yayılıyor, cepler birleşiyor, gen akışı oluyor.",
-     "kaynak": "faz-05.md#§2.2"},
-    {"baslik": "🔴 SAYAÇ SEKİZ KEZ SIFIRLANDI",
+     "kaynak": "faz-05.md#§2.2"
+    },
+    {
+     "baslik": "🔴 SAYAÇ SEKİZ KEZ SIFIRLANDI",
      "metin": "Faz 4'ün kuralı: 3 faz kesintisiz izolasyon = ayrı tür, **izolasyon kırılırsa sayaç sıfırlanır.** Faz başına ~8 çevrim var. **Sonuç: form ayrışması birikiyor, tür bölünmesi olmuyor.** Üç cep belirgin yerel formlar geliştirdi ve buluştuklarında hâlâ serbestçe melezleşiyorlar. Sayaç: **0.**",
-     "kaynak": "faz-05.md#§2.2"},
-    {"baslik": "🔴 Ve bu, takvimin en önemli öngörüsünün mekanizması",
+     "kaynak": "faz-05.md#§2.2"
+    },
+    {
+     "baslik": "🔴 Ve bu, takvimin en önemli öngörüsünün mekanizması",
      "metin": "**TÜRLEŞME, BUZULUN VARLIĞINA DEĞİL UZUNLUĞUNA BAĞLI.** 41 kyr rejimi (Faz 5-8): buzul ~20-25 bin yıl, izolasyon kısa ve sık kesiliyor → sayaç sürekli sıfırlanıyor. MPT geçişi (Faz 9-10): 30-60 bin yıl, bazı çevrimlerde tutuyor. 100 kyr rejimi (Faz 11-12): **70-90 bin yıl**, uzun ve seyrek kesilen → sayaç 3 faz tutabiliyor. Perde II'nin ilk yarısı buzul dolu ama tür üretmiyor — **bu bir eksiklik değil, fiziğin sonucu.**",
-     "kaynak": "faz-05.md#§2.3"}
+     "kaynak": "faz-05.md#§2.3"
+    }
    ]
   },
-
   "4": {
    "durum": "nabiz",
    "ee": 12,
    "ortu": "🔴 **Faza değil ÇEVRİME bağlı örtü.** Buzulda mamut stepi (EE ~12), buzularasında tundra (EE ~4). Fazda 8 kez zenginleşip 8 kez fakirleşiyor.",
    "notlar": [
-    {"baslik": "Karar 11 çalıştı — dünyanın tek ters yönlü bölgesi",
+    {
+     "baslik": "Karar 11 çalıştı — dünyanın tek ters yönlü bölgesi",
      "metin": "Diğer 15 bölge buzulda fakirleşirken (kuşaklar sıkışıyor, orman çekiliyor) Bölge 4 **zenginleşiyor** — tundra otlağa dönüşüyor. Ve Bölüm 6'nın A2 denetimi burada artık faza değil çevrime bağlı.",
-     "kaynak": "faz-05.md#§3.1"},
-    {"baslik": "🔴 Elasmotherium toparlandı — Faz 4 öngörüm tersine döndü",
+     "kaynak": "faz-05.md#§3.1"
+    },
+    {
+     "baslik": "🔴 Elasmotherium toparlandı — Faz 4 öngörüm tersine döndü",
      "metin": "Faz 4'te MVP sınırında bir relikt olmuştu: kuru step uzmanı, nem filtresinde takılıp batı kıyı şeridine sıkışmış. **Mamut stepi tam olarak onun ortamı** — kuru, otlu, soğuk, ağaçsız. T1 tersine işledi: habitatı geri geldi.",
-     "kaynak": "faz-05.md#§3.2"},
-    {"baslik": "Ve 41 kyr nabzı bir vücut tipi üretiyor",
+     "kaynak": "faz-05.md#§3.2"
+    },
+    {
+     "baslik": "Ve 41 kyr nabzı bir vücut tipi üretiyor",
      "metin": "Bölüm 2: *\"Akut olaylar düzenli tekrarlarsa bir olay değil bir SEÇİLİM BASKISI olurlar. Dzud bir kapı değil, bir heykeltıraş.\"* Bölge 4'ün nabzı aynı mantıkta ama çok daha uzun periyotlu: fazda 8 kez patlama-çöküş. Ürettiği şey göç değil, **salınıma dayanıklı vücut.** Bölge 4'ün faunası dünyanın geri kalanından farklı: hepsi **boom-bust uzmanı** olmak zorunda.",
-     "kaynak": "faz-05.md#§3.2"},
-    {"baslik": "🔴 Bölüm 3'e eklenen beşinci mod: M5 NABIZLI YAYILIM",
+     "kaynak": "faz-05.md#§3.2"
+    },
+    {
+     "baslik": "🔴 Bölüm 3'e eklenen beşinci mod: M5 NABIZLI YAYILIM",
      "metin": "Bölüm 3'ün dört modu (M1 cephe, M2 atlama, M3 koridor, M4 kuşak sürüklenmesi) **kalıcı** yayılımları modelliyor. Beşincisi: tür bir bölgeye girer, iklim çevriminin diğer yarısında geri çekilir, ve bunu her çevrimde tekrarlar. **Kalıcı kolonizasyon değil ama tekrarlanan temas.** Sonucu: yerleşik sayılmaz · hedefte **hiçbir zaman ayrışamaz** · her nabızda hedefin ekolojisini geçici değiştirir. Sadece güçlü periyodik salınımlı bölgelerde: **Bölge 4** ve **Bölge 12**.",
-     "kaynak": "faz-05.md#§3.4"},
-    {"baslik": "Ve geriye dönük bir tanı",
+     "kaynak": "faz-05.md#§3.4"
+    },
+    {
+     "baslik": "Ve geriye dönük bir tanı",
      "metin": "Bölge 12'nin göçebe artiodaktili Faz 1'den beri \"patlamalı göçebelik\" olarak tarif ediliyordu — **aslında M5'in ilk örneğiymiş.** Kural sonradan yazıldı, olay baştan oradaydı.",
-     "kaynak": "faz-05.md#§3.4"},
-    {"baslik": "İki mamut formu var ve fazda 8 kez melezleşiyorlar",
+     "kaynak": "faz-05.md#§3.4"
+    },
+    {
+     "baslik": "İki mamut formu var ve fazda 8 kez melezleşiyorlar",
      "metin": "**Arktik form** (Bölge 4): kalın yün, küçük kulak, en büyük kütle; buzulda güneye yayılıyor. **Ilıman form** (Bölge 3, 2): yün ince/yok, kulak büyük, kütle düşük; buzularasında kuzeye yayılıyor. Her çevrimde temas ediyorlar. **İki form, tek tür** — ve buzullar uzayana kadar öyle kalacak.",
-     "kaynak": "faz-05.md#§3.3"},
-    {"baslik": "Dört fazlık boşluk nabızla doldu",
+     "kaynak": "faz-05.md#§3.3"
+    },
+    {
+     "baslik": "Dört fazlık boşluk nabızla doldu",
      "metin": "Bölge 4'ün küçük otobur kademesi dört fazdır kasıtlı boştu (kaynak kıtlığı, gerekçeli). Buzulda mamut stepi = otlak = EE 12; kıtlık gerekçesi buzul dönemlerinde geçersiz. Dev leporid Bölge 3'ten girdi — ama **buzularasında geri çekiliyor.** İlk M5 kaydı.",
-     "kaynak": "faz-05.md#§3.4"}
+     "kaynak": "faz-05.md#§3.4"
+    }
    ]
   },
-
   "6": {
    "durum": "yeniden-doldu",
-   "ee": 6, "tur_ee": 0.83,
+   "ee": 6,
+   "tur_ee": 0.83,
    "ortu": "Dfb/Dfc tayga ve ıslak soğuk kıyı.",
    "notlar": [
-    {"baslik": "Yerel yok oluş bir T5 üreticisidir — ve tam bir faz sonra doldu",
+    {
+     "baslik": "Yerel yok oluş bir T5 üreticisidir — ve tam bir faz sonra doldu",
      "metin": "Faz 4'te *Vishnuonyx* söndü, küçük etobur kademesi boşaldı. Faz 5'te *Zodiolestes* Bölge 5'ten girdi. **Beş kademe yeniden dolu.**",
-     "kaynak": "faz-05.md#§4"},
-    {"baslik": "Aday denetimi üç kapıyı da yokladı",
+     "kaynak": "faz-05.md#§4"
+    },
+    {
+     "baslik": "Aday denetimi üç kapıyı da yokladı",
      "metin": "*Vulpes alopecoides* (Bölge 3): ❌ `3↔6` komşuluk yok, iki adım gerekir. Bölge 4'ün faunası: ❌ `4↔6` komşuluk yok, ve Bölge 4'ün küçük etoburu yok. *Zodiolestes* (Bölge 5): ✅ `5↔6` tip K, kıtanın en kolay sınırı.",
-     "kaynak": "faz-05.md#§4"},
-    {"baslik": "Nem filtresi bu kez de geçirdi — ve yine türün özelliğinden",
+     "kaynak": "faz-05.md#§4"
+    },
+    {
+     "baslik": "Nem filtresi bu kez de geçirdi — ve yine türün özelliğinden",
      "metin": "BSk kuru → Dfb/Dfc ıslak. Faz 1'de bu filtre altı otoburdan beşini elemişti. Ama **mustelidler nem toleranslıdır** — su samuru, vizon, susamuru hepsi mustelid; *Zodiolestes*'in hattı zaten ıslak ortama uyumlu.",
-     "kaynak": "faz-05.md#§4"},
-    {"baslik": "Ve neden tam şimdi: av tabanı üç fazdır hazırlanıyordu",
+     "kaynak": "faz-05.md#§4"
+    },
+    {
+     "baslik": "Ve neden tam şimdi: av tabanı üç fazdır hazırlanıyordu",
      "metin": "Faz 2'de Bölge 5'e dev leporid girdi ve *Zodiolestes*'in diyeti genişledi (*Palaeocastor* yuvası + genç leporid). Faz 3'te dev leporid **Bölge 6'ya da geçti.** Yani *Zodiolestes* için Bölge 6'da hazır bir av tabanı vardı. **Üç fazlık bir zincirin dördüncü halkası.**",
-     "kaynak": "faz-05.md#§4"},
-    {"baslik": "İronik bir devir teslim",
+     "kaynak": "faz-05.md#§4"
+    },
+    {
+     "baslik": "İronik bir devir teslim",
      "metin": "Yarı-sucul bir mustelidin (*Vishnuonyx*) bıraktığı nişi **karasal bir mustelid** (*Zodiolestes*) dolduruyor. Aynı aile, farklı rota, farklı yaşam biçimi.",
-     "kaynak": "faz-05.md#§4"}
+     "kaynak": "faz-05.md#§4"
+    }
    ]
   },
-
   "8": {
    "durum": "sikisti",
    "ortu": "⚠️ Kuzey yarısı (22-30°K, Cwa/Cfa) **serinliyor ve kuruyor**, muson zayıflıyor. Fauna güneye sıkışıyor, yoğunluk artıyor.",
    "notlar": [
-    {"baslik": "Dört fazlık duraklama kırıldı — ama göç olmadı",
+    {
+     "baslik": "Dört fazlık duraklama kırıldı — ama göç olmadı",
      "metin": "Bölüm 2'nin T6 (yoğunluk taşması) koşulları oluştu. Peki nereye taşacak? `8↔7` K, aynı ova sistemi — ⚠️ ama Bölge 7 de daralıyor, **hedef de sıkışık.** `8↔10` FD kurak filtre — ❌ nemli muson faunası kurak vadiye giremiyor. `8↔9` FÇ nem duvarı (1200-2000 mm ↔ 50-250 mm) — ❌ **duvarların en serti.**",
-     "kaynak": "faz-05.md#§5.2"},
-    {"baslik": "🔴 Bölge 8 bir kapan",
+     "kaynak": "faz-05.md#§5.2"
+    },
+    {
+     "baslik": "🔴 Bölge 8 bir kapan",
      "metin": "Üç kara çıkışının üçü de kapalı ya da tıkalı. **Basınç birikiyor ama boşalamıyor.** Ve bu, `insan_oncesi_ve_fiziksel_tipler.md`'nin Bölge 8 için yazdığıyla birebir örtüşüyor: *\"zengin, kalabalık çıkmaz — kaynak bol, oradan çıkış zor.\"* İnsan göç ağacı için yazılmış bu tanım fauna için de aynen geçerli. **Bağımsız bir doğrulama.**",
-     "kaynak": "faz-05.md#§5.2"},
-    {"baslik": "Basınç bir seçilim baskısına dönüştü",
+     "kaynak": "faz-05.md#§5.2"
+    },
+    {
+     "baslik": "Basınç bir seçilim baskısına dönüştü",
      "metin": "Bölüm 2: tekrarlayan baskı = heykeltıraş. Dört tür birden davranış cevabı verdi — göç değil, **yerinde ayarlama.** Bu, simülasyonda ilk kez bir bölgenin **tamamının** aynı fazda aynı tetikleyiciye cevap vermesi.",
-     "kaynak": "faz-05.md#§5.2"},
-    {"baslik": "Öngörü: denize açılan bir hortumlu",
+     "kaynak": "faz-05.md#§5.2"
+    },
+    {
+     "baslik": "Öngörü: denize açılan bir hortumlu",
      "metin": "*Stegodon* bir hortumlu ve Bölge 8 kıyı-delta bölgesi — **K3 kapısı ona açık.** Bölge 9 batıda, nem duvarının ötesinde ama **deniz yoluyla ulaşılabilir.** Basınç boşalamazsa Faz 6+'da bir olay olabilir. *(Ve oldu — ama beklenmedik bir yöne.)*",
-     "kaynak": "faz-05.md#§5.2"}
+     "kaynak": "faz-05.md#§5.2"
+    }
    ]
   },
-
   "3": {
    "durum": "kaynak",
    "notlar": [
-    {"baslik": "Mamut yayılımı Bölge 2'ye uzandı, kaynak yerinde",
+    {
+     "baslik": "Mamut yayılımı Bölge 2'ye uzandı, kaynak yerinde",
      "metin": "Bölge 4'ten gelen kol Bölge 3'te kaldı ve oradan Bölge 2'ye taştı. Beş yırtıcı yapısı korunuyor. Ve dev leporid buradan Bölge 4'e nabızlı bir kol gönderdi — **aynı tür artık dört bölgede.**",
-     "kaynak": "faz-05.md#Bölüm 6 denetimi"}
+     "kaynak": "faz-05.md#Bölüm 6 denetimi"
+    }
    ]
   },
-
-  "7": {"durum": "duraklama", "notlar": [
-    {"baslik": "⚠️ Daralıyor ama hiç incelenmedi",
+  "7": {
+   "durum": "duraklama",
+   "notlar": [
+    {
+     "baslik": "⚠️ Daralıyor ama hiç incelenmedi",
      "metin": "Buzul çevrimleri Bölge 7'nin kuzey sınırını da daraltıyor ve bölge dört fazdır neredeyse duraklamada. Basınç birikiyor mu? Faz 6'nın sorusu.",
-     "kaynak": "faz-05.md#Faz 6'nın izlemesi gerekenler"}]},
-
-  "9": {"durum": "duraklama", "notlar": [
-    {"baslik": "Beş fazdır hiç değişmedi",
+     "kaynak": "faz-05.md#Faz 6'nın izlemesi gerekenler"
+    }
+   ]
+  },
+  "9": {
+   "durum": "duraklama",
+   "notlar": [
+    {
+     "baslik": "Beş fazdır hiç değişmedi",
      "metin": "Bölge 10 ve 16 ile birlikte. Nem duvarı doğudan, boğaz batıdan — ikisi de geçilmiyor. ⚠️ Ama Bölge 8'in basıncı artıyor ve deniz yolu açık.",
-     "kaynak": "faz-05.md#Sıfır evrim alan türler"}]},
-
-  "16": {"durum": "duraklama", "notlar": [
-    {"baslik": "Batı yamaç nemli ormanı iki cebe bölündü",
+     "kaynak": "faz-05.md#Sıfır evrim alan türler"
+    }
+   ]
+  },
+  "16": {
+   "durum": "duraklama",
+   "notlar": [
+    {
+     "baslik": "Batı yamaç nemli ormanı iki cebe bölündü",
      "metin": "Ada zaten izole; parçalanmanın tür üzerinde bir etkisi yok çünkü zaten hiçbir yere gidemiyorlar. Beş fazdır hiç değişmedi.",
-     "kaynak": "faz-05.md#§2.1"}]}
+     "kaynak": "faz-05.md#§2.1"
+    }
+   ]
+  }
  },
-
  "giris": [
-  {"bolge": 2,  "tur": "mamut",        "kaynak_bolge": 3, "kaynak_kalir": true},
-  {"bolge": 6,  "tur": "zodiolestes",  "kaynak_bolge": 5, "kaynak_kalir": true},
-  {"bolge": 4,  "tur": "dev-leporid",  "kaynak_bolge": 3, "kaynak_kalir": true,
-   "not": "⚠️ M5 NABIZ — buzularasında geri çekiliyor, yerleşik sayılmaz."},
-  {"bolge": 13, "tur": "mamut",        "kaynak_bolge": 2, "kaynak_kalir": true,
-   "not": "🔴 İlk kıtalararası temas — K3 hortumlu kapısından YÜZEREK. Aynı fazda söndü."}
+  {
+   "bolge": 2,
+   "tur": "mamut",
+   "kaynak_bolge": 3,
+   "kaynak_kalir": true
+  },
+  {
+   "bolge": 6,
+   "tur": "zodiolestes",
+   "kaynak_bolge": 5,
+   "kaynak_kalir": true
+  },
+  {
+   "bolge": 4,
+   "tur": "dev-leporid",
+   "kaynak_bolge": 3,
+   "kaynak_kalir": true,
+   "not": "⚠️ M5 NABIZ — buzularasında geri çekiliyor, yerleşik sayılmaz."
+  },
+  {
+   "bolge": 13,
+   "tur": "mamut",
+   "kaynak_bolge": 2,
+   "kaynak_kalir": true,
+   "not": "🔴 İlk kıtalararası temas — K3 hortumlu kapısından YÜZEREK. Aynı fazda söndü."
+  }
  ],
  "cikis": [],
  "sondu": [
-  {"bolge": 13, "tur": "mamut",
-   "sebep": "Kurucu grup 5-15 birey; yavaş üreyen bir megaherbivor için gerekli MVP N>1.000. Propagül baskısının kritik aralığı 10-100 ve bu grup alt sınırdaydı. ~50-100 bin yılda söndü. **Karar 2 bozulmadı — kanıtlandı.**"}
+  {
+   "bolge": 13,
+   "tur": "mamut",
+   "sebep": "Kurucu grup 5-15 birey; yavaş üreyen bir megaherbivor için gerekli MVP N>1.000. Propagül baskısının kritik aralığı 10-100 ve bu grup alt sınırdaydı. ~50-100 bin yılda söndü. **Karar 2 bozulmadı — kanıtlandı.**"
+  }
  ],
-
  "hucreler": [
-  {"bolge": 2, "tur": "mamut", "durum": "yerlesik",
-   "form_adi": "Akdeniz formu", "kutle_kg": [5300, 7500], "gorunum": "mamut@5@2",
+  {
+   "bolge": 2,
+   "tur": "mamut",
+   "durum": "yerlesik",
+   "form_adi": "Akdeniz formu",
+   "kutle_kg": [
+    5300,
+    7500
+   ],
+   "gorunum": "mamut@5@2",
    "evrim": {
-    "tetikleyici": ["T1", "T6"], "kapi": "b2-b3", "mod": "M4", "baski": "guclu",
-    "butce": "%20-40", "epizot_tipi": ["B1", "B4"], "devam": "faz-04",
+    "tetikleyici": [
+     "T1",
+     "T6"
+    ],
+    "kapi": "b2-b3",
+    "mod": "M4",
+    "baski": "guclu",
+    "butce": "%20-40",
+    "epizot_tipi": [
+     "B1",
+     "B4"
+    ],
+    "devam": "faz-04",
     "basamaklar": [
-     {"no": 2, "ad": "Esneklik", "metin": "🔴 **Yün neredeyse tamamen gidiyor.** Faz 4'te Bölge 3'te incelmişti; Bölge 2'nin ılıman kışında (gündüz 10-15°C) tamamen işlevsiz. Geriye seyrek, kaba kıl kalıyor."},
-     {"no": 3, "ad": "Vücut boyu", "metin": "**−%15-20.** Bölge 2'nin EE'si 13 — Bölge 3'ünkiyle aynı. Küçülten şey ortalama enerji değil **mevsimsel kıtlık**: Akdeniz yazı kurak."},
-     {"no": 4, "ad": "Oranlar 🔄", "metin": "Kulaklar **BÜYÜYOR** — Allen'ın tersi, ısı atma ihtiyacı. Faz 4'te Bölge 3'te başlayan küçülme burada tersine dönüyor.", "tamamlanmadi": true}
+     {
+      "no": 2,
+      "ad": "Esneklik",
+      "metin": "🔴 **Yün neredeyse tamamen gidiyor.** Faz 4'te Bölge 3'te incelmişti; Bölge 2'nin ılıman kışında (gündüz 10-15°C) tamamen işlevsiz. Geriye seyrek, kaba kıl kalıyor."
+     },
+     {
+      "no": 3,
+      "ad": "Vücut boyu",
+      "metin": "**−%15-20.** Bölge 2'nin EE'si 13 — Bölge 3'ünkiyle aynı. Küçülten şey ortalama enerji değil **mevsimsel kıtlık**: Akdeniz yazı kurak."
+     },
+     {
+      "no": 4,
+      "ad": "Oranlar 🔄",
+      "metin": "Kulaklar **BÜYÜYOR** — Allen'ın tersi, ısı atma ihtiyacı. Faz 4'te Bölge 3'te başlayan küçülme burada tersine dönüyor.",
+      "tamamlanmadi": true
+     }
     ],
     "besin_zinciri_etkisi": "Bölge 2'ye EE 13'lük bir bölgede yeni bir üst kademe girdi. *Hyaenodon* (60-90 kg) için erişkinler tamamen erişilmez; sadece yavrular ve doğal ölüm leşi. *Spirocerus* ve üç parmaklı atla rekabet **beslenme yüksekliği** ekseniyle çözülüyor.",
-    "not": "🔴 Dört bölgelik birikimin üçüncü halkası — ve bazı katmanlar **geri alındı**. Yün kalınlaştı (B4) → inceldi (B3) → gitti (B2). Kulak küçüldü (B4) → büyüyor (B2). Gevşemiş seçilim kuralı: işlevini yitiren katman körelir, yapısal olanlar kalır."}},
-
-  {"bolge": 13, "tur": "mamut", "durum": "sondu",
-   "form_adi": "başarısız koloni", "gorunum": "mamut@5@2",
+    "not": "🔴 Dört bölgelik birikimin üçüncü halkası — ve bazı katmanlar **geri alındı**. Yün kalınlaştı (B4) → inceldi (B3) → gitti (B2). Kulak küçüldü (B4) → büyüyor (B2). Gevşemiş seçilim kuralı: işlevini yitiren katman körelir, yapısal olanlar kalır."
+   }
+  },
+  {
+   "bolge": 13,
+   "tur": "mamut",
+   "durum": "sondu",
+   "form_adi": "başarısız koloni",
+   "gorunum": "mamut@5@2",
    "evrim": {
-    "tetikleyici": ["T6"], "kapi": "guney-bogazi", "mod": "M2", "baski": "olumcul",
-    "butce": "—", "epizot_tipi": ["B1"],
+    "tetikleyici": [
+     "T6"
+    ],
+    "kapi": "guney-bogazi",
+    "mod": "M2",
+    "baski": "olumcul",
+    "butce": "—",
+    "epizot_tipi": [
+     "B1"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "Yüzerek geçen 5-15 bireylik bir sürü parçası Bölge 13'ün kuzey kıyısına çıkıyor. Kıyı boyunca yayılıyorlar, iç kesime giriyorlar, ve ~50-100 bin yıl içinde sönüyorlar."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "Yüzerek geçen 5-15 bireylik bir sürü parçası Bölge 13'ün kuzey kıyısına çıkıyor. Kıyı boyunca yayılıyorlar, iç kesime giriyorlar, ve ~50-100 bin yıl içinde sönüyorlar."
+     }
     ],
     "besin_zinciri_etkisi": "Hiçbir kalıcı etki yok. Bölge 13'ün fauna listesi değişmedi. Geriye kalan tek şey **jeolojik kayıtta hiçbir yere bağlanmayan bir hortumlu izi.**",
-    "not": "🔴 **Simülasyonun ilk kıtalararası teması** — ve başarısız. MVP N>1.000 gerekiyordu, kurucu grup 5-15 birey; propagül baskısının kritik aralığı 10-100 ve bu grup alt sınırda. Üstelik Bölge 13 EE 10, yarımada, ve açık arazi kademesi Faz 3'te zaten dolmuştu. **Karar 2 bozulmadı — kanıtlandı.**"}},
-
-  {"bolge": 4, "tur": "elasmotherium", "durum": "yerlesik",
-   "kutle_kg": [3500, 4500], "gorunum": "elasmotherium@5@4",
+    "not": "🔴 **Simülasyonun ilk kıtalararası teması** — ve başarısız. MVP N>1.000 gerekiyordu, kurucu grup 5-15 birey; propagül baskısının kritik aralığı 10-100 ve bu grup alt sınırda. Üstelik Bölge 13 EE 10, yarımada, ve açık arazi kademesi Faz 3'te zaten dolmuştu. **Karar 2 bozulmadı — kanıtlandı.**"
+   }
+  },
+  {
+   "bolge": 4,
+   "tur": "elasmotherium",
+   "durum": "yerlesik",
+   "kutle_kg": [
+    3500,
+    4500
+   ],
+   "gorunum": "elasmotherium@5@4",
    "evrim": {
-    "tetikleyici": ["T1"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B4"],
+    "tetikleyici": [
+     "T1"
+    ],
+    "baski": "orta",
+    "butce": "%10-25",
+    "epizot_tipi": [
+     "B4"
+    ],
     "devam": "faz-04",
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "Kıyı sığınağından iç mamut stepine geri yayılım. Ama buzularasında geri çekiliyor → **nabız gibi yayılım.** Yayılım alanı artık sabit değil, 41 bin yıllık bir ritimde salınıyor."},
-     {"no": 2, "ad": "Esneklik", "metin": "**Buzul-buzularası salınımına uyum:** buzul yıllarında yoğun yağ depolama, buzularası daralmada **üremeyi askıya alma.** Ürediği yıl sayısı düşüyor ama her üreme daha güvenli bir yıla denk geliyor."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "Kıyı sığınağından iç mamut stepine geri yayılım. Ama buzularasında geri çekiliyor → **nabız gibi yayılım.** Yayılım alanı artık sabit değil, 41 bin yıllık bir ritimde salınıyor."
+     },
+     {
+      "no": 2,
+      "ad": "Esneklik",
+      "metin": "**Buzul-buzularası salınımına uyum:** buzul yıllarında yoğun yağ depolama, buzularası daralmada **üremeyi askıya alma.** Ürediği yıl sayısı düşüyor ama her üreme daha güvenli bir yıla denk geliyor."
+     }
     ],
     "besin_zinciri_etkisi": "Bölge 4'ün megaherbivor kademesi buzul yarısında yeniden dolu. Otlatma baskısı iki dar şeritten bölgenin geneline yayıldı — ve buzularasında yeniden iki şeride çekiliyor.",
-    "not": "🔴 Faz 4'ün \"yok oluş adayı\" değerlendirmesi tersine döndü. Mamut stepi tam olarak onun ortamı: kuru, otlu, soğuk, ağaçsız. **T1 bu kez lehine işledi.** Ve 41 kyr nabzı ondan yeni bir şey istiyor: salınıma dayanıklı bir vücut."}},
-
-  {"bolge": 4, "tur": "dev-leporid", "durum": "m5-nabiz",
-   "form_adi": "mamut stepi kolu", "gorunum": "dev-leporid@2@5",
+    "not": "🔴 Faz 4'ün \"yok oluş adayı\" değerlendirmesi tersine döndü. Mamut stepi tam olarak onun ortamı: kuru, otlu, soğuk, ağaçsız. **T1 bu kez lehine işledi.** Ve 41 kyr nabzı ondan yeni bir şey istiyor: salınıma dayanıklı bir vücut."
+   }
+  },
+  {
+   "bolge": 4,
+   "tur": "dev-leporid",
+   "durum": "m5-nabiz",
+   "form_adi": "mamut stepi kolu",
+   "gorunum": "dev-leporid@2@5",
    "evrim": {
-    "tetikleyici": ["T5"], "kapi": "b3-b4", "mod": "M5", "baski": "zayif",
-    "butce": "%5-15", "epizot_tipi": ["B1"],
+    "tetikleyici": [
+     "T5"
+    ],
+    "kapi": "b3-b4",
+    "mod": "M5",
+    "baski": "zayif",
+    "butce": "%5-15",
+    "epizot_tipi": [
+     "B1"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "Buzul yarısında kuzeye yayılım, buzularası yarısında güneye çekilme. Popülasyon her çevrimde kuruluyor ve her çevrimde dağılıyor."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "Buzul yarısında kuzeye yayılım, buzularası yarısında güneye çekilme. Popülasyon her çevrimde kuruluyor ve her çevrimde dağılıyor."
+     }
     ],
     "besin_zinciri_etkisi": "Bölge 4'ün küçük otobur kademesi **dört fazlık kasıtlı boşluktan sonra** buzul yarısında doldu. Ama kalıcı değil: buzularasında yeniden boşalıyor.",
-    "not": "🔴 **İlk M5 kaydı.** Yerleşik sayılmıyor (Bölüm 6 denetiminde tür olarak sayılmaz), hedefte hiçbir zaman ayrışamıyor (her çevrimde Bölge 3'le gen akışı), ama her nabızda Bölge 4'ün ekolojisini geçici olarak değiştiriyor. Görünüm anlığı yok — Bölge 5 step formuyla aynı, çünkü **ayrışmasına izin verilmiyor.**"}},
-
-  {"bolge": 6, "tur": "zodiolestes", "durum": "yerlesik",
-   "form_adi": "orman formu", "kutle_kg": [3.5, 7], "gorunum": "zodiolestes@5@6",
+    "not": "🔴 **İlk M5 kaydı.** Yerleşik sayılmıyor (Bölüm 6 denetiminde tür olarak sayılmaz), hedefte hiçbir zaman ayrışamıyor (her çevrimde Bölge 3'le gen akışı), ama her nabızda Bölge 4'ün ekolojisini geçici olarak değiştiriyor. Görünüm anlığı yok — Bölge 5 step formuyla aynı, çünkü **ayrışmasına izin verilmiyor.**"
+   }
+  },
+  {
+   "bolge": 6,
+   "tur": "zodiolestes",
+   "durum": "yerlesik",
+   "form_adi": "orman formu",
+   "kutle_kg": [
+    3.5,
+    7
+   ],
+   "gorunum": "zodiolestes@5@6",
    "evrim": {
-    "tetikleyici": ["T5"], "kapi": "b5-b6", "mod": "M1", "baski": "guclu",
-    "butce": "%20-40", "epizot_tipi": ["B1", "B4"],
+    "tetikleyici": [
+     "T5"
+    ],
+    "kapi": "b5-b6",
+    "mod": "M1",
+    "baski": "guclu",
+    "butce": "%20-40",
+    "epizot_tipi": [
+     "B1",
+     "B4"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "🔴 **Kazıcı-yuva uzmanlığından orman tabanı genelciliğine.** Bölge 6'da *Palaeocastor* yok; yuva avcılığı işlevsiz. Yerine leporid, kuş yumurtası ve akarsu kenarında amfibi."},
-     {"no": 2, "ad": "Esneklik", "metin": "Su geçiren kürk — Bölge 6'nın yaz sisi ve kışlık nemi için. Mustelid hattı bunu zaten yapabiliyordu, sadece açığa çıktı."},
-     {"no": 3, "ad": "Vücut boyu", "metin": "+%15-20 (3-6 → 3,5-7 kg). Av tabanı Bölge 5'tekinden büyük: leporid ve geyik yavrusu."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "🔴 **Kazıcı-yuva uzmanlığından orman tabanı genelciliğine.** Bölge 6'da *Palaeocastor* yok; yuva avcılığı işlevsiz. Yerine leporid, kuş yumurtası ve akarsu kenarında amfibi."
+     },
+     {
+      "no": 2,
+      "ad": "Esneklik",
+      "metin": "Su geçiren kürk — Bölge 6'nın yaz sisi ve kışlık nemi için. Mustelid hattı bunu zaten yapabiliyordu, sadece açığa çıktı."
+     },
+     {
+      "no": 3,
+      "ad": "Vücut boyu",
+      "metin": "+%15-20 (3-6 → 3,5-7 kg). Av tabanı Bölge 5'tekinden büyük: leporid ve geyik yavrusu."
+     }
     ],
     "besin_zinciri_etkisi": "Bölge 6'nın küçük etobur kademesi bir faz sonra yeniden dolu, ve taban katman (amfibi, omurgasız) yeniden bir yırtıcıya bağlandı. **Beş kademe dolu.**",
-    "not": "Gevşemiş seçilim işliyor: kazıcı ön ayak morfolojisi burada işlevsiz. **İşlev kaybı → yeniden kullanım** (orman tabanında kütük altı eşeleme) → körelme 3-5 faz sürecek. Ve ironik bir devir teslim: yarı-sucul bir mustelidin bıraktığı nişi karasal bir mustelid dolduruyor."}},
-
-  {"bolge": 1, "tur": "leptomeryx", "durum": "yerlesik",
+    "not": "Gevşemiş seçilim işliyor: kazıcı ön ayak morfolojisi burada işlevsiz. **İşlev kaybı → yeniden kullanım** (orman tabanında kütük altı eşeleme) → körelme 3-5 faz sürecek. Ve ironik bir devir teslim: yarı-sucul bir mustelidin bıraktığı nişi karasal bir mustelid dolduruyor."
+   }
+  },
+  {
+   "bolge": 1,
+   "tur": "leptomeryx",
+   "durum": "yerlesik",
    "evrim": {
-    "tetikleyici": ["T1"], "baski": "orta", "butce": "%5-15", "epizot_tipi": ["B3"],
+    "tetikleyici": [
+     "T1"
+    ],
+    "baski": "orta",
+    "butce": "%5-15",
+    "epizot_tipi": [
+     "B3"
+    ],
     "devam": "faz-04",
     "basamaklar": [
-     {"no": 2, "ad": "Esneklik", "metin": "Üç cep belirgin **yerel formlar** geliştirdi: kürk tonu, benek deseni yoğunluğu ve gövde oranlarında ölçülebilir farklar. Ama her buzularasında buluşup serbestçe melezleşiyorlar."}
+     {
+      "no": 2,
+      "ad": "Esneklik",
+      "metin": "Üç cep belirgin **yerel formlar** geliştirdi: kürk tonu, benek deseni yoğunluğu ve gövde oranlarında ölçülebilir farklar. Ama her buzularasında buluşup serbestçe melezleşiyorlar."
+     }
     ],
     "besin_zinciri_etkisi": "Popülasyon buzulda üçe bölünüyor, buzularasında birleşiyor — toplam biyokütle 41 bin yıllık bir ritimde salınıyor. *Eomellivora* için av yoğunluğu aynı ritimde değişiyor.",
-    "not": "🔴 **Sayaç 8 kez sıfırlandı.** 20-25 bin yıllık izolasyon ≈ 5.000-7.000 nesil — ciddi bir birikim, ama sonra gen akışı hepsini siliyor. Form ayrışması birikiyor, tür bölünmesi olmuyor. *(Bölünme Faz 11'de, 100 kyr rejiminde gerçekleşecek.)*"}},
-
-  {"bolge": 2, "tur": "proailurus", "durum": "yerlesik",
+    "not": "🔴 **Sayaç 8 kez sıfırlandı.** 20-25 bin yıllık izolasyon ≈ 5.000-7.000 nesil — ciddi bir birikim, ama sonra gen akışı hepsini siliyor. Form ayrışması birikiyor, tür bölünmesi olmuyor. *(Bölünme Faz 11'de, 100 kyr rejiminde gerçekleşecek.)*"
+   },
+   "gorunum": "leptomeryx@5@1"
+  },
+  {
+   "bolge": 2,
+   "tur": "proailurus",
+   "durum": "yerlesik",
    "evrim": {
-    "tetikleyici": ["T1"], "baski": "orta", "butce": "%5-15", "epizot_tipi": ["B3"],
+    "tetikleyici": [
+     "T1"
+    ],
+    "baski": "orta",
+    "butce": "%5-15",
+    "epizot_tipi": [
+     "B3"
+    ],
     "basamaklar": [
-     {"no": 2, "ad": "Esneklik", "metin": "Üç dağ silsilesi arasındaki vadi ormanlarında üç yerel form: post uzunluğu ve leke deseninde farklar. Bölge 1'in *Leptomeryx*'iyle aynı mekanizma, aynı fazda, farklı bölgede."}
+     {
+      "no": 2,
+      "ad": "Esneklik",
+      "metin": "Üç dağ silsilesi arasındaki vadi ormanlarında üç yerel form: post uzunluğu ve leke deseninde farklar. Bölge 1'in *Leptomeryx*'iyle aynı mekanizma, aynı fazda, farklı bölgede."
+     }
     ],
     "besin_zinciri_etkisi": "Bölge 2'nin küçük etobur baskısı buzulda üç ayrı vadiye yoğunlaşıyor, buzularasında yayılıyor.",
-    "not": "\"Ağaca tırmanabilen\" orman uzmanı ilk kedi — K2'nin katı habitat uzmanı tanımına birebir uyuyor. Sayaç: **0.** *(Bölünme Faz 11'de: `proailurus-bati`.)*"}},
-
-  {"bolge": 8, "tur": "stegodon", "durum": "yerlesik",
+    "not": "\"Ağaca tırmanabilen\" orman uzmanı ilk kedi — K2'nin katı habitat uzmanı tanımına birebir uyuyor. Sayaç: **0.** *(Bölünme Faz 11'de: `proailurus-bati`.)*"
+   },
+   "gorunum": "proailurus@5@2"
+  },
+  {
+   "bolge": 8,
+   "tur": "stegodon",
+   "durum": "yerlesik",
    "evrim": {
-    "tetikleyici": ["T6"], "baski": "orta", "butce": "%5-15", "epizot_tipi": ["B3"],
+    "tetikleyici": [
+     "T6"
+    ],
+    "baski": "orta",
+    "butce": "%5-15",
+    "epizot_tipi": [
+     "B3"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "Sürü boyu küçülüyor, bireysel yayılım alanı daralıyor. Kuzeyden güneye sıkışan bir popülasyonun ilk cevabı: aynı alanda daha çok birey, daha küçük gruplar."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "Sürü boyu küçülüyor, bireysel yayılım alanı daralıyor. Kuzeyden güneye sıkışan bir popülasyonun ilk cevabı: aynı alanda daha çok birey, daha küçük gruplar."
+     }
     ],
     "besin_zinciri_etkisi": "Otlatma ve ağaç kırma baskısı Bölge 8'in güney yarısına yığılıyor — kuzey yarısı kurudukça güneyin bitki örtüsü daha hızlı işleniyor.",
-    "not": "⚠️ Bir hortumlu, ve Bölge 8 kıyı-delta bölgesi: **K3 kapısı ona açık.** Bölge 8'in basıncı boşalamıyor. Faz 6+ için izlenecek."}},
-
-  {"bolge": 8, "tur": "mangrov-chevrotain", "durum": "yerlesik",
+    "not": "⚠️ Bir hortumlu, ve Bölge 8 kıyı-delta bölgesi: **K3 kapısı ona açık.** Bölge 8'in basıncı boşalamıyor. Faz 6+ için izlenecek."
+   }
+  },
+  {
+   "bolge": 8,
+   "tur": "mangrov-chevrotain",
+   "durum": "yerlesik",
    "evrim": {
-    "tetikleyici": ["T6"], "baski": "zayif", "butce": "%5-15", "epizot_tipi": ["B3"],
+    "tetikleyici": [
+     "T6"
+    ],
+    "baski": "zayif",
+    "butce": "%5-15",
+    "epizot_tipi": [
+     "B3"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "Mangrov ve delta kenarına daha sıkı bağlanma. İç kesim popülasyonu inceliyor; tür kıyı şeridine çekiliyor."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "Mangrov ve delta kenarına daha sıkı bağlanma. İç kesim popülasyonu inceliyor; tür kıyı şeridine çekiliyor."
+     }
     ],
     "besin_zinciri_etkisi": "Kıyı şeridindeki av yoğunluğu artıyor — *Huracan* ve dev Asya civeti için arama maliyeti düşüyor.",
-    "not": "Karar 8: Chevrotain hattı torpor yapmaz, sal kapısını kullanamaz. Bölge 8'de kalmak zorunda."}},
-
-  {"bolge": 8, "tur": "dev-asya-civeti", "durum": "yerlesik",
+    "not": "Karar 8: Chevrotain hattı torpor yapmaz, sal kapısını kullanamaz. Bölge 8'de kalmak zorunda."
+   }
+  },
+  {
+   "bolge": 8,
+   "tur": "dev-asya-civeti",
+   "durum": "yerlesik",
    "evrim": {
-    "tetikleyici": ["T6"], "baski": "orta", "butce": "%5-15", "epizot_tipi": ["B4"],
+    "tetikleyici": [
+     "T6"
+    ],
+    "baski": "orta",
+    "butce": "%5-15",
+    "epizot_tipi": [
+     "B4"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "Diyet genişliyor. Yüksek yoğunlukta rekabet, uzmanlaşmayı değil **genelciliği** ödüllendiriyor: meyve, küçük omurgalı, yumurta, leş — hepsi."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "Diyet genişliyor. Yüksek yoğunlukta rekabet, uzmanlaşmayı değil **genelciliği** ödüllendiriyor: meyve, küçük omurgalı, yumurta, leş — hepsi."
+     }
     ],
     "besin_zinciri_etkisi": "Taban katmanla küçük omurgalı kademesi arasındaki bağlantı genişledi; bölgenin en esnek düğümü oldu.",
-    "not": "Yoğunluk baskısı bir seçilim baskısına dönüştü (Bölüm 2: tekrarlayan baskı = heykeltıraş)."}},
-
-  {"bolge": 8, "tur": "paradolichopithecus", "durum": "yerlesik",
+    "not": "Yoğunluk baskısı bir seçilim baskısına dönüştü (Bölüm 2: tekrarlayan baskı = heykeltıraş)."
+   }
+  },
+  {
+   "bolge": 8,
+   "tur": "paradolichopithecus",
+   "durum": "yerlesik",
    "evrim": {
-    "tetikleyici": ["T6"], "baski": "orta", "butce": "%5-15", "epizot_tipi": ["B3"],
+    "tetikleyici": [
+     "T6"
+    ],
+    "baski": "orta",
+    "butce": "%5-15",
+    "epizot_tipi": [
+     "B3"
+    ],
     "basamaklar": [
-     {"no": 1, "ad": "Davranış", "metin": "Grup boyu **BÜYÜYOR** — kaynak savunması. Diğer üç tür yoğunluğa küçülerek ya da sıkışarak cevap verirken, bu tür büyüyerek cevap veriyor: bir primat için kalabalık, kaynak parçasını elde tutmanın yolu."}
+     {
+      "no": 1,
+      "ad": "Davranış",
+      "metin": "Grup boyu **BÜYÜYOR** — kaynak savunması. Diğer üç tür yoğunluğa küçülerek ya da sıkışarak cevap verirken, bu tür büyüyerek cevap veriyor: bir primat için kalabalık, kaynak parçasını elde tutmanın yolu."
+     }
     ],
     "besin_zinciri_etkisi": "Büyüyen gruplar meyve ağaçlarını daha uzun süre tutuyor — dev Asya civeti ve boynuzgaga için meyve erişimi azalıyor. Yoğunluk baskısı türler arası bir zincire dönüşüyor.",
-    "not": "🔴 Aynı tetikleyici (T6), dört türde dört farklı cevap: *Stegodon* küçülüyor, chevrotain sıkışıyor, civet genişliyor, primat büyüyor. **Simülasyonda ilk kez bir bölgenin tamamı aynı fazda aynı tetikleyiciye cevap verdi.**"}}
+    "not": "🔴 Aynı tetikleyici (T6), dört türde dört farklı cevap: *Stegodon* küçülüyor, chevrotain sıkışıyor, civet genişliyor, primat büyüyor. **Simülasyonda ilk kez bir bölgenin tamamı aynı fazda aynı tetikleyiciye cevap verdi.**"
+   }
+  }
  ],
-
  "trofik": {
   "2": [
-   {"a": "hyaenodon", "b": "uc-parmakli-at", "tip": "avlanma", "siddet": "guclu"},
-   {"a": "hyaenodon", "b": "spirocerus", "tip": "avlanma", "siddet": "orta", "not": "yavrular"},
-   {"a": "hyaenodon", "b": "mamut", "tip": "avlanma", "siddet": "zayif", "not": "🔴 sadece yavrular — 60-90 kg için 5-7 tonluk erişkin tamamen erişilmez"},
-   {"a": "hyaenodon", "b": "pachyrukhos", "tip": "avlanma", "siddet": "zayif"},
-   {"a": "proailurus", "b": "@taban", "tip": "avlanma", "siddet": "guclu", "not": "orman uzmanı — buzulda üç vadiye bölünüyor"},
-   {"a": "bathornis", "b": "pachyrukhos", "tip": "avlanma", "siddet": "orta"},
-   {"a": "bathornis", "b": "@taban", "tip": "avlanma", "siddet": "orta"},
-   {"a": "mamut", "b": "spirocerus", "tip": "rekabet", "siddet": "zayif", "not": "beslenme yüksekliği ekseniyle ayrışıyorlar"},
-   {"a": "mamut", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "🔴 bölgenin ilk hortumlusu — sert yapraklı ormanı açıyor"},
-   {"a": "spirocerus", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu"},
-   {"a": "uc-parmakli-at", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"},
-   {"a": "pachyrukhos", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif"}
+   {
+    "a": "hyaenodon",
+    "b": "uc-parmakli-at",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "hyaenodon",
+    "b": "spirocerus",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "yavrular"
+   },
+   {
+    "a": "hyaenodon",
+    "b": "mamut",
+    "tip": "avlanma",
+    "siddet": "zayif",
+    "not": "🔴 sadece yavrular — 60-90 kg için 5-7 tonluk erişkin tamamen erişilmez"
+   },
+   {
+    "a": "hyaenodon",
+    "b": "pachyrukhos",
+    "tip": "avlanma",
+    "siddet": "zayif"
+   },
+   {
+    "a": "proailurus",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "guclu",
+    "not": "orman uzmanı — buzulda üç vadiye bölünüyor"
+   },
+   {
+    "a": "bathornis",
+    "b": "pachyrukhos",
+    "tip": "avlanma",
+    "siddet": "orta"
+   },
+   {
+    "a": "bathornis",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "orta"
+   },
+   {
+    "a": "mamut",
+    "b": "spirocerus",
+    "tip": "rekabet",
+    "siddet": "zayif",
+    "not": "beslenme yüksekliği ekseniyle ayrışıyorlar"
+   },
+   {
+    "a": "mamut",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "guclu",
+    "not": "🔴 bölgenin ilk hortumlusu — sert yapraklı ormanı açıyor"
+   },
+   {
+    "a": "spirocerus",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "guclu"
+   },
+   {
+    "a": "uc-parmakli-at",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta"
+   },
+   {
+    "a": "pachyrukhos",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif"
+   }
   ],
   "4": [
-   {"a": "puma-pardoides", "b": "elasmotherium", "tip": "avlanma", "siddet": "zayif", "not": "yavrular"},
-   {"a": "puma-pardoides", "b": "dev-leporid", "tip": "avlanma", "siddet": "orta", "not": "⚠️ M5 — sadece buzul yarısında var"},
-   {"a": "chasmaporthetes", "b": "dev-leporid", "tip": "avlanma", "siddet": "orta", "not": "⚠️ buzul yarısında"},
-   {"a": "dev-kuzgun", "b": "puma-pardoides", "tip": "les", "siddet": "orta"},
-   {"a": "dev-kuzgun", "b": "@taban", "tip": "avlanma", "siddet": "orta"},
-   {"a": "chasmaporthetes", "b": "puma-pardoides", "tip": "rekabet", "siddet": "orta"},
-   {"a": "elasmotherium", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "🔴 mamut stepi geri geldi — otlatma bölgenin geneline yayıldı, buzularasında iki şeride çekiliyor"},
-   {"a": "dev-leporid", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta", "not": "⚠️ M5 nabız — her çevrimde kuruluyor ve dağılıyor"}
+   {
+    "a": "puma-pardoides",
+    "b": "elasmotherium",
+    "tip": "avlanma",
+    "siddet": "zayif",
+    "not": "yavrular"
+   },
+   {
+    "a": "puma-pardoides",
+    "b": "dev-leporid",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "⚠️ M5 — sadece buzul yarısında var"
+   },
+   {
+    "a": "chasmaporthetes",
+    "b": "dev-leporid",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "⚠️ buzul yarısında"
+   },
+   {
+    "a": "dev-kuzgun",
+    "b": "puma-pardoides",
+    "tip": "les",
+    "siddet": "orta"
+   },
+   {
+    "a": "dev-kuzgun",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "orta"
+   },
+   {
+    "a": "chasmaporthetes",
+    "b": "puma-pardoides",
+    "tip": "rekabet",
+    "siddet": "orta"
+   },
+   {
+    "a": "elasmotherium",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "guclu",
+    "not": "🔴 mamut stepi geri geldi — otlatma bölgenin geneline yayıldı, buzularasında iki şeride çekiliyor"
+   },
+   {
+    "a": "dev-leporid",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta",
+    "not": "⚠️ M5 nabız — her çevrimde kuruluyor ve dağılıyor"
+   }
   ],
   "6": [
-   {"a": "lynx-issiodorensis", "b": "dev-leporid", "tip": "avlanma", "siddet": "guclu"},
-   {"a": "lynx-issiodorensis", "b": "tarak-boynuzlu-geyik", "tip": "avlanma", "siddet": "orta", "not": "yavrular"},
-   {"a": "lynx-issiodorensis", "b": "@kiyi", "tip": "les", "siddet": "orta"},
-   {"a": "dev-kuzgun", "b": "@kiyi", "tip": "les", "siddet": "guclu"},
-   {"a": "dev-kuzgun", "b": "lynx-issiodorensis", "tip": "les", "siddet": "orta"},
-   {"a": "zodiolestes", "b": "@taban", "tip": "avlanma", "siddet": "guclu", "not": "🔴 amfibi ve omurgasız — bir faz boşta kalan taban katman yeniden bağlandı"},
-   {"a": "zodiolestes", "b": "dev-leporid", "tip": "avlanma", "siddet": "orta", "not": "genç bireyler"},
-   {"a": "lynx-issiodorensis", "b": "zodiolestes", "tip": "rekabet", "siddet": "zayif", "not": "av boyu ekseniyle ayrışıyorlar (35-45 kg vs 3,5-7 kg)"},
-   {"a": "tarak-boynuzlu-geyik", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"},
-   {"a": "dev-leporid", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"}
+   {
+    "a": "lynx-issiodorensis",
+    "b": "dev-leporid",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "lynx-issiodorensis",
+    "b": "tarak-boynuzlu-geyik",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "yavrular"
+   },
+   {
+    "a": "lynx-issiodorensis",
+    "b": "@kiyi",
+    "tip": "les",
+    "siddet": "orta"
+   },
+   {
+    "a": "dev-kuzgun",
+    "b": "@kiyi",
+    "tip": "les",
+    "siddet": "guclu"
+   },
+   {
+    "a": "dev-kuzgun",
+    "b": "lynx-issiodorensis",
+    "tip": "les",
+    "siddet": "orta"
+   },
+   {
+    "a": "zodiolestes",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "guclu",
+    "not": "🔴 amfibi ve omurgasız — bir faz boşta kalan taban katman yeniden bağlandı"
+   },
+   {
+    "a": "zodiolestes",
+    "b": "dev-leporid",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "genç bireyler"
+   },
+   {
+    "a": "lynx-issiodorensis",
+    "b": "zodiolestes",
+    "tip": "rekabet",
+    "siddet": "zayif",
+    "not": "av boyu ekseniyle ayrışıyorlar (35-45 kg vs 3,5-7 kg)"
+   },
+   {
+    "a": "tarak-boynuzlu-geyik",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta"
+   },
+   {
+    "a": "dev-leporid",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta"
+   }
   ],
   "8": [
-   {"a": "huracan", "b": "mangrov-chevrotain", "tip": "avlanma", "siddet": "guclu", "not": "kıyı şeridinde yoğunlaştı — arama maliyeti düştü"},
-   {"a": "huracan", "b": "paradolichopithecus", "tip": "avlanma", "siddet": "orta"},
-   {"a": "huracan", "b": "stegodon", "tip": "avlanma", "siddet": "zayif", "not": "yavrular"},
-   {"a": "dev-asya-civeti", "b": "@taban", "tip": "avlanma", "siddet": "guclu", "not": "🔴 diyet genişledi — meyve, küçük omurgalı, yumurta, leş"},
-   {"a": "dev-asya-civeti", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "meyve tüketimi"},
-   {"a": "pithecophaga", "b": "paradolichopithecus", "tip": "avlanma", "siddet": "orta", "not": "genç bireyler, havadan"},
-   {"a": "boynuzgaga", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "meyve — primat gruplarıyla rekabet artıyor"},
-   {"a": "paradolichopithecus", "b": "boynuzgaga", "tip": "rekabet", "siddet": "orta", "not": "🔴 grup boyu büyüdü, meyve ağaçları daha uzun tutuluyor — yoğunluk baskısı türler arası bir zincire dönüştü"},
-   {"a": "paradolichopithecus", "b": "dev-asya-civeti", "tip": "rekabet", "siddet": "orta"},
-   {"a": "stegodon", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "⚠️ otlatma ve ağaç kırma güney yarısına yığıldı"},
-   {"a": "mangrov-chevrotain", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "mangrov ve delta kenarı"}
+   {
+    "a": "huracan",
+    "b": "mangrov-chevrotain",
+    "tip": "avlanma",
+    "siddet": "guclu",
+    "not": "kıyı şeridinde yoğunlaştı — arama maliyeti düştü"
+   },
+   {
+    "a": "huracan",
+    "b": "paradolichopithecus",
+    "tip": "avlanma",
+    "siddet": "orta"
+   },
+   {
+    "a": "huracan",
+    "b": "stegodon",
+    "tip": "avlanma",
+    "siddet": "zayif",
+    "not": "yavrular"
+   },
+   {
+    "a": "dev-asya-civeti",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "guclu",
+    "not": "🔴 diyet genişledi — meyve, küçük omurgalı, yumurta, leş"
+   },
+   {
+    "a": "dev-asya-civeti",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif",
+    "not": "meyve tüketimi"
+   },
+   {
+    "a": "pithecophaga",
+    "b": "paradolichopithecus",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "genç bireyler, havadan"
+   },
+   {
+    "a": "boynuzgaga",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif",
+    "not": "meyve — primat gruplarıyla rekabet artıyor"
+   },
+   {
+    "a": "paradolichopithecus",
+    "b": "boynuzgaga",
+    "tip": "rekabet",
+    "siddet": "orta",
+    "not": "🔴 grup boyu büyüdü, meyve ağaçları daha uzun tutuluyor — yoğunluk baskısı türler arası bir zincire dönüştü"
+   },
+   {
+    "a": "paradolichopithecus",
+    "b": "dev-asya-civeti",
+    "tip": "rekabet",
+    "siddet": "orta"
+   },
+   {
+    "a": "stegodon",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "guclu",
+    "not": "⚠️ otlatma ve ağaç kırma güney yarısına yığıldı"
+   },
+   {
+    "a": "mangrov-chevrotain",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif",
+    "not": "mangrov ve delta kenarı"
+   }
   ],
   "1": [
-   {"a": "sarkastodon", "b": "bataklik-geyigi", "tip": "avlanma", "siddet": "orta", "not": "⚠️ yavrular — bölgenin tek geçerli av kaynağı"},
-   {"a": "sarkastodon", "b": "leptomeryx", "tip": "avlanma", "siddet": "zayif"},
-   {"a": "sarkastodon", "b": "@kiyi", "tip": "les", "siddet": "orta"},
-   {"a": "eomellivora", "b": "leptomeryx", "tip": "avlanma", "siddet": "orta", "not": "⚠️ av yoğunluğu 41 bin yıllık ritimde salınıyor — buzulda üç cepte yoğun, buzularasında yayılmış"},
-   {"a": "eomellivora", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
-   {"a": "pelagornis-b1", "b": "@deniz", "tip": "avlanma", "siddet": "guclu"},
-   {"a": "b1-kucuk-kus", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif"},
-   {"a": "bataklik-geyigi", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu"},
-   {"a": "leptomeryx", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "🔴 orman üç cebe bölünüyor ve her buzularasında yeniden birleşiyor"}
+   {
+    "a": "sarkastodon",
+    "b": "bataklik-geyigi",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "⚠️ yavrular — bölgenin tek geçerli av kaynağı"
+   },
+   {
+    "a": "sarkastodon",
+    "b": "leptomeryx",
+    "tip": "avlanma",
+    "siddet": "zayif"
+   },
+   {
+    "a": "sarkastodon",
+    "b": "@kiyi",
+    "tip": "les",
+    "siddet": "orta"
+   },
+   {
+    "a": "eomellivora",
+    "b": "leptomeryx",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "⚠️ av yoğunluğu 41 bin yıllık ritimde salınıyor — buzulda üç cepte yoğun, buzularasında yayılmış"
+   },
+   {
+    "a": "eomellivora",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "pelagornis-b1",
+    "b": "@deniz",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "b1-kucuk-kus",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif"
+   },
+   {
+    "a": "bataklik-geyigi",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "guclu"
+   },
+   {
+    "a": "leptomeryx",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif",
+    "not": "🔴 orman üç cebe bölünüyor ve her buzularasında yeniden birleşiyor"
+   }
   ]
  },
-
  "rotalar": [
-  {"id": "r05-mamut-b2", "tur": "mamut",
-   "yol": ["n-b3", "n-kapi-23", "n-b2"], "kapi": "b2-b3", "mod": "M4",
-   "sonuc": "yerlesti", "not": "Faz 4'ün öngörüsünün birinci adımı. Buzul çevrimlerinde kuşak kayması + Bölge 3'ün kuzeyinin sıkışması. Yün neredeyse tamamen gitti, kulaklar büyümeye başladı."},
-  {"id": "r05-mamut-gecis", "tur": "mamut",
-   "yol": ["n-b2", "n-kapi-koprusu", "n-b13"], "kapi": "kara-koprusu", "mod": "M2",
-   "sonuc": "sondu", "not": "🔴 SİMÜLASYONUN İLK KITALARARASI TEMASI — ve köprüden değil, YÜZEREK. Deniz −70 m'de, sığ sahanlık büyük ölçüde kara oldu, kalan boşluk onlarca kilometre; gerçek filler rutin olarak 30-50 km yüzüyor. Ama kurucu grup 5-15 birey ve gerekli MVP N>1.000 — koloni ~50-100 bin yılda söndü. **Karar 2 bozulmadı, kanıtlandı.**"},
-  {"id": "r05-zodiolestes", "tur": "zodiolestes",
-   "yol": ["n-b5", "n-kapi-56", "n-b6"], "kapi": "b5-b6", "mod": "M1",
-   "sonuc": "yerlesti", "not": "Faz 4'ün yok oluşunun açtığı nişe. Üç fazlık bir zincirin dördüncü halkası: Faz 2'de dev leporid Bölge 5'e girip diyetini genişletmiş, Faz 3'te leporid Bölge 6'ya geçmiş, yani av tabanı hazırdı."},
-  {"id": "r05-leporid-nabiz", "tur": "dev-leporid",
-   "yol": ["n-b3", "n-b4"], "kapi": "b3-b4", "mod": "M5",
-   "sonuc": "nabiz", "not": "🔴 İlk M5 kaydı. Buzul yarısında kuzeye yayılıyor, buzularası yarısında geri çekiliyor — fazda 8 kez. Yerleşik sayılmıyor ve hedefte hiçbir zaman ayrışamıyor, ama her nabızda Bölge 4'ün ekolojisini geçici değiştiriyor."}
+  {
+   "id": "r05-mamut-b2",
+   "tur": "mamut",
+   "yol": [
+    "n-b3",
+    "n-kapi-23",
+    "n-b2"
+   ],
+   "kapi": "b2-b3",
+   "mod": "M4",
+   "sonuc": "yerlesti",
+   "not": "Faz 4'ün öngörüsünün birinci adımı. Buzul çevrimlerinde kuşak kayması + Bölge 3'ün kuzeyinin sıkışması. Yün neredeyse tamamen gitti, kulaklar büyümeye başladı."
+  },
+  {
+   "id": "r05-mamut-gecis",
+   "tur": "mamut",
+   "yol": [
+    "n-b2",
+    "n-kapi-koprusu",
+    "n-b13"
+   ],
+   "kapi": "kara-koprusu",
+   "mod": "M2",
+   "sonuc": "sondu",
+   "not": "🔴 SİMÜLASYONUN İLK KITALARARASI TEMASI — ve köprüden değil, YÜZEREK. Deniz −70 m'de, sığ sahanlık büyük ölçüde kara oldu, kalan boşluk onlarca kilometre; gerçek filler rutin olarak 30-50 km yüzüyor. Ama kurucu grup 5-15 birey ve gerekli MVP N>1.000 — koloni ~50-100 bin yılda söndü. **Karar 2 bozulmadı, kanıtlandı.**"
+  },
+  {
+   "id": "r05-zodiolestes",
+   "tur": "zodiolestes",
+   "yol": [
+    "n-b5",
+    "n-kapi-56",
+    "n-b6"
+   ],
+   "kapi": "b5-b6",
+   "mod": "M1",
+   "sonuc": "yerlesti",
+   "not": "Faz 4'ün yok oluşunun açtığı nişe. Üç fazlık bir zincirin dördüncü halkası: Faz 2'de dev leporid Bölge 5'e girip diyetini genişletmiş, Faz 3'te leporid Bölge 6'ya geçmiş, yani av tabanı hazırdı."
+  },
+  {
+   "id": "r05-leporid-nabiz",
+   "tur": "dev-leporid",
+   "yol": [
+    "n-b3",
+    "n-b4"
+   ],
+   "kapi": "b3-b4",
+   "mod": "M5",
+   "sonuc": "nabiz",
+   "not": "🔴 İlk M5 kaydı. Buzul yarısında kuzeye yayılıyor, buzularası yarısında geri çekiliyor — fazda 8 kez. Yerleşik sayılmıyor ve hedefte hiçbir zaman ayrışamıyor, ama her nabızda Bölge 4'ün ekolojisini geçici değiştiriyor."
+  }
  ]
 }

@@ -3687,5 +3687,166 @@
   "en": "A dwarfed, 3-4 m fully terrestrial crocodilian, the island's sole dominant predator. Relatively long legs held more upright beneath the body than a typical crocodile, with a short, deep snout. Hunts by ambush on rocky, scrub-covered terrain rather than in water. Dark grey-brown, camouflaged against rock. Waiting in ambush behind a rock in the island's rocky maquis terrain, away from water. Photorealistic wildlife photography, natural daylight, terrestrial ambush pose on rock.",
   "negatif": "NOT a water-dwelling crocodile: shown on dry rocky land with an upright terrestrial stance, not floating or basking at a waterline.",
   "kaynak": "fauna-ekleri-primatlar-ve-sürüngenler.md#İstisna 3"
+ },
+ "leptomeryx@5@1": {
+  "tur": "leptomeryx",
+  "faz": 5,
+  "bolge": 1,
+  "onceki": "leptomeryx@0@1",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    48,
+    58
+   ],
+   "kutle_kg": [
+    10,
+    15
+   ],
+   "govde": "Aynı temel gövde — ama üç vadi cebi artık ölçülebilir farklarla ayrışıyor",
+   "kurk": "Üç cep, üç ton: kuzey cebi biraz daha koyu zeytin, güney cebi biraz daha açık kum-kahve, orta cep ikisi arası",
+   "renk": "Sırt benek sıraları cepler arasında yoğunlukta farklı — kuzeyde sık ve küçük, güneyde seyrek ve biraz daha büyük",
+   "not_yapisal": "Farklar KALICI DEĞİL — her buzularasında cepler arası temas kuruluyor ve melezleşiyor, sayaç sıfırlanıyor"
+  },
+  "ortam": "Üç ayrı korunaklı iç vadi ormanı, aralarında açık fundalık geçilmez şerit",
+  "tr": "Aynı boynuzsuz, ince yapılı orman geyiği — ama artık üç ayrı vadi cebinde ölçülebilir küçük farklarla ayrışıyor. Kuzey cebininki biraz daha koyu zeytin tonlu, güney cebininki biraz daha açık kum-kahve, orta cep ikisi arasında. Sırtındaki benek sıraları da cepler arasında yoğunlukta farklı: kuzeyde sık ve küçük benekler, güneyde daha seyrek ve biraz daha büyük. Ama bu farklar kalıcı değil — her buzularasında cepler arasında yeniden temas kuruluyor, popülasyonlar melezleşiyor ve fark yeniden buzulda birikmeye başlıyor. Üç ayrı korunaklı iç vadi ormanında, aralarında geçilmez açık fundalık şeritler, bir eğrelti kümesi arasında yarı çömelmiş.",
+  "en": "The same hornless, delicately built forest deer — but now diverging into three measurably different valley-pocket populations. The northern pocket runs slightly darker olive, the southern pocket slightly paler sand-brown, the middle pocket intermediate. The rows of back spots also differ in density between pockets: dense and small in the north, sparser and slightly larger in the south. These differences are not permanent — every interglacial the pockets reconnect and interbreed, resetting the divergence to accumulate again next glacial. In one of three isolated inner-valley forests separated by impassable open heath, half-crouched among ferns. Photorealistic wildlife photography, full body side view.",
+  "negatif": "Still no horns or antlers in either sex. Keep the three colour/spot variants subtle — a shade and density difference, not a distinct new pattern or species-level change.",
+  "kaynak": "faz-05.md#§ Leptomeryx"
+ },
+ "proailurus@5@2": {
+  "tur": "proailurus",
+  "faz": 5,
+  "bolge": 2,
+  "onceki": "proailurus@0@2",
+  "yapisal": {
+   "kutle_kg": [
+    5,
+    9
+   ],
+   "uzunluk_cm": [
+    55,
+    70
+   ],
+   "govde": "Aynı uzun-alçak-esnek gövde — üç dağ vadisi artık ayrı yerel formlar üretiyor",
+   "kuyruk": "Üç vadi, üç post uzunluğu: en nemli/soğuk vadide en uzun ve en kalın, en kurak vadide belirgin daha kısa",
+   "renk": "Benek deseni yoğunluğu vadiden vadiye farklılaşıyor — biri daha sık benekli, biri daha seyrek çubuklu",
+   "not_yapisal": "Farklar KALICI DEĞİL — buzularasında vadiler arası gen akışı devam ediyor, sayaç sıfırlanıyor"
+  },
+  "ortam": "Üç dağ silsilesi arasındaki ayrı vadi ormanları, Akdeniz meşesi ve defne",
+  "tr": "Aynı ilkel kedi — uzun, alçak, esnek gövdeli, çok uzun tüylü kuyruklu — ama artık üç dağ vadisinde ölçülebilir yerel farklarla ayrışıyor. En nemli ve soğuk vadideki form en uzun ve en kalın kuyruk postuna sahip, en kurak vadideki belirgin daha kısa postlu. Benek deseninin yoğunluğu da vadiden vadiye değişiyor — biri daha sık benekli, biri daha seyrek ve daha çok çubuklu. Bölge 1'in *Leptomeryx*'iyle aynı mekanizma, aynı fazda, farklı bir bölgede: farklar kalıcı değil, buzularasında vadiler arası gen akışı devam ediyor ve sayaç sıfırlanıyor. Üç dağ silsilesi arasındaki ayrı vadi ormanlarından birinde, bir meşe dalının üzerinde, uzun kuyruğu aşağı sarkmış halde.",
+  "en": "The same primitive cat — long, low, supple-bodied with an extremely long furred tail — but now diverging into measurably different forms across three mountain valleys. The population in the wettest, coldest valley carries the longest, thickest tail fur; the driest valley's population is noticeably shorter-coated. Spot pattern density also varies valley to valley — one denser-spotted, one sparser and more streaked. Same mechanism as Bölge 1's Leptomeryx in the same phase: the differences are not permanent, gene flow between valleys resumes each interglacial and resets the divergence. In one of three isolated mountain valley forests, on an oak branch, long tail hanging below. Photorealistic wildlife photography, close-up perched pose.",
+  "negatif": "Keep the ancestral cat body plan unchanged — only coat length and spot density shift subtly between the three valley forms, not a new silhouette.",
+  "kaynak": "faz-05.md#§ Proailurus"
+ },
+ "spirocerus@6@2": {
+  "tur": "spirocerus",
+  "faz": 6,
+  "bolge": 2,
+  "onceki": "spirocerus@0@2",
+  "yapisal": {
+   "kutle_kg": [
+    500,
+    600
+   ],
+   "govde": "Aynı sarmal-burgu boynuzlu gövde",
+   "dis": "🔄 TERS YÖN — taç yüksekliği AZALIYOR: daha çok yaprak/sürgün, daha az silis yüklü ot",
+   "renk": "Değişmedi"
+  },
+  "ortam": "Akdeniz makisi, iç step otlağından çekilmiş, çalı-yaprak beslenme",
+  "tr": "Aynı sarmal-burgu boynuzlu öküz boyundaki otobur — ama artık mamutun kaba beslenmesiyle yıpranan iç step otlağından çekilip Akdeniz makisine sıkı sıkıya bağlanmış. Ve bu geri çekilme dişlerine işlemiş: taç yüksekliği azalıyor, tam tersi yönde bir değişim — daha az silis yüklü kaba ot, daha çok yumuşak yaprak ve sürgün işleniyor artık. Bir tür otlayıcılıktan geriye, tarayıcılığa doğru gidebiliyor; merdiven tek yönlü değil. Boynuzları ve gövdesi değişmedi. Akdeniz makisinin çalılıkları arasında, bir dalı ısırırken.",
+  "en": "The same spiral-horned, ox-sized herbivore — but now retreating from the interior steppe grassland worn down by the mammoth's coarse grazing, binding tightly to Mediterranean maquis instead. That retreat shows in its teeth: crown height is DECREASING, a reversal — less silica-loaded coarse grass, more soft leaf and shoot browse now processed. A species can move backward from grazing toward browsing; the evolutionary ladder is not one-directional. Horns and body unchanged. Among Mediterranean maquis scrub, biting into a branch. Photorealistic wildlife photography, natural daylight, browsing pose.",
+  "negatif": "Horns remain the same tight spiral as the baseline form — only the tooth crown height and habitat/diet shift.",
+  "kaynak": "faz-06.md#§ Spirocerus"
+ },
+ "uc-parmakli-at@6@2": {
+  "tur": "uc-parmakli-at",
+  "faz": 6,
+  "bolge": 2,
+  "onceki": "uc-parmakli-at@0@2",
+  "yapisal": {
+   "kutle_kg": [
+    135,
+    180
+   ],
+   "omuz_yuksekligi_cm": [
+    100,
+    118
+   ],
+   "govde": "Aynı üç parmaklı gövde, %10 KÜÇÜLMÜŞ",
+   "ayak": "Değişmedi — üç parmak, ortadaki taşıyıcı",
+   "sosyal": "Sürü boyu büyüdü (15-20 → 30-40 birey) — mamutun açtığı otlakta kalabalık daha güvenli"
+  },
+  "ortam": "İç kesim soğuk-kuru step, mamutun otlattığı açık zemin, büyük sürü",
+  "tr": "Aynı üç parmaklı at — ama artık yüzde on kadar küçülmüş, mamutun açtığı otlağı paylaşırken küçük olan daha az yiyor ve rekabette geride kalmıyor. Ayakları değişmedi, hâlâ üç parmaklı. Sürü boyu da büyüdü, on beş-yirmiden otuz-kırk bireye — mamutun otlattığı açık alanda kalabalık daha güvenli. İç kesim soğuk-kuru stepte, mamutun açtığı geniş otlakta, büyük bir sürü halinde otlarken.",
+  "en": "The same three-toed horse — but now roughly 10% smaller, an advantage when sharing mammoth-opened grazing where the smaller animal needs less. Feet unchanged, still three-toed. Herd size has also grown from fifteen-twenty to thirty-forty animals — safety in numbers on the open ground the mammoth maintains. Grazing in a large herd on the mammoth-grazed open ground of a cold, dry interior steppe. Photorealistic wildlife photography, natural daylight, large herd grazing scene.",
+  "negatif": "Still three-toed, still smaller and more slender than a modern horse — just noticeably smaller again than its own baseline form.",
+  "kaynak": "faz-06.md#§ Üç parmaklı at"
+ },
+ "16-A@7@16": {
+  "tur": "16-A",
+  "faz": 7,
+  "bolge": 16,
+  "onceki": "16-A@0@16",
+  "yapisal": {
+   "kutle_kg": [
+    17,
+    25
+   ],
+   "govde": "Tam çekilme dik kayalık kuşağa — yumuşak eğim yamaçları terk edilmiş, %15 KÜÇÜLMÜŞ",
+   "boynuz": "Değişmedi — beş boynuz, aynı mimari",
+   "uzuvlar": "Arka bacaklar daha da kısalmış ve KALINLAŞMIŞ; tırnaklar sertleşip DARALMIŞ (kaya tutuşu). Sıçrama mesafesi azaldı ama dikey isabet arttı",
+   "dis": "Kaba, kurak-yamaç bitkisine kaymış diyet",
+   "gozler": "Değişmedi — kafanın yanında, görme zayıf"
+  },
+  "ortam": "Dik kayalık ada kuşağı, alt yamaçlar tamamen terk edilmiş, cüce hortumluyla ortam paylaşımı yok",
+  "tr": "Aynı beş boynuzlu cüce artiodaktil — ama artık yumuşak eğimli alt yamaçları tamamen terk edip dik kayalık kuşağa tam çekilmiş, ve bir faz gecikmeli bir karakter yer değiştirmesiyle yüzde on beş daha küçülmüş, on yedi-yirmi beş kiloya. Arka bacakları daha da kısalmış ve kalınlaşmış, tırnakları sertleşip daralmış — dar kaya raflarında tutunmaya uyarlı. Sıçrama mesafesi azaldı ama dikey isabet arttı. Diyeti kaba, kurak-yamaç bitkisine kaymış. Beş boynuzu ve kılıç dişleri değişmedi — bunlar erkekler arası bir işlev, rekabetle ilgisi yok. Adanın dik kayalık kuşağında, dar bir kaya rafında, dikey bir sıçrayış sonrası dururken.",
+  "en": "The same five-horned dwarf island artiodactyl — but now fully retreated from the gentle lower slopes into the steep rocky belt, and, in a phase-delayed character displacement, 15% smaller again at 17-25 kg. Hind legs are even shorter and now noticeably THICKER, hooves hardened and narrowed for gripping tight rock ledges. Leaping distance has decreased but vertical accuracy has increased. Diet has shifted toward coarse, dry-slope vegetation. The five horns and sabre tusks are unchanged — a male display and combat function, unrelated to the habitat shift. On a narrow rock ledge in the island's steep rocky belt, just landed from a vertical leap. Photorealistic wildlife photography, natural daylight, landed leap pose on narrow ledge.",
+  "negatif": "Still five horns, still weak-sighted with side-set eyes. The legs read distinctly stockier and thicker than the baseline form despite being shorter — not simply scaled down uniformly.",
+  "kaynak": "faz-07.md#§ 16-A"
+ },
+ "16-B@7@16": {
+  "tur": "16-B",
+  "faz": 7,
+  "bolge": 16,
+  "onceki": "16-B@0@16",
+  "yapisal": {
+   "kutle_kg": [
+    5,
+    10
+   ],
+   "govde": "Değişmedi — kedi büyüklüğü, yer faresi orantıları",
+   "kuyruk": "🔄 UZUYOR ve KAVRAYICILAŞMAYA BAŞLIYOR — denge organından tutunma organına geçiş, bir faz daha sürerse gerçek prehensil kuyruk",
+   "davranis": "Yere inme sıklığı azaldı; ağaçlar arası geçiş için dal köprüleri tercih ediliyor"
+  },
+  "ortam": "Ada batı yamacı nemli ormanı, dal köprüleriyle ağaçtan ağaca, yerden yükselmiş yaşam",
+  "tr": "Aynı devleşmiş ada kemirgeni — ama kuyruğu artık uzuyor ve kavrayıcılaşmaya başlıyor, sadece denge için değil tutunmak için de kullanılıyor. Bir faz daha bu yönde giderse gerçek bir prehensil kuyruk olacak. Yere inme sıklığı belirgin azaldı; ağaçlar arasında geçiş için dal köprülerini tercih ediyor artık — dolaylı olarak büyüyen bir timsah popülasyonunun yarattığı baskıya cevap. Gövdesi ve orantıları değişmedi. Adanın nemli batı ormanında, bir dal köprüsünü kuyruğuyla tutunarak geçerken.",
+  "en": "The same giant island rodent — but its tail is now lengthening and beginning to become prehensile, used for gripping as well as balance, one more phase of this trend from a true prehensile tail. Ground descent frequency has dropped noticeably; it now prefers branch bridges between trees — an indirect response to a growing crocodile population. Body and proportions otherwise unchanged. Crossing a branch bridge in the island's humid western forest, tail wrapped around a branch for grip. Photorealistic wildlife photography, natural daylight, crossing branch bridge with tail gripping.",
+  "negatif": "Body size and mouse-like proportions unchanged from the baseline — the tail is the only feature shown mid-transition toward prehensile grip.",
+  "kaynak": "faz-07.md#§ 16-B"
+ },
+ "elasmotherium@7@4": {
+  "tur": "elasmotherium",
+  "faz": 7,
+  "bolge": 4,
+  "onceki": "elasmotherium@5@4",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    200,
+    230
+   ],
+   "kutle_kg": [
+    3500,
+    4500
+   ],
+   "govde": "Aynı çevrimsel salınım, DERİNLEŞMİŞ — buzul yarısında +%10 daha geniş/dolgun gövde, buzularasında aynı derecede geri",
+   "boynuz": "Değişmedi — tek, devasa, alında",
+   "dis": "🔄 YENİ — taç yüksekliği ARTIYOR: mamut stepinin sert silisli otu",
+   "kurk": "Değişmedi — buzul yarısında kalınlaşan uzun keçeleşmiş post"
+  },
+  "ortam": "Mamut stepi, buzul yarısının en dolgun hali, kar örtüsünü boynuzla açarken",
+  "tr": "Aynı dev gergedan, aynı 41 bin yıllık çevrimsel salınım — ama artık daha derin. Buzul yarısında gövdesi bir faz öncesine göre yüzde on daha geniş ve dolgun, buzularası daralmada aynı oranda daha geri çekiliyor; bir faz önce başlayan tolerans güçleniyor. Ve dişlerine yeni bir değişim eklendi: taç yüksekliği artıyor, mamut stepinin sert silisli otuna cevap. Alın boynuzu ve kürkü değişmedi. Bölge 4 dünyanın ters yönlü tek bölgesi — buzul derinleştikçe bu genişleme de büyüyor, ve sekiz çevrim daha sürecek. Kuru, otlu, ağaçsız mamut stepinde, buzul yarısının en dolgun halinde, alın boynuzuyla kar örtüsünü açarken.",
+  "en": "The same giant rhinoceros, the same 41,000-year cyclical swing established one phase ago — but now deeper. In the glacial half its body is now 10% broader and fuller than one phase back; in the interglacial contraction it retreats by the same margin. A new dental change has joined it: crown height is increasing, a response to the hard silica-rich grass of mammoth steppe. Forehead horn and coat unchanged. Bölge 4 remains the world's only reverse-direction region — as glacials deepen this swing grows larger, and will continue for eight more cycles. On dry, grassy, treeless mammoth steppe, in the fullest glacial-half condition, pushing snow aside with its forehead horn. Photorealistic wildlife photography, full body side view.",
+  "negatif": "Still a single forehead horn between the eyes, never a nasal horn, never two horns. Show the animal in its broadest, fattest glacial condition — noticeably fuller than the Faz 5 form.",
+  "kaynak": "faz-07.md#§ Elasmotherium"
  }
 }
