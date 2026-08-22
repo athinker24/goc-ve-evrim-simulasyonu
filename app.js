@@ -605,6 +605,8 @@ function turAc(id) {
     '<h4>Soy</h4><p>Ata: <b>' + esc(SP[s.ata] ? SP[s.ata].ad : s.ata) + '</b> · ayrılma: Faz '
     + s.ayrilma_fazi + ', Bölge ' + s.ayrilma_bolgesi + ' · sebep: ' + esc(s.ayrilma_sebebi || '—') + '</p>'));
 
+  let gorunumSec = null;      // görünüm zinciri asagida kurulunca atanir; şerit tıklamasıyla o anlığa geçer
+
   // 12 fazlık şerit
   g.appendChild(el('h3', null, '12 fazlık kayıt'));
   const tl = el('div', null, '');
@@ -628,6 +630,7 @@ function turAc(id) {
       [...tl.children].forEach(x => x.style.outline = Number(x.dataset.faz) === f.no ? '2px solid var(--vur3)' : 'none');
       const hedef = g.querySelector('[data-epizot-faz="' + f.no + '"]');
       if (hedef) hedef.scrollIntoView({ behavior: 'auto', block: 'center' });
+      if (gorunumSec) gorunumSec(f.no, !hedef);       // görünüm sekmesini her durumda o faza günceller; kart yoksa oraya kaydırır
     };
     tl.appendChild(c);
   });
@@ -669,6 +672,15 @@ function turAc(id) {
     });
     g.append(sec, kutu);
     goster(zin.length - 1);
+    // 12 fazlık şeridin bir hücresine tıklanınca o fazdaki en yakın görünümü göster
+    gorunumSec = (fazNo, kaydir) => {
+      const gb = gorunumBul(id, fazNo, null);
+      if (!gb) return;
+      const i = zin.findIndex(([k2]) => k2 === gb[0]);
+      if (i < 0) return;
+      goster(i);
+      if (kaydir) sec.scrollIntoView({ behavior: 'auto', block: 'center' });
+    };
   }
 
   const d = el('div', 'dugmeler');
