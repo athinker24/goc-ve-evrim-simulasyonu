@@ -1,0 +1,284 @@
+{
+ "faz": 7,
+ "not": "DELTA dosyasi. Kaynak: faz-07.md. Su perdesinin uçüncü fazı. KARAR 14 — insan katmanı burada giriyor (bkz. hucreler/insan-katmani notu).",
+
+ "bolgeler": {
+  "7": {
+   "durum": "yirtici-yeniden-dagildi",
+   "ee": 40, "tur_ee": 0.30,
+   "ortu": "Cfa/Cfb alüvyal taşkın ovası; merkez açılıyor, nehir galerileri seyreliyor, kuzey dağ eteği ormanı dokunulmadı.",
+   "notlar": [
+    {"baslik": "🔴 Bir zincir tamamlandı, üç fazda",
+     "metin": "Faz 6: *Stegodon* girdi, dal kırdı, ağaç devirdi, galeri orman seyreldi. Faz 7: *Megantereon*'un pusu örtüsü azaldı → *Pachycrocuta*'nın açık arazisi genişledi → ortaya boş bir kademe çıktı. **Otobur → habitat → yırtıcı yolu, Bölüm 5'in en yavaş ama en geniş etkili mekanizması** ilk kez tam işledi.",
+     "kaynak": "faz-07.md#§1.1"},
+    {"baslik": "Megantereon tutunuyor — ama küçülerek",
+     "metin": "Bölge 7'nin örtüsü tek parça değil: merkez ova açılıyor, galeri seyreliyor, ama **kuzey dağ eteği ormanı dokunulmadı** — dik, taşlık, hortumlu için verimsiz. *Megantereon* oraya sıkıştı: yayılım alanı ~%60 daraldı, kütle −%15-20 (etek kuşağının avı ovanınkinden küçük).",
+     "kaynak": "faz-07.md#§1.2"},
+    {"baslik": "🔴 Panthera blytheae ile karşılaştırma — aynı sığınak, zıt sebep",
+     "metin": "Faz 3'te dar dağ nişi *Panthera blytheae* için seçilerek girilen bir sığınaktı. Burada dağ eteği yine bir sığınak — ama *Megantereon* oraya **itilerek** gidiyor. Sığınak aynı, giriş sebebi zıt. Ve fark sonuçta görünüyor: *Panthera blytheae* nişini genişletmedi ama daralmadı da; *Megantereon* popülasyonunun %60'ını kaybediyor. **Sığınak, içine sığdığın kadar korur.** ⚠️ MVP'nin üstünde ama payı incelmiş — Faz 8'de izlenecek.",
+     "kaynak": "faz-07.md#§1.2"},
+    {"baslik": "Pachycrocuta kazandı",
+     "metin": "Açılan ovaya yayıldı, yeni bir leş sınıfı kazandı: *Stegodon* ölüleri, 2-3 tonluk, kemik kırıcı bir sırtlan için ideal. Klan boyu 6-8'den 12-15'e büyüdü. **Bölge 7'nin Faz 1'den beri süren ikili dominant yapısı bozuldu** — biri ovanın hâkimi, diğeri etek kuşağının mültecisi.",
+     "kaynak": "faz-07.md#§1.3"},
+    {"baslik": "🔴 Huracan girdi — Bölge 8'den, aynı kapıdan aynı yönde",
+     "metin": "Boş kademe: geniş açık ova, büyük otlayıcı sürüleri var, pusucu yırtıcı yok. Dört aday elendi (K1 veya iki adım mesafesi); *Huracan qiui* (panda ailesinden ama hiper-karnivor, uzun bacaklı koşucu) kazandı. `8↔7` Faz 6'da *Stegodon* tarafından zaten kanıtlanmıştı. Tek/çift avcılıktan 4-6 bireylik koordineli takibe geçti — açık arazide sürüden birey ayırmak yalnız yapılamaz (D5 tutabilirlik).",
+     "kaynak": "faz-07.md#§1.4"},
+    {"baslik": "Beş yırtıcı — ve bu kez gerçekten gerekçeli",
+     "metin": "*Vishnuonyx* (su), *Megantereon* (dağ eteği, gece, pusu), *Pachycrocuta* (ova, kemik kırıcı, klan), *Huracan* (açık ova, gündüz, grup koşusu), dev nehir timsahı (su kenarı, pusu). Hiçbir çift üç eksende örtüşmüyor. EE 40 dünyanın ikinci en yükseği — beşini taşır, Bölge 3'ün EE 13'te beş taşımasından (Faz 2'nin tıkacı) farklı olarak burada **gerekçeli.**",
+     "kaynak": "faz-07.md#§1.5"}
+   ]
+  },
+
+  "8": {
+   "durum": "kaynaga-donustu",
+   "tur_ee": 0.46,
+   "ortu": "Aw/Cwa delta-mangrov, muson kıyısı.",
+   "notlar": [
+    {"baslik": "🔴 Kapan değildi — tek kapılı bir odaydı",
+     "metin": "İki fazda iki tür çıktı (*Stegodon*, *Huracan*), ikisi de aynı kapıdan (`8↔7`). Tür/EE 0,62 → 0,54 → **0,46**. Faz 5'te \"üç kara çıkışının üçü de kapalı\" demiştim — yanlıştı. `8↔7` her zaman K tipiydi; onu tıkalı gösteren coğrafya değil, **Bölge 7'yi yanlış okumamdı** (daralma ≠ doluluk). Kapı açıktı, ardındaki oda boştu. **Ve o kapı açılınca, kapan kaynağa dönüşüyor.**",
+     "kaynak": "faz-07.md#§2.1"},
+    {"baslik": "🔴 Mutlak Kural 6'ya eklenen düzeltme: yırtıcı sistemi kuralı statik bir etiket değil",
+     "metin": "Bölge 8, Mutlak Kural 6 listesinde \"çoklu yırtıcı\" bölgesiydi; şimdi büyük ölçekte dominant bir yırtıcısı yok — dev Asya civeti küçük etobur kademesinde kaldı. İhlal değil — kuraldaki değişken **biyokütle**, EE değil, ve biyokütle faz içinde değişir. Megaherbivorunu kaybeden bölge için kural artık daha az yırtıcı öngörür. **Üç sapmanın (Bölge 3, 5, 8) üçü de aynı sebepten: liste Faz 0'ın fotoğrafı, bir yasa değil.**",
+     "kaynak": "faz-07.md#§2.2"},
+    {"baslik": "Kalan fauna rahatlıyor, biri yükseliyor",
+     "metin": "Mangrov-chevrotain ve *Paradolichopithecus* baskıdan kurtuldu. Dev Asya civeti **yükseliyor**: *Huracan* gidince orta boy av üzerindeki baskı azaldı, kütle +%10-15, av aralığı yukarı kayıyor.",
+     "kaynak": "faz-07.md#§2.3"},
+    {"baslik": "Region 7 üretir, Region 8 taşır",
+     "metin": "İki fazda iki tür verdi ve ikisi de aynı yere gitti. `insan_oncesi_ve_fiziksel_tipler.md`'nin bu çift için ekonomi amacıyla yazdığı cümle, fauna için de aynı yönü buldu — bağımsız bir doğrulama.",
+     "kaynak": "faz-07.md#§2.3"}
+   ]
+  },
+
+  "16": {
+   "durum": "kriz",
+   "ee": 4,
+   "ortu": "Volkanik ada; nemli batı yamaç, kurak doğu yamaç, dik kayalık kuşak.",
+   "notlar": [
+    {"baslik": "Cüce hortumlu yerleşti — Bölge 16'nın dominant otoburu",
+     "metin": "Faz 6'da 200-300 kg'a inen popülasyon MVP'yi geçti, her iki yamaça yayıldı.",
+     "kaynak": "faz-07.md#§3.1"},
+    {"baslik": "16-A dikeye kaçtı — bir faz gecikmeli rekabetin çözümü",
+     "metin": "D1'in dört ekseninde denetim: besin yüksekliği ve bitkinin parçası ayrışıyor, ama **ortam ekseni çakışıyor** — ikisi de her iki yamaçta. 250 kg'lık kısa bacaklı bir hortumlu dik kayalığa çıkamıyor; 16-A zaten sıçrayıcı. Yumuşak eğimlerden dik kayalık kuşağa tam çekildi: arka bacaklar kısaldı ve kalınlaştı, tırnaklar sertleşti (kaya tutuşu), kütle −%15 (17-25 kg, dar kaya raflarında avantaj). **Boynuzlar dokunulmadı** — erkekler arası bir işlev, rekabetle ilgisi yok.",
+     "kaynak": "faz-07.md#§3.2"},
+    {"baslik": "🔴 Bir tür girdi, iki tür yarıya indi",
+     "metin": "Cüce hortumlu Bölge 16'ya hiç doğrudan saldırmadı — sadece var oldu ve adanın tek yırtıcısını (karasal ada timsahı) besledi. Timsah yoğunluğu ~2 katına çıktı. **16-B (dev ada kemirgeni): −%30-40.** Ağaçsıl ve gececi olması kurtarıyor ama ağaçlar arası geçiş artık daha pahalı. **16-C (uçamayan yer kuşu): −%40-50** — yerde yaşıyor, yerde yuva yapıyor, en savunmasız.",
+     "kaynak": "faz-07.md#§3.3"},
+    {"baslik": "🔴 Ortak evrim tarihi, ortak ölçek garantisi vermiyor",
+     "metin": "16-B ve 16-C timsahla 50-80 milyon yıl birlikte evrimleşti — ama o timsahın **bugünkü yoğunluğuyla değil.** Bu, ada faunalarının neden bu kadar kırılgan olduğunun mekanizması: yeni bir tür, yerli yırtıcıyı büyüterek yerli avları öldürebilir, kendisi hiçbir şey yemeden.",
+     "kaynak": "faz-07.md#§3.3"},
+    {"baslik": "⚠️ Faz 8 uyarısı: 16-C yok oluş adayı",
+     "metin": "İki fazda −%40-50. Küçük ada, küçük popülasyon, artan timsah baskısı. Simülasyonun ikinci yerel yok oluş adayı (*Vishnuonyx*'ten sonra).",
+     "kaynak": "faz-07.md#§3.3"}
+   ]
+  },
+
+  "10": {
+   "durum": "insan-katmani-basladi",
+   "ee": 5,
+   "ortu": "İç kuru vadi, çift yönlü kurak vadi filtresi.",
+   "notlar": [
+    {"baslik": "🔒 KARAR 14 — insan katmanı bu bölgede başlıyor, ~2 My",
+     "metin": "İnsan bu simülasyonda bir **tür olarak tasarlanmıyor**, bir **ekolojik olay** olarak işleniyor. Fauna kayıtlarında insan için tür kaydı (konum/tetikleyici/evrim satırı) açılmıyor; bulunduğu bölgede diğer türlerin kaydına bir **baskı kalemi** olarak giriyor. İnsanın kendi evrimi ve göçü `insan_oncesi_ve_fiziksel_tipler.md`'nin işi. Gerekçe: insan göçünü iklim kapıları değil kültür ve teknoloji yönetiyor, aynı kural kitabına sokulamaz.",
+     "kaynak": "faz-07.md#§4.1"},
+    {"baslik": "Yedi fazlık sessizliğin sebebi buymuş",
+     "metin": "Bölge 10 altı faz boyunca hareketsizdi çünkü kurak-step toleranslı üretebilecek komşusu yoktu (Faz 6, §7.2) — ama aynı zamanda orada bir soy hattı, kimse girip çıkmadan, insanı üretecek yolu yürüyordu. Bölüm 2'nin göç etmeme sebeplerinden dördüncüsü: izolasyon içinde kendi yolunu yürümek. `gocler-oncesi-durum.md` aynı vadi için: hem insanın hem koyun/keçinin kökeni burada.",
+     "kaynak": "faz-06.md#§7.2"},
+    {"baslik": "İlk gerçek çarpışma: leş",
+     "metin": "~2 My'de *Homo erectus* paraleli bir form: 40-60 kg, grup hâlinde, alet kullanan, ağırlıklı leşçil ve küçük av avcısı — henüz apex değil. *Plesiogulo* (wolverine hattı, kompakt-güçlü tırmanıcı-kazıcı hiperkarnivor) ile leş üzerinde doğrudan çakışıyor: ikisi de leşe erken ulaşıp kemiği kırıp iliği almak istiyor.",
+     "kaynak": "faz-07.md#§4.2, §4.3"},
+    {"baslik": "Bölge 10'da ilik nişi boştu",
+     "metin": "İnsan kemik kırıp iliğe ulaşabilen ikinci canlı. Birincisi *Pachycrocuta* hattı — ama o Bölge 7 ve 8'de, Bölge 10'da değil. EE 5'lik dar bir vadide, kemik kırıcı bir rakip olmadan, alet kullanan bir leşçilin girebileceği açık bir kademe vardı. **Bu, insanın Bölge 10'da neden ortaya çıkabildiğini de açıklıyor.**",
+     "kaynak": "faz-07.md#§4.3"},
+    {"baslik": "Yedi fazlık sessizlik kırıldı",
+     "metin": "Diğer türler: *Procapra* yeni ama düşük yoğunluklu av baskısı alıyor. *Tossunnoria* dik kayalıkta erişilemez — evcilleştirme çok sonra. Karakulak ve dev eagle-owl çakışmıyor (gece/pusu, gececi). Sadece *Plesiogulo* doğrudan etkileniyor.",
+     "kaynak": "faz-07.md#§4.2"}
+   ]
+  },
+
+  "13": {
+   "durum": "biriken-kuyu",
+   "notlar": [
+    {"baslik": "Birikim sürüyor: ~35-50 birey",
+     "metin": "Faz 5: ~6 · Faz 6: ~20-30 · Faz 7: ~35-50. Eğri yukarı ama MVP (>1.000) hâlâ çok uzakta.",
+     "kaynak": "faz-07.md#§5.1"},
+    {"baslik": "🔴 Bölüm 4.3'e eklenen kural: BEKLEME ODASI KENDİ KENDİNE YETEN BİR POPÜLASYON GEREKTİRİR",
+     "metin": "Takvim bu fazda \"bekleme odası birikmesi\" öngörmüştü — birinci aşama (biriktirme) çalışıyor, ikincisi (güneye akış) çalışmıyor. Sebep: Bölge 13'ün hortumlu popülasyonu deniz aşırı kaynak-kuyu, her buzularasında besleme kesilince küçülüyor — **tam güneye akması gereken anda en zayıf.** **Bir kuyu taşmaz.** Bekleme odası ancak kara köprüsü açıldıktan sonra (Faz 9) ateşlenir.",
+     "kaynak": "faz-07.md#§5.2"},
+    {"baslik": "Perde II'nin ikiye bölünmesinin üçüncü kanıtı",
+     "metin": "Su perdesi (5-8) temas üretiyor ama hiçbir mekanizmayı ateşleyemiyor: ne türleşme, ne bekleme odası, ne fauna alışverişi. Kara perdesi (9-10) üçünü birden açacak.",
+     "kaynak": "faz-07.md#§5.2"},
+    {"baslik": "Takvim ne olacağını doğru, nasıl olacağını yanlış öngörmüş",
+     "metin": "Perde II'nin ilk yarısında açık olan tek kapı K3. Takvim olayları kara köprüsüne yazmıştı; olaylar oluyor ama hepsi su kapısından geçiyor.",
+     "kaynak": "faz-07.md#§5.3"}
+   ]
+  },
+
+  "4": {
+   "durum": "guclendi",
+   "notlar": [
+    {"baslik": "🔴 Elasmotherium — Faz 6'daki tahminimi geri alıyorum",
+     "metin": "Faz 6'da \"Perde III'e ulaşırsa şaşırırım\" demiştim; 41 kyr'in ön elemesi dar uzmanları eliyor gerekçesiyle. Atladığım şey: **Bölge 4 ters yönlü bölge** (Karar 11). Dünyanın 15 bölgesi buzulda fakirleşirken Bölge 4 zenginleşiyor — ve buzullar derinleştikçe (Faz 5→12) bu zenginleşme büyüyor. Dar niş, trend genişleme yönündeyken ceza değil ödül.",
+     "kaynak": "faz-07.md#§6"},
+    {"baslik": "🔴 Dar niş üç kez, üç farklı sonuç — belirleyen nişin yönü",
+     "metin": "Faz 3: *Panthera blytheae* — dar niş **sabit sığınak**. Faz 7 §1.2: *Megantereon* — dar niş **daralan sığınak**. Faz 7 §6: *Elasmotherium* — dar niş **genişleyen niş**. Üçü de dar uzman, üç farklı kader. D-skoru hâlâ hayatta kalma şansı değil.",
+     "kaynak": "faz-07.md#§6"}
+   ]
+  },
+
+  "9": {"durum": "duraklama-gerekceli", "notlar": [
+    {"baslik": "Yedi fazlık tek istisnasız sessizlik",
+     "metin": "Doymuş + yoksul + üç kapalı kapı (Faz 6, §7.1). Bölge 10 bu fazda kırıldı; Bölge 9 hâlâ tek değişmeyen bölge.",
+     "kaynak": "faz-07.md#Sıfır evrim alan türler"}]}
+ },
+
+ "giris": [
+  {"bolge": 7, "tur": "huracan", "kaynak_bolge": 8, "kaynak_kalir": false,
+   "not": "Stegodon'dan farklı olarak Huracan'ın Bölge 8 popülasyonu tamamen taşındı — geride kalan av tabanı bir hiper-karnivoru artık taşımıyordu."}
+ ],
+ "cikis": [],
+ "sondu": [],
+
+ "hucreler": [
+  {"bolge": 7, "tur": "megantereon", "durum": "yerlesik",
+   "form_adi": "dağ eteği formu", "kutle_kg": [85, 120], "gorunum": "megantereon@7@7",
+   "evrim": {
+    "tetikleyici": ["T3"], "baski": "orta-guclu", "butce": "%10-25", "epizot_tipi": ["B3"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Ovadan çekiliyor, **kuzey dağ eteği kuşağına** sıkışıyor. Yayılım alanı ~%60 daralıyor."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "**−%15-20** (100-150 → 85-120 kg). Etek kuşağının avı ovanınkinden küçük: boselaphin sürüleri yerine *Dorcatherium* ve genç bireyler."},
+     {"no": 4, "ad": "Oranlar", "metin": "Arka bacaklar göreli olarak **güçleniyor** — düz ovada pusu değil, eğimli arazide yukarıdan sıçrama."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 7'nin ovadaki payını *Huracan*'a ve *Pachycrocuta*'ya bırakıyor. Etek kuşağında rakipsiz ama av havuzu küçük.",
+    "not": "🔴 Bu bir VARIŞ epizodu değil, bir DARALMA epizodu (B3) — göç yok, yayılım alanı ezildi. Faz 3'te *Panthera blytheae* için yazılan 'dar niş = sığınak' burada tersine işliyor: sığınağa *seçerek* değil *itilerek* giriyor. ⚠️ MVP'nin üstünde ama payı incelmiş."}},
+
+  {"bolge": 7, "tur": "pachycrocuta", "durum": "yerlesik",
+   "kutle_kg": [140, 195], "gorunum": "pachycrocuta@7@7",
+   "evrim": {
+    "tetikleyici": ["T5"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B4"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Açılan ovaya yayılıyor. **Yeni leş sınıfı:** *Stegodon* ölüleri — 2-3 tonluk bir leş, kemik kırıcı bir sırtlan için ideal."},
+     {"no": 1, "ad": "Davranış (sosyal)", "metin": "Klan boyu büyüyor (6-8 → 12-15 birey)."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "+%10-15."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 7'nin Faz 1'den beri süren ikili dominant yapısı bozuldu: *Pachycrocuta* ovanın hâkimi oldu, *Megantereon* etek kuşağının mültecisi.",
+    "not": "Bu bölgede Faz 1'de delta düğümünde durdurulmuş, Faz 2'de Bölge 3'e ikinci bir kol göndermiş olan aynı soy hattının Bölge 7'de kalan ana gövdesi."}},
+
+  {"bolge": 7, "tur": "huracan", "durum": "yerlesik",
+   "form_adi": "ova formu", "kutle_kg": [69, 92], "gorunum": "huracan@7@7",
+   "evrim": {
+    "tetikleyici": ["T5", "T6"], "kapi": "b7-b8", "mod": "M1", "baski": "guclu",
+    "butce": "%20-40", "epizot_tipi": ["B1", "B4"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "**Tek/çift avcılıktan 4-6 bireylik koordineli takibe.** Açık arazide boselaphin sürüsünden birey ayırmak yalnız yapılamaz (D5 tutabilirlik)."},
+     {"no": 2, "ad": "Esneklik", "metin": "Yaz taşkın mevsiminde sürülerin çekildiği yüksek zeminleri takip."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "+%15 (av boyu büyüdü)."},
+     {"no": 4, "ad": "Oranlar", "metin": "Bacaklar **daha da uzuyor**, göğüs derinleşiyor. Zaten koşucuydu; açık ova bunu uca taşıyor."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 7'nin boş kalan koşucu pusu-yırtıcısı kademesini doldurdu — merkez ovada *Pachycrocuta*'nın leşçiliğiyle çakışmıyor.",
+    "not": "İkinci tür `8↔7`'den geçti (ilki *Stegodon*, Faz 6). Ailurid hattı — felid ve hiyenid arasında üçüncü bir aile (Mutlak Kural 4)."}},
+
+  {"bolge": 16, "tur": "16-A", "durum": "yerlesik",
+   "kutle_kg": [17, 25],
+   "evrim": {
+    "tetikleyici": ["T3"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B3"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Yumuşak eğimlerden **dik kayalık kuşağa** tam çekilme. Alt yamaçları terk ediyor."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "−%15 (20-30 → 17-25 kg). Küçük gövde dar kaya raflarında avantaj."},
+     {"no": 4, "ad": "Oranlar", "metin": "Arka bacaklar daha da kısalıyor ve **kalınlaşıyor**; tırnaklar sertleşip daralıyor (kaya tutuşu). Sıçrama mesafesi azalıyor ama dikey isabet artıyor."},
+     {"no": 5, "ad": "Diş", "metin": "Kaba, kurak-yamaç bitkisine kayma."}
+    ],
+    "besin_zinciri_etkisi": "Cüce hortumluyla ortam ekseninde ayrıştı — alt yamaçlar hortumluda, dik kayalık 16-A'da.",
+    "not": "Bir faz gecikmeli karakter yer değiştirmesi. Boynuzlar dokunulmadan kaldı — erkekler arası bir işlev, rekabetle ilgisi yok. Göze yabancılık arttı: beş boynuzlu, kılıç dişli, yarı-kör bir hayvan şimdi bir dağ keçisinden bile dik arazide duruyor."}},
+
+  {"bolge": 16, "tur": "16-B", "durum": "yerlesik",
+   "evrim": {
+    "tetikleyici": ["T4"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B1"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Yere inme sıklığı azalıyor; ağaçlar arası geçiş için **dal köprüleri** tercih ediliyor."},
+     {"no": 4, "ad": "Oranlar", "metin": "Kuyruk uzuyor ve kavrayıcılaşmaya başlıyor (denge → tutunma). Bir faz daha sürerse gerçek prehensil kuyruk.", "tamamlanmadi": true}
+    ],
+    "besin_zinciri_etkisi": "Popülasyon −%30-40. Ağaçsıl ve gececi olması kurtarıyor ama yerdeki her hareket artık daha riskli.",
+    "not": "🔴 Dolaylı tetikleyici: cüce hortumlu hiçbir şey yemeden timsah popülasyonunu büyüttü, büyüyen timsah 16-B'yi buldu. Ortak evrim tarihi (50-80 My) ortak ölçek garantisi vermiyor."}},
+
+  {"bolge": 16, "tur": "16-C", "durum": "yerlesik",
+   "evrim": null,
+   "degisim_yok": {"gerekce": "⚠️ Popülasyon −%40-50 ama tür henüz bir morfolojik cevap üretmedi — yerde yaşayan, yerde yuva yapan bir kuş için kaçacak bir 'yukarı' yok. En savunmasız durumda. Simülasyonun ikinci yerel yok oluş adayı.",
+    "kural": "Bölüm 2 — bir yok oluşun eşiği morfolojik cevaptan önce gelebilir"}},
+
+  {"bolge": 10, "tur": "plesiogulo", "durum": "yerlesik",
+   "evrim": {
+    "tetikleyici": ["T3"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B1"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "**Vadi tabanından yamaca çekilme.** İnsan grubu vadi tabanında ve su kenarında; *Plesiogulo* yükseğe ve kayalığa kayıyor."},
+     {"no": 1, "ad": "Davranış (ikinci)", "metin": "Leş savunmasından **leş gizlemeye** geçiş — parçayı taşıyıp kaya oyuğuna saklama. Gerçek wolverine davranışı, burada bir rekabet cevabı olarak keskinleşiyor."}
+    ],
+    "besin_zinciri_etkisi": "İlik nişinde ilk gerçek rakip. İnsan kemik kırıp iliğe ulaşabilen ikinci canlı (birincisi *Pachycrocuta* hattı, ama Bölge 7-8'de) — Bölge 10'da bu niş boştu, artık paylaşılıyor.",
+    "not": "🔒 Karar 14 kapsamında: bu hücre insanın kendisini değil, insanın *Plesiogulo* üzerindeki baskısını kaydediyor. İnsan için ayrı tür kaydı açılmıyor."}},
+
+  {"bolge": 4, "tur": "elasmotherium", "durum": "yerlesik",
+   "evrim": {
+    "tetikleyici": ["T1"], "baski": "zayif", "butce": "%5-15", "epizot_tipi": ["B4"],
+    "devam": "faz-05",
+    "basamaklar": [
+     {"no": 2, "ad": "Esneklik", "metin": "Buzul-buzularası salınım toleransı derinleşiyor — Faz 5'te başlayan uyum güçleniyor."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "+%10 buzul yarısında; buzularasında geri."},
+     {"no": 5, "ad": "Diş", "metin": "Taç yüksekliği artıyor — mamut stepinin silis yüklü kaba otu."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 4'ün megaherbivor kademesi buzul yarısında daha kalabalık ve daha büyük gövdeli.",
+    "not": "🔴 Faz 6'daki 'Perde III'e ulaşırsa şaşırırım' tahminim geri alınıyor. Bölge 4 ters yönlü bölge (Karar 11): dünyanın geri kalanı buzulda daralırken o genişliyor, ve buzullar derinleştikçe (Faz 5→12) bu genişleme büyüyor. M5 nabızlı yayılımı sürüyor — sekiz çevrim daha."}}
+ ],
+
+ "trofik": {
+  "7": [
+   {"a": "megantereon", "b": "dorcatherium", "tip": "avlanma", "siddet": "guclu", "not": "ova av tabanından etek kuşağına çekilmenin sonucu"},
+   {"a": "megantereon", "b": "boselaphin-b7", "tip": "avlanma", "siddet": "zayif", "not": "sadece genç bireyler — sürüler artık ova merkezinde, erişim zor"},
+   {"a": "huracan", "b": "boselaphin-b7", "tip": "avlanma", "siddet": "guclu", "not": "🔴 açık ova, grup takibi"},
+   {"a": "huracan", "b": "sivatherium", "tip": "avlanma", "siddet": "zayif", "not": "yavrular"},
+   {"a": "pachycrocuta", "b": "stegodon", "tip": "les", "siddet": "guclu"},
+   {"a": "pachycrocuta", "b": "hexaprotodon-b7", "tip": "avlanma", "siddet": "zayif", "not": "yavrular"},
+   {"a": "pachycrocuta", "b": "huracan", "tip": "kleptoparazitizm", "siddet": "zayif", "not": "klan avı çalabiliyor ama Huracan grubu genelde savunuyor"},
+   {"a": "dev-nehir-timsahi", "b": "hexaprotodon-b7", "tip": "avlanma", "siddet": "orta"},
+   {"a": "vishnuonyx", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "leptoptilos", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "leptoptilos", "b": "megantereon", "tip": "les", "siddet": "zayif"},
+   {"a": "huracan", "b": "megantereon", "tip": "rekabet", "siddet": "zayif", "not": "artık mekân ekseniyle ayrışıyorlar — ova/etek kuşağı"},
+   {"a": "stegodon", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "orman mimarı — üç fazlık zincirin başlangıç noktası"},
+   {"a": "sivatherium", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"},
+   {"a": "boselaphin-b7", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta", "not": "sürüler büyüdü, açık otlakta"}
+  ],
+  "8": [
+   {"a": "dev-asya-civeti", "b": "@taban", "tip": "avlanma", "siddet": "guclu", "not": "🔴 av aralığı yukarı kaydı — Huracan gitti, bölgede büyük ölçekte dominant yırtıcı kalmadı"},
+   {"a": "dev-asya-civeti", "b": "mangrov-chevrotain", "tip": "avlanma", "siddet": "zayif", "not": "genç bireyler, yeni"},
+   {"a": "pithecophaga", "b": "paradolichopithecus", "tip": "avlanma", "siddet": "orta"},
+   {"a": "boynuzgaga", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif"},
+   {"a": "mangrov-chevrotain", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "baskı gevşedi, dağılım genişledi"}
+  ],
+  "16": [
+   {"a": "ada-timsahi", "b": "16-C", "tip": "avlanma", "siddet": "guclu", "not": "⚠️ popülasyon çöküyor"},
+   {"a": "ada-timsahi", "b": "16-B", "tip": "avlanma", "siddet": "orta", "not": "yerdeki geçişlerde"},
+   {"a": "ada-timsahi", "b": "stegodon", "tip": "avlanma", "siddet": "orta", "not": "🔴 yavrular — timsah yoğunluğu bu kaynakla ~2 katına çıktı"},
+   {"a": "stegodon", "b": "16-A", "tip": "rekabet", "siddet": "zayif", "not": "🔴 ortam ekseniyle ayrıştı — alt yamaç / dik kayalık"},
+   {"a": "stegodon", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "her iki yamaç, 1-2m dal kırma"},
+   {"a": "16-A", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "artık sadece dik kayalık kuşak"},
+   {"a": "16-B", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "ağaçsıl, azalan yer teması"}
+  ],
+  "10": [
+   {"a": "dev-eagle-owl", "b": "procapra", "tip": "avlanma", "siddet": "orta", "not": "yavrular, gececi"},
+   {"a": "dev-eagle-owl", "b": "@taban", "tip": "avlanma", "siddet": "orta"},
+   {"a": "karakulak", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "plesiogulo", "b": "@taban", "tip": "avlanma", "siddet": "orta"},
+   {"a": "plesiogulo", "b": "procapra", "tip": "les", "siddet": "orta", "not": "🔴 leş üzerinde yeni bir rakip var — insan"},
+   {"a": "procapra", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif"},
+   {"a": "tossunnoria", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "dik kayalık, erişilemez"}
+  ]
+ },
+
+ "rotalar": [
+  {"id": "r07-huracan", "tur": "huracan",
+   "yol": ["n-b8", "n-kapi-78", "n-b7"], "kapi": "b7-b8", "mod": "M1",
+   "sonuc": "yerlesti", "not": "İkinci tür aynı kapıdan aynı yönde (ilki Stegodon, Faz 6). Bölge 8'in av tabanı Stegodon'un gidişiyle zayıflamıştı; Bölge 7'nin açılan ovasında boş bir koşucu-pusu kademesi vardı."},
+  {"id": "r07-megantereon-daraliyor", "tur": "megantereon",
+   "yol": ["n-b7", "n-b7-etek"], "kapi": "yok", "mod": "M4",
+   "sonuc": "cekildi", "not": "Göç değil, bir daralma epizodu — kuzey dağ eteği kuşağına sıkıştı. Yayılım alanı ~%60 küçüldü, kütle −%15-20. Dört fazdır onu tutan örtü avantajı aşınıyor."}
+ ]
+}

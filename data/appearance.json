@@ -1277,5 +1277,142 @@
   "en": "The same Stegodon lineage, but unrecognisable — the first and only resident of a five-phase museum. 200-300 kg: an 88% reduction from its previous form, completed within the first one percent of the phase. The body plan still reads as Stegodon but everything has shrunk. The most striking feature is the proportions: the legs are SHORTER and THICKER relative to the body — built for balance on a steep slope, not for speed — with conspicuously broadened feet for grip on rock. The head, conversely, stayed DISPROPORTIONATELY LARGE, because in dwarfing the skull shrinks more slowly than the body — an adult with almost juvenile proportions. The tusks keep the same form (long, straight, close-set) but now read as short, stubby projections. The trunk also stayed long relative to the body. Molar crown height has increased, because its food is coarse, silica-rich island scrub. The thick slate-grey skin is dusted with dry leaves and soil, no delta mud here. Standing solidly on short legs on a steep mountain slope, pulling at a shrub with its trunk, sea visible behind. Photorealistic wildlife photography, full body three-quarter view.",
   "negatif": "NOT a normal-sized elephant or Stegodon shrunk uniformly — the head must read OVERSIZED relative to the tiny short-legged body, and the legs must be visibly short and thick, not slender. NOT an African or Asian elephant in any proportion. Do not give it long slender legs or a small head — that would be a scaled miniature, not a true island dwarf. No flat savanna — steep volcanic slope with scrub and rock.",
   "kaynak": "faz-06.md#§4.3"
+ },
+ "megantereon@0@7": {
+  "tur": "megantereon",
+  "faz": 0,
+  "bolge": 7,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    65,
+    75
+   ],
+   "kutle_kg": [
+    100,
+    150
+   ],
+   "govde": "Kompakt ve kaslı, orta boy bir jaguarla bir sırtlan arasında bir gövde — ama sırt hattı DÜZ, *Homotherium*'un eğik sırtı yok. Bir pusucu, bir yorucu değil",
+   "disler_boynuzlar": "**Pala dişler İNCE VE UZUN** — *Homotherium*'unkinden farklı: dar, yuvarlağa yakın kesitli, kesici kenarı az. Delici bir hançer, kesici bir kılıç değil",
+   "uzuvlar": "Ön bacaklar arka bacaklardan belirgin uzun ve kaslı; sırt hafif öne eğik ama abartılı değil. Pençeler büyük ve tam geri çekilebilir",
+   "kuyruk": "Kısa, güdük",
+   "kafa": "Kısa yüzlü, güçlü çeneli; alt çenede küçük bir \"kılıf\" çıkıntısı — kapanınca üst dişleri koruyan kemik uzantı",
+   "kurk": "Kısa, sık, subtropikal orman için",
+   "renk": "Koyu kum-kahve zemin üzerinde soluk, seyrek, düzensiz benekler — kapalı orman gölge-ışık deseni",
+   "durus": "Alçak bir dalın üstünde çömelmiş, aşağıdaki bir patikayı izliyor"
+  },
+  "ortam": "Kapalı galeri orman, nehir kenarı; yoğun alt çalı, dağınık ışık, nemli ve gölgeli",
+  "tr": "Yüz-yüz elli kiloluk kompakt bir pala dişli kedi — orta boy bir jaguarla bir sırtlan arasında bir gövde, ama sırtı düz, *Homotherium*'un eğik sırtı yok. Bu bir yorucu değil bir pusucu. Pala dişleri ince ve uzun, dar ve yuvarlağa yakın kesitli, kesici kenarı az — delici bir hançer, kesici bir kılıç değil. Ön bacakları arka bacaklarından belirgin uzun ve kaslı, sırtı hafif öne eğik ama abartılı değil. Pençeleri büyük ve tam geri çekilebilir. Kafası kısa yüzlü ve güçlü çeneli; alt çenesinde kapanınca üst dişlerini koruyan küçük bir kemik çıkıntı var. Kürkü kısa ve sık, subtropikal orman için. Rengi koyu kum-kahve zemin üzerinde soluk, seyrek, düzensiz benekler — kapalı ormanın gölge-ışık desenine karışıyor. Alçak bir dalın üstünde çömelmiş, aşağıdaki bir patikayı izliyor.",
+  "en": "A compact sabre-toothed cat of 100-150 kg — a build between a mid-sized jaguar and a hyena, but with a LEVEL BACK, none of Homotherium's sloping profile. This is an ambusher, not a pursuer. The canines are THIN AND LONG, narrow and near-round in cross-section with little cutting edge — a piercing dagger, not a slicing sabre. The forelimbs are noticeably longer and more muscular than the hindlimbs, the back mildly inclined but not exaggerated. Large, fully retractile claws. Short-faced skull with a powerful jaw; the lower jaw carries a small bony flange that guards the upper canines when the mouth closes. Short dense coat suited to subtropical forest. Dark sand-brown ground with faint, sparse, irregular spots that dissolve into the dappled shade-light pattern of closed forest. Crouched on a low branch, watching a trail below. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT Homotherium/scimitar cat: the back must be LEVEL, not sloping, and the canines are ROUND-SECTIONED and THIN, not broad flat serrated blades. NOT a modern jaguar or leopard (no rosettes — only faint sparse irregular spots). No mane, no long tail — the tail is short and stubby. No open grassland or steppe — closed forest with dense undergrowth.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 7"
+ },
+ "megantereon@7@7": {
+  "tur": "megantereon",
+  "faz": 7,
+  "bolge": 7,
+  "onceki": "megantereon@0@7",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    60,
+    70
+   ],
+   "kutle_kg": [
+    85,
+    120
+   ],
+   "govde": "−%15-20. Gövde biraz daha ince, daha az kaslı kütleli — daha küçük av (Dorcatherium, genç bireyler) buna izin veriyor",
+   "arka_uzuv": "🔄 Göreli olarak GÜÇLENİYOR — düz ovada pusu değil, eğimli arazide yukarıdan sıçrama. Uyluk kası belirgin kalınlaştı",
+   "kurk": "Değişmedi; kısa ve sık",
+   "renk": "Zemin bir ton koyulaştı — dağ eteği ormanının daha yoğun gölgesi için",
+   "disler_boynuzlar": "Değişmedi — ince uzun pala dişler, yuvarlağa yakın kesit",
+   "durus": "Eğimli bir dağ eteği ormanında, kayalık bir çıkıntının üstünde çömelmiş, aşağıya bakıyor"
+  },
+  "ortam": "Dağ eteği ormanı; dik yamaç, kayalık çıkıntılar, seyrek ama sürekli ağaç örtüsü, alacakaranlık",
+  "tr": "Aynı pala dişli kedi, ama artık bir mülteci. Seksen beş-yüz yirmi kilo — yüzde on beş-yirmi küçüldü, çünkü sıkıştığı dağ eteği kuşağının avı (Dorcatherium, genç bireyler) ovanınkinden küçük. Gövdesi biraz daha ince. Ama arka bacakları göreli olarak güçleniyor — artık düz ovada pusu kurmuyor, eğimli arazide yukarıdan aşağı sıçrıyor, ve uyluk kası bunun için belirgin kalınlaştı. Pala dişleri değişmedi: ince, uzun, yuvarlağa yakın kesitli. Rengi bir ton koyulaştı, dağ eteği ormanının daha yoğun gölgesi için. Eğimli bir dağ eteği ormanında, kayalık bir çıkıntının üstünde çömelmiş, aşağıya bakıyor.",
+  "en": "The same sabre-toothed cat, now a refugee in its own region. 85-120 kg — 15-20% smaller, because the prey of the foothill belt it was pushed into (Dorcatherium, young animals) is smaller than the plain's. The body is a little leaner. But the hindlimbs are relatively STRONGER — no longer ambushing on flat plain, it now leaps downhill on sloped ground, and the thigh muscle has thickened noticeably for it. The thin, long, near-round canines are unchanged. Ground colour has darkened one shade for the denser shade of foothill forest. Crouched on a rocky outcrop in a sloped foothill forest, looking down. Photorealistic wildlife photography, full body side view.",
+  "negatif": "Still NOT Homotherium: level back, THIN round-sectioned canines, never broad flat serrated blades. NOT a modern jaguar or leopard — faint sparse irregular spots only, no rosettes. Short stubby tail, no mane. The setting must read as sloped foothill forest, not flat open plain — this animal has been pushed off the flats.",
+  "kaynak": "faz-07.md#§1.2"
+ },
+ "pachycrocuta@7@7": {
+  "tur": "pachycrocuta",
+  "faz": 7,
+  "bolge": 7,
+  "onceki": "pachycrocuta@0@7",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    98,
+    112
+   ],
+   "kutle_kg": [
+    140,
+    195
+   ],
+   "govde": "+%10-15 daha. Ovanın yeni hâkimi olarak siluet daha da ağırlaştı, omuz kuşağı ve çene kütlesi büyüdü",
+   "kafa": "Aynı kısa yüzlü kubbeli plan, daha büyük ölçekte — kafatası tepesindeki kemik kreti daha belirgin",
+   "boyun": "Daha da kalın — kafayla arasındaki geçiş neredeyse görünmüyor",
+   "kurk": "Değişmedi; subtropikal ovanın kısa-seyrek postu",
+   "renk": "Kum-devetüyü zemin, silik dağınık lekeler — Bölge 7'nin ılıman-nemli ovasına ait",
+   "sosyal": "🔴 Görsele klan bağlamı gerekiyor: 12-15 bireylik büyük bir grup, tek hayvan değil",
+   "durus": "Devasa bir leşin (bir hortumlunun kaburga kafesi) üstünde, klanın önünde, kemik kırarken"
+  },
+  "ortam": "Açık alüvyal taşkın ovası; uzakta seyrelmiş galeri orman, geniş bir leş çevresinde toplanmış bir klan, güçlü öğle ışığı",
+  "tr": "Aynı kısa yüzlü dev sırtlan, ama artık Bölge 7 ovasının tek hâkimi. Yüz kırk-yüz doksan beş kilo — bir kez daha irileşti, ve klan bağlamı eskisinden çok daha büyük: on iki-on beş bireylik bir grup. Kafası aynı kısa yüzlü kubbeli plandan, sadece daha büyük ölçekte; kafatası tepesindeki kemik kreti daha belirgin. Boynu daha da kalınlaştı, kafayla arasındaki geçiş neredeyse görünmüyor. Kürkü ve rengi değişmedi: kum-devetüyü zemin, silik dağınık lekeler, ılıman-nemli ovaya ait kısa post. Devasa bir hortumlunun kaburga kafesinin üstünde, klanının önünde, bir kemiği kırıyor.",
+  "en": "The same short-faced giant hyena, now the sole master of the Bölge 7 plain. 140-195 kg — larger again, and its clan context has grown far beyond before: a group of 12-15 animals. The skull follows the same short-faced domed plan, simply at a larger scale, the bony crest more pronounced. The neck has thickened further until the transition to the head is nearly invisible. Coat and colour unchanged: sandy-fawn ground with faint scattered blotches, the short pelage of a warm humid plain. Standing over the ribcage of a huge proboscidean carcass, its clan behind it, cracking a bone. Photorealistic wildlife photography, full body three-quarter view, several animals visible in the background.",
+  "negatif": "NOT a spotted hyena scaled up — short face, DOMED skull, SHORT heavy legs, faint scattered blotches not neat round spots. NOT a bear, NOT a lion — digitigrade, hyaenid, blunt non-retractile claws. This must read as a LARGE CLAN, not a solitary animal — include multiple hyenas around the carcass. No snow, no forest interior — open floodplain.",
+  "kaynak": "faz-07.md#§1.3"
+ },
+ "huracan@0@8": {
+  "tur": "huracan",
+  "faz": 0,
+  "bolge": 8,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    55,
+    65
+   ],
+   "kutle_kg": [
+    60,
+    80
+   ],
+   "govde": "Panda ailesinden ama hiper-karnivor bir gövde planı: **uzun bacaklı, koşucu**, ince belli — bir pandanın hiçbir tıknazlığı yok. Sırt düz, göğüs derin",
+   "kafa": "Kısa-orta uzunlukta yüz, güçlü çene ama panda kadar geniş değil — kesici dişleri gelişmiş, ezici azı dişleri değil",
+   "uzuvlar": "Uzun ve kaslı, dört parmaklı, tırnaklar kısmen geri çekilebilir — kazıcı değil koşucu bir ayak",
+   "kuyruk": "Orta uzunlukta, kalın tüylü",
+   "kurk": "Yoğun ve kısa, mangrov-delta neminin ıslak sıcağı için",
+   "renk": "Koyu kestane-kahve; yüzde ve göğüste soluk krem lekeler (panda hattının atasal maskesinin izi) — çamurlu kıyı zemininde silik bir kamuflaj",
+   "durus": "Bir mangrov kanalı kenarında, alçak koşu duruşunda, bir sürünün izini takip ediyor"
+  },
+  "ortam": "Muson delta-mangrov kıyısı; çamur düzlükleri, mangrov kökleri, sıcak nemli hava, alçak ışık",
+  "tr": "Altmış-seksen kiloluk, panda ailesinden ama hiper-karnivor bir avcı — bir pandanın hiçbir tıknazlığı yok, uzun bacaklı ve koşucu, ince belli, göğsü derin. Kafası kısa-orta uzunlukta, çenesi güçlü ama panda kadar geniş değil; kesici dişleri gelişmiş, ezici azı dişleri değil. Bacakları uzun ve kaslı, dört parmaklı, tırnakları kısmen geri çekilebilir — kazıcı değil koşucu bir ayak. Kuyruğu orta uzunlukta ve kalın tüylü. Kürkü yoğun ve kısa, mangrov-delta neminin ıslak sıcağı için. Rengi koyu kestane-kahve; yüzünde ve göğsünde soluk krem lekeler var — panda hattının atasal maskesinin bir izi — çamurlu kıyı zemininde silik bir kamuflaj oluşturuyor. Bir mangrov kanalı kenarında, alçak koşu duruşunda, bir sürünün izini takip ediyor.",
+  "en": "A 60-80 kg predator of the panda lineage, but hyper-carnivorous — none of a panda's stockiness, instead long-legged and cursorial, narrow-waisted, deep-chested. The head is short-to-medium faced with a powerful but not broad jaw — the carnassial teeth are well developed, not crushing molars. Long muscular legs, four toes, partly retractile claws — a runner's foot, not a digger's. Medium-length bushy tail. Dense short coat for the wet heat of mangrove-delta humidity. Dark chestnut-brown with pale cream patches over the face and chest — a trace of the panda lineage's ancestral mask — forming faint camouflage against muddy coastal ground. Moving in a low running posture along a mangrove channel, following a herd's trail. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a giant panda or red panda: no black-and-white bold pattern, no stocky bear-like body, no bamboo-crushing broad molars — this is a lean cursorial hunter, and only faint pale facial patches hint at the ancestry. NOT a hyena, NOT a wild dog. No snow, no bamboo forest — muddy mangrove-delta coast.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 8"
+ },
+ "huracan@7@7": {
+  "tur": "huracan",
+  "faz": 7,
+  "bolge": 7,
+  "onceki": "huracan@0@8",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    60,
+    70
+   ],
+   "kutle_kg": [
+    69,
+    92
+   ],
+   "uzuvlar": "🔄 Bacaklar **daha da uzuyor** — zaten koşucuydu, açık ova bunu uca taşıyor. Göğüs daha da derinleşti (akciğer hacmi)",
+   "govde": "+%15 (av boyu büyüdü). İnce belli koşucu plan korunuyor, sadece ölçek büyüdü",
+   "sosyal": "🔴 Görsele grup bağlamı gerekiyor: 4-6 bireylik koordineli bir takip grubu, tek/çift değil",
+   "kurk": "Değişmedi; yoğun kısa post",
+   "renk": "Zemin biraz açıldı: koyu kestaneden orta ton kahveye — açık ova ışığı için. Yüz ve göğüs maskesi korunuyor",
+   "durus": "Açık taşkın ovasında, 4-6 bireylik bir grubun önünde, koşar hâlde bir sürüyü takip ediyor"
+  },
+  "ortam": "Açık alüvyal taşkın ovası; kısa ot, uzakta seyrelmiş galeri orman, geniş açık gökyüzü, sert öğle ışığı",
+  "tr": "Aynı hiper-karnivor panda soyu, ama artık kapalı mangrovun değil açık ovanın hayvanı. Altmış dokuz-doksan iki kilo — yüzde on beş büyüdü, av boyu büyüdüğü için. Zaten koşucu olan bacakları daha da uzadı, göğsü daha da derinleşti — akciğer hacmi için. İnce belli koşucu gövde planı aynı, sadece ölçeği büyüdü. Rengi bir ton açıldı, koyu kestaneden orta ton kahveye, açık ova ışığı için; yüzündeki ve göğsündeki soluk maske korundu. Ve artık yalnız ya da çift değil — dört-altı bireylik koordineli bir grup hâlinde avlanıyor, açık arazide bir sürüden birey ayırmak tek başına yapılamayan bir iş. Açık bir taşkın ovasında, grubunun önünde koşarak bir sürüyü takip ediyor.",
+  "en": "The same hyper-carnivorous panda-lineage predator, now an animal of open plain rather than closed mangrove. 69-92 kg — 15% larger, as its prey grew larger. The legs, already cursorial, have lengthened further, and the chest has deepened further for lung capacity. The narrow-waisted running body plan is the same, simply at a larger scale. The colour has lightened a shade, from dark chestnut to mid brown, for the open plain light; the pale mask over face and chest is retained. And it is no longer solitary or paired — it now hunts in a coordinated group of 4-6, because separating an individual from a herd on open ground cannot be done alone. Running at the head of its group across an open floodplain, following a herd, thinned gallery forest in the distance, hard midday light. Photorealistic wildlife photography, full body side view, group visible.",
+  "negatif": "NOT a giant panda or red panda: no black-and-white pattern, no stocky body, no bamboo-crushing molars — lean and cursorial, only a faint pale facial mask remains of the ancestry. NOT a hyena, NOT a wild dog, NOT a cheetah. This must read as a coordinated GROUP of 4-6, not a lone animal. No mangrove, no dense forest, no snow — open floodplain grassland.",
+  "kaynak": "faz-07.md#§1.4"
  }
 }
