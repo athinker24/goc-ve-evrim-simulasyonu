@@ -1,9 +1,44 @@
-/* Ag-once, onbellek-yedek. Kod ve veri her zaman taze; agri yoksa onbellekten.
-   Buyuk harita gorselleri istisna: onbellek-once (degismiyorlar, agri yormasin). */
-const AD = 'goc-sim-v2';
-const ONBELLEK_ONCE = /\.(webp|png|jpg|woff2?)$/i;
+/* Ag-once, onbellek-yedek + kurulumda TAM ON-BELLEKLEME.
+   Kod ve veri her zaman taze; agri yoksa onbellekten. Buyuk harita gorselleri
+   istisna: onbellek-once (degismiyorlar, agri yormasin).
 
-self.addEventListener('install', () => self.skipWaiting());
+   Kurulumda (install) butun veri dosyalarini (world/species/appearance,
+   her fazin JSON + anlati .md'si, harita katmanlari) BIR KEREYE MAHSUS
+   onceden cekip onbelleğe yaziyor -- boylece telefona kurulduktan sonra
+   internet/PC hic gerekmez, tek bir ziyaret her seyi tohumluyor.
+   Faz listesi world.json'dan dinamik okunuyor; yeni faz eklendiginde bu
+   dosyada degisiklik gerekmez. */
+const AD = 'goc-sim-v3';
+const ONBELLEK_ONCE = /\.(webp|png|jpg|woff2?)$/i;
+const KABUK = [
+  './', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest',
+  'icons/icon-192.png', 'icons/icon-512.png',
+  'icons/icon-maskable-192.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png',
+];
+
+async function tamOnbellekle(c) {
+  await Promise.allSettled(KABUK.map(u => fetch(u).then(r => r.ok && c.put(u, r))));
+
+  let dunya;
+  try { dunya = await (await fetch('data/world.json')).json(); c.put('data/world.json', new Response(JSON.stringify(dunya))); }
+  catch (e) { return; }                                    // dunya olmadan faz/harita listesi cikarilamaz
+
+  const yollar = ['data/species.json', 'data/appearance.json'];
+  for (const f of dunya.fazlar || []) {
+    yollar.push('data/phases/' + String(f.no).padStart(2, '0') + '.json');
+    if (f.anlati) yollar.push(f.anlati);
+  }
+  const katmanlar = (dunya.harita && dunya.harita.katmanlar) || {};
+  for (const k of Object.values(katmanlar)) yollar.push(k.src.replace('{res}', 2048));
+  if (dunya.harita && dunya.harita.maske) yollar.push(dunya.harita.maske.src);
+
+  await Promise.allSettled(yollar.map(u => fetch(u).then(r => { if (r.ok) c.put(u, r); })));
+}
+
+self.addEventListener('install', e => {
+  self.skipWaiting();
+  e.waitUntil(caches.open(AD).then(tamOnbellekle));
+});
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys()
     .then(k => Promise.all(k.filter(x => x !== AD).map(x => caches.delete(x))))
@@ -25,4 +60,12 @@ self.addEventListener('fetch', e => {
       throw err;
     }
   }));
+});
+
+/* Sayfa tarafi "ne kadari onbellekte" diye sorabilsin (kurulum ilerlemesi icin). */
+self.addEventListener('message', e => {
+  if (e.data === 'onbellek-durumu') {
+    caches.open(AD).then(c => c.keys()).then(ks =>
+      e.source.postMessage({ tip: 'onbellek-durumu', adet: ks.length }));
+  }
 });
