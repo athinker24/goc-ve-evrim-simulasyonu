@@ -8,7 +8,7 @@
    internet/PC hic gerekmez, tek bir ziyaret her seyi tohumluyor.
    Faz listesi world.json'dan dinamik okunuyor; yeni faz eklendiginde bu
    dosyada degisiklik gerekmez. */
-const AD = 'goc-sim-v8';   // v8: 12-faz seridi artik "Dis gorunus" sekmesini de o faza gunceller
+const AD = 'goc-sim-v9';   // v9: etkilesim sirasinda dusuk kalite harita cizimi (zoom lag)
 const ONBELLEK_ONCE = /\.(webp|png|jpg|woff2?)$/i;
 const KABUK = [
   './', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest',

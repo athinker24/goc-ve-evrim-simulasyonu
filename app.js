@@ -145,7 +145,9 @@ function ciz() {
   ctx.fillStyle = '#101213'; ctx.fillRect(0, 0, r.width, r.height);
   const im = katmanImg[S.katman];
   if (im && im.complete) {
-    ctx.imageSmoothingQuality = 'high';
+    // pan/zoom sirasinda yuksek kaliteli olcekleme (bicubic) her karede pahali --
+    // etkilesim surerken dusuk kalite, birakinca tek seferlik yuksek kalite yeniden cizim
+    ctx.imageSmoothingQuality = etkilesimde ? 'low' : 'high';
     ctx.drawImage(im, vx, vy, HB * vw, HB * vw);
   }
   if (S.bolge) bolgeVurgula(S.bolge);
@@ -307,10 +309,10 @@ function olaylar() {
     if (ptr.size === 1) {
       vx += e.clientX - on[0]; vy += e.clientY - on[1];
       if (Math.abs(e.clientX - bas[0]) + Math.abs(e.clientY - bas[1]) > 8) tasindi = true;
-      cizIste();
+      etkilesimIsaretle(); cizIste();
     } else if (ptr.size === 2) {
       const d = ikiMesafe(ptr), c = ikiOrta(ptr);
-      if (pd > 0) yakinlas(d / pd, c[0], c[1]);
+      if (pd > 0) { etkilesimIsaretle(); yakinlas(d / pd, c[0], c[1]); }
       pd = d; tasindi = true;
     }
   });
@@ -324,6 +326,7 @@ function olaylar() {
   tuval.addEventListener('wheel', e => {
     e.preventDefault();
     const r = tuval.getBoundingClientRect();
+    etkilesimIsaretle();
     yakinlas(Math.exp(-e.deltaY * 0.0016), e.clientX - r.left, e.clientY - r.top);
   }, { passive: false });
 }
@@ -337,6 +340,15 @@ function cizIste() {
   if (cizBekliyor) return;
   cizBekliyor = true;
   requestAnimationFrame(() => { cizBekliyor = false; ciz(); });
+}
+
+/** Etkileşim (pan/pinch/tekerlek) sürerken haritayı düşük kalitede çizer, ~180ms
+    sessizlikten sonra bir kez yüksek kalitede yeniden çizer. */
+let etkilesimde = false, etkilesimZamanlayici = null;
+function etkilesimIsaretle() {
+  etkilesimde = true;
+  clearTimeout(etkilesimZamanlayici);
+  etkilesimZamanlayici = setTimeout(() => { etkilesimde = false; ciz(); }, 180);
 }
 
 function yakinlas(k, cx, cy) {
