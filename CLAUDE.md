@@ -289,3 +289,7 @@ Kullanıcının baştan beri tercih ettiği tarz: **yavaş, sıra sıra, bir kon
 
    ⚠️ **Bölüm 1'in yırtıcı sistemi LİSTESİ iki kez hatalı çıktı** (Bölge 3 ve 5 "tek dominant" yazıyordu, ikisi de çoklu oldu). Kural doğru, liste yanlış: EE 100'de "düşük biyokütle" koşulu sağlanmıyor; kapı komşusu bölgelerde "yerleşik fauna" varsayımı geçmiyor.
 6. **Veri modeli + mobil uygulama** ← **ŞU AN BURADAYIZ.** Gereksinim tablosu `faz-12.md` sonunda (durum alanı, ayrılma düğümü, heterojenlik sınıfı, nesil süresi, faz/kapı alanları). ⚠️ ~780 hücrenin ~90’ı dolu — **seyreklik hata değil, veri**
+
+   **Uygulama:** HTML/CSS/JS, bağımlılıksız, PWA. `baslat.bat` → `http://localhost:8777`. GitHub'a **private** repo olarak gidecek (henüz gönderilmedi).
+   **Doğrulama:** `python tools/dogrula.py` — tür/görünüm/faz dosyalarının çapraz bütünlüğünü denetler. Her faz dosyasından sonra çalıştırılmalı.
+   **Veri doldurma durumu:** Faz 1 ✅ · Faz 2 ✅ · Faz 3-12 bekliyor. Tür kataloğu 107 (Faz 2'de `14-H` perissodaktil orman tarayıcısı eklendi — kararlar-10-13.md:83'te karara bağlanmış ama kataloğa girmemişti). Görünüm anlığı: 20.

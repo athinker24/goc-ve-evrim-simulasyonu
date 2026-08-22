@@ -40,6 +40,28 @@ body{
   font:11px/1 system-ui,sans-serif;color:#b6a189;background:rgba(20,16,13,.72);
   padding:6px 12px;border-radius:20px;pointer-events:none;transition:opacity .5s;
 }
+#anahtar{
+  position:absolute;left:8px;top:8px;z-index:3;max-width:min(74%,300px);
+  background:rgba(26,22,19,.93);border:1px solid #3f3226;border-radius:9px;
+  font:11px/1.45 system-ui,sans-serif;color:#a3907a;
+}
+#anahtar summary{padding:6px 11px;cursor:pointer;color:#c8b49a;list-style:none}
+#anahtar summary::-webkit-details-marker{display:none}
+#anahtar summary::before{content:"⚑ ";color:var(--vur2)}
+#anahtar[open] summary{border-bottom:1px solid #3a2e24}
+#anahtar-govde{padding:7px 11px 9px}
+.an-sat{display:flex;align-items:center;gap:6px;padding:2px 0}
+.an-sat b{color:#c8b49a;font-weight:600;white-space:nowrap}
+.an-sat i{flex:0 0 20px;height:0;border-top-width:2px;display:inline-block}
+.an-ayrac{border-top:1px solid #3a2e24;margin:6px 0}
+.an-r{
+  flex:0 0 18px;height:18px;border-radius:50%;text-decoration:none;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:rgba(28,23,19,.9);border:1px solid #4a3a2c;color:#a3907a;font-size:10px;font-weight:700;
+}
+.an-r.dolu{background:var(--vur);border-color:var(--vur);color:#1a1613}
+.an-r.ev{box-shadow:0 0 0 2px var(--vur2)}
+
 #rota-etiket{
   position:absolute;max-width:min(88%,380px);
   background:rgba(26,22,19,.96);border:1px solid var(--ciz);border-radius:10px;
@@ -150,6 +172,13 @@ h3{font-size:15px;margin:22px 0 8px;color:var(--vur2);
   padding:3px 10px;font:11px system-ui,sans-serif;color:#a3907a;cursor:pointer;
 }
 .zincir span.aktif{background:var(--vur);color:#1a1613;border-color:var(--vur2);font-weight:600}
+.zincir .etiketsiz{background:none;border:0;padding:3px 0;cursor:default;color:#7d6c58}
+.tur-satir.silik{opacity:.42}
+.ara{
+  width:100%;background:#241d17;border:1px solid #3f3226;border-radius:8px;color:var(--kag);
+  padding:10px 12px;font:14px system-ui,sans-serif;margin:2px 0 6px;
+}
+.ara:focus{outline:0;border-color:var(--vur)}
 
 /* ---------- anlatı (markdown) ---------- */
 #anlati-govde{font-size:15px}

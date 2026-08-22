@@ -5,7 +5,7 @@
 
 let W = null, SP = null, AP = null;
 const PH = {};                       // faz no -> delta dosyasi
-const S = { faz: 1, katman: 'bolge', ekran: 'harita', bolge: null, tur: null, gorunumFaz: null };
+const S = { faz: 1, katman: 'bolge', ekran: 'harita', bolge: null, tur: null, gorunumFaz: null, arama: '' };
 
 const $ = s => document.querySelector(s);
 const el = (t, c, h) => { const n = document.createElement(t); if (c) n.className = c; if (h != null) n.innerHTML = h; return n; };
@@ -39,7 +39,12 @@ async function yukle() {
 const faz = n => W.fazlar.find(f => f.no === (n == null ? S.faz : n));
 const bolge = id => W.bolgeler.find(b => b.id === id);
 const dugum = id => W.dugumler.find(d => d.id === id);
-const kapi = id => W.kapilar.find(k => k.id === id);
+function kapi(id) {
+  const k = W.kapilar.find(k => k.id === id);
+  if (k) return k;
+  const m = /^b(\d+)-b(\d+)$/.exec(id || '');            // ic sinirlar world.json'da kayitli degil
+  return m ? { ad: 'Bölge ' + m[1] + ' ↔ ' + m[2] + ' sınırı' } : null;
+}
 
 /** Bir bölgede, bir fazda mevcut türler. Roster türetilir; faz dosyaları sadece delta taşır. */
 function mevcut(bid, fz) {
@@ -84,7 +89,7 @@ const gorunumZinciri = tur => Object.entries(AP)
 const HB = 4096;
 let ctx, tuval, katmanImg = {}, maskeCtx = null, maskeBoy = 1024;
 let vw = 1, vx = 0, vy = 0, sigdirildi = false;                       // ölçek + kaydırma
-let rotalarEkran = [];                            // {rota, noktalar} — dokunma testi için
+let rotalarEkran = [], isaretEkran = [];          // dokunma testi için
 
 function haritaKur() {
   tuval = $('#tuval'); ctx = tuval.getContext('2d');
@@ -138,6 +143,36 @@ function ciz() {
   }
   if (S.bolge) bolgeVurgula(S.bolge);
   rotalariCiz();
+  bolgeIsaretleri();
+}
+
+/** Her bölgenin merkezine bir rozet: bu fazda kayıt var mı, evrim epizodu var mı.
+    Ekran pikseli sabit — yakınlaştırmadan bağımsız okunur kalır. */
+function bolgeIsaretleri() {
+  const P = PH[S.faz] || {}, bd = P.bolgeler || {};
+  const evrimli = new Set((P.hucreler || []).filter(h => h.evrim).map(h => h.bolge));
+  isaretEkran = [];
+  ctx.save();
+  ctx.font = '700 12px system-ui,sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  W.bolgeler.forEach(b => {
+    const [x, y] = m2e(b.merkez[0], b.merkez[1]);
+    const kayit = !!bd[String(b.id)], ev = evrimli.has(b.id), sec = S.bolge === b.id;
+    const r = kayit ? 13 : 10;
+    isaretEkran.push({ id: b.id, x: x, y: y, r: r + 6 });
+    if (ev) {                                          // dis halka = evrim epizodu
+      ctx.beginPath(); ctx.arc(x, y, r + 4, 0, 7);
+      ctx.strokeStyle = '#e0a860'; ctx.lineWidth = 2; ctx.stroke();
+    }
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 7);
+    ctx.fillStyle = kayit ? 'rgba(194,112,58,.92)' : 'rgba(28,23,19,.78)';
+    ctx.fill();
+    ctx.strokeStyle = sec ? '#efe6d6' : 'rgba(15,12,10,.8)';
+    ctx.lineWidth = sec ? 2.5 : 1.5; ctx.stroke();
+    ctx.fillStyle = kayit ? '#1a1613' : '#a3907a';
+    ctx.fillText(String(b.id), x, y + .5);
+  });
+  ctx.restore();
 }
 
 /** Seçili bölgeyi maskeden okuyup üstünü boyar. */
@@ -184,12 +219,23 @@ const ROTA_STIL = {
 function rotalariCiz() {
   rotalarEkran = [];
   const P = PH[S.faz]; if (!P || !P.rotalar) return;
+  // ayni dugum cifti (or. 14->15 ve 15->14) ust uste binmesin
+  const anahtar = rt => (rt.yol || []).slice().sort().join('>');
+  const adet = {}, sira = {};
+  P.rotalar.forEach(rt => { const k = anahtar(rt); adet[k] = (adet[k] || 0) + 1; });
   P.rotalar.forEach(rt => {
     const pts = (rt.yol || []).map(dugum).filter(Boolean).map(d => [d.x, d.y]);
     if (pts.length < 2) return;
-    rotalarEkran.push({ rota: rt, noktalar: pts });
+    const k = anahtar(rt); sira[k] = (sira[k] || 0) + 1;
+    const kay = (sira[k] - 1 - (adet[k] - 1) / 2) * 13;      // dik kaydirma, ekran pikseli
+    rotalarEkran.push({ rota: rt, noktalar: pts, kay: kay });
     const st = ROTA_STIL[rt.sonuc] || ROTA_STIL.yerlesti;
-    const ep = pts.map(p => m2e(p[0], p[1]));
+    let ep = pts.map(p => m2e(p[0], p[1]));
+    if (kay) {
+      const dx = ep[ep.length - 1][0] - ep[0][0], dy = ep[ep.length - 1][1] - ep[0][1];
+      const L = Math.hypot(dx, dy) || 1;
+      ep = ep.map(q => [q[0] - dy / L * kay, q[1] + dx / L * kay]);
+    }
     ctx.save();
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     // dış hat
@@ -275,9 +321,19 @@ function yakinlas(k, cx, cy) {
 }
 
 function dokun(px, py) {
-  // önce rota mı?
+  // önce bölge rozeti mi? (küçük ölçekte maskeye nişan almak zor)
+  for (const m of isaretEkran)
+    if (Math.hypot(px - m.x, py - m.y) < m.r) {
+      $('#rota-etiket').hidden = true; S.bolge = m.id; ciz(); return bolgeAc(m.id);
+    }
+  // sonra rota mı?
   for (const r of rotalarEkran) {
-    const ep = r.noktalar.map(p => m2e(p[0], p[1]));
+    let ep = r.noktalar.map(p => m2e(p[0], p[1]));
+    if (r.kay) {                                        // cizimdeki dik kaydirma ile ayni
+      const dx = ep[ep.length - 1][0] - ep[0][0], dy = ep[ep.length - 1][1] - ep[0][1];
+      const L = Math.hypot(dx, dy) || 1;
+      ep = ep.map(q => [q[0] - dy / L * r.kay, q[1] + dx / L * r.kay]);
+    }
     for (let i = 0; i < ep.length - 1; i++)
       if (nokUzak(px, py, ep[i], ep[i + 1]) < 14) return rotaGoster(r.rota, px, py);
   }
@@ -329,6 +385,18 @@ function bolgeAc(bid) {
   g.appendChild(rz);
   if (bd.ortu) g.appendChild(el('div', 'not', '<p>' + md(bd.ortu) + '</p>'));
 
+  // komşu bölgelere sıçrama
+  if (b.komsular && b.komsular.length) {
+    const ks = el('div', 'zincir');
+    ks.appendChild(el('span', 'etiketsiz', 'komşular:'));
+    b.komsular.forEach(k => {
+      const n = bolge(k); if (!n) return;
+      const c = el('span', null, k + ' · ' + n.ad);
+      c.onclick = () => bolgeAc(k); ks.appendChild(c);
+    });
+    g.appendChild(ks);
+  }
+
   if (bd.notlar && bd.notlar.length) {
     g.appendChild(el('h3', null, 'Faz ' + S.faz + ' notları'));
     bd.notlar.forEach(n => g.appendChild(el('div', 'not',
@@ -339,6 +407,25 @@ function bolgeAc(bid) {
     g.appendChild(el('div', 'bos', 'Bu fazda bu bölgede kayıtlı olay yok — duraklama. '
       + '(Bölüm 5.0: duraklama normdur, değişim istisnadır.)'));
   }
+
+  // bu fazda bu bölgeye değen rotalar
+  const rot = (P.rotalar || []).filter(r => (r.yol || []).includes('n-b' + bid));
+  if (rot.length) {
+    g.appendChild(el('h3', null, 'Bu fazdaki hareket (' + rot.length + ')'));
+    rot.forEach(r => {
+      const sp = SP[r.tur], son = (r.yol || []).slice(-1)[0] === 'n-b' + bid;
+      const st = ROTA_STIL[r.sonuc] || ROTA_STIL.yerlesti;
+      const row = el('div', 'tur-satir',
+        '<span class="nokta" style="background:' + st.renk + '"></span>'
+        + '<span class="ad">' + esc(sp ? sp.ad : r.tur)
+        + '<small>' + (son ? 'geldi' : 'buradan çıktı') + ' · ' + esc((kapi(r.kapi) || {}).ad || r.kapi)
+        + ' · ' + esc(r.mod || '') + '</small></span>'
+        + '<span class="kut" style="color:' + st.renk + '">' + esc(r.sonuc) + '</span>');
+      row.onclick = () => turAc(r.tur);
+      g.appendChild(row);
+    });
+  }
+
 
   // besin zinciri
   const tro = (P.trofik || {})[String(bid)];
@@ -414,12 +501,20 @@ function grafCiz(kenarlar, turler) {
     s += '<marker id="ok-' + t + '" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">'
        + '<path d="M0 0 L10 5 L0 10 z" fill="' + st.renk + '"/></marker>');
   s += '</defs>';
+  // ayni cift arasinda birden fazla kenar olabilir (or. les + rekabet) -> kavisi ayir
+  const cift = {};
+  kenarlar.forEach(k => { const c = [k.a, k.b].sort().join('|'); cift[c] = (cift[c] || 0) + 1; });
+  const ciftSira = {};
   kenarlar.forEach(k => {
     const a = yer[k.a], b = yer[k.b]; if (!a || !b) return;
+    const c = [k.a, k.b].sort().join('|');
+    ciftSira[c] = (ciftSira[c] || 0) + 1;
+    const kavis = 0.12 + (ciftSira[c] - 1) * 0.22;
     const st = KENAR_STIL[k.tip] || KENAR_STIL.avlanma;
     const sol = k.siddet === 'yok' ? 0.25 : (k.siddet === 'zayif' ? 0.45 : 1);
     const kal = k.siddet === 'guclu' ? 2.4 : (k.siddet === 'orta' ? 1.7 : 1.1);
-    const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2 - Math.abs(a[0] - b[0]) * 0.12;
+    const yatay = Math.abs(a[0] - b[0]) || 60;          // ayni satirdaki kenarlar da kavislensin
+    const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2 - yatay * kavis;
     s += '<path d="M' + a[0] + ' ' + a[1] + ' Q' + mx + ' ' + my + ' ' + b[0] + ' ' + b[1] + '" fill="none" stroke="'
       + st.renk + '" stroke-width="' + kal + '" stroke-dasharray="' + st.kesik + '" opacity="' + sol
       + '" marker-end="url(#ok-' + k.tip + ')"><title>' + esc((SP[k.a] ? SP[k.a].ad : k.a) + ' → ' + (SP[k.b] ? SP[k.b].ad : k.b)
@@ -441,6 +536,23 @@ function grafCiz(kenarlar, turler) {
   });
   return w;
 }
+function anahtarKur() {
+  const g = $('#anahtar-govde'); if (!g) return;
+  const sat = (renk, kesik, ad, aciklama) =>
+    '<div class="an-sat"><i style="border-top-color:' + renk + ';border-top-style:'
+    + (kesik ? 'dashed' : 'solid') + '"></i><b>' + ad + '</b> ' + aciklama + '</div>';
+  g.innerHTML =
+    sat(ROTA_STIL.yerlesti.renk, 0, 'yerleşti', 'kalıcı popülasyon kurdu')
+    + sat(ROTA_STIL['kaynak-kuyu'].renk, 1, 'kaynak-kuyu', 'kalıcı ama bağımsız değil — evrim sayacı işlemez')
+    + sat(ROTA_STIL.nabiz.renk, 1, 'M5 nabız', 'çevrimin bir yarısında girer, diğerinde çekilir')
+    + sat(ROTA_STIL.sondu.renk, 1, 'söndü', 'vardı, tutunamadı')
+    + sat(ROTA_STIL.durdu.renk, 1, 'geçemedi', 'kapıya ulaştı, filtreyi aşamadı')
+    + '<div class="an-ayrac"></div>'
+    + '<div class="an-sat"><u class="an-r dolu">5</u>bu fazda kayıt var</div>'
+    + '<div class="an-sat"><u class="an-r">5</u>kayıt yok — duraklama</div>'
+    + '<div class="an-sat"><u class="an-r dolu ev">5</u>evrim epizodu</div>';
+}
+
 const grafAciklama = () => el('div', 'graf-ac', Object.values(KENAR_STIL).map(st =>
   '<span><i style="border-top-style:' + (st.kesik ? 'dashed' : 'solid') + ';border-top-color:' + st.renk + '"></i>' + st.ad + '</span>').join(''));
 
@@ -573,19 +685,43 @@ function turListesi() {
   $('#baslik-ad').textContent = 'Türler';
   $('#baslik-alt').textContent = Object.keys(SP).length + ' tür · Faz ' + S.faz;
   const g = $('#tur-govde'); g.innerHTML = '';
-  const gruplar = {};
-  Object.entries(SP).forEach(([id, s]) => (gruplar[s.koken_bolge] = gruplar[s.koken_bolge] || []).push(id));
-  Object.keys(gruplar).map(Number).sort((a, b) => a - b).forEach(bid => {
-    const b = bolge(bid);
-    g.appendChild(el('h3', null, 'Bölge ' + bid + ' — ' + (b ? b.ad : '')));
-    gruplar[bid].sort((a, c) => SP[a].ad.localeCompare(SP[c].ad, 'tr')).forEach(id => {
-      const s = SP[id];
-      const r = el('div', 'tur-satir', '<span class="nokta d-yerlesik"></span><span class="ad">'
-        + esc(s.ad) + (s.ata ? ' <b style="color:#e0a860">✷</b>' : '')
-        + '<small>' + esc(s.sablon) + '</small></span><span class="kut">' + kutle(s.kutle_kg) + '</span>');
-      r.onclick = () => turAc(id); g.appendChild(r);
+
+  const ara = el('input', 'ara');
+  ara.type = 'search'; ara.placeholder = 'tür, şablon veya aile ara…';
+  ara.value = S.arama || '';
+  const liste = el('div', null, '');
+  g.append(ara, liste);
+
+  const ciz2 = () => {
+    const q = (S.arama || '').toLocaleLowerCase('tr').trim();
+    liste.innerHTML = '';
+    const uy = ([id, s]) => !q || (s.ad + ' ' + s.sablon + ' ' + s.aile + ' ' + s.kademe)
+      .toLocaleLowerCase('tr').includes(q);
+    const gruplar = {};
+    Object.entries(SP).filter(uy).forEach(([id, s]) =>
+      (gruplar[s.koken_bolge] = gruplar[s.koken_bolge] || []).push(id));
+    const bidler = Object.keys(gruplar).map(Number).sort((a, b) => a - b);
+    if (!bidler.length) { liste.appendChild(el('div', 'bos', 'Eşleşen tür yok.')); return; }
+    let n = 0;
+    bidler.forEach(bid => {
+      const b = bolge(bid);
+      liste.appendChild(el('h3', null, 'Bölge ' + bid + ' — ' + (b ? b.ad : '')));
+      const rost = mevcut(bid, S.faz);                 // tur basina degil, bolge basina bir kez
+      gruplar[bid].sort((a, c) => SP[a].ad.localeCompare(SP[c].ad, 'tr')).forEach(id => {
+        const s = SP[id]; n++;
+        const varMi = rost.has(id);
+        const r = el('div', 'tur-satir' + (varMi ? '' : ' silik'),
+          '<span class="nokta ' + (varMi ? 'd-yerlesik' : 'd-sondu') + '"></span><span class="ad">'
+          + esc(s.ad) + (s.ata ? ' <b style="color:#e0a860">✷</b>' : '')
+          + '<small>' + esc(s.sablon) + '</small></span><span class="kut">' + kutle(s.kutle_kg) + '</span>');
+        r.onclick = () => turAc(id); liste.appendChild(r);
+      });
     });
-  });
+    $('#baslik-alt').textContent = n + ' / ' + Object.keys(SP).length + ' tür · Faz ' + S.faz
+      + ' · soluk = bu fazda yok';
+  };
+  ara.oninput = () => { S.arama = ara.value; ciz2(); };
+  ciz2();
   g.scrollTop = 0;
 }
 
@@ -767,7 +903,7 @@ function fazSec(n) {
 
 async function baslat() {
   await yukle();
-  haritaKur(); fazSerit(); ekran('harita');
+  haritaKur(); anahtarKur(); fazSerit(); ekran('harita');
   $('#yukleniyor').classList.add('bitti');
   setTimeout(() => { const t = $('#harita-ipucu'); if (t) t.style.opacity = 0; }, 4000);
 

@@ -1521,6 +1521,25 @@
   "ayrilma_fazi": null,
   "ayrilma_bolgesi": null
  },
+ "14-H": {
+  "ad": "Perissodaktil orman tarayıcısı",
+  "sablon": "bağımsız perissodaktil ızgarası (tapir yakınsaması)",
+  "aile": "Perissodactyla (Küçük Kıta hattı)",
+  "kademe": "buyuk-otobur",
+  "kutle_kg": [
+   50,
+   60
+  ],
+  "nesil_yil": 3,
+  "koken_bolge": 14,
+  "ilk_faz": 0,
+  "d_skor": 4,
+  "e_skor": 6,
+  "ata": null,
+  "ayrilma_fazi": null,
+  "ayrilma_bolgesi": null,
+  "not": "Karar 13 · kararlar-10-13.md:83 — 14-D'nin ana avı. Faz 2'de 14→15 geçti."
+ },
  "15-A": {
   "ad": "Orman tabanı kemirgeni",
   "sablon": "Dinomys ızgarası",
