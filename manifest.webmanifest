@@ -2,11 +2,15 @@
   "name": "Göç ve Evrim Simülasyonu",
   "short_name": "Göç Sim",
   "start_url": ".",
+  "scope": ".",
   "display": "standalone",
   "background_color": "#131516",
   "theme_color": "#131516",
   "orientation": "any",
   "icons": [
-    { "src": "maps/region-mask-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
