@@ -1657,5 +1657,186 @@
   "en": "The same proboscidean, five phases and four regions on, now an intercontinental settler. 4,500-6,400 kg — smaller again, the constraint of a limited EE-10 peninsula. Since its northern origin it has lost a third of its mass in total. The sparse short coat of its Mediterranean-2 form is largely retained, since this peninsula's winter brings no snow either. The ears hold their earlier enlarged size, still needed for the peninsula's hot summer. The tusk wear pattern has shifted once more — now from levering sclerophyll maquis and oak branches. Skin wrinkling and dark slate tone unchanged. Pulling down an oak branch with its trunk on an opened maquis slope, herd around it — and this behaviour explains the thinning scrub behind it. Photorealistic wildlife photography, full body side view, herd visible.",
   "negatif": "Still NOT an African or Asian elephant: ears stay small-to-moderate (larger than the arctic form but never elephant fans), no shoulder wool curtain, tusks keep their spiral curve. NOT bare elephant skin — deeply wrinkled and cracked with sparse hair remaining. No snow, no tundra, no dense unbroken forest — dry Mediterranean maquis with visible browsing damage.",
   "kaynak": "faz-09.md#§3"
+ },
+ "b9-primat@10@9": {
+  "tur": "b9-primat",
+  "faz": 10,
+  "bolge": 9,
+  "onceki": "15-primat-gece@8@9",
+  "yapisal": {
+   "kutle_kg": [
+    0.6,
+    0.8
+   ],
+   "uzunluk_cm": [
+    20,
+    25
+   ],
+   "govde": "Morfoloji Faz 8'deki çöl-vaha formundan değişmedi — bu bir yapı değişimi değil bir kimlik değişimi. İnce, çevik, arka bacak ağırlıklı",
+   "gozler": "Devasa, öne bakan, koyu — çöl-vaha formunun büyümüş göz oranı korunuyor",
+   "kuyruk": "Tam kavrayıcı — ağırlık taşıyabiliyor, dik çalı örtüsünde beşinci uzuv",
+   "arka_uzuv": "Uzun; çalıdan çalıya sıçrama için",
+   "kurk": "Kısa, sık, yumuşak; renk kum-kayalık falez tonuna kaymış",
+   "durus": "Sisli bir lomas vahasında bir çalıya tutunmuş, artık Bölge 15'teki atasıyla asla melezleşemeyecek bir tür olarak"
+  },
+  "ortam": "Kıyı çölü, lomas sis vahası; dağınık çalı adacıkları, gece sisi, kayalık falez",
+  "tr": "Görünüşte hiçbir şey değişmedi — aynı ince, çevik, devasa gözlü, kavrayıcı kuyruklu gece primatı, Faz 8'deki çöl-vaha formuyla aynı ölçüde, aynı renkte, aynı oranlarda. Ama üç faz kesintisiz coğrafi izolasyondan sonra bu artık aynı tür değil: Bölge 15'teki atasal kış uykucusuyla bir daha asla melezleşemeyecek, bağımsız bir soy. Dört milyon yıllık simülasyonun ilk gerçek türleşmesi burada, morfolojinin hiç değişmediği bir anda gerçekleşti — değişen şey görünüş değil kimlik. Sisli bir lomas vahasında bir çalıya tutunmuş duruyor, kuyruğu dalı sarmış, gözleri karanlığı tarıyor.",
+  "en": "Nothing looks different — the same slender, agile, huge-eyed, prehensile-tailed night primate, at the same scale, same colour, same proportions as its Phase 8 desert-oasis form. But after three uninterrupted phases of geographic isolation this is no longer the same species: it can never again interbreed with the ancestral hibernator back in region 15 — an independent lineage now. The simulation's first true speciation happened here, at a moment when morphology did not change at all — what changed was identity, not appearance. Clinging to a shrub in a foggy lomas oasis, tail wrapped around the branch, eyes scanning the dark. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a lemur, NOT a galago, NOT a tarsier — broad nose, no toothcomb, eyes large but not tarsier-extreme. No forest canopy, no lush greenery — fog-desert scrub on a coastal cliff. Identical in appearance to its Phase 8 form; do not invent new morphological features that the text does not describe.",
+  "kaynak": "faz-10.md#§6"
+ },
+ "homotherium@10@13": {
+  "tur": "homotherium",
+  "faz": 10,
+  "bolge": 13,
+  "onceki": "homotherium@4@3",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    125,
+    138
+   ],
+   "kutle_kg": [
+    165,
+    220
+   ],
+   "govde": "+%10 (av büyüdü — artık hortumlu yavrusu, 200-500 kg). Ön beden kütlesi bir kez daha belirginleşti",
+   "kurk": "🔄 İNCELDİ — Akdeniz yazının sıcağına tolerans. Kış postu da Bölge 3'tekinden daha hafif",
+   "renk": "Zemin bir ton açıldı — kum-sarıdan Akdeniz kayalık-toprak tonuna, kısa yaz kürkünde daha da belirgin",
+   "disler_boynuzlar": "Değişmedi — geniş, yassı, testere dişli pala dişler, tamamlanmış geometri",
+   "sosyal": "🔴 GÖRSELE GRUP BAĞLAMI GEREKİYOR: 2-4 bireylik küçük bir grup, tek başına değil — bir hortumlu sürüsünden yavru ayırmak için",
+   "durus": "Açık bir Akdeniz otlağında, 2-4 bireylik grubuyla, uzaktaki bir hortumlu sürüsünü izlerken"
+  },
+  "ortam": "Akdeniz köprü-yakını otlağı; kısa ot, taşlık zemin, uzakta bir hortumlu sürüsü, sert kıyı ışığı",
+  "tr": "Aynı pala dişli kedi, ama artık bir kıta değiştirmiş hâlde ve yalnız değil. Yüz altmış beş-iki yüz yirmi kilo — biraz daha irileşti, çünkü avı büyüdü: artık hortumlu yavrusu, iki yüz-beş yüz kilo. Kürkü inceldi, Akdeniz yazının sıcağına tolerans için; kış postu da kuzeydeki hâlinden daha hafif. Rengi bir ton açıldı, kum-sarıdan Akdeniz kayalık-toprak tonuna kaydı. Pala dişleri değişmedi — geniş, yassı, testere dişli, tamamlanmış geometrisiyle. Ama en önemli değişim davranışında: artık tek başına değil, iki-dört bireylik küçük bir grup hâlinde geziyor, çünkü bir hortumlu sürüsünden yavru ayırmak tek başına yapılamaz — üç faz önce Bölge 3'te tam bu eksiklikten kaybetmişti. Açık bir Akdeniz otlağında, grubuyla, uzaktaki bir hortumlu sürüsünü izliyor.",
+  "en": "The same scimitar-toothed cat, but now on a different continent and no longer alone. 165-220 kg — slightly larger, because its prey has grown: now proboscidean calves, 200-500 kg. The coat has thinned for Mediterranean summer heat; the winter pelage is lighter than its northern form too. Ground colour has lightened a shade, from sandy-yellow toward Mediterranean rock-and-earth tone. The scimitar canines are unchanged — broad, flat, serrated, their geometry already finished. But the key change is behavioural: it now moves in a small group of 2-4 rather than alone, because separating a calf from a proboscidean herd cannot be done solo — three phases earlier, back in region 3, that exact deficiency had cost it the territory. Standing with its small group on an open Mediterranean grassland, watching a distant herd of proboscideans. Photorealistic wildlife photography, small group visible, full body side view.",
+  "negatif": "Still NOT Smilodon: BROAD, FLAT, SERRATED scimitars, a blade profile, never thin round sabres. NOT a lion, NOT a cheetah — no mane, short stubby tail. The back must slope from high shoulders to low hips, forebody heavier than hindquarters. This must show a SMALL GROUP of 2-4 animals, not a lone cat. No snow, no dense forest — open Mediterranean grassland near a proboscidean herd.",
+  "kaynak": "faz-10.md#§1.3"
+ },
+ "chasmaporthetes@10@13": {
+  "tur": "chasmaporthetes",
+  "faz": 10,
+  "bolge": 13,
+  "onceki": "chasmaporthetes@3@5",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    78,
+    88
+   ],
+   "kutle_kg": [
+    51,
+    65
+   ],
+   "renk": "🔴 ARKTİK BEYAZ-KREM KÜRK TAMAMEN GİTTİ. Yerine kumlu-benekli bir Akdeniz deseni: açık kum-bej zemin üzerinde düzensiz koyu kum-kahve lekeler, maki gölge-ışığında kırıcı",
+   "govde": "−%15 (Bölge 4 formuna göre). Daha küçük av havuzuna uygun daha hafif bir gövde",
+   "kurk": "İnceldi; Bölge 5/3 formlarının kalın kış postu gitti, Akdeniz'in ılıman kışına uygun kısa post kaldı",
+   "sosyal": "🔄 SÜRÜ KÜÇÜLDÜ — 5-10'dan 4-7'ye. Görsele orta boy bir grup gerekiyor, dev bir sürü değil",
+   "kafa": "Değişmedi — kısa yüz, dik alın, dar konik premolarlar, kemik kırıcı donanım hâlâ yok",
+   "durus": "Kayalık bir maki yamacında, 4-7 bireylik grubunun önünde, gündüz ışığında"
+  },
+  "ortam": "Akdeniz makisi ve otlak; taşlık zemin, bodur sert yapraklı çalı, parlak gündüz ışığı",
+  "tr": "Aynı koşucu sırtlan, ama artık tanınmaz bir renkte. Elli bir-altmış beş kilo, Bölge 4'teki atasına göre yüzde on beş küçüldü. En çarpıcı değişiklik renginde: arktik beyaz-krem kürk tamamen gitti, yerine açık kum-bej zemin üzerinde düzensiz koyu kum-kahve lekelerden oluşan bir Akdeniz deseni geldi — maki gölge-ışığında kırılan bir kamuflaj. Kürkü de inceldi; kalın kış postu gitti, Akdeniz'in ılıman kışına uygun kısa bir post kaldı. Sürüsü küçüldü, beş-ondan dört-yediye — daha küçük bir av havuzu daha küçük bir sürü istiyor. Kafası değişmedi: kısa yüz, dik alın, dar konik premolarlar, kemik kırıcı donanım hâlâ yok. Kayalık bir maki yamacında, dört-yedi bireylik grubunun önünde, parlak gündüz ışığında duruyor.",
+  "en": "The same cursorial hyaenid, but now in an unrecognisable colour. 51-65 kg, 15% smaller than its Region-4 ancestor. The most striking change is colour: the arctic white-cream coat is completely gone, replaced by a Mediterranean pattern of irregular dark sand-brown blotches on a pale sand-beige ground — camouflage that breaks against maquis dapple. The coat has thinned too; the heavy winter pelage is gone, leaving a short coat suited to a mild Mediterranean winter. Its pack has shrunk from 5-10 to 4-7 — a smaller prey pool calls for a smaller pack. The head is unchanged: short face, steep forehead, narrow conical premolars, still no bone-cracking apparatus. Standing at the head of its 4-7 strong pack on a rocky maquis slope, bright daylight. Photorealistic wildlife photography, pack visible, full body side view.",
+  "negatif": "NOT a spotted hyena: no neat round spots, no domed skull, no huge ears, no slump. NOT a striped hyena. NOT a wolf. Do not show white or cream fur anywhere — the arctic coat is fully gone, replaced by Mediterranean blotching. Show a moderate PACK of 4-7, not a lone animal and not a huge herd-sized group. No snow, no boreal setting — dry Mediterranean scrub in bright daylight.",
+  "kaynak": "faz-10.md#§2.1"
+ },
+ "11-D@0@11": {
+  "tur": "11-D",
+  "faz": 0,
+  "bolge": 11,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    40,
+    48
+   ],
+   "kutle_kg": [
+    25,
+    35
+   ],
+   "govde": "Uzun bacaklı ama koşucu değil — bir uzun mesafe yürüyücüsünün gövdesi. Orta uzunlukta, sarkık değil dik duruşlu",
+   "kafa": "Orta uzunlukta yüz, genelci dişler — hem kesici hem ezici, fırsatçı bir donanım",
+   "uzuvlar": "Uzun ve ince, dayanıklılık için; ayaklar orta boy, standart pençeler",
+   "kuyruk": "Orta uzunlukta, ince",
+   "kurk": "Kısa-orta, sık; kıyı nemine dayanıklı",
+   "renk": "Kum-gri kahve, karın daha açık; belirgin bir desen yok",
+   "durus": "Bir kıyı falezinin üstünde, gelgit çekilirken, aşağıya bakarken"
+  },
+  "ortam": "Batı kıyısı; kayalık falez, aşağıda gelgit havzası, upwelling sisi, geniş gökyüzü",
+  "tr": "Yirmi beş-otuz beş kiloluk bir metateryan — Bölge 11'in dominant karasal yırtıcısı, ama hiper-karnivor değil fırsatçı. Uzun bacaklı ama koşucu değil, bir uzun mesafe yürüyücüsünün gövdesi; orta uzunlukta ve dik duruşlu. Kafası orta uzunlukta, dişleri genelci — hem kesici hem ezici, karaya vuran deniz memelisinden yengeçe kadar her şeyi işleyebilen bir donanım. Bacakları uzun ve ince, dayanıklılık için; ayakları orta boy, standart pençeli. Kürkü kısa-orta ve sık, kıyı neminin ıslaklığına dayanıklı. Rengi kum-gri kahve, karnı daha açık, belirgin bir deseni yok. Bir kıyı falezinin üstünde, gelgit çekilirken aşağıya bakıyor.",
+  "en": "A 25-35 kg metatherian — Bölge 11's dominant terrestrial predator, but opportunistic rather than hyper-carnivorous. Long-legged but not a runner, the build of a long-distance walker; medium length, upright carriage. The head is medium-length with generalist teeth — cutting and crushing both, equipped to process anything from a stranded marine mammal to a crab. Legs long and slender for endurance; feet medium with standard claws. Short-to-medium dense coat resistant to coastal damp. Colour sand-grey-brown, paler belly, no strong pattern. Standing atop a coastal cliff as the tide recedes, looking down. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a canid, NOT a mustelid despite the ecological convergence — this is a metatherian, read the skull and dentition as marsupial-line generalist, not a fox or a mongoose. No spots, no stripes. No dense forest, no snow — open coastal cliff and tidal habitat.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md · Bölge 11"
+ },
+ "11-D@10@11": {
+  "tur": "11-D",
+  "faz": 10,
+  "bolge": 11,
+  "onceki": "11-D@0@11",
+  "yapisal": {
+   "kutle_kg": [
+    22,
+    30
+   ],
+   "uzuvlar": "🔄 Ayak tabanı GENİŞLEDİ ve YASTIKLANDI — ıslak kaya ve yosun üstünde tutunma için. Pençeler künt",
+   "govde": "Hafif küçüldü — artık iç kesimdeki büyük leşlere erişimi yok, kıyı kaynağına bağımlı",
+   "kafa": "Değişmedi — genelci diş sırası duruyor",
+   "kurk": "Daha sık ve yağlı — sürekli gelgit ıslaklığına karşı",
+   "renk": "Zemin koyulaştı — ıslak kayalık zeminde daha iyi kamufle olan koyu gri-kahve",
+   "durus": "Islak kayalık bir gelgit havzasında, yosunlu taşlar arasında, bir yengeç ararken"
+  },
+  "ortam": "Dar kıyı şeridi; ıslak kayalık gelgit havzası, yosun, sis, dalga sesi",
+  "tr": "Aynı metateryan, ama artık iç kesimin hayvanı değil — bir kıyı leşçil-uzmanı. Yirmi iki-otuz kilo, hafif küçüldü, çünkü artık iç kesimdeki büyük leşlere erişimi yok. En görünür değişiklik ayaklarında: tabanları genişledi ve yastıklandı, ıslak kaya ve yosun üstünde tutunmak için; pençeleri künt. Kürkü daha sık ve yağlı, sürekli gelgit ıslaklığına karşı. Rengi koyulaştı, ıslak kayalık zeminde daha iyi kamufle olan bir koyu gri-kahveye kaydı. Bu artık fırsatçılıktan zorunlu bir uzmanlığa dönüşüm — dominant karasal yırtıcı, dar bir kıyı şeridine sıkışmış bir gelgit uzmanı oldu. Islak kayalık bir gelgit havzasında, yosunlu taşlar arasında bir yengeç arıyor.",
+  "en": "The same metatherian, but no longer an animal of the interior — now a coastal scavenging specialist. 22-30 kg, slightly smaller, because it no longer has access to large carcasses inland. The most visible change is in the feet: the soles have broadened and padded for grip on wet rock and kelp, the claws blunted. The coat is denser and oilier, against constant tidal wetness. Colour has darkened toward a grey-brown that camouflages better against wet rock. This is a shift from opportunism to forced specialization — the once-dominant terrestrial predator now confined to a narrow coastal strip as a tidal specialist. Foraging among kelp-covered rocks in a wet tidal pool. Photorealistic wildlife photography, full body three-quarter view.",
+  "negatif": "NOT a canid, NOT a mustelid, NOT an otter — this stays a metatherian in skull and gait. No spots or stripes. No inland grassland or forest setting — this form is confined to wet coastal rock and tide pools, kelp visible.",
+  "kaynak": "faz-10.md#§2.3"
+ },
+ "13-C@0@13": {
+  "tur": "13-C",
+  "faz": 0,
+  "bolge": 13,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    140,
+    160
+   ],
+   "kutle_kg": [
+    400,
+    500
+   ],
+   "govde": "🔴 Göze yabancılık çok yüksek: at akrabası ama pençeli, gorille at arası bir siluet. **Ön bacaklar arka bacaklardan belirgin uzun** — sırt hattı öne yükseliyor, tersine eğik bir profil",
+   "uzuvlar": "Ayaklarda toynak YOK — büyük, künt PENÇELER. Yürürken parmak eklemleri üzerinde basıyor (knuckle-walking benzeri)",
+   "kafa": "Uzun, atsı bir kafa; ama boyun kısa ve kalın — bir at kafası bir goril gövdesinde",
+   "kuyruk": "Kısa ve kalın",
+   "kurk": "Orta uzunlukta, kaba; omuz ve ön bacakta daha yoğun",
+   "renk": "Koyu kahverengi-kızıl, karın daha açık",
+   "durus": "Arka ayakları üzerine oturmuş, ön pençeleriyle yüksek bir dalı aşağı kavramış, yaprak koparırken"
+  },
+  "ortam": "Akdeniz makisi; 2-4 m yüksekliğinde sert yapraklı çalı ve ağaççıklar, kuru yaz ışığı",
+  "tr": "Dört yüz-beş yüz kiloluk, bugün soyu tükenmiş bir chalicothere ızgarası — göze yabancılığı çok yüksek bir hayvan. At akrabası ama pençeli; gorille at arasında bir siluet. En çarpıcı özelliği duruşu: ön bacakları arka bacaklarından belirgin uzun, bu yüzden sırt hattı tersine eğik — omuzdan kalçaya değil, kalçadan omuza yükseliyor. Ayaklarında toynak yok, büyük ve künt pençeler var; yürürken parmak eklemleri üzerine basıyor. Kafası uzun ve atsı ama boynu kısa ve kalın. Kürkü orta uzunlukta ve kaba, omuz ve ön bacakta daha yoğun. Rengi koyu kahverengi-kızıl, karnı daha açık. Arka ayakları üzerine oturmuş, ön pençeleriyle yüksek bir dalı aşağı çekmiş, yaprak koparıyor — Akdeniz makisinin iki-dört metrelik en değerli yemine ulaşmanın tek yolu bu.",
+  "en": "A 400-500 kg chalicothere-grade form, extinct in reality today — an animal of very high visual strangeness. Related to horses but clawed; a silhouette between a gorilla and a horse. Its most striking feature is posture: the forelimbs are noticeably longer than the hindlimbs, so the back line rises in reverse — from hip to shoulder rather than shoulder to hip. The feet bear no hooves, only large blunt CLAWS, and it walks knuckling on them. The head is long and horse-like but the neck is short and thick. Coat medium-length and coarse, denser over shoulder and forelimb. Colour dark reddish-brown, paler belly. Sitting back on its haunches, hooking a high branch down with its forepaws to strip leaves — the only way to reach Mediterranean maquis's most valuable browse at 2-4 m. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a horse (has claws, not hooves, and a reversed back slope). NOT a ground sloth (head is horse-like, not blunt). NOT a gorilla despite the sitting posture — the head and neck read equine. The claws must be prominent and blunt, knuckle-walking stance visible. No open flat grassland — Mediterranean scrub with tall browse.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md · Bölge 13"
+ },
+ "13-C@10@13": {
+  "tur": "13-C",
+  "faz": 10,
+  "bolge": 13,
+  "onceki": "13-C@0@13",
+  "yapisal": {
+   "kutle_kg": [
+    200,
+    250
+   ],
+   "govde": "🔴 −%50 KÜTLE. Aynı tersine eğik siluet ama çok daha küçük ölçekte — daralan bir nişe sıkışmanın izi",
+   "disler_boynuzlar": "🔄 Diş yüzeyleri dikenli ve tanenli bitkiye uyum gösteriyor — hortumlunun tercih etmediği, daha sert ve daha az verimli bir besin kaynağı",
+   "uzuvlar": "Aynı büyük künt pençeler, orantılı olarak küçüldü",
+   "kurk": "Biraz daha kalın — güney eteği ormanının daha gölgeli, daha nemli ortamı için",
+   "renk": "Zemin koyulaştı — açık maki güneşinden kapalı orman gölgesine geçişin izi",
+   "durus": "Dik bir yamaçta, dikenli bir çalıya arka ayakları üzerine oturmuş uzanırken, tedirgin"
+  },
+  "ortam": "Güney eteği karışık ormanı ve dik yamaç; dikenli çalı, gölgeli zemin, seyrek ışık",
+  "tr": "Aynı at-goril arası chalicothere, ama artık yarı yarıya küçülmüş hâlde. İki yüz-iki yüz elli kilo — bir megaherbivor rekabetinden kaçarken kütlesinin yarısını kaybetti. Aynı tersine eğik siluet, aynı büyük künt pençeler, ama çok daha küçük ölçekte. Diş yüzeyleri dikenli ve tanenli bitkiye uyum gösteriyor — artık hortumlunun tercih etmediği, daha sert ve daha az verimli bir besin kaynağı yiyor. Kürkü biraz kalınlaştı, güney eteği ormanının daha gölgeli ortamı için. Rengi koyulaştı, açık maki güneşinden kapalı orman gölgesine geçişin izi. Dik bir yamaçta, arka ayakları üzerine oturmuş dikenli bir çalıya uzanıyor — tedirgin, çünkü artık en değerli yemi değil en ulaşılabilir yemi yiyor.",
+  "en": "The same horse-gorilla chalicothere, but now half its former size. 200-250 kg — it lost half its mass fleeing a megaherbivore's competition. Same reverse-sloped silhouette, same large blunt claws, but at a much smaller scale. The tooth surfaces show wear consistent with thorny, tannin-rich browse — no longer the mammoth's preferred forage, but a tougher, less rewarding fallback. The coat has thickened slightly for the shadier foothill forest. Colour has darkened, a trace of the move from open maquis sun to closed-forest shade. Sitting back on its haunches on a steep slope, reaching for a thorny shrub, visibly wary — it now eats the most accessible food rather than the most valuable. Photorealistic wildlife photography, full body three-quarter view.",
+  "negatif": "Still NOT a horse (claws not hooves, reverse back slope). NOT a ground sloth, NOT a gorilla. Keep the horse-like head and short thick neck. No open sunny maquis — this form lives in shaded foothill forest and steep terrain, thorny scrub visible.",
+  "kaynak": "faz-10.md#§3.2"
  }
 }

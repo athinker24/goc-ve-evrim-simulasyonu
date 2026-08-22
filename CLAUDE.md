@@ -292,5 +292,6 @@ Kullanıcının baştan beri tercih ettiği tarz: **yavaş, sıra sıra, bir kon
 
    **Uygulama:** HTML/CSS/JS, bağımlılıksız, PWA. `baslat.bat` → `http://localhost:8777`. GitHub'a **private** repo olarak gidecek (henüz gönderilmedi).
    **Doğrulama:** `python tools/dogrula.py` — tür/görünüm/faz dosyalarının çapraz bütünlüğünü denetler. Her faz dosyasından sonra çalıştırılmalı.
-   **Veri doldurma durumu:** **PERDE I TAMAM** (Faz 1-4 ✅) · Faz 5 ✅ · Faz 6 ✅ · Faz 7 ✅ · Faz 8 ✅ · Faz 9 ✅ · Faz 10-12 bekliyor. Tür kataloğu 107 (Faz 2'de `14-H` perissodaktil orman tarayıcısı eklendi — kararlar-10-13.md:83'te karara bağlanmış ama kataloğa girmemişti). Görünüm anlığı: 61.
+   **Veri doldurma durumu:** **PERDE I TAMAM** (Faz 1-4 ✅) · **PERDE II TAMAM** (Faz 5-10 ✅) · Faz 11-12 bekliyor. Tür kataloğu 107. Görünüm anlığı: 68.
+   ⚠️ Bölge 9'un türleşmesi (`b9-primat`, Faz 10) veride canlı işlendi: `cikis` ile atasal form (`15-primat-gece`) Bölge 9 rosterinden çıktı, `ilk_faz`/`ayrilma_bolgesi` mekanizması `b9-primat`'ı otomatik ekledi. Görünüm anlığı morfolojik olarak aynı kaldı (kimlik değişti, görünüş değişmedi) — `dogrula.py` bunu bir hata olarak görmüyor, kasıtlı.
    ⚠️ **Türleşme ürünlerinin `ilk_faz`'ı sıfır değil.** `vulpes-13` (Faz 12), `dev-leporid-guney`, `palaeocastor-kuzey/guney` (Faz 11) gibi türler erken faz dosyalarında KULLANILAMAZ. `dogrula.py` bunu yakalıyor.
