@@ -8,7 +8,7 @@
    internet/PC hic gerekmez, tek bir ziyaret her seyi tohumluyor.
    Faz listesi world.json'dan dinamik okunuyor; yeni faz eklendiginde bu
    dosyada degisiklik gerekmez. */
-const AD = 'goc-sim-v10';  // v10: telefonun geri tusu artik SPA ekranlari arasinda normal gezinir
+const AD = 'goc-sim-v11';  // v11: genel denetim -- tur listesi/faz bugu, rotasyonda harita ortalama, popstate dayaniklilik
 const ONBELLEK_ONCE = /\.(webp|png|jpg|woff2?)$/i;
 const KABUK = [
   './', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest',

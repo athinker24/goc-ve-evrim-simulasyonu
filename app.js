@@ -119,12 +119,17 @@ function haritaKur() {
   olaylar();
 }
 
+let sonBoyut = null;
 function boyutla() {
   if (!tuval) return;
   const r = tuval.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
   tuval.width = Math.max(1, r.width * d); tuval.height = Math.max(1, r.height * d);
   ctx.setTransform(d, 0, 0, d, 0, 0);
-  if (!sigdirildi && r.width > 2 && r.height > 2) { sigdir(); sigdirildi = true; }
+  // telefon dondurulup en-boy orani degisince (yatay<->dikey) haritayi yeniden ortala;
+  // klavye acilip kapanmasi gibi kucuk boy degisimlerinde kullanicinin pan/zoom'unu bozma
+  const donduruldu = sonBoyut && Math.sign(r.width - r.height) !== Math.sign(sonBoyut.w - sonBoyut.h);
+  if ((!sigdirildi || donduruldu) && r.width > 2 && r.height > 2) { sigdir(); sigdirildi = true; }
+  sonBoyut = { w: r.width, h: r.height };
   ciz();
 }
 
@@ -943,13 +948,16 @@ function konumIt() {
 }
 addEventListener('popstate', e => {
   geriDondurmede = true;
-  const st = e.state;
-  if (st && st.ekran === 'bolge' && st.bolge) bolgeAc(st.bolge);
-  else if (st && st.ekran === 'tur' && st.tur) turAc(st.tur);
-  else if (st && st.ekran === 'tur') turListesi();
-  else if (st && st.ekran === 'anlati') anlatiAc();
-  else { S.bolge = null; S.tur = null; ekran('harita'); ciz(); }
-  geriDondurmede = false;
+  try {
+    const st = e.state;
+    if (st && st.ekran === 'bolge' && st.bolge) bolgeAc(st.bolge);
+    else if (st && st.ekran === 'tur' && st.tur) turAc(st.tur);
+    else if (st && st.ekran === 'tur') turListesi();
+    else if (st && st.ekran === 'anlati') anlatiAc();
+    else { S.bolge = null; S.tur = null; ekran('harita'); ciz(); }
+  } finally {
+    geriDondurmede = false;          // ekran fonksiyonlarindan biri hata firlatsa bile bayrak takili kalmasin
+  }
 });
 
 function ekran(ad) {
@@ -984,6 +992,7 @@ function fazSec(n) {
   if (S.ekran === 'bolge' && S.bolge) bolgeAc(S.bolge);
   else if (S.ekran === 'anlati') anlatiAc();
   else if (S.ekran === 'tur' && S.tur) turAc(S.tur);
+  else if (S.ekran === 'tur') turListesi();          // tür listesindeyken faz degistirmek haritaya firlatmasin
   else ekran('harita');
 }
 
