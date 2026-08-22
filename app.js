@@ -136,7 +136,7 @@ function ciz() {
   if (!ctx) return;
   const r = tuval.getBoundingClientRect();
   ctx.clearRect(0, 0, r.width, r.height);
-  ctx.fillStyle = '#191410'; ctx.fillRect(0, 0, r.width, r.height);
+  ctx.fillStyle = '#101213'; ctx.fillRect(0, 0, r.width, r.height);
   const im = katmanImg[S.katman];
   if (im && im.complete) {
     ctx.imageSmoothingQuality = 'high';
@@ -163,14 +163,14 @@ function bolgeIsaretleri() {
     isaretEkran.push({ id: b.id, x: x, y: y, r: r + 6 });
     if (ev) {                                          // dis halka = evrim epizodu
       ctx.beginPath(); ctx.arc(x, y, r + 4, 0, 7);
-      ctx.strokeStyle = '#e0a860'; ctx.lineWidth = 2; ctx.stroke();
+      ctx.strokeStyle = 'rgba(92,196,186,.85)'; ctx.lineWidth = 1.6; ctx.stroke();
     }
     ctx.beginPath(); ctx.arc(x, y, r, 0, 7);
-    ctx.fillStyle = kayit ? 'rgba(194,112,58,.92)' : 'rgba(28,23,19,.78)';
+    ctx.fillStyle = kayit ? 'rgba(29,120,115,.92)' : 'rgba(25,29,30,.8)';
     ctx.fill();
-    ctx.strokeStyle = sec ? '#efe6d6' : 'rgba(15,12,10,.8)';
+    ctx.strokeStyle = sec ? '#5cc4ba' : 'rgba(12,14,15,.75)';
     ctx.lineWidth = sec ? 2.5 : 1.5; ctx.stroke();
-    ctx.fillStyle = kayit ? '#1a1613' : '#a3907a';
+    ctx.fillStyle = kayit ? '#eaf5f4' : '#8b9698';
     ctx.fillText(String(b.id), x, y + .5);
   });
   ctx.restore();
@@ -184,7 +184,7 @@ function bolgeVurgula(bid) {
   const oc = o.getContext('2d'), od = oc.createImageData(maskeBoy, maskeBoy);
   for (let i = 0, p = 0; i < d.length; i += 4, p += 4) {
     const hit = renkBolge(d[i], d[i + 1], d[i + 2]) === bid;
-    od.data[p] = 224; od.data[p + 1] = 168; od.data[p + 2] = 96; od.data[p + 3] = hit ? 70 : 0;
+    od.data[p] = 56; od.data[p + 1] = 164; od.data[p + 2] = 156; od.data[p + 3] = hit ? 58 : 0;
   }
   oc.putImageData(od, 0, 0);
   ctx.save(); ctx.imageSmoothingEnabled = false;
@@ -210,12 +210,12 @@ function bolgeAt(mx, my) {
 }
 
 const ROTA_STIL = {
-  yerlesti:      { renk: '#5d9d4b', kesik: null,     kalin: 5 },
-  'kaynak-kuyu': { renk: '#4a8dc8', kesik: [3, 9],   kalin: 4 },
-  nabiz:         { renk: '#e0a860', kesik: [12, 7],  kalin: 4 },
-  sondu:         { renk: '#a8463a', kesik: [8, 8],   kalin: 4 },
-  cekildi:       { renk: '#9c6a8a', kesik: [10, 5],  kalin: 4 },
-  durdu:         { renk: '#8a7360', kesik: [8, 8],   kalin: 3 },
+  yerlesti:      { renk: '#5cc4ba', kesik: null,       kalin: 2.6 },
+  'kaynak-kuyu': { renk: '#7aa8bd', kesik: [1, 6],     kalin: 2.2 },
+  nabiz:         { renk: '#bda87c', kesik: [14, 8],    kalin: 2.2 },
+  sondu:         { renk: '#b8827b', kesik: [7, 7],     kalin: 2.2 },
+  cekildi:       { renk: '#a494b0', kesik: [9, 6],     kalin: 2.2 },
+  durdu:         { renk: '#7d8788', kesik: [4, 6],     kalin: 1.9 },
 };
 
 function rotalariCiz() {
@@ -240,13 +240,14 @@ function rotalariCiz() {
     }
     ctx.save();
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-    // dış hat
-    ctx.setLineDash([]); ctx.strokeStyle = 'rgba(15,12,10,.85)';
-    ctx.lineWidth = st.kalin + 3.5; egri(ep); ctx.stroke();
-    // asıl çizgi
+    // yumusak golge — cizgiyi zeminden ayirir ama kontur cizmez
+    ctx.setLineDash([]); ctx.strokeStyle = 'rgba(10,12,13,.5)';
+    ctx.lineWidth = st.kalin + 2.4; ctx.globalAlpha = .8; egri(ep); ctx.stroke();
+    // asil cizgi
+    ctx.globalAlpha = .92;
     ctx.setLineDash(st.kesik || []); ctx.strokeStyle = st.renk;
     ctx.lineWidth = st.kalin; egri(ep); ctx.stroke();
-    ctx.setLineDash([]);
+    ctx.setLineDash([]); ctx.globalAlpha = 1;
     okUcu(ep[ep.length - 2], ep[ep.length - 1], st, rt.sonuc);
     ctx.restore();
   });
@@ -264,18 +265,20 @@ function egri(p) {
 }
 
 function okUcu(a, b, st, sonuc) {
-  const ang = Math.atan2(b[1] - a[1], b[0] - a[0]), L = 7 + st.kalin;
+  const ang = Math.atan2(b[1] - a[1], b[0] - a[0]), L = 5.5 + st.kalin * 1.6;
   ctx.save(); ctx.translate(b[0], b[1]); ctx.rotate(ang);
-  ctx.strokeStyle = 'rgba(15,12,10,.85)'; ctx.lineWidth = 4.5;
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  ctx.strokeStyle = 'rgba(10,12,13,.5)'; ctx.lineWidth = st.kalin + 2.2; ctx.globalAlpha = .8;
   if (sonuc === 'durdu' || sonuc === 'sondu') {          // ✕ — geçemedi / söndü
-    ctx.beginPath(); ctx.moveTo(-L * .6, -L * .6); ctx.lineTo(L * .6, L * .6);
-    ctx.moveTo(L * .6, -L * .6); ctx.lineTo(-L * .6, L * .6); ctx.stroke();
-    ctx.strokeStyle = st.renk; ctx.lineWidth = 2.5; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-L * .55, -L * .55); ctx.lineTo(L * .55, L * .55);
+    ctx.moveTo(L * .55, -L * .55); ctx.lineTo(-L * .55, L * .55); ctx.stroke();
+    ctx.globalAlpha = .92; ctx.strokeStyle = st.renk; ctx.lineWidth = st.kalin; ctx.stroke();
   } else {                                               // ok ucu
-    ctx.beginPath(); ctx.moveTo(-L, -L * .55); ctx.lineTo(0, 0); ctx.lineTo(-L, L * .55);
-    ctx.stroke(); ctx.strokeStyle = st.renk; ctx.lineWidth = 2.5; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(-L, -L * .5); ctx.lineTo(0, 0); ctx.lineTo(-L, L * .5);
+    ctx.stroke();
+    ctx.globalAlpha = .92; ctx.strokeStyle = st.renk; ctx.lineWidth = st.kalin; ctx.stroke();
   }
-  ctx.restore();
+  ctx.globalAlpha = 1; ctx.restore();
 }
 
 /* --------- dokunma / fare --------- */
@@ -356,7 +359,7 @@ function rotaGoster(rt, px, py) {
     nabiz: 'M5 nabız', sondu: 'söndü', cekildi: 'çekildi — bölgeyi kaybetti',
     durdu: 'geçemedi — kapıda durdu' }[rt.sonuc] || rt.sonuc;
   n.innerHTML = '<span class="kapat">✕</span><b>' + esc(s ? s.ad : rt.tur) + '</b><br>'
-    + '<span style="color:#a3907a;font-size:12px">' + esc(k ? k.ad : rt.kapi) + ' · ' + esc(rt.mod || '')
+    + '<span style="color:var(--kag2);font-size:12px">' + esc(k ? k.ad : rt.kapi) + ' · ' + esc(rt.mod || '')
     + ' · <b style="color:' + (ROTA_STIL[rt.sonuc] || {}).renk + '">' + esc(sonucAd) + '</b></span>'
     + (rt.not ? '<div style="margin-top:7px">' + esc(rt.not) + '</div>' : '')
     + '<div style="margin-top:9px"><button class="dug" data-tur="' + esc(rt.tur) + '">Tür sayfası ›</button></div>';
@@ -446,7 +449,7 @@ function bolgeAc(bid) {
     const d = h ? (h.durum || 'yerlesik') : 'yerlesik';
     const row = el('div', 'tur-satir',
       '<span class="nokta d-' + d + '"></span>'
-      + '<span class="ad">' + esc(s.ad) + (h && h.evrim ? ' <b style="color:#e0a860">◆</b>' : '')
+      + '<span class="ad">' + esc(s.ad) + (h && h.evrim ? ' <b style="color:var(--vur3)">◆</b>' : '')
       + '<small>' + esc(s.sablon) + '</small></span>'
       + '<span class="kut">' + kutle(h && h.kutle_kg ? h.kutle_kg : s.kutle_kg) + '</span>');
     row.onclick = () => turAc(id);
@@ -464,11 +467,11 @@ function bolgeAc(bid) {
 
 /* ---------- besin zinciri grafiği ---------- */
 const KENAR_STIL = {
-  avlanma:          { renk: '#a8463a', kesik: '',      ad: 'avlanma' },
-  les:              { renk: '#c2703a', kesik: '2 5',   ad: 'leş' },
-  rekabet:          { renk: '#4a6d8c', kesik: '7 5',   ad: 'rekabet' },
-  'habitat-etkisi': { renk: '#5d7d4b', kesik: '1 6',   ad: 'habitat etkisi' },
-  kleptoparazitizm: { renk: '#8a5a9c', kesik: '9 4',   ad: 'kleptoparazitizm' },
+  avlanma:          { renk: '#b8827b', kesik: '',      ad: 'avlanma' },
+  les:              { renk: '#bda87c', kesik: '2 6',   ad: 'leş' },
+  rekabet:          { renk: '#7aa8bd', kesik: '8 6',   ad: 'rekabet' },
+  'habitat-etkisi': { renk: '#7fa08c', kesik: '1 7',   ad: 'habitat etkisi' },
+  kleptoparazitizm: { renk: '#a494b0', kesik: '10 5',  ad: 'kleptoparazitizm' },
 };
 const KADEME_KAT = {
   'dominant-etobur': 0, 'buyuk-kus': 0, surungen: 0,
@@ -527,9 +530,9 @@ function grafCiz(kenarlar, turler) {
     const p = yer[id]; if (!p) return;
     const r = v.ozel ? 7 : Math.max(6, Math.min(17, 6 + Math.log10(1 + (v.kutle ? (v.kutle[0] + v.kutle[1]) / 2 : 10)) * 4));
     s += '<g class="gd" data-tur="' + esc(id) + '" style="cursor:pointer">'
-      + '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + r + '" fill="' + (v.ozel ? '#3a2e24' : '#c2703a')
-      + '" stroke="#1d1712" stroke-width="2"/>'
-      + '<text x="' + p[0] + '" y="' + (p[1] + r + 13) + '" text-anchor="middle" fill="#c8b49a" '
+      + '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + r + '" fill="' + (v.ozel ? '#2b3134' : '#1d7873')
+      + '" stroke="' + (v.ozel ? '#3a4245' : '#38a49c') + '" stroke-width="1.5"/>'
+      + '<text x="' + p[0] + '" y="' + (p[1] + r + 13) + '" text-anchor="middle" fill="#9aa4a6" '
       + 'font-family="system-ui,sans-serif" font-size="11">' + esc(v.ad.length > 22 ? v.ad.slice(0, 21) + '…' : v.ad) + '</text></g>';
   });
   s += '</svg>';
@@ -591,9 +594,9 @@ function turAc(id) {
     const yok = !!(h && h.degisim_yok);
     const c = el('div', null, String(f.no));
     c.style.cssText = 'flex:1;text-align:center;padding:7px 0;border-radius:6px;font:11px system-ui,sans-serif;cursor:pointer;'
-      + (dolu ? 'background:#c2703a;color:#1a1613;font-weight:700'
-        : yok ? 'background:#2b221b;color:#8a7360;border:1px dashed #4a3a2c'
-        : 'background:#241d17;color:#5f5142');
+      + (dolu ? 'background:var(--vur);color:#eaf5f4;font-weight:700'
+        : yok ? 'background:var(--yuz);color:var(--kag2);border:1px dashed var(--ciz)'
+        : 'background:var(--alt2);color:var(--sol)');
     c.title = dolu ? 'evrim epizodu' : (yok ? 'değişim yok — gerekçeli' : 'kayıt yok');
     c.onclick = () => { S.faz = f.no; fazSerit(); turAc(id); };
     tl.appendChild(c);
@@ -609,7 +612,7 @@ function turAc(id) {
     else if (h.degisim_yok) g.appendChild(el('div', 'evrim',
       '<div class="bas"><span class="rozet"><b>Faz ' + f.no + '</b> Bölge ' + h.bolge + '</span>'
       + '<span class="rozet">değişim yok</span></div><p style="margin:0;font-size:14px">'
-      + md(h.degisim_yok.gerekce) + '</p><span class="kay" style="display:block;margin-top:7px;font:10px system-ui;color:#7d6c58">'
+      + md(h.degisim_yok.gerekce) + '</p><span class="kay" style="display:block;margin-top:7px;font:10px system-ui;color:var(--sol)">'
       + esc(h.degisim_yok.kural) + '</span>'));
   });
 
@@ -656,26 +659,26 @@ function epizotKarti(h, f) {
     + (h.kutle_kg ? '<span class="rozet">' + kutle(h.kutle_kg) + '</span>' : '') + '</div>';
   (e.basamaklar || []).forEach(b2 => s += '<div class="basamak' + (b2.tamamlanmadi ? ' yarim' : '') + '">'
     + '<span class="no">' + b2.no + '</span><span><b>' + esc(b2.ad) + '</b> — ' + md(b2.metin) + '</span></div>');
-  if (e.besin_zinciri_etkisi) s += '<div class="basamak"><span class="no" style="background:#5d7d4b">≈</span>'
+  if (e.besin_zinciri_etkisi) s += '<div class="basamak"><span class="no" style="background:#4d7a68">≈</span>'
     + '<span><b>Besin zinciri</b> — ' + md(e.besin_zinciri_etkisi) + '</span></div>';
-  if (e.not) s += '<div class="basamak"><span class="no" style="background:#4a3a2c">i</span><span>' + md(e.not) + '</span></div>';
+  if (e.not) s += '<div class="basamak"><span class="no" style="background:var(--ciz)">i</span><span>' + md(e.not) + '</span></div>';
   return el('div', 'evrim', s);
 }
 
 function gorunumHtml(k, v) {
   let s = '<div class="gorunum"><h4>Faz ' + v.faz + ' · Bölge ' + v.bolge
-    + (v.onceki ? ' <span style="color:#7d6c58;font-weight:400">← ' + esc(v.onceki) + '</span>' : '') + '</h4>';
+    + (v.onceki ? ' <span style="color:var(--sol);font-weight:400">← ' + esc(v.onceki) + '</span>' : '') + '</h4>';
   if (v.yapisal) {
     s += '<div class="kunye">';
     for (const [a, b] of Object.entries(v.yapisal))
       if (Array.isArray(b)) s += '<span class="rozet"><b>' + esc(et(a)) + '</b> ' + esc(num(b[0]) + '-' + num(b[1])) + '</span>';
     s += '</div>';
     for (const [a, b] of Object.entries(v.yapisal))
-      if (!Array.isArray(b)) s += '<div style="font-size:13.5px;margin:3px 0"><b style="color:#a3907a">'
+      if (!Array.isArray(b)) s += '<div style="font-size:13.5px;margin:3px 0"><b style="color:var(--kag2)">'
         + esc(et(a)) + ':</b> ' + md(String(b)) + '</div>';
   }
   if (v.tr) s += '<p style="margin:11px 0 0;font-size:14.5px">' + md(v.tr) + '</p>';
-  if (v.ortam) s += '<p style="margin:8px 0 0;font-size:12.5px;color:#a3907a"><b>Ortam:</b> ' + md(v.ortam) + '</p>';
+  if (v.ortam) s += '<p style="margin:8px 0 0;font-size:12.5px;color:var(--kag2)"><b>Ortam:</b> ' + md(v.ortam) + '</p>';
   if (v.en) s += '<div class="en">' + esc(v.en) + '</div>';
   if (v.negatif) s += '<div class="neg"><b>NEGATİF —</b> ' + esc(v.negatif) + '</div>';
   s += '<div class="dugmeler"><button class="dug" data-kop>⧉ EN prompt kopyala</button>'
@@ -716,7 +719,7 @@ function turListesi() {
         const varMi = rost.has(id);
         const r = el('div', 'tur-satir' + (varMi ? '' : ' silik'),
           '<span class="nokta ' + (varMi ? 'd-yerlesik' : 'd-sondu') + '"></span><span class="ad">'
-          + esc(s.ad) + (s.ata ? ' <b style="color:#e0a860">✷</b>' : '')
+          + esc(s.ad) + (s.ata ? ' <b style="color:var(--vur3)">✷</b>' : '')
           + '<small>' + esc(s.sablon) + '</small></span><span class="kut">' + kutle(s.kutle_kg) + '</span>');
         r.onclick = () => turAc(id); liste.appendChild(r);
       });
