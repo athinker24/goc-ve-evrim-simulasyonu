@@ -1,0 +1,256 @@
+{
+ "faz": 11,
+ "not": "DELTA dosyasi. Kaynak: faz-11.md. PERDE III ACILIYOR — tam 100 kyr cevrimi, buzul normal hal.",
+
+ "bolgeler": {
+  "13": {
+   "durum": "yogun",
+   "ee": 10, "tur_ee": 1.3,
+   "ortu": "Csa/Csb Akdeniz; yarımada. On dört fazın en yoğun faunası.",
+   "notlar": [
+    {"baslik": "🔴 Köprü azami genişlikte (30 m) — ve on bir fazdır elenen hâlâ eleniyor",
+     "metin": "Faz 10'da 'kuru step uzmanları ilk kez geçebilir' tahmini yanlış çıktı. *Elasmotherium* ve üç parmaklı at **hâlâ geçemiyor.** Sebep: köprünün merkezi kuruyup step oluyor ama **iki ucu asla kuruyamıyor** — sahanlık her iki kıyıda da eğimin en düşük, en drenajsız yerinde bitiyor.",
+     "kaynak": "faz-11.md#§1.1, §1.2"},
+    {"baslik": "🔴 Bölüm 3'e eklenen kural: bir cephe üreyebildiği arazide ilerler",
+     "metin": "M1 nesil nesil üreyerek yayılır; bir bireyin bataklığı yürüyebilmesi hiçbir şey ifade etmiyor, cephenin ilerlemesi için orada **kurulmuş, üreyen bir popülasyon** gerekiyor. Kuru step zorunlusu bunu yapamaz. **Bu yüzden nem filtresi hiçbir zaman tamamen kalkmıyor** — on bir fazın en tekrarlanan bulgusu (nem, gizli ana filtre) burada kapanıyor: sekiz kez ölçüldü, sekizinde de nem eledi, ve şimdi neden hiç gevşemediği biliniyor.",
+     "kaynak": "faz-11.md#§1.2"},
+    {"baslik": "🔴 Köprü, onu eleyen şeyin kendisi olduğu için geçiliyor",
+     "metin": "Bataklık geyiği (Bölge 1, on bir fazdır hareketsiz) köprünün habitat tarifine (alçak, ağaçsız, sürekli ıslak, tuzlu-bataklık, soğuk) **birebir uyuyor.** Onun için köprü bir filtre değil bir yayılım alanı — cephesi eşiklerde yavaşlamıyor, en hızlı orada ilerliyor. *Vulpes alopecoides* de aynı rotadan geçti (E-skoru çok yüksek genelci).",
+     "kaynak": "faz-11.md#§1.3, §1.4"},
+    {"baslik": "🔒 Köprü on iki fazın tamamında %100 tek yönlü",
+     "metin": "Ters yön üçüncü kez denetlendi, üçüncü kez sıfır. Köprü yalnızca buzul maksimumunda açık, ve buzul maksimumu tanımı gereği kuzey faunasının genişlediği güney faunasının sıkıştığı andır. Kapı, kendini açan koşulla birlikte yönünü de belirliyor — gerçek GABI asimetrisine üçüncü bir kaynak: kapının fiziği.",
+     "kaynak": "faz-11.md#§1.5"},
+    {"baslik": "13-C öldü — ön elemenin öngördüğü ölüm",
+     "metin": "Faz 6'nın ön eleme mantığı tam bunu öngörmüştü: 41 kyr rejimi dar uzmanları eliyor, Perde III'ün stoğu zaten elenmiş bir stok. 13-C dar uzmandı ve rekabet altında daha da darlaştı (Faz 7'nin üç dar uzman karşılaştırmasında yönü 'daralan'dı). Üç faz sonra hesap görüldü. Simülasyonun yok oluş listesi: *Vishnuonyx* (Faz4), 16-C (Faz8), **11-E, 13-C (Faz11).**",
+     "kaynak": "faz-11.md#§4.3"},
+    {"baslik": "🔴 13-E gitti — üçüncü seçenek: DİREN, SÖN, GİT",
+     "metin": "13-E tabanına dayanmıştı (13-D tarafından tıkalı). Bölge 11'in yok oluşları orada bir kademe boşalttı, ve 13-E oraya göç etti. **Bölüm 5.6'ya düzeltme: tabana dayanan türün üç seçeneği var, üçüncüsü ancak komşuda boşalmış bir kademe varsa mümkün.** Kütlesi +%30 geri aldı (30-45→40-58 kg), meyve payı %60→%35'e düştü, alacakaranlığa döndü — iki fazlık gerilemeyi tek fazda geri aldı. Gevşemiş seçilim ilkesiyle birlikte çalışıyor: baskı kalkınca, o baskının ürettiği uyarlanma da kalkıyor.",
+     "kaynak": "faz-11.md#§5.2"},
+    {"baslik": "Bölge 13 patlaması ertelendi — valfi ölüler açtı",
+     "metin": "14 tür + 2 - 1 - 13-E'nin gidişi = 13 tür, Tür/EE hâlâ 1,3. Bölge 11'in iki kaybı (11-E öldü, 11-D relikt oldu) Bölge 13'ün taşma basıncını boşalttı. İki bölgenin krizi birbirinin çözümü oldu.",
+     "kaynak": "faz-11.md#§5.1"}
+   ]
+  },
+
+  "11": {
+   "durum": "bilesim-degisti",
+   "ee": 5,
+   "ortu": "Batı kıyısı; karası fakir, denizi upwelling ile zengin.",
+   "notlar": [
+    {"baslik": "🔴 11-E YOK OLDU — adacıklar kıyıya bağlandı",
+     "metin": "Faz 10'da kolonilerini kıyı açığındaki kayalıklara çekmişti. Deniz seviyesi −130 m'ye inince kıta sahanlığındaki her kaya çıkıntısı karaya bağlandı — bir adacık sadece etrafındaki su kadar adacıktır. Zamanlama en kötüsü: buzul çevrimin %85-90'ı (70-90 kyr) sığınak yok, buzularası toparlanma (10-30 kyr) yetmedi. **Öldüren şey *Chasmaporthetes* değil deniz seviyesiydi — göçmen sadece bekledi.** Sığınak kayması mekanizmasının dördüncü perdesi: bir sığınak, onu sığınak yapan koşul kalktığında tuzağa dönüşür.",
+     "kaynak": "faz-11.md#§4.1"},
+    {"baslik": "🔴 11-D ölmedi — relikt oldu, Karar 12'nin ilk ağır kaybı",
+     "metin": "Ana besin kaynağı (11-E kolonileri) yok oldu ama tek kaynağı değildi (deniz memelisi, yengeç, ölü balık). Kütle −%45 (25-35→14-19 kg) — dağınık düşük yoğunluklu bir kaynağı ancak küçük bir gövde çevirir. Tamamen yalnız, dar sis kıyısı şeridine sıkıştı, gelgit saatlerine mutlak bağımlı, azı dişleri ezici yönde. **Küçük Kıta'nın metateryan hattı ilk kez gerçekten kırıldı** — Bölge 11'in dominant yırtıcısı artık *Chasmaporthetes*, 11-D 14-19 kg'lık bir kıyı leşçili. Ölümle değil kademe düşüşüyle (Faz 9'un kuralı).",
+     "kaynak": "faz-11.md#§4.2"},
+    {"baslik": "13-E geldi — bileşim tamamen değişti",
+     "metin": "5 tür → 5 ama aynı beş değil: 11-E çıktı, 13-E girdi. Karasal dominant yırtıcı kademesi ve kıyı dışı arazinin tamamı 13-E'ye açıldı.",
+     "kaynak": "faz-11.md#§5.1"},
+    {"baslik": "Bölge 11 güneyi üçüncü dönüşüm odası olarak ilerliyor",
+     "metin": "*Chasmaporthetes*'in güney kolu su bağımsızlığı kazanıyor (sis ve avdan gelen nemle idare), kulaklar büyüyor, kürk açık renkleşiyor, gündüzden alacakaranlık-geceye kayıyor — Bölge 12 için gereken birinci koşul. Ama kapı açılmıyor: dönüşüm 1-2 faz daha istiyor, çöl kapısı sadece kısa buzularasında (%10-15) açık. **İki saat hâlâ ters fazda.**",
+     "kaynak": "faz-11.md#§6.1, §6.2"}
+   ]
+  },
+
+  "5": {
+   "durum": "ic-ayristi",
+   "ee": 100, "tur_ee": 0.14,
+   "ortu": "BSk step; buzulda üç kuşağa ayrışıyor — kuzey mamut stepi, orta step, güney yarı-çöl.",
+   "notlar": [
+    {"baslik": "🔴 Bölge 5 ilk kez kendi içinden tür üretti",
+     "metin": "Faz 8 §6.4'ün öngörüsü gerçekleşti: −130 m ve 70-90 kyr'lik buzullarda dünyanın %40'ı olan bu bölge üç kuşağa ayrıştı. Faz 8'in EE-çeşitlilik ayrımı burada tersine işliyor: **Bölge 5 ilk kez heterojen oluyor**, ve tür/EE 0,11→0,14'e çıktı — hâlâ dünyanın en düşüğü ama artış iklimden değil coğrafyanın kendi içinde çoğalmasından geliyor.",
+     "kaynak": "faz-11.md#§3.1, §3.3"},
+    {"baslik": "🔴 K4 engel değil MOTOR oldu — en beklenmeyen tür",
+     "metin": "*Palaeocastor* on bir fazdır K4 (kazıcı türler göç etmez) yüzünden hiç kıpırdamamıştı, hiç evrim satırı almamıştı. Kazıcı bir tür hiçbir zaman gen akışı yapmaz — Bölge 5 üç kuşağa ayrıldığında popülasyonları **zaten ayrıydı.** Bekleyecek bir izolasyon yoktu, izolasyon baştan beri vardı; eksik olan ayrışacak bir çevreydi. **On bir fazlık sıfır evrim, tek fazda üç türe döndü.**",
+     "kaynak": "faz-11.md#§3.2"},
+    {"baslik": "Dev leporid de bölünüyor — ama zayıf",
+     "metin": "Kuzey/güney formları ayrışıyor ama leporidler hareketli, kuşaklar arası gen akışı sürüyor. Alt tür seviyesi — tam tür ayrılması Faz 12'de.",
+     "kaynak": "faz-11.md#§3.2"}
+   ]
+  },
+
+  "2": {"durum": "turlesti", "notlar": [
+    {"baslik": "🔴 Proailurus ikiye bölündü",
+     "metin": "Batı vadi cebi (deniz etkili, en nemli, en kapalı orman) ile doğu iç cepleri (BSk step kenarı) arasındaki fark üç buzul boyunca birikip kırılma noktasını geçti. Batı formu artık ayrı tür: daha büyük, tam ağaçsıl, uzun kuyruklu, geniş pençeli, kuş ve ağaç kemirgeni avlıyor. Doğu formu (yarı-karasal, açık maki kenarı) atasal `proailurus` olarak kalıyor.",
+     "kaynak": "faz-11.md#§2.4"},
+    {"baslik": "İki tür daha verdi",
+     "metin": "Bataklık geyiği ve *Vulpes alopecoides* buradan köprüye geçti; kaynak popülasyonlar yerinde.",
+     "kaynak": "faz-11.md#§1.3, §1.4"}]},
+
+  "1": {"durum": "turlesti", "notlar": [
+    {"baslik": "🔴 Leptomeryx ikiye bölündü",
+     "metin": "Kuzey cep en yüksek ve en izole; buzulda tamamen kesiliyor. Ortaya çıkan form daha küçük (−%20), daha kısa bacaklı, kaçış stratejisi ani yön değiştirmeden **donup kalmaya** döndü (dar vadide koşacak yer yok). Diğer iki cep tek tür (`leptomeryx`) olarak kalıyor.",
+     "kaynak": "faz-11.md#§2.4"},
+    {"baslik": "Bataklık geyiği kolu güneye gitti, kaynak yerinde",
+     "metin": "On bir fazdır hareketsiz kalan tür ilk kez köprüye ulaştı — kaynak popülasyon Bölge 1'de sarsılmadı.",
+     "kaynak": "faz-11.md#§1.3"}]},
+
+  "4": {"durum": "zirve", "notlar": [
+    {"baslik": "EE 15 — tarihinin zirvesi",
+     "metin": "*Elasmotherium* azami güçte ama hâlâ kapalı kapının önünde — kuru step uzmanı, köprünün ıslak eşiklerini hiçbir zaman geçemiyor.",
+     "kaynak": "faz-11.md#§0.1"}]},
+
+  "9": {"durum": "sabit", "notlar": []},
+  "16": {"durum": "denge", "notlar": []},
+  "3": {"durum": "taban-zenginlesti", "notlar": []},
+  "6": {"durum": "taban-zenginlesti", "notlar": []},
+  "7": {"durum": "taban-zenginlesti", "notlar": []},
+  "8": {"durum": "taban-zenginlesti", "notlar": []},
+  "10": {"durum": "insan-baskisi-suruyor", "notlar": []},
+
+  "12": {"durum": "duvar-tutuyor", "notlar": [
+    {"baslik": "Dokunulmadı",
+     "metin": "Bölge 11 güneyinin dönüşümü ilerliyor ama kapı bu fazda da açılmadı.",
+     "kaynak": "faz-11.md#§6.2"}]},
+  "14": {"durum": "duvar-tutuyor", "notlar": []},
+  "15": {"durum": "duvar-tutuyor", "notlar": []}
+ },
+
+ "giris": [
+  {"bolge": 13, "tur": "bataklik-geyigi", "kaynak_bolge": 1, "kaynak_kalir": true},
+  {"bolge": 13, "tur": "vulpes-alopecoides", "kaynak_bolge": 3, "kaynak_kalir": true},
+  {"bolge": 11, "tur": "13-E", "kaynak_bolge": 13, "kaynak_kalir": false,
+   "not": "Diren-sön-git üçlüsünden üçüncüsü. Bölge 13'teki popülasyon tamamen taşındı."}
+ ],
+ "cikis": [],
+ "sondu": [
+  {"bolge": 11, "tur": "11-E",
+   "sebep": "🔴 Deniz seviyesi −130 m'ye inince sığınak adacıkları kıyıya bağlandı. Üç buzul boyunca (%85-90'ı) koloniler karaya açık ve savunmasız kaldı. Öldüren Chasmaporthetes değil deniz seviyesiydi."},
+  {"bolge": 13, "tur": "13-C",
+   "sebep": "🔴 Faz 6'nın ön eleme mantığının öngördüğü ölüm. Dar uzmanlık rekabet altında daha da daraldı (dikenli-tanenli bitki, dik yamaç) ve Bölge 13'ün iki yeni türü + zirvedeki mamut popülasyonu son darbeyi vurdu."}
+ ],
+
+ "hucreler": [
+  {"bolge": 13, "tur": "bataklik-geyigi", "durum": "yerlesik",
+   "form_adi": "kıyı sulak alanı formu", "kutle_kg": [600, 750], "gorunum": "bataklik-geyigi@11@13",
+   "evrim": {
+    "tetikleyici": ["T1", "T5"], "kapi": "kara-koprusu", "mod": "M1", "baski": "guclu",
+    "butce": "%20-40", "epizot_tipi": ["B1", "B4"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Turba bataklığından **kıyı sulak alanı ve nehir ağzına.** Bölge 13'te turba yok; işlev aynı, ortam farklı."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "**−%25** (880-1.100 → 600-750 kg). EE 10, ve Bölge 13'te on üç tür daha var."},
+     {"no": 4, "ad": "Oranlar", "metin": "Geniş, yayılabilen toynak korunuyor (yumuşak zemin) ama **boynuz kütlesi azalıyor** — kapalı turba ormanında değil açık kıyıda yaşıyor artık."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 13'ün büyük otobur kademesine ek — mamut ve *Euceratherium*'la farklı katmanda (sulak alan otu vs maki/dal).",
+    "not": "🔴 Köprü, onu eleyen şeyin kendisi olduğu için geçildi: on bir faz boyunca ıslaklık herkesi elerken bu hayvan için köprü bir filtre değil bir yayılım alanıydı."}},
+
+  {"bolge": 13, "tur": "vulpes-alopecoides", "durum": "yerlesik",
+   "form_adi": "Akdeniz formu", "kutle_kg": [4.3, 6.8], "gorunum": "vulpes-alopecoides@11@13",
+   "evrim": {
+    "tetikleyici": ["T5"], "kapi": "kara-koprusu", "mod": "M1", "baski": "orta",
+    "butce": "%10-25", "epizot_tipi": ["B1", "B4"],
+    "basamaklar": [
+     {"no": 2, "ad": "Esneklik", "metin": "Kalın kürk inceliyor; Akdeniz yazına tolerans."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "−%15."},
+     {"no": 5, "ad": "Diş", "metin": "Diyette meyve ve böcek payı artıyor (Akdeniz mevsimselliği)."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 13'ün küçük etobur/taban katmanına ek — yüksek E-skorlu genelci.",
+    "not": "İkinci geçen tür, aynı rota (bataklık geyiğiyle aynı fazda, farklı sebeple: genelci diyet ve hızlı üreme)."}},
+
+  {"bolge": 2, "tur": "proailurus-bati", "durum": "yerlesik",
+   "form_adi": "yeni tür", "gorunum": "proailurus-bati@11@2",
+   "evrim": {
+    "tetikleyici": ["T1"], "mod": "coğrafi izolasyon (refugia)", "baski": "yok — tür ayrılması",
+    "butce": "—", "epizot_tipi": ["türleşme"],
+    "basamaklar": [
+     {"no": 1, "ad": "Tür ayrılması", "metin": "Batı vadi cebi (deniz etkili, en nemli, en kapalı orman) üç buzul boyunca doğu ceplerinden ayrışıp kırılma noktasını geçti: daha büyük, tam ağaçsıl, uzun kuyruklu, geniş pençeli — kuş ve ağaç kemirgeni avlıyor."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 2'nin orman kanopisinde yeni bir küçük etobur — doğu formundan (yarı-karasal, yer kemirgeni/sürüngen avcısı) ekolojik olarak ayrışmış.",
+    "not": "🔴 Perde III'ün türleşme patlamasının ilk örneği. Nesil kuralı: 5-9 kg, ~2 yıl nesil, 80 kyr'de ~40.000 nesil — eşiğin üstünde."}},
+
+  {"bolge": 1, "tur": "leptomeryx-kuzey", "durum": "yerlesik",
+   "form_adi": "yeni tür", "gorunum": "leptomeryx-kuzey@11@1",
+   "evrim": {
+    "tetikleyici": ["T1"], "mod": "coğrafi izolasyon (refugia)", "baski": "yok — tür ayrılması",
+    "butce": "—", "epizot_tipi": ["türleşme"],
+    "basamaklar": [
+     {"no": 1, "ad": "Tür ayrılması", "metin": "En yüksek ve en izole cep, buzulda tamamen kesiliyor. Ortaya çıkan form daha küçük (−%20), daha kısa bacaklı, ve kaçış stratejisi ani yön değiştirmeden **donup kalmaya** döndü — dar vadide koşacak yer yok."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 1'in kapalı orman tabanında yeni, dar-vadi uzmanı bir form.",
+    "not": "Simülasyonun en eski izlenen refugia'sı (Faz 4'ten beri) nihayet ayrı tür verdi. Diğer iki cep atasal `leptomeryx` olarak kalıyor — eşikte olan tek cep bu."}},
+
+  {"bolge": 5, "tur": "palaeocastor-kuzey", "durum": "yerlesik",
+   "form_adi": "mamut stepi kolu", "gorunum": "palaeocastor-kuzey@11@5",
+   "evrim": {
+    "tetikleyici": ["T1"], "mod": "coğrafi izolasyon (K4 kazıcı)", "baski": "yok — tür ayrılması",
+    "butce": "—", "epizot_tipi": ["türleşme"],
+    "basamaklar": [
+     {"no": 1, "ad": "Tür ayrılması", "metin": "Kuzey kuşak (mamut stepi) ayrıştı: daha büyük, kalın kürklü, derin permafrost-üstü yuva — kısa yaz, uzun kışlık depo."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 5'in kuzey kuşağında yeraltı otobur kademesini dolduruyor — Zodiolestes için av tabanı burada da hazır.",
+    "not": "🔴 K4 on bir faz boyunca sadece bir engeldi; burada motor oldu — kazıcı popülasyonlar zaten ayrıydı, eksik olan ayrışacak çevreydi."}},
+
+  {"bolge": 5, "tur": "palaeocastor-guney", "durum": "yerlesik",
+   "form_adi": "yarı-çöl kolu", "gorunum": "palaeocastor-guney@11@5",
+   "evrim": {
+    "tetikleyici": ["T1"], "mod": "coğrafi izolasyon (K4 kazıcı)", "baski": "yok — tür ayrılması",
+    "butce": "—", "epizot_tipi": ["türleşme"],
+    "basamaklar": [
+     {"no": 1, "ad": "Tür ayrılması", "metin": "Güney kuşak (yarı-çöl) ayrıştı: daha küçük, açık renkli, çok daha derin yuva (ısı kaçışı), gececi."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 5'in güney kuşağında aynı kademeyi dolduruyor, farklı fizyolojiyle.",
+    "not": "Orta kuşak atasal `palaeocastor` formu (spiral yuva, koloni) olarak koruyor — üçe bölünmenin orta kolu."}},
+
+  {"bolge": 5, "tur": "dev-leporid", "durum": "yerlesik",
+   "evrim": null,
+   "degisim_yok": {"gerekce": "Kuzey/güney formları ayrışmaya başladı ama leporidler hareketli olduğu için kuşaklar arası gen akışı sürüyor — **alt tür seviyesinde kaldı**, tam tür ayrılması gerçekleşmedi.",
+    "kural": "Bölüm 5.12 — türleşme eşiği hareket kabiliyetine bağlı; hareketli türlerde gen akışı izolasyonu geciktirir"}},
+
+  {"bolge": 11, "tur": "11-D", "durum": "yerlesik",
+   "form_adi": "relikt formu", "kutle_kg": [14, 19], "gorunum": "11-D@11@11",
+   "evrim": {
+    "tetikleyici": ["T2"], "baski": "guclu", "butce": "%20-40", "epizot_tipi": ["B3"],
+    "basamaklar": [
+     {"no": 3, "ad": "Vücut boyu", "metin": "**−%45** (25-35 → 14-19 kg). Dağınık, düşük yoğunluklu bir kaynağı ancak küçük bir gövde çevirir."},
+     {"no": 1, "ad": "Davranış", "metin": "Tamamen yalnız; yayılım alanı **dar sis kıyısı şeridi.** Gelgit saatlerine mutlak bağımlılık."},
+     {"no": 5, "ad": "Diş", "metin": "Yengeç ve kabuklu payı artıyor → azı dişleri **ezici** yönde."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 11'in karasal dominant yırtıcı kademesini *Chasmaporthetes*'e tamamen bıraktı.",
+    "not": "🔴 Karar 12'nin ilk ağır kaybı — ölümle değil kademe düşüşüyle. Küçük Kıta'nın metateryan hattı ilk kez gerçekten kırıldı."}},
+
+  {"bolge": 11, "tur": "13-E", "durum": "yerlesik",
+   "form_adi": "geri yükselmiş form", "kutle_kg": [40, 58], "gorunum": "13-E@11@11",
+   "evrim": {
+    "tetikleyici": ["T5", "T6"], "kapi": "b13-b11", "mod": "M1", "baski": "guclu",
+    "butce": "%20-40", "epizot_tipi": ["B4"],
+    "basamaklar": [
+     {"no": 3, "ad": "Vücut boyu", "metin": "**+%30** (30-45 → 40-58 kg). İki faz önce kaybettiğini geri alıyor."},
+     {"no": 5, "ad": "Diş", "metin": "Meyve payı %60 → **%35.** Etoburluğa dönüş."},
+     {"no": 1, "ad": "Davranış", "metin": "Geceden **alacakaranlığa** geri — *Chasmaporthetes* orada da var ama 11-D artık rakip değil."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 11'in boşalan karasal orta-büyük av kademesine girdi.",
+    "not": "🔴 İronik: onu kademe düşüren *Chasmaporthetes*'ti; onu geri yükselten şey aynı *Chasmaporthetes*'in başka bir bölgede yaptığı yıkım (11-E/11-D'nin çöküşü). İki fazlık gerileme tek fazda geri alındı — gevşemiş seçilim: baskı kalkınca, ürettiği uyarlanma da kalkıyor."}}
+ ],
+
+ "trofik": {
+  "13": [
+   {"a": "chasmaporthetes", "b": "13-B", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "homotherium", "b": "mamut", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "vulpes-alopecoides", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "bataklik-geyigi", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta", "not": "sulak alan"},
+   {"a": "mamut", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu"},
+   {"a": "13-D", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "13-F", "b": "@taban", "tip": "avlanma", "siddet": "guclu"}
+  ],
+  "11": [
+   {"a": "chasmaporthetes", "b": "11-B", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "13-E", "b": "11-B", "tip": "avlanma", "siddet": "orta", "not": "🔴 boşalan karasal av kademesine yeni giren"},
+   {"a": "13-E", "b": "@taban", "tip": "avlanma", "siddet": "orta"},
+   {"a": "chasmaporthetes", "b": "13-E", "tip": "rekabet", "siddet": "zayif", "not": "zaman ekseniyle kısmi ayrışma — gündüz/alacakaranlık"},
+   {"a": "11-D", "b": "@kiyi", "tip": "les", "siddet": "guclu", "not": "🔴 tek kalan kaynak — yengeç, kabuklu, dağınık deniz kaynağı"},
+   {"a": "11-C", "b": "@taban", "tip": "avlanma", "siddet": "guclu"}
+  ]
+ },
+
+ "rotalar": [
+  {"id": "r11-bataklik-geyigi", "tur": "bataklik-geyigi",
+   "yol": ["n-b1", "n-b2-cep-b", "n-kapi-koprusu", "n-b13"], "kapi": "kara-koprusu", "mod": "M1",
+   "sonuc": "yerlesti", "not": "🔴 Köprü, onu eleyen şeyin kendisi olduğu için geçildi. On bir faz hareketsiz kalmış bir tür ilk hareketinde kıtayı geçti."},
+  {"id": "r11-vulpes", "tur": "vulpes-alopecoides",
+   "yol": ["n-b3", "n-kapi-23", "n-b2", "n-kapi-koprusu", "n-b13"], "kapi": "kara-koprusu", "mod": "M1",
+   "sonuc": "yerlesti", "not": "Yüksek E-skorlu genelci — köprü genişliğinden bağımsız olarak her fırsatta geçebilecek profildeydi."},
+  {"id": "r11-13e-11", "tur": "13-E",
+   "yol": ["n-b13", "n-kapi-1311", "n-b11-guney"], "kapi": "b13-b11", "mod": "M1",
+   "sonuc": "yerlesti", "not": "Diren-sön-git üçlüsünün üçüncü seçeneği: komşuda boşalmış bir kademe (11-D'nin çöküşü) buldu ve gitti. Bir bölgedeki yok oluş, komşu bölgedeki bir türü kurtardı."}
+ ]
+}

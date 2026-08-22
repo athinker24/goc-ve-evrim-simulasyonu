@@ -1838,5 +1838,255 @@
   "en": "The same horse-gorilla chalicothere, but now half its former size. 200-250 kg — it lost half its mass fleeing a megaherbivore's competition. Same reverse-sloped silhouette, same large blunt claws, but at a much smaller scale. The tooth surfaces show wear consistent with thorny, tannin-rich browse — no longer the mammoth's preferred forage, but a tougher, less rewarding fallback. The coat has thickened slightly for the shadier foothill forest. Colour has darkened, a trace of the move from open maquis sun to closed-forest shade. Sitting back on its haunches on a steep slope, reaching for a thorny shrub, visibly wary — it now eats the most accessible food rather than the most valuable. Photorealistic wildlife photography, full body three-quarter view.",
   "negatif": "Still NOT a horse (claws not hooves, reverse back slope). NOT a ground sloth, NOT a gorilla. Keep the horse-like head and short thick neck. No open sunny maquis — this form lives in shaded foothill forest and steep terrain, thorny scrub visible.",
   "kaynak": "faz-10.md#§3.2"
+ },
+ "bataklik-geyigi@11@13": {
+  "tur": "bataklik-geyigi",
+  "faz": 11,
+  "bolge": 13,
+  "onceki": "bataklik-geyigi@4@1",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    175,
+    190
+   ],
+   "kutle_kg": [
+    600,
+    750
+   ],
+   "govde": "−%25 (880-1.100 → 600-750 kg). Aynı derin göğüslü profil ama ölçek küçüldü — EE 10'luk sıkışık bir bölgede on üç türle paylaşılan kaynak",
+   "boynuz": "🔄 Açıklık küçüldü ve palet inceldi — kapalı turba ormanında değil açık kıyıda yaşıyor, gösteriş için geniş palet taşımanın enerji maliyeti artık karşılanmıyor",
+   "ayak": "Aşırı geniş yayılabilen toynaklar korunuyor — yumuşak kıyı sulak alan zemini de aynı çözümü istiyor",
+   "kurk": "İncelmiş — Akdeniz kışı kadar sert değil, içi boş yalıtım kılları kısalmış",
+   "renk": "Zemin bir ton açıldı — koyu kestane-griden orta kahveye",
+   "durus": "Bir nehir ağzı sulak alanında, diz boyu suda, boynuzları küçülmüş ama hâlâ geniş"
+  },
+  "ortam": "Akdeniz kıyı sulak alanı ve nehir ağzı; sazlık, durgun tatlı-tuzlu karışım su, açık gökyüzü",
+  "tr": "Aynı dev geyik, ama artık bir kıta ötede ve çok daha küçük. Altı yüz-yedi yüz elli kilo — yüzde yirmi beş küçüldü, EE onluk sıkışık bir bölgede on üç başka türle paylaşılan kaynağa karşılık. Boynuzlarının açıklığı küçüldü ve paleti inceldi, çünkü artık kapalı turba ormanında değil açık kıyıda yaşıyor — geniş bir palet taşımanın enerji maliyeti artık karşılanmıyor. Aşırı geniş yayılabilen toynakları korundu, çünkü yumuşak kıyı sulak alan zemini de aynı çözümü istiyor. Kürkü inceldi, Akdeniz kışı kuzeydeki kadar sert değil. Rengi bir ton açıldı, koyu kestane-griden orta kahveye. Bir nehir ağzı sulak alanında, diz boyu suda duruyor, boynuzları küçülmüş ama hâlâ geniş.",
+  "en": "The same colossal deer, but now a continent away and much smaller. 600-750 kg — 25% smaller, against a resource shared with thirteen other species in a crowded EE-10 region. The antler span has shrunk and the palm thinned, because it no longer lives in closed peat forest but on open coast — the energy cost of carrying a broad palm is no longer justified. The extremely broad splayable hooves remain, since soft coastal wetland ground calls for the same solution. The coat has thinned, Mediterranean winter not as harsh as the north. Colour has lightened a shade, from dark chestnut-grey to mid brown. Standing knee-deep in a river-mouth wetland, antlers smaller but still broad. Photorealistic wildlife photography, full body three-quarter view.",
+  "negatif": "NOT a moose: HORIZONTAL palmate antlers, smaller span than the ancestor but still broad and flat, never upswept paddles. No overhanging muzzle, no pendulous bell — hair beard on the throat instead. Broad splayed hooves must be visible. No peat bog, no dense forest, no snow — open Mediterranean coastal wetland.",
+  "kaynak": "faz-11.md#§1.3"
+ },
+ "vulpes-alopecoides@0@3": {
+  "tur": "vulpes-alopecoides",
+  "faz": 0,
+  "bolge": 3,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    38,
+    45
+   ],
+   "kutle_kg": [
+    5,
+    8
+   ],
+   "govde": "Klasik tilki oranları ama daha ağır kemikli ve daha kalın kürklü bir Pleyistosen formu — bir kızıl tilki ile bir kutup tilkisi arasında",
+   "kafa": "Sivri burunlu, dik üçgen kulaklar; genelci bir avcı-fırsatçı diş sırası",
+   "kuyruk": "Uzun ve çok gür, gövdenin yarısından fazlası — kışın vücuda sarılıp yalıtım sağlıyor",
+   "uzuvlar": "Orta uzunlukta, ince ama güçlü; kışın ayak tabanı sık kılla kaplı",
+   "kurk": "Çok kalın, çift katmanlı; yazın belirgin seyrelen bir alt yün",
+   "renk": "Kızıl-kahve sırt, beyaz karın ve çene, kuyruk ucu beyaz; kışın genel ton soluklaşıyor",
+   "durus": "Açık bir ova kenarında, kar üstünde, kulakları dik, bir kemirgen deliğini dinlerken"
+  },
+  "ortam": "Nemli kıta ovası kenarı; erken kış, ince kar, seyrek çalı, alçak güneş",
+  "tr": "Beş-sekiz kiloluk bir Pleyistosen tilkisi — klasik tilki oranlarında ama daha ağır kemikli ve daha kalın kürklü, bir kızıl tilki ile bir kutup tilkisi arasında bir yerde. Kafası sivri burunlu, kulakları dik üçgen; diş sırası genelci, fırsatçı bir avcı donanımı. Kuyruğu uzun ve çok gür, gövdesinin yarısından fazlası uzunlukta — kışın vücuda sarılıp yalıtım sağlıyor. Bacakları orta uzunlukta, ince ama güçlü, kışın ayak tabanları sık kılla kaplanıyor. Kürkü çok kalın ve çift katmanlı, yazın belirgin seyrelen bir alt yünü var. Rengi kızıl-kahve sırt, beyaz karın ve çene, kuyruk ucu beyaz. Açık bir ova kenarında, ince kar üstünde, kulakları dik, bir kemirgen deliğini dinliyor.",
+  "en": "A Pleistocene fox of 5-8 kg — classic fox proportions but heavier-boned and thicker-coated, somewhere between a red fox and an arctic fox. Pointed muzzle, erect triangular ears; a generalist opportunist dentition. The tail is long and very bushy, more than half the body length, wrapping around the body for insulation in winter. Legs medium-length, slender but strong, foot pads densely furred in winter. Coat very thick and double-layered, with a noticeably thinner undercoat in summer. Colour reddish-brown above, white belly and chin, white tail tip; overall tone paling in winter. Standing at the edge of an open plain on thin snow, ears erect, listening at a rodent burrow. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a modern red fox exactly — heavier-boned, thicker-coated, slightly more robust than the living species. NOT an arctic fox (retains reddish-brown colouring, does not turn pure white). No dense forest — open plain edge with scattered scrub.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 3"
+ },
+ "vulpes-alopecoides@11@13": {
+  "tur": "vulpes-alopecoides",
+  "faz": 11,
+  "bolge": 13,
+  "onceki": "vulpes-alopecoides@0@3",
+  "yapisal": {
+   "kutle_kg": [
+    4.3,
+    6.8
+   ],
+   "govde": "−%15. Aynı klasik tilki oranları, biraz daha hafif kemikli",
+   "kurk": "🔄 KALIN KIŞ POSTU GİTTİ. Akdeniz'in ılıman kışı için tek katmana yakın, çok daha kısa bir post kaldı",
+   "kuyruk": "Hâlâ gür ama kışlık yalıtım işlevi azaldı — daha çok denge ve iletişim için",
+   "disler_boynuzlar": "Diyette meyve ve böcek payı arttığının izi — kesici dişler biraz daha az keskin, azılar biraz daha geniş",
+   "renk": "Zemin koyulaştı — kar kamuflajına gerek kalmadığı için kızıl-kahve tonu daha doygun ve sürekli, mevsimsel soluklaşma azaldı",
+   "durus": "Kayalık bir maki yamacında, gündüz, düşmüş bir meyveyi kokluyor"
+  },
+  "ortam": "Akdeniz makisi; taşlık zemin, bodur çalı, sıcak gündüz ışığı",
+  "tr": "Aynı genelci tilki, ama artık kışı olmayan bir dünyada. Dört-altı buçuk kilo — yüzde on beş küçüldü. Kalın çift katmanlı kış postu gitti, yerine Akdeniz'in ılıman kışına yetecek çok daha kısa bir post kaldı. Kuyruğu hâlâ gür ama artık kışlık yalıtımdan çok denge ve iletişim için. Dişlerinde diyetteki artan meyve ve böcek payının izi var — kesiciler biraz daha az keskin, azılar biraz daha geniş. Rengi koyulaştı ve daha sürekli hâle geldi, çünkü kar kamuflajına ihtiyaç kalmadı, mevsimsel soluklaşma azaldı. Kayalık bir maki yamacında, gündüz, düşmüş bir meyveyi kokluyor.",
+  "en": "The same generalist fox, but now in a world without real winter. 4.3-6.8 kg — 15% smaller. The thick double winter coat is gone, replaced by a much shorter pelage sufficient for a mild Mediterranean winter. The tail is still bushy but now serves balance and signalling more than winter insulation. The teeth show a trace of the growing fruit-and-insect share in the diet — incisors a touch less sharp, molars a touch broader. Colour has deepened and become more constant year-round, since snow camouflage is no longer needed and seasonal paling has diminished. Sniffing a fallen fruit on a rocky maquis slope in daylight. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT an arctic fox, no white winter coat. Keep it clearly a fox — pointed muzzle, erect ears, bushy tail — just smaller and short-coated. No snow, no boreal setting — dry Mediterranean scrub in daylight.",
+  "kaynak": "faz-11.md#§1.4"
+ },
+ "proailurus-bati@11@2": {
+  "tur": "proailurus-bati",
+  "faz": 11,
+  "bolge": 2,
+  "onceki": "proailurus@0@2",
+  "yapisal": {
+   "kutle_kg": [
+    7,
+    11
+   ],
+   "uzunluk_cm": [
+    62,
+    78
+   ],
+   "govde": "Atasından biraz daha büyük ve daha uzun — tam ağaçsıl bir yaşama kaymanın izi",
+   "kuyruk": "🔄 DAHA DA UZADI — neredeyse gövdenin bir buçuk katı, kapalı kanopide sürekli denge için",
+   "uzuvlar": "🔄 Pençeler daha geniş ve daha kavraycı — kalın dal kabuğuna daha iyi tutunma",
+   "kafa": "Değişmedi — kısa yuvarlak ama uzun burunlu atasal plan",
+   "gozler": "Biraz daha büyük — kapalı kanopinin daha az ışıklı ortamı için",
+   "renk": "Zemin koyulaştı — sürekli nemli batı vadisinin daha karanlık ormanına uyum, kum-griden koyu zeytin-kahveye",
+   "durus": "Yüksek bir kanopi dalında, bir kuş yuvasına yaklaşırken, kuyruğu dal etrafında iki tur atmış"
+  },
+  "ortam": "Batı vadi cebi; sürekli nemli kapalı orman, yoğun kanopi, deniz etkili nem, alacakaranlık",
+  "tr": "Atasal *Proailurus*'a çok benzeyen ama artık ayrı bir tür — batı vadi cebinin üç buzul boyunca biriken izolasyonu kırılma noktasını geçti. Yedi-on bir kilo, atasından biraz daha büyük ve daha uzun. En görünür fark kuyruğunda: daha da uzadı, neredeyse gövdesinin bir buçuk katı — kapalı kanopide sürekli denge için. Pençeleri daha geniş ve daha kavrayıcı, kalın dal kabuğuna tutunmak için. Gözleri biraz büyüdü, kapalı kanopinin daha az ışıklı ortamı için. Rengi koyulaştı, kum-griden koyu zeytin-kahveye — sürekli nemli batı vadisinin daha karanlık ormanına uyum. Yüksek bir kanopi dalında, bir kuş yuvasına yaklaşıyor, kuyruğu dalın etrafına iki tur sarılmış.",
+  "en": "Very close to the ancestral Proailurus but now a separate species — three glacial cycles of accumulated isolation in the western valley pocket crossed the breaking point. 7-11 kg, slightly larger and longer than the ancestor. The most visible difference is the tail: lengthened further, nearly one and a half times body length, for constant balance in closed canopy. The claws are broader and more grasping, for gripping thick bark. The eyes have enlarged slightly for the dimmer light of closed canopy. Colour has darkened, from sand-grey to dark olive-brown — an adaptation to the permanently humid, darker forest of the western valley. High in a canopy branch, approaching a bird nest, tail wrapped twice around the bough. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a domestic cat or wildcat — body longer and lower, muzzle longer, tail far longer and now even more so than the ancestral form. NOT a genet or civet — must read as a cat: rounded head, forward-facing eyes, retractile claws. No open ground — this form is now fully arboreal, always shown in canopy.",
+  "kaynak": "faz-11.md#§2.4"
+ },
+ "leptomeryx-kuzey@11@1": {
+  "tur": "leptomeryx-kuzey",
+  "faz": 11,
+  "bolge": 1,
+  "onceki": "leptomeryx@0@1",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    40,
+    47
+   ],
+   "kutle_kg": [
+    8,
+    12
+   ],
+   "govde": "−%20 kütle. Aynı çömelmiş-yay gövde planı ama daha küçük ölçekte",
+   "uzuvlar": "🔄 DAHA KISA BACAKLI — atasının ince uzun bacakları kısaldı, dar vadi tabanında hız yerine ani duruş",
+   "renk": "Zemin koyulaştı — dar vadinin daha yoğun gölgesine uyum, zeytin-kahveden koyu kahve-siyaha",
+   "kuyruk": "Değişmedi — kısa, altı beyaz",
+   "kafa": "Değişmedi — boynuzsuz, hafifçe uzamış üst köpek dişleri (erkekte)",
+   "durus": "🔴 KOŞMUYOR — dar bir vadi tabanında tamamen donmuş, kaslar gergin, hareketsiz"
+  },
+  "ortam": "Dar, yüksek, izole bir iç vadi; yoğun gölge, kayalık duvarlar, dar patika, çok az açık alan",
+  "tr": "Atasal *Leptomeryx*'e yakın ama artık ayrı bir tür — en yüksek ve en izole cep buzul boyunca tamamen kesildi ve kırılma noktasını geçti. Sekiz-on iki kilo, atasından yüzde yirmi küçük. Bacakları belirgin kısaldı — atasının ince uzun bacakları burada işe yaramıyor, çünkü dar vadi tabanında koşacak yer yok. Ve bu, kaçış stratejisinin kökten değişmesiyle sonuçlandı: ani yön değiştirme yerine **tamamen donup kalma.** Rengi koyulaştı, dar vadinin yoğun gölgesine uyum, zeytin-kahveden koyu kahve-siyaha. Kafası ve kuyruğu değişmedi. Dar bir vadi tabanında, tamamen hareketsiz duruyor, kasları gergin — koşmak değil görünmez olmak stratejisi.",
+  "en": "Close to the ancestral Leptomeryx but now a separate species — the highest, most isolated pocket was completely cut off through the glacial cycle and crossed the breaking point. 8-12 kg, 20% smaller than the ancestor. The legs have shortened noticeably — the ancestor's slender long legs are useless here, because there is nowhere to run in a narrow valley floor. This drove a fundamental change in escape strategy: instead of instant direction-changing flight, it now FREEZES COMPLETELY. Colour has darkened, an adaptation to the dense shade of the narrow valley, from olive-brown to dark brown-black. Head and tail unchanged. Standing utterly motionless on a narrow valley floor, muscles tensed — a strategy of invisibility, not speed. Photorealistic wildlife photography, full body side view.",
+  "negatif": "Still NO HORNS and NO ANTLERS — essential. NOT a deer fawn. NOT a duiker, NOT a musk deer with prominent tusks. Legs must read visibly SHORTER than the ancestral form's. The pose must convey frozen stillness, not a running or alert stance. Narrow shaded valley floor only, no open ground.",
+  "kaynak": "faz-11.md#§2.4"
+ },
+ "palaeocastor@0@5": {
+  "tur": "palaeocastor",
+  "faz": 0,
+  "bolge": 5,
+  "yapisal": {
+   "kutle_kg": [
+    1,
+    2
+   ],
+   "uzunluk_cm": [
+    28,
+    35
+   ],
+   "govde": "Kompakt, tıknaz, kısa boyunlu bir kazıcı kemirgen — bir kunduzla bir dağ sıçanı arasında bir gövde, ama kunduzun yassı kuyruğu yok",
+   "kafa": "Geniş ve alçak, iri turuncu kesici dişler öne çıkık — sürekli kazma için aşınmaya dayanıklı",
+   "uzuvlar": "🔴 ÖN AYAKLAR KAZICI — kısa, çok kalın, dışa dönük, uzun düz künt pençeli. Arka ayaklar toprak fırlatmak için daha büyük ve düz tabanlı",
+   "kuyruk": "Kısa ve kıllı — kunduzun aksine yassı DEĞİL, yeraltı yaşamı için gereksiz",
+   "gozler": "Küçük; yeraltı yaşamına uygun indirgenmiş görüş",
+   "kurk": "Kısa, sık, toprak sürtünmesine dayanıklı",
+   "renk": "Kum-kahve, karnı biraz daha açık",
+   "durus": "Bir yuva girişinin ağzında, ön ayaklarıyla toprak eşelerken, yarı gövdesi delikte"
+  },
+  "ortam": "Kısa boy step; sıkı kuru toprak, dağınık spiral yuva girişleri, açık gökyüzü, öğle ışığı",
+  "tr": "Bir-iki kiloluk, kompakt ve tıknaz bir kazıcı kemirgen — bir kunduzla bir dağ sıçanı arasında bir gövde planı, ama kunduzun yassı kuyruğu yok. Kafası geniş ve alçak, iri turuncu kesici dişleri öne çıkık, sürekli kazmaya dayanıklı. Ön ayakları belirgin kazıcı: kısa, çok kalın, dışa dönük, uzun düz künt pençeli. Arka ayakları toprak fırlatmak için daha büyük ve düz tabanlı. Kuyruğu kısa ve kıllı — kunduzun aksine yassı değil, yeraltı yaşamında gereksiz. Gözleri küçük, yeraltı yaşamına uygun indirgenmiş görüş. Kürkü kısa, sık, toprak sürtünmesine dayanıklı. Rengi kum-kahve, karnı biraz daha açık. Bir yuva girişinin ağzında, ön ayaklarıyla toprak eşeliyor, yarı gövdesi delikte.",
+  "en": "A compact, stocky burrowing rodent of 1-2 kg — a body plan between a beaver and a marmot, but without the beaver's flattened tail. The head is broad and low with large orange incisors projecting forward, worn for constant digging. The forefeet are conspicuously fossorial: short, very thick, everted, with long straight blunt claws. The hindfeet are larger and flat-soled for kicking soil backward. The tail is short and furred — NOT flattened like a beaver's, unnecessary underground. Small eyes, reduced vision suited to a subterranean life. Short dense coat resistant to soil abrasion. Sand-brown colour, paler belly. At a burrow entrance, digging with its forefeet, half its body already in the hole. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a beaver: no flat paddle tail, no webbed hind feet, this is a terrestrial burrower not aquatic. NOT a prairie dog or marmot exactly — keep the heavier, more robust fossorial forelimb build. No water, no wetland — dry open steppe with burrow entrances.",
+  "kaynak": "fauna-duzeltmeleri-bolum6-sonrasi.md · Bölge 5"
+ },
+ "palaeocastor-kuzey@11@5": {
+  "tur": "palaeocastor-kuzey",
+  "faz": 11,
+  "bolge": 5,
+  "onceki": "palaeocastor@0@5",
+  "yapisal": {
+   "kutle_kg": [
+    1.5,
+    2.5
+   ],
+   "govde": "+%25 kütle — mamut stepinin daha zengin otlağı, ve uzun kışa hazırlık için depo yağı",
+   "kurk": "🔄 ÇOK DAHA KALIN — mamut stepinin sert kışı için yoğun alt yün",
+   "uzuvlar": "Kazıcı ön ayak yapısı korunuyor, biraz daha kalın",
+   "renk": "Koyulaştı — koyu kum-kahveden neredeyse kızıl-kahveye",
+   "durus": "Donmuş toprağın hemen üstünde, permafrost tabakasına yakın bir yuva ağzında, kürkü kabarık"
+  },
+  "ortam": "Mamut stepi; kısa sert ot, ince kar, permafrost yakını toprak, alçak kış güneşi",
+  "tr": "Atasal *Palaeocastor*'a yakın ama artık ayrı bir tür — kuzey kuşağın (mamut stepi) izolasyonu kırılma noktasını geçti. Bir buçuk-iki buçuk kilo, atasından yüzde yirmi beş iri — mamut stepinin daha zengin otlağı ve uzun kışa hazırlık için depo yağı sayesinde. Kürkü çok daha kalın, mamut stepinin sert kışı için yoğun bir alt yün taşıyor. Kazıcı ön ayak yapısı korunuyor, sadece biraz daha kalın. Rengi koyulaştı, koyu kum-kahveden neredeyse kızıl-kahveye. Yuvası donmuş toprağın hemen üstünde, permafrost tabakasına yakın — kısa yaz, uzun kışlık depo demek.",
+  "en": "Close to the ancestral Palaeocastor but now a separate species — the isolation of the northern belt (mammoth steppe) crossed the breaking point. 1.5-2.5 kg, 25% larger than the ancestor, thanks to mammoth steppe's richer pasture and fat reserves for a long winter. The coat is much thicker, carrying a dense undercoat for mammoth steppe's harsh winter. The fossorial forefoot structure is retained, just a little heavier. Colour has darkened, from sand-brown to near reddish-brown. Its burrow sits just above frozen ground, close to the permafrost layer — a short summer, a long winter store. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a beaver — no flat tail, no aquatic adaptation. Keep the short thick digging forelimbs and blunt claws. No summer grassland — this form belongs to cold mammoth-steppe with thin snow and frozen ground.",
+  "kaynak": "faz-11.md#§3.2"
+ },
+ "palaeocastor-guney@11@5": {
+  "tur": "palaeocastor-guney",
+  "faz": 11,
+  "bolge": 5,
+  "onceki": "palaeocastor@0@5",
+  "yapisal": {
+   "kutle_kg": [
+    0.7,
+    1.2
+   ],
+   "govde": "−%30 kütle — yarı-çölün kıt kaynağına karşılık daha küçük gövde, daha az bakım maliyeti",
+   "kurk": "İnceldi — sıcak, kısa post",
+   "gozler": "Biraz büyüdü — gece aktivitesine geçişin izi",
+   "renk": "Açıldı — açık kum-bej, yarı-çölün açık zeminine kamuflaj",
+   "durus": "Alacakaranlıkta bir yuva girişinde, çok derin bir deliğin ağzında, çevreyi kolaçan ederken"
+  },
+  "ortam": "Yarı-çöl; seyrek kuru ot, açık kum-taş zemin, alacakaranlık, uzun gölgeler",
+  "tr": "Atasal *Palaeocastor*'a yakın ama artık ayrı bir tür — güney kuşağın (yarı-çöl) izolasyonu kırılma noktasını geçti. Yetmiş yüz-bin iki yüz gram, atasından yüzde otuz küçük — yarı-çölün kıt kaynağına karşılık daha küçük gövde daha az bakım maliyeti demek. Kürkü inceldi, sıcağa uygun kısa bir post. Gözleri biraz büyüdü, gece aktivitesine geçişin izi. Rengi açıldı, açık kum-bej — yarı-çölün açık zeminine kamuflaj. Ve yuvası çok daha derin, ısı kaçışı için. Alacakaranlıkta bir yuva girişinde, çevreyi kolaçan ediyor.",
+  "en": "Close to the ancestral Palaeocastor but now a separate species — the isolation of the southern belt (semi-desert) crossed the breaking point. 0.7-1.2 kg, 30% smaller than the ancestor — in a resource-scarce semi-desert, a smaller body costs less to maintain. The coat has thinned to a short pelage suited to heat. The eyes have enlarged slightly, a mark of the shift toward nocturnal activity. Colour has lightened to pale sand-beige, camouflage against open desert ground. Its burrow runs much deeper, for heat escape. At a burrow entrance at dusk, scanning its surroundings. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a beaver — no flat tail, no aquatic build. Keep the short thick digging forelimbs. No lush grassland — pale open semi-desert ground, dusk light, long shadows.",
+  "kaynak": "faz-11.md#§3.2"
+ },
+ "11-D@11@11": {
+  "tur": "11-D",
+  "faz": 11,
+  "bolge": 11,
+  "onceki": "11-D@10@11",
+  "yapisal": {
+   "kutle_kg": [
+    14,
+    19
+   ],
+   "govde": "🔴 −%45 KÜTLE DAHA. Gövde belirgin küçüldü — dağınık, düşük yoğunluklu bir kaynağı ancak küçük bir gövde çevirebiliyor",
+   "kafa": "🔄 Azı dişleri daha da genişledi ve düzleşti — EZİCİ yönde, yengeç kabuğu ve kabuklu deniz ürünü kırmak için",
+   "uzuvlar": "Faz 10'daki geniş yastıklı ayak tabanı korunuyor, orantılı olarak küçüldü",
+   "kurk": "Değişmedi — sık ve yağlı",
+   "renk": "Koyu gri-kahve tonu korunuyor",
+   "durus": "Islak bir kayalık gelgit havzasında, tek başına, bir yengeği kırarken — çevrede başka birey yok"
+  },
+  "ortam": "Dar sis kıyısı şeridi; ıslak kayalık gelgit havzası, sürekli sis, dalga sesi, tenha",
+  "tr": "Aynı metateryan, ama artık bir relikt. On dört-on dokuz kilo — bir kez daha küçüldü, çünkü ana besin kaynağı (11-E kolonileri) tamamen yok oldu ve geriye kalan dağınık, düşük yoğunluklu deniz kaynağını (yengeç, kabuklu, ölü balık) ancak küçük bir gövde çevirebiliyor. Azı dişleri daha da genişledi ve düzleşti, ezici yönde — kabuk kırmak için. Ayak tabanları hâlâ geniş ve yastıklı. Kürkü ve rengi değişmedi. Artık tamamen yalnız, dar bir sis kıyısı şeridine sıkışmış, gelgit saatlerine mutlak bağımlı. Islak bir kayalık gelgit havzasında, tek başına, bir yengeği kırıyor — çevrede başka birey yok.",
+  "en": "The same metatherian, but now a relict. 14-19 kg — smaller again, because its primary food source (11-E's colonies) vanished entirely, and the remaining scattered, low-density marine resource (crab, shellfish, dead fish) can only support a small body. The molars have broadened and flattened further, toward crushing, for cracking shells. The broad padded foot soles from the previous phase remain. Coat and colour unchanged. Now entirely solitary, confined to a narrow fog-bound coastal strip, absolutely dependent on tidal timing. Alone in a wet rocky tide pool, cracking a crab — no other individual in sight. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a canid, NOT a mustelid, NOT an otter — stays a metatherian in skull and gait. No spots or stripes. Must read as solitary and marginal, not thriving — show it alone, on a narrow strip of wet rock, kelp and fog, no other animals nearby.",
+  "kaynak": "faz-11.md#§4.2"
+ },
+ "13-E@11@11": {
+  "tur": "13-E",
+  "faz": 11,
+  "bolge": 11,
+  "onceki": "13-E@9@13",
+  "yapisal": {
+   "kutle_kg": [
+    40,
+    58
+   ],
+   "govde": "🔴 +%30 KÜTLE — iki fazlık küçülmeyi tek fazda geri aldı. Gövde yeniden dolgunlaştı, dominant yırtıcı ölçeğine döndü",
+   "kafa": "🔄 Diş sırası tekrar etobur yönüne kaydı — kesici uçlar keskinleşti, ezici azı payı azaldı (meyve %60→%35)",
+   "gozler": "Küçüldü — tam gececi olmaktan alacakaranlığa dönüşün izi",
+   "kurk": "Değişmedi — kısa-orta, sık",
+   "renk": "Zemin açıldı — kapalı orman gölgesinden Bölge 11'in daha açık kıyı-step karışımına, koyu zeytin-kahveden orta zeytin-griye",
+   "durus": "Açık bir kıyı stepinde, alacakaranlıkta, bir av izini takip ederken — yeniden bir dominant yırtıcının duruşu"
+  },
+  "ortam": "Bölge 11 iç kesimi; açık kıyı stepi, dağınık çalı, alacakaranlık, deniz sisi uzakta",
+  "tr": "Aynı sparassodont, ama iki fazlık bir gerilemeyi tek fazda geri almış hâlde. Kırk-elli sekiz kilo — Bölge 13'teki kademe düşüşünden önceki ağırlığına yakın, +%30. Gövdesi yeniden dolgunlaştı. Diş sırası tekrar etobur yönüne kaydı: kesici uçlar keskinleşti, ezici azı payı azaldı — meyve ve omurgasız payı yüzde altmıştan yüzde otuz beşe düştü. Gözleri küçüldü, tam gececi olmaktan alacakaranlığa dönüşün izi. Rengi açıldı, kapalı orman gölgesinden Bölge 11'in daha açık kıyı-step karışımına, koyu zeytin-kahveden orta zeytin-griye. Açık bir kıyı stepinde, alacakaranlıkta, bir av izini takip ediyor — yeniden bir dominant yırtıcının duruşuyla.",
+  "en": "The same sparassodont, but having reversed two phases of decline in a single one. 40-58 kg — close to its pre-decline weight from Bölge 13, up 30%. The body has filled out again. The dentition has shifted back toward carnivory: cutting cusps sharpened, crushing molar share reduced — fruit and invertebrate share dropped from 60% to 35%. The eyes have shrunk, a trace of the shift from full nocturnality back to dusk activity. Colour has lightened, from closed-forest dark olive-brown to Bölge 11's more open coastal-steppe mid olive-grey. Tracking prey across open coastal steppe at dusk, once again carrying itself like a dominant predator. Photorealistic wildlife photography, full body three-quarter view.",
+  "negatif": "NOT a hyena, NOT a mustelid, NOT a felid — generalist metatherian dentition, compact body. No spots or stripes. No closed dark forest — this form is back in open coastal steppe at dusk, carrying itself confidently, not subordinate.",
+  "kaynak": "faz-11.md#§5.2"
  }
 }
