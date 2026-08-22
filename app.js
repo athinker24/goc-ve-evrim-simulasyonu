@@ -623,8 +623,8 @@ function md(t, blok) {
     if (/^\s*\|/.test(ln)) {
       const h = ln.trim().replace(/^\||\|$/g, '').split('|');
       if (h.every(c => /^[\s:-]+$/.test(c))) continue;
-      const et = tbl === null ? 'th' : 'td';
-      tbl = (tbl || '') + '<tr>' + h.map(c => '<' + et + '>' + c.trim() + '</' + et + '>').join('') + '</tr>';
+      const hEt = tbl === null ? 'th' : 'td';
+      tbl = (tbl || '') + '<tr>' + h.map(c => '<' + hEt + '>' + c.trim() + '</' + hEt + '>').join('') + '</tr>';
       continue;
     }
     tbloKapat();
