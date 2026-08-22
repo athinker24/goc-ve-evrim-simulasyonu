@@ -1,0 +1,259 @@
+{
+ "faz": 8,
+ "not": "DELTA dosyasi. Kaynak: faz-08.md. Su perdesinin SON fazi.",
+
+ "bolgeler": {
+  "9": {
+   "durum": "turlesme-basladi",
+   "ee": 2, "tur_ee": 4.0,
+   "ortu": "Kıyı çölü; lomas sis vahaları buzul zirvesinde azami genişlikte.",
+   "notlar": [
+    {"baslik": "🔴 BOĞAZ ÇALIŞTI — sekiz fazlık sessizliğin sonu",
+     "metin": "CLAUDE.md'nin \"iki soy hattı\" notu Bölge 9'un faunasının Küçük Kıta kokulu olduğunu (Toxodon, Palaeolama, Protocyon, Arctotherium, Prodolichotis, Lycalopex) yedi fazdır bir gözlem olarak taşıyordu. **Faz 8'de mekanizması gözlemleniyor** — envanterin nasıl o hâle geldiğini geriye dönük olarak açıklıyor.",
+     "kaynak": "faz-08.md#§3.1"},
+    {"baslik": "Boş olan tek kademe: gece + çalı içi + 1 kg",
+     "metin": "Bölge 9'un yedi türü hepsi açık arazi, gündüz, karasal. Lomas sis-vahalarının içi kimsenin kullanmadığı bir hacimdi. Faz 8 sekiz fazın en derin buzullarını taşıyor — lomas azami genişlikte, kapı hem coğrafi hem iklimsel olarak tam bu fazda aralandı.",
+     "kaynak": "faz-08.md#§3.4"},
+    {"baslik": "🔴 İlk kalıcı kıtalararası yerleşim — ve piyango grup bileti oldu",
+     "metin": "Gece yaşayan kış uykucusu primat (Bölge 15 güney kıyısı, boğazın kenarı) taşkın mevsiminde denize sürüklenen bir kütükle, hibernasyon hâlinde, Bölge 9'a ulaştı. Hibernasyon iki iş yaptı: **geçişi mümkün kıldı** (metabolizması kapalı bir hayvan haftalarca susuz dayanır) ve **kurucu grubu bir arada tuttu** (hibernasyon sosyal ve aynı kovukta — tek birey değil 6-10 bireylik bir grup karaya çıktı). Tek birey koloni kurmaz; hibernasyon piyango biletini grup bileti yaptı.",
+     "kaynak": "faz-08.md#§3.3"},
+    {"baslik": "Ön-uyarlanma üçüncü kez işledi",
+     "metin": "Hibernasyon Bölge 15'in kuru mevsimi için evrimleşmişti; Bölge 9'un sis-beslemeli lomas kıtlığı işlevsel olarak aynı problem. Tür, kapıyı açan özelliğiyle aynı özellik sayesinde yerleşti — Bölüm 1'in E-skoru bu yüzden beklenenden yüksek çıkıyor.",
+     "kaynak": "faz-08.md#§3.5"},
+    {"baslik": "🔴 SİMÜLASYONUN İLK GERÇEK TÜRLEŞME SAYACI BAŞLADI",
+     "metin": "Bu, sekiz faz boyunca iklim çevriminin sıfırlayamadığı ilk izolasyon: boğaz deniz seviyesiyle açılıp kapanmıyor, her zaman açık ve her zaman neredeyse geçilmez. **Sayaç: 1/3.** Faz 9-10 boyunca kesilmezse (ikinci bir piyango gerekir) Faz 11'de ayrı tür. Faz 5'in \"türleşme buzul uzunluğuna bağlı\" bulgusu tamamlanıyor: bu sadece **iklimsel** izolasyon için geçerliymiş — **coğrafi izolasyon buzul takvimini hiç dinlemiyor.**",
+     "kaynak": "faz-08.md#§3.7"},
+    {"baslik": "Karar 2 ayakta ama ilk kalıcı gedik açıldı; Karar 9 kısmen kırıldı",
+     "metin": "Sekiz fazda tek yerleşim, ve o 700 gramlık bir gece primatı. Büyük Kıta artık bir platirin paraleli barındırıyor (Karar 9'un ihlali) ama coğrafi olarak Bölge 9'a hapsolmuş — `9↔10` kurak vadi filtresi içeride tutuyor. Ve kırılmanın yönü doğru: sekiz fazda tek geçiş, verimli-kalabalık taraftan (15) çorak-boş tarafa (9) gitti; tersi olmayacak çünkü Bölge 9'da ne torpor yapan bir tür var ne de onu denize taşıyacak bir taşkın nehri.",
+     "kaynak": "faz-08.md#§3.8"}
+   ]
+  },
+
+  "16": {
+   "durum": "kayip",
+   "ee": 4,
+   "ortu": "Volkanik ada; her iki yamaç, dik kayalık kuşak.",
+   "notlar": [
+    {"baslik": "🔴 16-C SÖNDÜ — ve öldüren şey beklediğim mekanizma değil",
+     "metin": "Faz 7'de \"sabit ve artan baskı 16-C'yi bitirecek\" modeli kurmuştum. Eksik olan: cüce hortumlunun cevabı. Hortumlu bir faz gecikmeyle yavru savunması geliştirdi (sürü yavruyu ortaya alıyor, doğum timsahın en az aktif olduğu serin mevsime kaydı) — timsahın yavru arzı çöktü. Ama **aşırı büyümüş timsah popülasyonu hâlâ oradaydı** ve bir yere düşmek zorundaydı: 16-A kayalıkta erişilmez, 16-B (ağaçsıl, gececi) zor, **16-C (yerde yaşayan, yerde yuvalayan, uçamayan) en kolayı.**",
+     "kaynak": "faz-08.md#§4.1, §4.2"},
+    {"baslik": "🔴 GÖRÜNÜR REKABET ZİNCİRİ — Bölüm 5'e eklenen kural",
+     "metin": "Cüce hortumlu 16-C'ye hiç dokunmadı, aynı şeyi bile yemiyorlar. Zincir: hortumlu geldi → timsaha bol ve savunmasız yavru sundu → timsah popülasyonu ikiye katlandı → hortumlu bir faz sonra yavru savunması geliştirdi → kaynak kapandı → **şişmiş timsah popülasyonu en zayıf alternatife bindi** → 16-C söndü. Ekolojide adı **hiperpredasyon / görünür rekabet**: iki tür ortak bir yırtıcı üzerinden birbirini öldürebilir, hiç karşılaşmadan. **Öldürücü olan artış değil, artışın ardından gelen düşüştü.**",
+     "kaynak": "faz-08.md#§4.2"},
+    {"baslik": "Sistem yerine oturdu — ama aynı dört tür değil",
+     "metin": "Timsah popülasyonu geriledi (Faz 6 öncesinin biraz üstünde dengelendi). 16-B kurtuldu — baskı çekilince toparlandı, ama kavrayıcı kuyruk gelişimi **yarım kalmış bir uyarlanma olarak durdu** (gevşemiş seçilim). Bölge 16 yine 4 tür (Faz 5'teki gibi) ama **aynı dört değil** — ada bir relikt kaybetti, bir göçmen kazandı. Yaşayan müze sergisinin dörtte birini kaybetti; yerine gelen müzeye ait değil.",
+     "kaynak": "faz-08.md#§4.3"}
+   ]
+  },
+
+  "13": {
+   "durum": "biriken-kuyu",
+   "ee": 10,
+   "ortu": "Csa/Csb Akdeniz; yarımada.",
+   "notlar": [
+    {"baslik": "Hortumlu birikimi zirvede — ve hâlâ bir mertebe eksik",
+     "metin": "Faz 5: ~6 · Faz 6: ~25 · Faz 7: ~40 · **Faz 8: ~90-120.** Dört fazda 6'dan 100'e — ama gerekli MVP N>1.000, bir büyüklük mertebesi eksik. Takvimin \"ilk kalıcı kıtalararası yerleşimler\" öngörüsü hortumlu hattında **gerçekleşmiyor**: deniz aşırı kaynak-kuyu tanımı gereği MVP'ye ulaşamaz, her buzularasında besleme kesiliyor. Eğri yukarı ama testere dişli. Bu hattın kalıcı olması farklı bir kapı gerektiriyor — o kapı Faz 9'da açılıyor.",
+     "kaynak": "faz-08.md#§2.1"},
+    {"baslik": "⚠️ İkinci kez: yerleşmemiş bir göçmen alıcıyı yeniden yapılandırabilir",
+     "metin": "13-E dominant metateryan yeni bir av sınıfı kazandı: hortumlu yavrusu. Bölge 16'da cüce hortumlu yerli timsahı besleyip timsah yerli avları yemişti; burada aynı şey oluyor ve **besleyen tür yerleşik bile değil.** İki örnek bir kural yapar: bir türün ekolojik ayak izi, yerleşim eşiğinden ÖNCE başlar. Fark: Bölge 16'nın timsahı sürekli beslendi, Bölge 13'ün metateryanı **nabızlı** besleniyor — buzulda bol, buzularasında yok.",
+     "kaynak": "faz-08.md#§2.2"},
+    {"baslik": "41 kyr rejiminin bulgusu üçüncü bölgede doğrulandı",
+     "metin": "13-E'nin sürü/klan boyu çevrimle salınıyor (2-3 ↔ 6-8, buzulda grup avcılığı buzularasında yalnız) ve boom-bust toleransı gelişiyor — Bölge 4'ün faunasındaki aynı profil, farklı sebeple. 41 kyr rejimi esneklik üretiyor: Bölge 4'te iklim, Bölge 13'te bir göçmen dalgası, seçilen özellik aynı.",
+     "kaynak": "faz-08.md#§2.1"}
+   ]
+  },
+
+  "7": {
+   "durum": "gradyan-kapandi",
+   "ee": 40, "tur_ee": 0.33,
+   "ortu": "Cfa/Cfb alüvyal taşkın ovası; kuzey dağ eteği ormanı korunuyor.",
+   "notlar": [
+    {"baslik": "Üçüncü transfer — ve gradyan sayısal olarak kapandı",
+     "metin": "Dev Asya civeti Bölge 7'nin boş karasal küçük etobur kademesine girdi (*Vishnuonyx* sucul, kademe boştu). Dört fazda Bölge 8'den Bölge 7'ye üç tür geçti (*Stegodon*, *Huracan*, dev Asya civeti), hep aynı yönde. Tür/EE farkı 0,39 (Faz5) → 0,29 → 0,16 → **~0,05.** Tek bir basınç gradyanının boşalmasıydı, ayrı kararlar değil. **Öngörü: `8→7` akışı Faz 9'da durmalı — durmazsa model yanlış.**",
+     "kaynak": "faz-08.md#§5.1, §5.2"},
+    {"baslik": "Megantereon — çöküş değil, denge",
+     "metin": "Faz 7'de %60 alan ve %20 kütle kaybetmişti. Faz 8'de daha fazla daralmıyor: *Stegodon* dağ eteği ormanını açamıyor (dik, taşlık, verimsiz) ve açamayacak. Daralma bir kerelik bir olaydı, süregelen bir trend değil. *Huracan* ovada, civet küçük avda — ikisi de etek kuşağına girmiyor. **Faz 3'teki Panthera blytheae ile aynı yapı: dar niş, ama topografyayla korunan dar niş.** \"Daralan sığınak\" → \"küçülmüş sığınak\".",
+     "kaynak": "faz-08.md#§5.3"}
+   ]
+  },
+
+  "8": {
+   "durum": "denge",
+   "tur_ee": 0.38,
+   "ortu": "Aw/Cwa delta-mangrov, muson kıyısı.",
+   "notlar": [
+    {"baslik": "Üç fazda üç tür — ve gradyan simetrik olarak kapandı",
+     "metin": "Tür/EE 0,62 → 0,54 → 0,46 → **~0,38.** *Stegodon*, *Huracan*, dev Asya civeti — hepsi `8↔7`den, hepsi aynı yöne. Bölge 8 hâlâ kaynak ama artık dengede: kalan fauna (mangrov-chevrotain, *Paradolichopithecus*, *Pachycrocuta* payı) baskısız.",
+     "kaynak": "faz-08.md#§5.2"}
+   ]
+  },
+
+  "5": {
+   "durum": "duraklama-gerekceli",
+   "ee": 100, "tur_ee": 0.11,
+   "ortu": "BSk kısa/orta boy step. Kıtanın %40'ı, düz ve tek tip.",
+   "notlar": [
+    {"baslik": "🔴 Dört fazlık susmanın sebebi: dünyanın en büyük İZOLE enerji havuzu",
+     "metin": "Kapı denetimi: Bölge 3 zaten tıkaç ve fazlası Faz 1-3'te zaten geldi · Bölge 4 arktik, kendi nabzında salınıyor · Bölge 6 bir kuyu (kaynak olamaz) · Bölge 7'ye K1 dört kez teyit edilmiş (don-nadir Cfa faunası −40'a giremez). Ve tersi de doğru: Bölge 5'in kuru-soğuk uzmanları da hiçbir yere gidemiyor. **Ne alıyor ne veriyor.** Faz 1-3'te merkezdi çünkü kendi iç boşluklarını dolduruyordu; onlar dolunca sustu.",
+     "kaynak": "faz-08.md#§6.2"},
+    {"baslik": "🔴 Bölüm 6'ya düzeltme: EE KAPASİTEYİ ÖLÇER, ÇEŞİTLİLİĞİ DEĞİL",
+     "metin": "Bölge 5'in Tür/EE'si 0,11 — Bölge 7'nin (0,33) üçte biri, Bölge 9'un (4,0) kırkta biri. Ama Bölge 5'in 100'ü ağırlıklı olarak **alandan** geliyor (dünyanın %40'ı, düz, tek tip). Tür zenginliğini **habitat heterojenliği**, biyokütleyi **enerji** belirler — ikisi ayrı eksen. **Tür/EE oranı ancak benzer heterojenlikteki bölgeler arasında karşılaştırılabilir.** Geniş-düz-tek tip (step/tundra/çöl) → düşük oran normal. Katmanlı-çok ortamlı → orta. Küçük-çok mikroortamlı (Bölge 9) → yüksek. **Bölge 5 boş değil — step.** 0,11 bir step için doğru değer. Bölüm 6'nın \"orman paradoksu\"nun (Bölge 14 yüksek NPP ama Bölge 6'yla aynı megafauna kapasitesi) diğer yarısı.",
+     "kaynak": "faz-08.md#§6.3"},
+    {"baslik": "Yırtıcı ve otobur yapısı zaten makul — eksik olan heterojenlik",
+     "metin": "5 yırtıcı (Faz 3'te üç eksende ayrıştı, biyokütle destekliyor ✓) ve 3 büyük otobur + dev leporid + *Palaeocastor* — bir step için doğru sayı. **Öngörü:** Perde III'ün derin buzullarında Bölge 5'in kuzeyi mamut stepine, güneyi yarı-çöle ayrışacak ve gerçek bir ekoton oluşacak — tür sayısı iklimle değil **iç ayrışmayla** artacak, ve o ayrışma Faz 11'de başlayacak.",
+     "kaynak": "faz-08.md#§6.4"}
+   ]
+  },
+
+  "4": {"durum": "nabiz", "notlar": [
+    {"baslik": "En derin salınım: EE 5 ↔ 11",
+     "metin": "Sekiz fazın en geniş genliği. *Elasmotherium* buzul-buzularası salınım toleransını derinleştirmeye devam ediyor. Bölge 4'ün EE eğrisi Faz 11'de 4↔15'e ulaşacak — bu sadece bir ara nokta.",
+     "kaynak": "faz-08.md#Bölüm 6 denetimi"}]},
+
+  "10": {"durum": "insan-baskisi-suruyor", "notlar": [
+    {"baslik": "Karar 14 kapsamında sessiz devam",
+     "metin": "İnsan baskısı sürüyor; bu fazda yeni bir kayıt açılmadı (mevcut *Plesiogulo* çekilmesi Faz 7'de kaydedildi).",
+     "kaynak": "faz-08.md#Bölüm 6 denetimi"}]},
+
+  "1": {"durum": "refugia-cevrim", "notlar": []},
+  "2": {"durum": "refugia-cevrim", "notlar": []},
+
+  "11": {"durum": "duraklama", "notlar": [
+    {"baslik": "Altı fazdır hiç dokunulmadı",
+     "metin": "Bölge 12, 14, 15 ile birlikte. Köprü Faz 9'da Bölge 13'e açılacak, ve `13↔14` YOK, `12↔15` GEÇİLEMEZ — göçmen dalgası ancak 13→11 ve 13→12'den girebilir.",
+     "kaynak": "faz-08.md#Faz 9'un izlemesi gerekenler"}]},
+  "12": {"durum": "duraklama", "notlar": []},
+  "14": {"durum": "duraklama", "notlar": []},
+  "15": {"durum": "verdi-degismedi", "notlar": [
+    {"baslik": "Bir tür verdi, kendi içi değişmedi",
+     "metin": "Gece yaşayan kış uykucusu primatın kaynak popülasyonu Bölge 15'te kalıyor. Bölgenin kendi faunası altı fazdır dokunulmadı.",
+     "kaynak": "faz-08.md#Bölüm 6 denetimi"}]}
+ },
+
+ "giris": [
+  {"bolge": 9, "tur": "15-primat-gece", "kaynak_bolge": 15, "kaynak_kalir": true},
+  {"bolge": 7, "tur": "dev-asya-civeti", "kaynak_bolge": 8, "kaynak_kalir": false,
+   "not": "Huracan'la aynı örüntü — kaynak popülasyon tamamen taşındı, Tür/EE düşüşüyle tutarlı."}
+ ],
+ "cikis": [],
+ "sondu": [
+  {"bolge": 16, "tur": "16-C",
+   "sebep": "🔴 Görünür rekabet / hiperpredasyon. Cüce hortumlunun bir faz gecikmeli yavru savunması timsahın kolay av kaynağını kapattı; şişmiş timsah popülasyonu en zayıf alternatif olan 16-C'ye bindi. 16-C hiç hortumluyla karşılaşmadan, hiç aynı şeyi yemeden söndü."}
+ ],
+
+ "hucreler": [
+  {"bolge": 9, "tur": "15-primat-gece", "durum": "yerlesik",
+   "form_adi": "Bölge 9 kolu (ayrışma öncesi)", "kutle_kg": [0.6, 0.75], "gorunum": "15-primat-gece@8@9",
+   "evrim": {
+    "tetikleyici": ["T5"], "kapi": "guney-bogazi", "mod": "M2", "baski": "asiri",
+    "butce": "%40-85", "epizot_tipi": ["B1", "B2", "B4"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Bir orman içi yaşamdan **vahalar arası uzun mesafe gece hareketine.** Bölge 15'te bir orman kanopisinde yaşıyordu; burada ada gibi ayrık vaha yamaları arasında gidip geliyor."},
+     {"no": 2, "ad": "Esneklik", "metin": "Hibernasyon **mevsimsellikten fırsatçılığa** geçiyor: 4-6 aylık sabit bir uykudan, sis kesildiğinde günler-haftalar süren esnek torpora, yılda birden çok kez."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "**−%25-30** (1 kg → 0,6-0,75 kg). Küçük gövde, torporun daha ucuz ve daha hızlı devreye girmesi demek."},
+     {"no": 4, "ad": "Oranlar", "metin": "Gözler daha da büyüyor (gece + sis). **Arka bacaklar uzuyor** — vaha içinde ağaçtan ağaca değil, açıkta çalıdan çalıya sıçrama. **Kavrayıcı kuyruk güçleniyor** (Karar 9'un platirin işareti) — kıyı falezlerindeki dik çalı örtüsünde beşinci uzuv işlevi."},
+     {"no": 5, "ad": "Diş", "metin": "Meyve-böcekten **tohum, sakız, kertenkele ve kıyı omurgasızına.** Lomas'ta yıl boyu meyve yok. Kesici dişler kalınlaşıyor, azı taçları yükseliyor."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 9'un yedi türlü faunasına tamamen yeni bir hacim (gece + çalı içi) ve tamamen yeni bir kademe (gece hepçil) ekledi. *Lycalopex* için yeni ama erişimi zor bir av.",
+    "not": "🔴 Simülasyonun ilk gerçek türleşme sayacı: 1/3. Değişim bütçesi Bölüm 5'in üst sınırında (%40-85) — kurucu izolasyon + tamamen boş kademe ikisi birden. Ortaya çıkan hayvan: 600-750 gramlık, devasa gözlü, uzun arka bacaklı, kavrayıcı kuyruklu, sis içinde sıçrayarak avlanan ve kıtlıkta günlerce donup kalan bir gece primatı. Ne bir lemur, ne bir gece maymunu, ne bir galago — hiçbiri çölde yaşamıyor (Mutlak Kural 3 ✓)."}},
+
+  {"bolge": 16, "tur": "16-C", "durum": "sondu",
+   "evrim": {
+    "tetikleyici": ["T4"], "baski": "olumcul", "butce": "—", "epizot_tipi": ["B3"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Yerde yaşayan, yerde yuvalayan, uçamayan bir kuş için kaçacak bir 'yukarı' yok. Aşırı büyümüş timsah popülasyonunun en kolay alternatifi oldu; iki fazlık düşüş üçüncüde bitti."}
+    ],
+    "besin_zinciri_etkisi": "🔴 Görünür rekabet zincirinin son halkası. Hortumlu hiç dokunmadan, timsahı büyüterek öldürdü.",
+    "not": "Bölge 16'nın ikinci relikt kaybı (ilki hiç olmadı — bu ilk gerçek yok oluşu). Dört tür, ama artık farklı dört."}},
+
+  {"bolge": 16, "tur": "stegodon", "durum": "yerlesik",
+   "evrim": {
+    "tetikleyici": ["T4"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B1"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "**Yavru savunması.** Sürü yavruyu ortaya alıyor, erişkinler dış halkada — Proboscidea hattının zaten sahip olduğu sosyal yapı ada koşullarında keskinleşiyor. Doğum, timsahın en az aktif olduğu serin mevsime kayıyor."}
+    ],
+    "besin_zinciri_etkisi": "🔴 Timsahın yavru arzı çöktü — dolaylı olarak 16-C'nin sonunu getiren zincirin ilk halkası.",
+    "not": "Bir faz gecikmeli savunma (Faz 7'de yerleşti, Faz 8'de tepki verdi). Sadece davranış — morfoloji değişmedi, görünüm anlığı Faz 6'dakiyle aynı."}},
+
+  {"bolge": 16, "tur": "16-B", "durum": "yerlesik",
+   "evrim": null,
+   "degisim_yok": {"gerekce": "Timsah baskısı çekilince toparlanıyor (Faz 7'de −%30-40 idi). Faz 7'de başlayan kavrayıcı kuyruk gelişimi **duruyor** — gevşemiş seçilim, yarım kalmış bir uyarlanma. Baskı kalktığı için tamamlanmaya gerek kalmadı.",
+    "kural": "Bölüm 5 — gevşemiş seçilim, işlevini erken kaybeden bir baskının cevabı yarım kalabilir"}},
+
+  {"bolge": 13, "tur": "13-E", "durum": "yerlesik",
+   "evrim": {
+    "tetikleyici": ["T5"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B1", "B4"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Sürü/klan boyu **çevrimle salınıyor** (2-3 ↔ 6-8 birey). Buzulda grup avcılığı (hortumlu yavrusu bol), buzularasında yalnız avcılığa dönüş."},
+     {"no": 2, "ad": "Esneklik", "metin": "**Boom-bust toleransı** gelişiyor — Bölge 4'ün faunasında görülen aynı profil, farklı sebeple: burada iklim değil bir göçmen dalgasının nabzı."}
+    ],
+    "besin_zinciri_etkisi": "Yeni av sınıfı: hortumlu yavrusu, ama nabızlı — buzulda bol, buzularasında yok. Pençeli yüksek tarayıcıyla (13-C) kısmi çakışma: hortumlu aynı 2-3 m tabakayı kullanıyor.",
+    "not": "Sadece davranış — görünür morfoloji değişmedi, görünüm anlığı üretilmiyor. 41 kyr rejiminin esneklik bulgusu üçüncü bölgede doğrulandı."}},
+
+  {"bolge": 7, "tur": "dev-asya-civeti", "durum": "yerlesik",
+   "form_adi": "Bölge 7 formu", "kutle_kg": [18, 30], "gorunum": "dev-asya-civeti@8@7",
+   "evrim": {
+    "tetikleyici": ["T5"], "kapi": "b7-b8", "mod": "M1", "baski": "orta",
+    "butce": "%10-25", "epizot_tipi": ["B1", "B4"], "devam": "faz-07",
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Mangrov-orman tabanından **açılmış ova ve galeri orman kenarına.** *Stegodon*'un açtığı arazi burada da belirleyici."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "+%10 daha (Faz 7'de zaten +%10-15 almıştı; toplam ~+%25 iki fazda)."},
+     {"no": 5, "ad": "Diş", "metin": "Kemirgen ve kuş ağırlıklı diyetten **daha karma** — meyve payı artıyor (Bölge 7'nin galeri ormanları)."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 7'nin boş karasal küçük etobur kademesini doldurdu (*Vishnuonyx* sucul). Dört fazlık `8↔7` gradyanının üçüncü ve son transferi.",
+    "not": "Huracan'la aynı örüntü: kaynak popülasyon Bölge 8'de tükendi, yeni bölgede tam yerleşti. Gradyan artık sayısal olarak kapalı (fark ~0,05) — Faz 9'da bu akışın durması bekleniyor."}}
+ ],
+
+ "trofik": {
+  "9": [
+   {"a": "arctotherium", "b": "palaeolama", "tip": "avlanma", "siddet": "orta"},
+   {"a": "arctotherium", "b": "@kiyi", "tip": "les", "siddet": "guclu"},
+   {"a": "protocyon", "b": "prodolichotis", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "lycalopex", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "lycalopex", "b": "15-primat-gece", "tip": "avlanma", "siddet": "zayif", "not": "🔴 yeni av ama gece + çalı içi, erişim zor"},
+   {"a": "15-primat-gece", "b": "@taban", "tip": "avlanma", "siddet": "orta", "not": "kertenkele, kıyı omurgasızı"},
+   {"a": "15-primat-gece", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "🆕 tohum ve sakız tüketimi — bölgenin ilk gece hepçili"},
+   {"a": "pelagornis-chilensis", "b": "@deniz", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "toxodon", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu"},
+   {"a": "palaeolama", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"}
+  ],
+  "16": [
+   {"a": "ada-timsahi", "b": "16-B", "tip": "avlanma", "siddet": "zayif", "not": "kaynak kapanınca geriledi"},
+   {"a": "ada-timsahi", "b": "stegodon", "tip": "avlanma", "siddet": "zayif", "not": "🔴 yavru savunması geliştirildi — bu kenar zayıfladı"},
+   {"a": "stegodon", "b": "16-A", "tip": "rekabet", "siddet": "zayif", "not": "ortam ekseniyle ayrık"},
+   {"a": "stegodon", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu"},
+   {"a": "16-A", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "dik kayalık kuşak"},
+   {"a": "16-B", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "toparlanıyor"}
+  ],
+  "13": [
+   {"a": "13-E", "b": "13-B", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "13-E", "b": "15-C", "tip": "avlanma", "siddet": "orta"},
+   {"a": "13-E", "b": "mamut", "tip": "avlanma", "siddet": "guclu", "not": "🔴 yeni av sınıfı — nabızlı, sadece buzul yarısında"},
+   {"a": "13-D", "b": "13-A", "tip": "avlanma", "siddet": "orta"},
+   {"a": "13-D", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "13-F", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "13-C", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "⚠️ hortumluyla 2-3m tabakada kısmi çakışma"},
+   {"a": "15-C", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu"}
+  ],
+  "7": [
+   {"a": "megantereon", "b": "dorcatherium", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "huracan", "b": "boselaphin-b7", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "pachycrocuta", "b": "stegodon", "tip": "les", "siddet": "guclu"},
+   {"a": "dev-asya-civeti", "b": "@taban", "tip": "avlanma", "siddet": "guclu", "not": "🆕 karasal küçük etobur kademesi ilk kez dolu"},
+   {"a": "dev-asya-civeti", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "meyve tüketimi artıyor"},
+   {"a": "vishnuonyx", "b": "@taban", "tip": "avlanma", "siddet": "guclu", "not": "sucul — civetle çakışmıyor"},
+   {"a": "leptoptilos", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "stegodon", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu"},
+   {"a": "sivatherium", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"}
+  ]
+ },
+
+ "rotalar": [
+  {"id": "r08-gece-primati", "tur": "15-primat-gece",
+   "yol": ["n-b15", "n-kapi-bogaz", "n-b9-lomas-k"], "kapi": "guney-bogazi", "mod": "M2",
+   "sonuc": "yerlesti", "not": "🔴 Simülasyonun ilk gerçek türleşme sayacı başladı (1/3). Hibernasyon hâlinde bir kütükle sürüklenen 6-10 bireylik bir grup — piyango bileti bu kez grup bileti oldu."},
+  {"id": "r08-civet-b7", "tur": "dev-asya-civeti",
+   "yol": ["n-b8", "n-kapi-78", "n-b7"], "kapi": "b7-b8", "mod": "M1",
+   "sonuc": "yerlesti", "not": "Dört fazlık `8↔7` gradyanının üçüncü ve son transferi. Fark artık ~0,05 — akış Faz 9'da durmalı."}
+ ]
+}

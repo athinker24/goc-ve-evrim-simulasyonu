@@ -1,0 +1,172 @@
+{
+ "faz": 9,
+ "not": "DELTA dosyasi. Kaynak: faz-09.md. KARA PERDESI ACILIYOR — MPT basliyor.",
+
+ "bolgeler": {
+  "13": {
+   "durum": "sikisti",
+   "ee": 10, "tur_ee": 1.0,
+   "ortu": "Csa/Csb Akdeniz; yarımada. Üç yeni yerleşik göçmen maki ve otlağı yeniden şekillendiriyor.",
+   "notlar": [
+    {"baslik": "🔴 KARA KÖPRÜSÜ AÇILDI — 2,64 milyon yıl sonra",
+     "metin": "Deniz seviyesi ilk kez −105 m'ye indi, eşik −100 m. Faz 6 §1'in kilidi tuttu: *\"İlk açılış Faz 9'da.\"* Nabız yapısı: fazda 2-3 açılma, her biri ~10 bin yıl — kilitli olgun nabız ~15 bin yıl, **Faz 9 en kısasını taşıyor.**",
+     "kaynak": "faz-09.md#§1.1"},
+    {"baslik": "🔴 Bölüm 4.2'ye eklenen kural: köprünün filtre sertliği deniz seviyesiyle TERS orantılı",
+     "metin": "Köprü ikili bir anahtar değil. Eşik −100 m, deniz −105 m: sahanlığın en sığ noktası sudan sadece **5 metre** çıkıyor — alçak, sisli, ağaçsız, sürekli ıslak tuzlu bataklık, filtrenin **en sert** hâli. Faz 10'da (15 m) orta, Faz 11-12'de (30 m) **en gevşek.** Faz 9'da geçen fauna ile Faz 11'de geçen aynı olmayacak: ilk dalga en dar profilli (soğuk+ıslak+açık arazi+uzun bacak), kuru otlak türleri ancak Faz 11'de. Gerçek Beringia'nın davranışıyla aynı: köprü açıldığı ilk anda bataklıktı, geç dönemde kurudu.",
+     "kaynak": "faz-09.md#§1.2"},
+    {"baslik": "Üç tür geçti, hepsi kuzeyden, nem filtresi altıncı kez kazandı",
+     "metin": "*Chasmaporthetes*, mamut, *Euceratherium* — hepsi soğuk+nem+açık arazi+ıslak zemin profiline uyuyor. *Homotherium* (pusucu, örtü ister) ve dev leporid (nem sınırda) elendi; üç parmaklı at ve *Elasmotherium* **kuru step uzmanı** oldukları için elendi (gerçek Beringia'nın dersi birebir: mamut geçti, yünlü gergedan geçemedi). Rota dört fazlık bir hattın son halkası: `4→3` (Faz4) → `3→2` (Faz5) → **`2→13`** (Faz9).",
+     "kaynak": "faz-09.md#§2.1, §2.2"},
+    {"baslik": "🔒 Asimetrinin sebebi üstünlük değil, filtre",
+     "metin": "Köprü tek yönlü çalışıyor ama sebebi kuzeylilerin daha iyi olması değil. Köprü yalnızca buzul maksimumunda açık, ve buzul maksimumu tanımı gereği kuzey faunasına uygun, güney faunasına uygunsuz. 13-E için dört faz önce yazılmıştı: *\"köprü açıldığında geçip tutunabilecek profilde ama K1'de takılıyor\"* — **köprü açıldı ve 13-E hâlâ kapıda takılı**, çünkü köprünün açık olduğu an tanımı gereği bir Akdeniz türünün geçemeyeceği an. Kapı, kendini açan koşulla birlikte kimin geçeceğini de belirliyor.",
+     "kaynak": "faz-09.md#§2.3"},
+    {"baslik": "🔴 SÜRÜ ŞOKU — Küçük Kıta'da dört milyon yıldır ilk kez",
+     "metin": "Envanter taraması: Bölge 11, 13, 14, 15, 12, 16'nın yedi yırtıcı kademesi, yedisi de yalnız ya da çift. Karar 12'nin doğrudan sonucu — sparassodont ızgarası pusucu ve yalnız, sürü avcılığı plasental canid/hiyenid icadı. *Chasmaporthetes* (5-10 sürü, D:10 E:9) bu sisteme ilk sürü avcısını soktu. D5 tutabilirlik: 13-E yalnız+yavaş yeme, *Chasmaporthetes* sürü+hızlı — Faz 3'te *Homotherium*'u Bölge 3'ten kovan aynı mekanizma, farklı kıtada.",
+     "kaynak": "faz-09.md#§4.1, §4.2"},
+    {"baslik": "🔒 Yerli kaybı bir EKSEN meselesidir — 13-E ölmedi, kademe düştü",
+     "metin": "13-E sosyal yapı ekseninde savunmasız (hiç sürü görmedi) ama **diyet genişliğinde zırhlı** (kurak mevsimde diyetin %40'ı meyve ve büyük omurgasız — yüksek E-skorunun sebebi). Alacakaranlıktan tam geceye, açık makiden kapalı güney eteği ormanına çekildi; meyve/omurgasız payı %40→%60; kütle −%25 (40-60→30-45 kg). **40-60 kg dominant yırtıcıdan 30-45 kg gece hepçiline** — Bölge 13'ün dominant yırtıcı kademesi el değiştirdi. Gerçek GABI'de olan da buydu: sparassodontlar bir gecede silinmedi, kademe kademe geriye itildiler.",
+     "kaynak": "faz-09.md#§4.3"},
+    {"baslik": "⚠️ Yan sonuç: iki metateryan artık çakışıyor",
+     "metin": "13-D küçük metateryan (2-4 kg) ile kademe düşmüş 13-E artık aynı eksende: ikisi de gece, ikisi de maki, ikisi de hepçil. Karakter yer değiştirmesi Faz 10'un konusu.",
+     "kaynak": "faz-09.md#§4.3"},
+    {"baslik": "Otobur tarafında şok yok",
+     "metin": "*Euceratherium* çalı tarayıcısı (0,5-2 m), 13-C chalicothere (2-4 m), mamut (1-3 m dal kırarak) — üç megaherbivor üç yükseklik, çakışma yok (D1 ✓, mamut-chalicothere kısmi çakışması hariç, Faz 10'un konusu). Rekabet ortak bir eksende (yem tabakası) cereyan ediyor ve o eksen iki kıtada da aynı fizikle çalışıyor. **Şok, ancak hiç var olmamış bir eksen geldiğinde oluyor** — otobur ve etobur artık farklı filtrelere olduğu kadar farklı ŞOKLARA da tabi.",
+     "kaynak": "faz-09.md#§4.4"},
+    {"baslik": "🔴 Dört fazlık sıfır bitti — kapı tipi değişince kuyu yerleşiğe döndü",
+     "metin": "Mamut Faz 5'ten beri Bölge 13'te vardı ve bir kez bile evrim satırı almamıştı (deniz aşırı kaynak-kuyu). Köprüden gelen popülasyon yüzlerce/binlerce birey, MVP (N>1.000) geçildi, kaynağa bağımlılık bitti. **Bölüm 5'e eklenen kural: kaynak-kuyu evrimsizliği popülasyonun değil kapının özelliği.** Aynı tür aynı yerde, sadece geliş kanalı değişince evrimleşmeye başladı — dört boş satır sonra ilk gerçek satır. Bu bir veri boşluğu değil, bir bulgu.",
+     "kaynak": "faz-09.md#§3"},
+    {"baslik": "Bekleme odası KURULUYOR ama ateşlenmiyor",
+     "metin": "Popülasyon var (üç yerleşik göçmen, MVP üstü), kapı var (`13→11` kara bağlantısı), ama dönüşüm bitmedi. Göçmenler buzul maksimumunda soğuk-nemli formda vardı; Bölge 11'e girmek için gereken Akdeniz formu. Bölüm 5'in merdiveni zaten söylüyordu: oranlar 1-2 faz, diş/bağırsak 2-3 faz — bir Akdeniz formu tek fazda çıkmaz. **Ateşleme Faz 10'da.**",
+     "kaynak": "faz-09.md#§5.2"}
+   ]
+  },
+
+  "2": {
+   "durum": "koridor",
+   "notlar": [
+    {"baslik": "Üç tür geçirdi, kaynak popülasyonlar yerinde",
+     "metin": "Mamut kolu, *Euceratherium* geçişi, *Chasmaporthetes* geçişi — üçü de Bölge 2'yi bir köprü ayağı olarak kullandı, kaynakları (Bölge 3, 5) sarsılmadı.",
+     "kaynak": "faz-09.md#Bölüm 6 denetimi"}
+   ]
+  },
+
+  "3": {"durum": "koridor", "notlar": [
+    {"baslik": "Dönüşüm odası sekiz faz sonra tam amaçlandığı gibi işledi",
+     "metin": "Kimse Bölge 4'ten doğrudan köprüye gitmedi; herkes Bölge 3'te nesiller geçirip nemli-ova formuna dönüştü, sonra geçti. *Euceratherium*'un kaynağı burada yerinde kaldı.",
+     "kaynak": "faz-09.md#§2.2"}]},
+
+  "4": {"durum": "zirve", "notlar": [
+    {"baslik": "EE 4↔12 — köprüyle aynı anda zirvede",
+     "metin": "Karar 11'in en zarif tarafı: Bölge 4 tam köprünün açıldığı anda dünyanın en zengin kuzey bölgesi oluyor — göçmen stoğunu üreten şey ile kapıyı açan şey aynı olay. *Elasmotherium* güçlenmeye devam ediyor ama köprüyü geçemiyor (kuru step uzmanı) — genişleyen bir nişin içinde, kapalı bir kapının önünde. *Chasmaporthetes* kolu güneye gitti.",
+     "kaynak": "faz-09.md#§6.3"}]},
+
+  "7": {"durum": "dengede", "notlar": [
+    {"baslik": "✅ `8→7` durdu — model doğrulandı",
+     "metin": "Faz 8'in öngörüsü: gradyan kapandığına göre akış Faz 9'da durmalı. Tür/EE Bölge 8 ~0,38, Bölge 7 ~0,33 — fark ~0,05'te sabitlendi, transfer yok. Dört fazlık akış, oranlar eşitlenince durdu.",
+     "kaynak": "faz-09.md#§6.2"}]},
+  "8": {"durum": "dengede", "notlar": []},
+
+  "9": {"durum": "turlesme-devam", "notlar": [
+    {"baslik": "Sayaç 2/3 — ikinci sal geçişi olmadı",
+     "metin": "Sweepstakes rastgeledir, sekiz fazda bir kez ateşlendi, dokuzuncuda tekrar beklenmezdi. Sayaç kesintisiz ilerliyor: **Faz 11'de ayrı tür.** İklimsel izolasyon (Bölge 1, 2 refugia) hâlâ sıfır — MPT'nin uzayan buzulları (30-60 kyr) bile faz içinde kırılıyor.",
+     "kaynak": "faz-09.md#§6.1"}]},
+
+  "11": {"durum": "duvar-tutuyor", "notlar": [
+    {"baslik": "Yedi fazdır dokunulmadı — ve sebebi artık net",
+     "metin": "Dönüşüm tamamlanmadı (bekleme odası ateşlenmedi). Bölge 12'nin çöl kapısı buzularasında açılıyor, göçmen buzulda geliyor — iki saat ters fazda. `13↔14` YOK. `12↔15` GEÇİLEMEZ, tek yol `14→15` — Bölge 15 göçmenden dört adım uzakta. **Karar 2'nin gerçek koruyucusu köprü değil, köprünün ardındaki iç duvarlarmış.**",
+     "kaynak": "faz-09.md#§5.3"}]},
+  "12": {"durum": "duvar-tutuyor", "notlar": []},
+  "14": {"durum": "duvar-tutuyor", "notlar": []},
+  "15": {"durum": "duvar-tutuyor", "notlar": []},
+
+  "16": {"durum": "denge", "notlar": []}
+ },
+
+ "giris": [
+  {"bolge": 13, "tur": "chasmaporthetes", "kaynak_bolge": 3, "kaynak_kalir": true,
+   "not": "Rota 4→3→2→13'ü izliyor; Bölge 2'de kalıcı popülasyon kurmadı, sadece geçiş güzergâhı."},
+  {"bolge": 13, "tur": "euceratherium", "kaynak_bolge": 3, "kaynak_kalir": true,
+   "not": "Aynı rota. Bölge 3'ün kaynak popülasyonu sarsılmadı."}
+ ],
+ "cikis": [],
+ "sondu": [],
+
+ "hucreler": [
+  {"bolge": 13, "tur": "mamut", "durum": "yerlesik",
+   "form_adi": "Akdeniz yarımada formu", "kutle_kg": [4500, 6400], "gorunum": "mamut@9@13",
+   "evrim": {
+    "tetikleyici": ["T1", "T5"], "kapi": "kara-koprusu", "mod": "M1", "baski": "guclu",
+    "butce": "%20-40", "epizot_tipi": ["B1", "B4"],
+    "basamaklar": [
+     {"no": 2, "ad": "Esneklik", "metin": "**Kurak yaz toleransı.** Akdeniz'in yaz kuraklığı Bölge 2'dekinden sert; su kaynağı arayışı mevsimsel göç ritmi kuruyor (yaz kıyı, kış iç)."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "**−%10-15 daha** (5.300-7.500 → 4.500-6.400 kg). EE 10, yarımada, sınırlı alan. Bölge 4'ten beri toplam: 4 → 3 (+%10-15) → 2 (−%15-20) → **13 (−%10-15)**."},
+     {"no": 5, "ad": "Diş", "metin": "Sert yapraklı maki ve meşe dalına kayma. Kaba ottan **karma tarayıcılığa** — Bölge 13'te geniş otlak yok."}
+    ],
+    "besin_zinciri_etkisi": "🔴 Binlerce hortumlu artık mimari bir etki: maki açılıyor (Bölge 7'de *Stegodon*'un yaptığının aynısı). 13-C pençeli yüksek tarayıcıyla 2-4 m tabakada doğrudan rakip — karakter yer değiştirmesi Faz 10'da. 13-B dik kayalıkta güvende (hortumlu çıkamaz).",
+    "not": "🔴 Dört fazlık sıfırdan sonra ilk evrim satırı — kapı tipi değiştiği için (kaynak-kuyu → yerleşik). Dört bölgelik birikimin son hâli: arktik dev yünlü mamut, dört bölge beş faz sonra, Akdeniz makisinde dal kıran, yünsüz, büyük kulaklı, kütlesinin üçte birini kaybetmiş bir hayvan. CLAUDE.md'nin öngörüsü doğrulanıyor: Bölge 14'e ulaşan tür ≥3 evrim katmanı uzakta olacak — Bölge 13'e ulaşan zaten 4 katman uzakta."}},
+
+  {"bolge": 13, "tur": "chasmaporthetes", "durum": "yerlesik",
+   "evrim": {
+    "tetikleyici": ["T5"], "kapi": "kara-koprusu", "mod": "M1", "baski": "zayif",
+    "butce": "%5-15", "epizot_tipi": ["B1"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Yeni ve saf bir av havuzuna (Bölge 13'ün otoburları, hâlâ sürü avcısı görmemiş) göç. Sürü boyu ve strateji Bölge 5'teki formundan değişmedi — henüz hiç dönüşmedi."}
+    ],
+    "besin_zinciri_etkisi": "🔴 Küçük Kıta'ya giren ilk sürü avcısı. 13-E'yi kademe düşürdü (bkz. 13-E hücresi) — asıl etki kendi evriminde değil, alıcı türde.",
+    "not": "Bölüm 4.3'ün bekleme odası dönüşümü henüz başlamadı: hâlâ arktik-kökenli formunda, Akdeniz uyarlanması Faz 10+'a kalıyor. Görünüm anlığı Bölge 5 formuyla aynı (chasmaporthetes@3@5)."}},
+
+  {"bolge": 13, "tur": "euceratherium", "durum": "yerlesik",
+   "kutle_kg": [460, 500], "gorunum": "euceratherium@9@13",
+   "evrim": {
+    "tetikleyici": ["T1", "T5"], "kapi": "kara-koprusu", "mod": "M1", "baski": "guclu",
+    "butce": "%20-40", "epizot_tipi": ["B1", "B4"],
+    "basamaklar": [
+     {"no": 2, "ad": "Esneklik", "metin": "Kurak yaz toleransı; yaz aylarında kuzey/yüksek kesime mevsimsel hareket."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "−%20 (600 → ~480 kg). EE 10, Akdeniz'in mevsimsel kıtlığı."},
+     {"no": 5, "ad": "Diş", "metin": "Sert yapraklı maki (silis değil tanen yüklü) → **azı taçları değil, çene kasları** güçleniyor — farklı bir aşındırıcı türü, farklı bir savunma."}
+    ],
+    "besin_zinciri_etkisi": "Alt tabaka otlayıcısı (0,5-2 m) olarak mamut (1-3 m) ve 13-C (2-4 m) ile çakışmıyor — D1 geçiyor. Otobur tarafında hiç şok yok: rekabet ortak bir eksende (yem tabakası) cereyan ediyor.",
+    "not": "İlk kez görünüm anlığı üretiliyor — Bölge 3'ten beri dört faz sessiz kalmış bir türün ilk kez bir bölge değiştirmesi."}},
+
+  {"bolge": 13, "tur": "13-E", "durum": "yerlesik",
+   "form_adi": "kademe düşmüş form", "kutle_kg": [30, 45], "gorunum": "13-E@9@13",
+   "evrim": {
+    "tetikleyici": ["T3"], "baski": "guclu", "butce": "%20-40", "epizot_tipi": ["B3"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "**Alacakaranlıktan tam geceye.** *Chasmaporthetes* gündüz-alacakaranlık avcısı; zaman ekseninde ayrışma."},
+     {"no": 1, "ad": "Davranış (ikinci)", "metin": "Açık makiden **kapalı güney eteği ormanına** çekilme. Sürü avcılığı örtüde işlemez."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "**−%25** (40-60 → 30-45 kg). Küçük av + daha çok bitki = küçük gövde."},
+     {"no": 5, "ad": "Diş", "metin": "Meyve/omurgasız payı **%40 → %60.** Etoburluktan hepçilliğe kayma."}
+    ],
+    "besin_zinciri_etkisi": "Dominant yırtıcı kademesini *Chasmaporthetes*'e bıraktı, kendisi gece hepçil kademesine indi. 13-D ile artık aynı eksende çakışıyor (gece, maki, hepçil) — Faz 10'un konusu.",
+    "not": "🔒 Yerli kaybı bir eksen meselesi: sosyal yapıda savunmasız, diyet genişliğinde zırhlı — savunmayı orada buldu. Yok olmadı, kademe düştü. Gerçek GABI'deki sparassodont akıbetinin aynısı: bir gecede silinmediler, kademe kademe geriye itildiler."}}
+ ],
+
+ "trofik": {
+  "13": [
+   {"a": "chasmaporthetes", "b": "13-B", "tip": "avlanma", "siddet": "guclu", "not": "🔴 sürü — Küçük Kıta'nın ilk sürü avcısı"},
+   {"a": "chasmaporthetes", "b": "mamut", "tip": "avlanma", "siddet": "orta", "not": "yavrular"},
+   {"a": "chasmaporthetes", "b": "euceratherium", "tip": "avlanma", "siddet": "orta", "not": "yavrular"},
+   {"a": "chasmaporthetes", "b": "13-E", "tip": "kleptoparazitizm", "siddet": "guclu", "not": "🔴 sürü öldürülen avı elinden alıyor — Faz 3'teki Homotherium/Pachycrocuta mekanizmasının aynısı"},
+   {"a": "13-E", "b": "@taban", "tip": "avlanma", "siddet": "guclu", "not": "meyve ve büyük omurgasız payı %60'a çıktı"},
+   {"a": "13-E", "b": "13-D", "tip": "rekabet", "siddet": "orta", "not": "⚠️ kademe düşüşü sonrası artık aynı eksende çakışıyorlar — gece, maki, hepçil"},
+   {"a": "13-C", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "2-4 m tabaka — mamutla kısmi çakışma, Faz 10'da karakter yer değiştirmesi"},
+   {"a": "mamut", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "🔴 maki açılıyor — Stegodon'un Bölge 7'de yaptığının aynısı"},
+   {"a": "euceratherium", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta", "not": "alt tabaka, 0,5-2m"},
+   {"a": "13-A", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "✅ açılan maki = daha çok tohum ve otsu bitki"},
+   {"a": "13-F", "b": "@taban", "tip": "avlanma", "siddet": "guclu"}
+  ]
+ },
+
+ "rotalar": [
+  {"id": "r09-mamut-koprusu", "tur": "mamut",
+   "yol": ["n-b2", "n-kapi-koprusu", "n-b13"], "kapi": "kara-koprusu", "mod": "M1",
+   "sonuc": "yerlesti", "not": "🔴 Kara köprüsü ilk kez açık. Yüzlerce/binlerce birey 10 bin yıl boyunca geçti — MVP aşıldı, dört fazlık kaynak-kuyu bitti."},
+  {"id": "r09-chasmaporthetes-koprusu", "tur": "chasmaporthetes",
+   "yol": ["n-b3", "n-kapi-23", "n-b2", "n-kapi-koprusu", "n-b13"], "kapi": "kara-koprusu", "mod": "M1",
+   "sonuc": "yerlesti", "not": "Küçük Kıta'ya giren ilk sürü avcısı. Dört milyon yıldır yalnız/çift yırtıcılara alışkın bir sistemde sürü şoku yarattı."},
+  {"id": "r09-euceratherium-koprusu", "tur": "euceratherium",
+   "yol": ["n-b3", "n-kapi-23", "n-b2", "n-kapi-koprusu", "n-b13"], "kapi": "kara-koprusu", "mod": "M1",
+   "sonuc": "yerlesti", "not": "Otobur tarafında hiç şok yaratmadı — yem tabakası ekseni iki kıtada da aynı fizikle çalışıyor."}
+ ]
+}

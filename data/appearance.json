@@ -1414,5 +1414,248 @@
   "en": "The same hyper-carnivorous panda-lineage predator, now an animal of open plain rather than closed mangrove. 69-92 kg — 15% larger, as its prey grew larger. The legs, already cursorial, have lengthened further, and the chest has deepened further for lung capacity. The narrow-waisted running body plan is the same, simply at a larger scale. The colour has lightened a shade, from dark chestnut to mid brown, for the open plain light; the pale mask over face and chest is retained. And it is no longer solitary or paired — it now hunts in a coordinated group of 4-6, because separating an individual from a herd on open ground cannot be done alone. Running at the head of its group across an open floodplain, following a herd, thinned gallery forest in the distance, hard midday light. Photorealistic wildlife photography, full body side view, group visible.",
   "negatif": "NOT a giant panda or red panda: no black-and-white pattern, no stocky body, no bamboo-crushing molars — lean and cursorial, only a faint pale facial mask remains of the ancestry. NOT a hyena, NOT a wild dog, NOT a cheetah. This must read as a coordinated GROUP of 4-6, not a lone animal. No mangrove, no dense forest, no snow — open floodplain grassland.",
   "kaynak": "faz-07.md#§1.4"
+ },
+ "15-primat-gece@0@15": {
+  "tur": "15-primat-gece",
+  "faz": 0,
+  "bolge": 15,
+  "yapisal": {
+   "kutle_kg": [
+    0.9,
+    1.1
+   ],
+   "uzunluk_cm": [
+    24,
+    30
+   ],
+   "govde": "Küçük, ince, çevik bir tırmanıcı gövde planı — bir gece maymunuyla bir cheirogaleid arasında bir yer. Sırt esnek, kalça kasları güçlü",
+   "gozler": "🔴 ÇOK İRİ, öne bakan, koyu — gece görüşü için gövdeye orantısız büyük. Etrafında dar bir açık halka",
+   "kuyruk": "Uzun, gövdeden uzun; kavrayıcı olmaya başlamış ama henüz tam değil — dal sarma, ağırlık taşımıyor",
+   "uzuvlar": "Arka bacaklar öndekilerden belirgin uzun — dikey tutunma ve sıçrama. Eller ve ayaklar geniş, tutucu",
+   "kulak": "Orta boy, yuvarlak, kürkle örtülü",
+   "kurk": "Kısa, sık, yumuşak",
+   "renk": "Kızıl-kahve sırt, gri-krem karın; gözlerin çevresinde koyu bir halka, burun köprüsünde ince açık bir çizgi",
+   "durus": "Bir orman dalında dikey tutunmuş, gece boyunca meyve ve böcek ararken"
+  },
+  "ortam": "Kapalı subtropikal orman kanopi altı; gece, seyrek ay ışığı, nemli yaprak kokusu",
+  "tr": "Bir kilogramdan hafif, yirmi dört-otuz santim uzunluğunda küçük bir gece primatı — bir gece maymunuyla bir cheirogaleid lemuru arasında bir yerde. Gövdesi ince ve çevik, sırtı esnek, kalça kasları güçlü: bir tırmanıcı-sıçrayıcı planı. Gözleri çok iri, öne bakan, koyu — gece görüşü için gövdesine oranla orantısız büyük, çevrelerinde dar açık bir halka var. Kuyruğu gövdesinden uzun ve kavrayıcı olmaya başlamış ama henüz tam değil; dalı sarıyor ama ağırlık taşımıyor. Arka bacakları öndekilerden belirgin uzun, dikey tutunma ve sıçrama için; elleri ve ayakları geniş ve tutucu. Kürkü kısa, sık ve yumuşak; rengi kızıl-kahve sırt, gri-krem karın, gözlerinin çevresinde koyu bir halka ve burnunun köprüsünde ince açık bir çizgi var. Gece boyunca meyve ve böcek ararken bir orman dalında dikey tutunmuş.",
+  "en": "A tiny nocturnal primate under 1 kg, 24-30 cm long — somewhere between a night monkey and a cheirogaleid lemur. The body is slim and agile, spine flexible, hip muscles powerful: a climber-leaper's plan. The eyes are VERY LARGE, forward-facing and dark, disproportionately huge for the body for night vision, ringed by a narrow pale halo. The tail is longer than the body and beginning to become prehensile but not fully so yet — it wraps a branch but does not bear weight. Hindlimbs noticeably longer than fore, for vertical clinging and leaping; hands and feet broad and grasping. Short, dense, soft coat; reddish-brown above, grey-cream below, with a dark ring around each eye and a thin pale stripe down the nose bridge. Clinging vertically to a forest branch at night, foraging for fruit and insects, scattered moonlight, humid leaf-litter air. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a lemur (no wet nose/toothcomb, no ring tail), NOT a galago/bushbaby (ears stay modest, not huge and membranous), NOT a tarsier (eyes huge but not tarsier-massive, and legs are not extremely elongated). NOT a marmoset or tamarin — no facial tufts or manes. This is a platyrrhine-paralleling form: broad nose, no toothcomb. Closed forest canopy at night, never open ground or daylight.",
+  "kaynak": "fauna-ekleri-primatlar-ve-sürüngenler.md · Bölge 15"
+ },
+ "15-primat-gece@8@9": {
+  "tur": "15-primat-gece",
+  "faz": 8,
+  "bolge": 9,
+  "onceki": "15-primat-gece@0@15",
+  "yapisal": {
+   "kutle_kg": [
+    0.6,
+    0.75
+   ],
+   "uzunluk_cm": [
+    20,
+    25
+   ],
+   "govde": "−%25-30 kütle. Torporun daha ucuz ve daha hızlı devreye girmesi için küçük gövde avantajlı",
+   "gozler": "Daha da büyüdü — gece + sis birleşimi için. Gövdeye oranı atasından belirgin fazla",
+   "kuyruk": "🔄 KAVRAYICI KUYRUK GÜÇLENDİ — artık gerçek beşinci uzuv gibi çalışıyor, dik çalı örtüsünde ağırlık taşıyabiliyor",
+   "arka_uzuv": "🔄 UZADI — vaha içinde açık alanlarda çalıdan çalıya sıçramak için, artık orman kanopisindeki gibi dal-dal değil",
+   "disler_boynuzlar": "Kesici dişler kalınlaştı, azı taçları yükseldi — meyve-böcekten tohum, sakız, kertenkele ve kıyı omurgasızına geçişin izi",
+   "kurk": "Değişmedi; kısa sık yumuşak",
+   "renk": "Zemin bir ton soluklaştı — kum ve kayalık kıyı falezi ortamına doğru, orman yeşil-kahvesinden uzaklaşarak",
+   "durus": "Sisli bir kıyı falezinde, bir çalıdan diğerine sıçramaya hazırlanırken, kuyruğu dalı sarmış"
+  },
+  "ortam": "Kıyı çölü, lomas sis vahası; dağınık çalı adacıkları, gece sisi, kayalık falez, ay ışığı yok",
+  "tr": "Aynı gece primatı, ama artık bir orman hayvanı değil bir çöl-vaha hayvanı. Altmış-yetmiş beş gram — yüzde yirmi beş-otuz küçüldü, çünkü torpor küçük gövdede daha ucuz ve daha hızlı devreye giriyor. Gözleri daha da büyüdü, gece ve sis birleşimi için. Kuyruğu artık gerçek bir beşinci uzuv gibi çalışıyor — dik çalı örtüsünde ağırlık taşıyabiliyor, atasında sadece sarılan ama taşımayan kuyruktan bir adım ileride. Arka bacakları uzadı, çünkü artık orman kanopisinde dal dal değil, ayrık vaha adacıkları arasında çalıdan çalıya sıçrıyor. Kesici dişleri kalınlaştı, azı taçları yükseldi — artık meyve yok, tohum, sakız, kertenkele ve kıyı omurgasızı yiyor. Rengi bir ton soluklaştı, orman yeşil-kahvesinden kum ve kayalık falez tonuna kaydı. Sisli bir kıyı falezinde, kuyruğu bir dalı sarmış, bir sonraki çalıya sıçramaya hazırlanıyor.",
+  "en": "The same nocturnal primate, but no longer a forest animal — now a desert-oasis animal. 0.6-0.75 kg — 25-30% smaller, because torpor engages more cheaply and quickly in a small body. The eyes have grown larger still, for the combination of darkness and fog. The tail now functions as a true fifth limb, able to bear weight in steep scrub — a step beyond the ancestor's tail, which only wrapped without carrying load. The hindlimbs have lengthened, because it no longer moves branch to branch under forest canopy but leaps shrub to shrub across isolated oasis patches. The incisors have thickened and molar crowns risen — no more fruit, now seeds, gum, lizards and coastal invertebrates. The colour has faded a shade, from forest green-brown toward sand and rock-face tone. On a fog-bound coastal cliff, tail wrapped around a branch, poised to leap to the next shrub. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a lemur, NOT a galago, NOT a tarsier — broad nose, no toothcomb, eyes large but not tarsier-extreme. No forest canopy, no lush greenery — this is fog-desert scrub on a coastal cliff, patchy and arid. The tail must read as functionally prehensile now, gripping and bearing weight, not merely curled decoratively.",
+  "kaynak": "faz-08.md#§3.6"
+ },
+ "dev-asya-civeti@0@8": {
+  "tur": "dev-asya-civeti",
+  "faz": 0,
+  "bolge": 8,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    30,
+    38
+   ],
+   "kutle_kg": [
+    15,
+    25
+   ],
+   "govde": "Uzun, alçak, esnek bir viverrid gövdesi — büyütülmüş bir misk kedisi ölçeğinde. Sırt hafif kavisli, bel ince",
+   "kafa": "Uzun ve sivri burunlu; küçük dik kulaklar. Yüzde belirgin siyah-beyaz maske çizgileri",
+   "uzuvlar": "Kısa-orta boy, pençeler kısmen geri çekilebilir — hem yerde hem alçak dallarda hareket edebilen genelci bir ayak",
+   "kuyruk": "Uzun, gövdeyle neredeyse eşit; belirgin koyu-açık halkalı",
+   "kurk": "Orta uzunlukta, sert dış kıllı; sırt boyunca omurga çizgisinde uzayan bir sırt tarağı — tehdit altında kabartılabiliyor",
+   "renk": "Sarımsı-kahve zemin üzerinde iri, düzensiz koyu lekeler; kuyrukta net halkalar, yüzde maske",
+   "durus": "Mangrov kökleri arasında, alçak bir dalın üstünde, gece avına çıkmadan önce"
+  },
+  "ortam": "Muson delta-mangrov; kök labirenti, çamur, gece, uzaktan deniz kokusu",
+  "tr": "On beş-yirmi beş kiloluk büyütülmüş bir misk kedisi ölçeğinde viverrid — uzun, alçak, esnek gövdeli, sırtı hafif kavisli, beli ince. Kafası uzun ve sivri burunlu, kulakları küçük ve dik; yüzünde belirgin siyah-beyaz maske çizgileri var. Bacakları kısa-orta boy, pençeleri kısmen geri çekilebilir — hem yerde hem alçak dallarda hareket edebilen genelci bir ayak. Kuyruğu gövdesiyle neredeyse eşit uzunlukta ve belirgin koyu-açık halkalı. Kürkü orta uzunlukta, sert dış kıllı; omurga çizgisinde tehdit altında kabartılabilen uzun bir sırt tarağı var. Rengi sarımsı-kahve zemin üzerinde iri düzensiz koyu lekeler. Mangrov kökleri arasında, alçak bir dalın üstünde, gece avına çıkmadan önce duruyor.",
+  "en": "A viverrid of 15-25 kg, scaled up from a civet — long, low, supple-bodied with a mildly arched back and a narrow waist. The head is long and pointed-muzzled with small erect ears; bold black-and-white mask markings cross the face. Legs short-to-medium with partly retractile claws — a generalist foot equally at home on the ground or in low branches. The tail is nearly as long as the body with distinct dark-and-pale rings. Coat medium-length with coarse guard hairs and a raisable dorsal crest along the spine for threat display. Yellowish-brown ground with large irregular dark blotches, ringed tail, masked face. Standing among mangrove roots on a low branch before a night hunt. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a mongoose (body longer and lower, tail ringed not plain), NOT a genet (blotches are larger and more irregular, not small round spots), NOT a raccoon despite the facial mask — the body is long and low, viverrid, not stocky. No daylight, no open grassland — nocturnal mangrove-root setting.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 8"
+ },
+ "dev-asya-civeti@8@7": {
+  "tur": "dev-asya-civeti",
+  "faz": 8,
+  "bolge": 7,
+  "onceki": "dev-asya-civeti@0@8",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    33,
+    42
+   ],
+   "kutle_kg": [
+    18,
+    30
+   ],
+   "govde": "+%25 (iki fazlık birikim: Faz 7 +%10-15, Faz 8 +%10 daha). Gövde biraz daha kütleli, bel hâlâ ince",
+   "kafa": "Değişmedi — uzun, sivri burunlu, maskeli",
+   "disler_boynuzlar": "🔄 Diyet karma yönde genişledi: kesici dişler biraz daha az sivri, azılar biraz daha geniş — meyve payı artışının izi",
+   "kurk": "Sırt tarağı korunuyor; kürk mangrov nemine göre biraz seyrekleşti — Bölge 7 daha az sürekli ıslak",
+   "renk": "Değişmedi — sarımsı-kahve, iri düzensiz lekeler, halkalı kuyruk, maskeli yüz",
+   "durus": "Açılmış bir galeri orman kenarında, yerde, düşmüş meyve ve küçük av arasında geziniyor"
+  },
+  "ortam": "Alüvyal taşkın ovası, seyrelmiş galeri orman kenarı; karışık yer/dal kullanımı, alacakaranlık",
+  "tr": "Aynı büyütülmüş misk kedisi, iki fazlık büyüme birikimiyle. On sekiz-otuz kilo — toplam yüzde yirmi beş irileşti. Gövdesi biraz daha kütleli ama beli hâlâ ince. Kafası değişmedi. Dişleri karma diyete doğru hafifçe kaydı: kesiciler biraz daha az sivri, azılar biraz daha geniş — artan meyve payının izi. Sırt tarağı duruyor, ama kürkü Bölge 7’nin mangrovdan daha az sürekli ıslak ortamı için biraz seyrekledi. Rengi ve deseni değişmedi: sarımsı-kahve zemin, iri düzensiz lekeler, halkalı kuyruk, maskeli yüz. Açılmış bir galeri orman kenarında, yerde, düşmüş meyve ve küçük av arasında geziniyor.",
+  "en": "The same scaled-up civet, carrying two phases of growth. 18-30 kg — a cumulative 25% larger. The body is a little more solid but the waist stays narrow; the head is unchanged. The dentition has shifted slightly toward a more omnivorous diet: incisors a touch less pointed, molars a touch broader, a trace of the growing fruit share. The dorsal crest remains, but the coat has thinned slightly for a region less constantly wet than mangrove. Colour and pattern unchanged: yellowish-brown ground, large irregular blotches, ringed tail, masked face. Foraging on the ground at the edge of a thinned gallery forest, among fallen fruit and small prey. Photorealistic wildlife photography, full body three-quarter view.",
+  "negatif": "NOT a mongoose, NOT a genet, NOT a raccoon. Body stays long and low, viverrid, never stocky. No dense unbroken mangrove — this is an open floodplain with thinned gallery forest at the edge, some daylight reaching the ground.",
+  "kaynak": "faz-08.md#§5.1"
+ },
+ "euceratherium@0@3": {
+  "tur": "euceratherium",
+  "faz": 0,
+  "bolge": 3,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    150,
+    165
+   ],
+   "kutle_kg": [
+    550,
+    650
+   ],
+   "govde": "Ağır, kısa boyunlu, misk öküzü profiline yakınsamış bir artiodaktil — masif ön beden, alçak duruş",
+   "boynuz": "Alından yana ve aşağı kıvrılan, sonra uçları yukarı dönen KALIN BOYNUZLAR — kafatasında geniş bir kubbe tabanından çıkıyor, erkek ve dişide",
+   "kafa": "Kısa ve geniş; alın kubbeli, boynuz tabanları neredeyse birleşiyor",
+   "uzuvlar": "Kısa ve kalın, geniş çift toynaklı — kar ve çamurda batmamak için",
+   "kurk": "Çok uzun ve kaba dış kıl, yoğun alt yün katmanı — omuz ve boyunda en uzun, neredeyse yere değiyor",
+   "renk": "Koyu kahverengi-siyah gövde, boynuz tabanı ve alın daha açık kirli sarı",
+   "durus": "Rüzgâra karşı kıçını dönmüş, sürünün içinde, başı aşağıda otlarken"
+  },
+  "ortam": "Nemli kıta ovası ile step ekotonu; kısa çayır, çıplak ağaçlar, soğuk rüzgâr, alçak bulut",
+  "tr": "Beş yüz elli-altı yüz elli kiloluk, misk öküzü profiline yakınsamış ağır bir artiodaktil. Kısa boyunlu, masif ön bedenli, alçak duruşlu. En tanımlayıcı özelliği boynuzları: alından yana ve aşağı kıvrılıp sonra uçları yukarı dönen kalın boynuzlar, kafatasında geniş bir kubbe tabanından çıkıyor — hem erkekte hem dişide. Alnı kubbeli, boynuz tabanları neredeyse birleşiyor. Bacakları kısa ve kalın, toynakları geniş ve çift — kar ve çamurda batmamak için. Kürkü çok uzun ve kaba dış kıllı, yoğun bir alt yün katmanıyla; omuz ve boynunda en uzun, neredeyse yere değiyor. Rengi koyu kahverengi-siyah, boynuz tabanı ve alnı daha açık kirli sarı. Rüzgâra karşı kıçını dönmüş, sürünün içinde, başı aşağıda otluyor.",
+  "en": "A heavy artiodactyl of 550-650 kg converging on a musk-ox profile: short-necked, massive-fronted, low-slung. Its defining feature is the horns — thick horns that curve sideways and down from the forehead before hooking upward at the tips, rising from a broad domed boss on the skull, present in both sexes. The forehead is domed with the horn bases nearly meeting. Legs short and thick, hooves broad and cloven for grip in snow and mud. The coat is very long and coarse-guarded over a dense wool undercoat, longest over the shoulder and neck, nearly reaching the ground. Colour dark brown-black, with a paler dirty-yellow horn base and forehead. Standing rump-to-the-wind within a herd, head down, grazing. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a modern musk ox: the horns curve sideways-then-up with hooked tips, not a flat frontal boss sweeping to short down-curved points. NOT a bison (no shoulder hump, no beard). NOT a wild sheep or goat (body stays heavy and low, never lean or agile). No open snowfield — continental plain/steppe ecotone with short grass.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 3"
+ },
+ "euceratherium@9@13": {
+  "tur": "euceratherium",
+  "faz": 9,
+  "bolge": 13,
+  "onceki": "euceratherium@0@3",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    138,
+    150
+   ],
+   "kutle_kg": [
+    460,
+    500
+   ],
+   "govde": "−%20. Siluet aynı masif profil, ama gövde derinliği biraz azaldı — Akdeniz'in mevsimsel kıtlığı",
+   "kafa": "🔄 Çene kasları belirgin kalınlaştı — elmacık kemerleri dışa açıldı. Azı taçları YÜKSELMEDİ, sert yapraklı maki tanen yüklü, silis değil; farklı bir aşınma türü farklı bir savunma istiyor",
+   "boynuz": "Değişmedi — aynı kalın, yana-aşağı-yukarı kıvrımlı yapı",
+   "kurk": "🔄 İNCELDİ VE KISALDI. Akdeniz kışı Bölge 3'ün kadar sert değil; uzun kar-postu artık gereksiz. Yaz aylarında belirgin seyrelme",
+   "renk": "Zemin bir ton açıldı — koyu kahve-siyahtan orta kahveye, kısalan kürkle deri tonu daha çok görünüyor",
+   "durus": "Sert yapraklı bir maki yamacında, alçak bir çalıyı çene kuvvetiyle koparırken"
+  },
+  "ortam": "Akdeniz makisi; sert yapraklı bodur çalı, taşlık zemin, kuru yaz ışığı",
+  "tr": "Aynı ağır artiodaktil, dört faz ve iki kıta sonra. Dört yüz altmış-beş yüz kilo — yüzde yirmi küçüldü, Akdeniz'in mevsimsel kıtlığına karşılık. Siluet aynı masif profili koruyor ama gövde derinliği biraz azaldı. En görünür değişiklik kafasında: çene kasları belirgin kalınlaştı, elmacık kemerleri dışa açıldı — ama azı diş taçları yükselmedi, çünkü sert yapraklı maki tanen yüklü, silis değil, ve bu farklı bir aşınma türü, farklı bir savunma istiyor. Boynuzları değişmedi. Kürkü inceldi ve kısaldı — Akdeniz kışı Bölge 3'ün kadar sert değil, uzun kar-postu artık gereksiz; yaz aylarında belirgin seyreliyor. Rengi bir ton açıldı, koyu kahve-siyahtan orta kahveye, kısalan kürkle deri tonu daha çok görünüyor. Sert yapraklı bir maki yamacında, alçak bir çalıyı çene kuvvetiyle koparıyor.",
+  "en": "The same heavy artiodactyl, four phases and two continents later. 460-500 kg — 20% smaller, against Mediterranean seasonal scarcity. The silhouette keeps the same massive profile but body depth has reduced slightly. The most visible change is in the head: the jaw muscles have thickened noticeably and the zygomatic arches flared outward — but the molar crowns have NOT risen, because sclerophyll maquis is tannin-rich rather than silica-rich, a different wear regime demanding a different defence. The horns are unchanged. The coat has thinned and shortened — Mediterranean winter is not as harsh as Bölge 3's, the long snow-pelage is no longer needed, and it thins noticeably in summer. Colour has lightened a shade, from dark brown-black to mid brown, skin tone showing more through the shorter coat. Tearing at a low shrub with raw jaw strength on a sclerophyll maquis slope. Photorealistic wildlife photography, full body side view.",
+  "negatif": "Still NOT a modern musk ox: hooked sideways-down-then-up horns, not a flat frontal boss. NOT a bison, NOT a wild goat. Do not raise the molar crown height — this animal's dental change is jaw-muscle, not tooth-crown. No continental plain, no snow — dry Mediterranean scrub and bare rock.",
+  "kaynak": "faz-09.md#§4.4"
+ },
+ "13-E@0@13": {
+  "tur": "13-E",
+  "faz": 0,
+  "bolge": 13,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    45,
+    55
+   ],
+   "kutle_kg": [
+    40,
+    60
+   ],
+   "govde": "Kompakt, orta uzunlukta bacaklı bir sparassodont — maki içinde manevra için sıkı bir gövde, bir sırtlanla bir sansar arasında bir plan",
+   "kafa": "Orta uzunlukta yüz, güçlü ama masif olmayan çene. Diş sırası GENELCİ — hem kesici keskin dişler hem düz ezici azılar bir arada, hiper-karnivor değil",
+   "uzuvlar": "Orta uzunlukta, pençeler yarı geri çekilebilir; hem koşabilen hem tırmanabilen bir ayak",
+   "kuyruk": "Orta uzunlukta, kalın tabanlı",
+   "kurk": "Kısa-orta, sık; Akdeniz yazının sıcağına ve kışının nemine uyumlu",
+   "renk": "Zeytin-gri-kahve zemin, sırt boyunca hafif koyu bir bant; maki gölgesinde kırıcı, belirgin desensiz",
+   "gozler": "Büyük, altın-kahve; alacakaranlık avcısı",
+   "durus": "Açık bir maki yamacında, alacakaranlıkta, kafa yukarıda tarama hâlinde"
+  },
+  "ortam": "Akdeniz makisi; bodur sert yapraklı çalı, kayalık açıklıklar, alacakaranlık, kuru yaz kokusu",
+  "tr": "Kırk-altmış kiloluk, Bölge 13'ün dominant yırtıcısı — bir sparassodont, bir sırtlanla bir sansar arasında bir gövde planı. Kompakt ve orta uzunlukta bacaklı, maki içinde manevra için sıkı bir yapı. Kafası orta uzunlukta, çenesi güçlü ama masif değil; diş sırası genelci — hem kesici keskin dişler hem düz ezici azılar bir arada, hiper-karnivor değil. Bu, Akdeniz mevsimselliğinin (yaz kurak, kış yağışlı, kaynak salınıyor) dayattığı bir esneklik. Bacakları orta uzunlukta, pençeleri yarı geri çekilebilir — hem koşabilen hem tırmanabilen bir ayak. Kuyruğu orta uzunlukta ve kalın tabanlı. Kürkü kısa-orta ve sık, Akdeniz yazının sıcağına ve kışının nemine uyumlu. Rengi zeytin-gri-kahve, sırt boyunca hafif koyu bir bant, belirgin bir desensiz — maki gölgesinde kırılıyor. Gözleri büyük ve altın-kahve. Açık bir maki yamacında, alacakaranlıkta, kafası yukarıda etrafı tarıyor.",
+  "en": "A 40-60 kg sparassodont, the dominant predator of Bölge 13 — a body plan between a hyena and a large marten. Compact and medium-legged, built tight for manoeuvring through maquis. The head is medium-length with a strong but not massive jaw; the dentition is GENERALIST — sharp cutting teeth alongside flat crushing molars, not hyper-carnivorous. This flexibility is forced by Mediterranean seasonality, where resources swing between a dry summer and a wet winter. Legs medium-length with semi-retractile claws — a foot equally suited to running and climbing. Medium tail with a thick base. Short-to-medium dense coat suited to Mediterranean summer heat and winter damp. Colour olive-grey-brown with a faint darker band along the spine, largely unpatterned, breaking against maquis shade. Large gold-brown eyes, a crepuscular hunter. Standing on an open maquis slope at dusk, head up, scanning. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a hyena (no domed skull, no sloping back, no bone-cracking bite). NOT a mustelid (body is more compact, less elongated). NOT a felid — this is a metatherian/marsupial-line predator: read the jaw as less specialized, more generalist-toothed than a cat's. No spots or stripes. No snow, no dense closed forest — open Mediterranean scrub at dusk.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md · Bölge 13"
+ },
+ "13-E@9@13": {
+  "tur": "13-E",
+  "faz": 9,
+  "bolge": 13,
+  "onceki": "13-E@0@13",
+  "yapisal": {
+   "kutle_kg": [
+    30,
+    45
+   ],
+   "govde": "−%25. Gövde belirgin inceldi; artık büyük av için değil küçük av ve toplama için yapılı bir plan",
+   "kafa": "🔄 Diş sırası daha da genelciye kaydı — ezici azı yüzeyi genişledi, kesici uçlar biraz künttü. Meyve ve büyük omurgasız payı diyetin çoğunluğu oldu",
+   "gozler": "🔄 Büyüdü — tam gececi geçişin izi, artık alacakaranlık değil karanlık avcısı",
+   "kurk": "Değişmedi — kısa-orta, sık",
+   "renk": "Zemin koyulaştı — açık maki gölgesinden kapalı orman gölgesine geçişin izi, zeytin-griden koyu zeytin-kahveye",
+   "durus": "Kapalı bir güney eteği ormanının tabanında, gece, bir kütüğü eşelerken"
+  },
+  "ortam": "Kapalı güney eteği ormanı; gece, yoğun alt çalı, ay ışığı sızmıyor",
+  "tr": "Aynı sparassodont, ama artık Bölge 13'ün dominant yırtıcısı değil bir gece hepçili. Otuz-kırk beş kilo — yüzde yirmi beş küçüldü. Gövdesi belirgin inceldi, artık büyük av için değil küçük av ve toplama için yapılı bir plan. Diş sırası daha da genelciye kaydı: ezici azı yüzeyi genişledi, kesici uçlar biraz künttü — meyve ve büyük omurgasız artık diyetinin çoğunluğu. Gözleri büyüdü, tam gececi geçişin izi; artık alacakaranlık değil karanlık avcısı. Rengi koyulaştı, açık maki gölgesinden kapalı orman gölgesine geçişin izi, zeytin-griden koyu zeytin-kahveye kaydı. Kapalı bir güney eteği ormanının tabanında, gece, bir kütüğü eşeliyor.",
+  "en": "The same sparassodont, but no longer Bölge 13's dominant predator — now a nocturnal omnivore. 30-45 kg — 25% smaller. The body has thinned noticeably, now built for small prey and foraging rather than large kills. The dentition has shifted further generalist: the crushing molar surface has broadened, the cutting cusps blunted a touch — fruit and large invertebrates now form the bulk of its diet. The eyes have enlarged, a mark of the full shift to nocturnality — no longer a dusk hunter but a true night one. Colour has darkened, a trace of the move from open maquis shade to closed-forest shade, from olive-grey to dark olive-brown. Foraging at a rotting log on the floor of a closed southern foothill forest at night, no moonlight penetrating. Photorealistic wildlife photography, full body three-quarter view.",
+  "negatif": "Still NOT a hyena, NOT a mustelid, NOT a felid — generalist metatherian dentition, compact non-elongated body. No open maquis, no daylight, no dusk — this form is fully nocturnal in closed forest. Do not keep it looking like an apex predator; the build should read subordinate and omnivorous now.",
+  "kaynak": "faz-09.md#§4.3"
+ },
+ "mamut@9@13": {
+  "tur": "mamut",
+  "faz": 9,
+  "bolge": 13,
+  "onceki": "mamut@5@2",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    300,
+    335
+   ],
+   "kutle_kg": [
+    4500,
+    6400
+   ],
+   "govde": "−%10-15 daha (dört bölgelik birikim: 4 hacimli → 3 (+) → 2 (−) → 13 (−) — kütlesinin üçte birini kaybetmiş bir hayvan)",
+   "kurk": "Bölge 2 formundaki seyrek kısa kıl büyük ölçüde korunuyor; Akdeniz yarımadasının kışı da kar getirmiyor",
+   "deri": "Kırışık koyu kurşuni deri hâlâ baskın yüzey — değişmedi",
+   "dis_boynuz": "Aşınma deseni bir kez daha kaydı: artık sert yapraklı maki ve meşe dalını kaldırmaktan",
+   "kulak": "Bölge 2 formundaki büyüklüğünü koruyor — yarımadanın sıcak yazı için gerekli",
+   "durus": "Açılmış bir maki yamacında, hortumuyla bir meşe dalını aşağı çekerken, sürüsüyle birlikte"
+  },
+  "ortam": "Akdeniz makisi ve seyrek meşe; taşlık yarımada zemini, kuru yaz ışığı, uzakta deniz",
+  "tr": "Aynı hortumlu, beş faz ve dört bölge sonra, ve artık kıtalararası bir yerleşik. Dört bin beş yüz-altı bin dört yüz kilo — bir kez daha küçüldü, EE 10'luk sınırlı bir yarımadanın kısıtı. Bölge 4'ten beri toplamda kütlesinin üçte birini kaybetti. Bölge 2 formundaki seyrek kısa kıl büyük ölçüde korunuyor, çünkü Akdeniz yarımadasının kışı da kar getirmiyor. Kulakları aynı büyüklükte kaldı. Dişlerinin aşınma deseni bir kez daha kaydı — artık sert yapraklı maki ve meşe dalını kaldırmaktan. Deri kırışıklığı ve koyu kurşuni tonu değişmedi. Açılmış bir maki yamacında, sürüsüyle birlikte, hortumuyla bir meşe dalını aşağı çekiyor — ve bu davranış, arkasındaki seyrelen makiyi açıklıyor.",
+  "en": "The same proboscidean, five phases and four regions on, now an intercontinental settler. 4,500-6,400 kg — smaller again, the constraint of a limited EE-10 peninsula. Since its northern origin it has lost a third of its mass in total. The sparse short coat of its Mediterranean-2 form is largely retained, since this peninsula's winter brings no snow either. The ears hold their earlier enlarged size, still needed for the peninsula's hot summer. The tusk wear pattern has shifted once more — now from levering sclerophyll maquis and oak branches. Skin wrinkling and dark slate tone unchanged. Pulling down an oak branch with its trunk on an opened maquis slope, herd around it — and this behaviour explains the thinning scrub behind it. Photorealistic wildlife photography, full body side view, herd visible.",
+  "negatif": "Still NOT an African or Asian elephant: ears stay small-to-moderate (larger than the arctic form but never elephant fans), no shoulder wool curtain, tusks keep their spiral curve. NOT bare elephant skin — deeply wrinkled and cracked with sparse hair remaining. No snow, no tundra, no dense unbroken forest — dry Mediterranean maquis with visible browsing damage.",
+  "kaynak": "faz-09.md#§3"
  }
 }
