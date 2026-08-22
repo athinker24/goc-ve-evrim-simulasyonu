@@ -405,7 +405,7 @@ function rotaGoster(rt, px, py) {
 
 /* ============================ BÖLGE KARTI ============================ */
 function bolgeAc(bid) {
-  S.bolge = bid; ekran('bolge');
+  S.bolge = bid; ekran('bolge'); konumIt();
   const b = bolge(bid), P = PH[S.faz] || {}, bd = (P.bolgeler || {})[String(bid)] || {};
   const f = faz();
   $('#baslik-ad').textContent = 'Bölge ' + bid + ' — ' + b.ad;
@@ -598,7 +598,7 @@ const grafAciklama = () => el('div', 'graf-ac', Object.values(KENAR_STIL).map(st
 
 /* ============================ TÜR SAYFASI ============================ */
 function turAc(id) {
-  S.tur = id; S.gorunumFaz = null; ekran('tur');
+  S.tur = id; S.gorunumFaz = null; ekran('tur'); konumIt();
   const s = SP[id];
   $('#baslik-ad').textContent = s.ad;
   $('#baslik-alt').textContent = s.sablon + ' · ' + s.aile;
@@ -743,7 +743,7 @@ function gorunumHtml(k, v) {
 
 /* ============================ TÜR LİSTESİ ============================ */
 function turListesi() {
-  ekran('tur');
+  S.tur = null; ekran('tur'); konumIt();
   $('#baslik-ad').textContent = 'Türler';
   $('#baslik-alt').textContent = Object.keys(SP).length + ' tür · Faz ' + S.faz;
   const g = $('#tur-govde'); g.innerHTML = '';
@@ -789,7 +789,7 @@ function turListesi() {
 
 /* ============================ ANLATI ============================ */
 async function anlatiAc() {
-  ekran('anlati');
+  ekran('anlati'); konumIt();
   const f = faz();
   $('#baslik-ad').textContent = 'Faz ' + f.no + ' — ' + f.ad;
   $('#baslik-alt').textContent = my(f.bas_my) + ' → ' + my(f.bit_my) + ' My · Perde ' + f.perde;
@@ -927,6 +927,31 @@ function disaAktarTur(id) {
 }
 
 /* ============================ ÇATI ============================ */
+/** Telefonun/tarayıcının geri tuşu SPA ekranları arasında normal şekilde gezinsin diye
+    her ekran geçişinde tarayıcı geçmişine bir durum yazılır. Aynı ekrana faz değişikliğiyle
+    tekrar girildiğinde (fazSec) yeni bir geçmiş kaydı AÇILMAZ, üzerine yazılır — yoksa her
+    faz değişimi geri tuşunda bir adım tüketir. */
+let geriDondurmede = false;
+function konumIt() {
+  if (geriDondurmede) return;
+  const yeni = { ekran: S.ekran, bolge: S.bolge, tur: S.tur };
+  const eski = history.state;
+  if (eski && eski.ekran === yeni.ekran && eski.bolge === yeni.bolge && eski.tur === yeni.tur)
+    history.replaceState(yeni, '');
+  else
+    history.pushState(yeni, '');
+}
+addEventListener('popstate', e => {
+  geriDondurmede = true;
+  const st = e.state;
+  if (st && st.ekran === 'bolge' && st.bolge) bolgeAc(st.bolge);
+  else if (st && st.ekran === 'tur' && st.tur) turAc(st.tur);
+  else if (st && st.ekran === 'tur') turListesi();
+  else if (st && st.ekran === 'anlati') anlatiAc();
+  else { S.bolge = null; S.tur = null; ekran('harita'); ciz(); }
+  geriDondurmede = false;
+});
+
 function ekran(ad) {
   S.ekran = ad;
   document.querySelectorAll('.ekran').forEach(e => e.classList.remove('acik'));
@@ -965,10 +990,11 @@ function fazSec(n) {
 async function baslat() {
   await yukle();
   haritaKur(); anahtarKur(); fazSerit(); ekran('harita');
+  history.replaceState({ ekran: 'harita', bolge: null, tur: null }, '');
   $('#yukleniyor').classList.add('bitti');
   setTimeout(() => { const t = $('#harita-ipucu'); if (t) t.style.opacity = 0; }, 4000);
 
-  $('#geri').onclick = () => { if (S.ekran === 'tur' && S.bolge) bolgeAc(S.bolge); else ekran('harita'); };
+  $('#geri').onclick = () => history.back();
   $('#katman-dugme').onclick = () => {
     const k = Object.keys(W.harita.katmanlar);
     S.katman = k[(k.indexOf(S.katman) + 1) % k.length];
@@ -976,7 +1002,7 @@ async function baslat() {
     ciz();
   };
   document.querySelectorAll('#sekmeler button').forEach(b => b.onclick = () => {
-    if (b.dataset.ekran === 'harita') { S.bolge = null; ekran('harita'); ciz(); }
+    if (b.dataset.ekran === 'harita') { S.bolge = null; S.tur = null; ekran('harita'); konumIt(); ciz(); }
     else if (b.dataset.ekran === 'anlati') anlatiAc();
     else turListesi();
   });
