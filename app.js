@@ -66,10 +66,15 @@ function mevcut(bid, fz) {
   return set;
 }
 
-/** Bir türün bir fazdaki hücresi (varsa). */
+/** Bir türün bir fazdaki hücresi (varsa). Bölge verilmezse ilkini döndürür. */
 function hucre(tur, fz, bid) {
   const P = PH[fz]; if (!P) return null;
   return (P.hucreler || []).find(h => h.tur === tur && (bid == null || h.bolge === bid)) || null;
+}
+/** Bir türün bir fazdaki TÜM hücreleri — aynı fazda iki bölgede kayıt olabilir. */
+function hucreler(tur, fz) {
+  const P = PH[fz]; if (!P) return [];
+  return (P.hucreler || []).filter(h => h.tur === tur);
 }
 
 /** Görünüm anlığı: fz'den GERİYE en yakın, tercihen aynı bölgede. */
@@ -591,15 +596,16 @@ function turAc(id) {
   const tl = el('div', null, '');
   tl.style.cssText = 'display:flex;gap:3px;margin:4px 0 10px';
   W.fazlar.forEach(f => {
-    const h = hucre(id, f.no);
-    const dolu = !!(h && h.evrim);
-    const yok = !!(h && h.degisim_yok);
+    const hs = hucreler(id, f.no);
+    const dolu = hs.some(h => h.evrim);
+    const yok = !dolu && hs.some(h => h.degisim_yok);
     const c = el('div', null, String(f.no));
     c.style.cssText = 'flex:1;text-align:center;padding:7px 0;border-radius:6px;font:11px system-ui,sans-serif;cursor:pointer;'
       + (dolu ? 'background:var(--vur);color:#eaf5f4;font-weight:700'
         : yok ? 'background:var(--yuz);color:var(--kag2);border:1px dashed var(--ciz)'
         : 'background:var(--alt2);color:var(--sol)');
-    c.title = dolu ? 'evrim epizodu' : (yok ? 'değişim yok — gerekçeli' : 'kayıt yok');
+    c.title = (dolu ? 'evrim epizodu' : (yok ? 'değişim yok — gerekçeli' : 'kayıt yok'))
+      + (hs.length > 1 ? ' · ' + hs.length + ' bölgede kayıt' : '');
     c.onclick = () => { S.faz = f.no; fazSerit(); turAc(id); };
     tl.appendChild(c);
   });
@@ -608,15 +614,14 @@ function turAc(id) {
     + 'duraklama bu simülasyonun ana bulgusu.'));
 
   // epizotlar
-  W.fazlar.forEach(f => {
-    const h = hucre(id, f.no); if (!h) return;
+  W.fazlar.forEach(f => hucreler(id, f.no).forEach(h => {
     if (h.evrim) g.appendChild(epizotKarti(h, f));
     else if (h.degisim_yok) g.appendChild(el('div', 'evrim',
       '<div class="bas"><span class="rozet"><b>Faz ' + f.no + '</b> Bölge ' + h.bolge + '</span>'
       + '<span class="rozet">değişim yok</span></div><p style="margin:0;font-size:14px">'
       + md(h.degisim_yok.gerekce) + '</p><span class="kay" style="display:block;margin-top:7px;font:10px system-ui;color:var(--sol)">'
       + esc(h.degisim_yok.kural) + '</span>'));
-  });
+  }));
 
   // görünüm zinciri
   const zin = gorunumZinciri(id);
@@ -861,8 +866,7 @@ function disaAktarTur(id) {
   if (!zin.length) o += '(Görünüm metni henüz üretilmedi.)\n';
   zin.forEach(([k, v]) => o += gorunumMetni(k, v) + '\n');
   o += '\n' + CIZ + '\nEVRİM KAYDI\n' + CIZ + '\n';
-  W.fazlar.forEach(f => {
-    const h = hucre(id, f.no); if (!h) return;
+  W.fazlar.forEach(f => hucreler(id, f.no).forEach(h => {
     o += '\n[ FAZ ' + f.no + ' · Bölge ' + h.bolge + ' ]\n';
     if (h.evrim) {
       o += '  Tetikleyici: ' + (h.evrim.tetikleyici || []).join(', ') + '   Mod: ' + (h.evrim.mod || '—')
@@ -870,7 +874,7 @@ function disaAktarTur(id) {
       (h.evrim.basamaklar || []).forEach(b => o += '  ' + b.no + '. ' + b.ad + ' — ' + b.metin.replace(/\*\*/g, '') + '\n');
       if (h.evrim.besin_zinciri_etkisi) o += '  ≈ Besin zinciri: ' + h.evrim.besin_zinciri_etkisi.replace(/\*\*/g, '') + '\n';
     } else if (h.degisim_yok) o += '  DEĞİŞİM YOK — ' + h.degisim_yok.gerekce.replace(/\*\*/g, '') + '\n';
-  });
+  }));
   indir(id.replace(/[^a-zA-Z0-9-]/g, '_') + '_tum_fazlar.txt', o);
 }
 
@@ -928,7 +932,11 @@ async function baslat() {
     else if (b.dataset.ekran === 'anlati') anlatiAc();
     else turListesi();
   });
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  // updateViaCache:'none' — tarayici sw.js'in KENDISINI onbellekten servis edip
+  // eski (onbellek-once) surumu calistirmasin. Bu olmadan kod guncellemeleri gorunmuyor.
+  if ('serviceWorker' in navigator)
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
+      .then(r => r.update()).catch(() => {});
 }
 baslat().catch(e => { $('#yukleniyor').textContent = 'Hata: ' + e.message
   + ' — yerelde açıyorsan baslat.bat ile sunucu üzerinden aç.'; console.error(e); });
