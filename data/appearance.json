@@ -3069,5 +3069,623 @@
   "en": "A giant seabird, 25-35 kg with a wingspan just over 5 metres. Long, slender beak with rows of sharp bony tooth-like projections along both edges. Extremely long, narrow wings built for hours of soaring over the rich cold upwelling current. Dark grey-brown above, near-white below. Gliding low over the cold, fish-rich waters off a coastal desert. Photorealistic wildlife photography, natural daylight, low gliding flight over ocean.",
   "negatif": "NOT an albatross: beak edges show bony tooth-like serrations no living bird has.",
   "kaynak": "gocler-oncesi-durum.md#Bölge 9"
+ },
+ "11-A@0@11": {
+  "tur": "11-A",
+  "faz": 0,
+  "bolge": 11,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    8,
+    12
+   ],
+   "govde": "Caviomorph ızgarası, uzun ince bacaklı kemirgen",
+   "kulak": "Çok büyük — hem işitme hem ısı atma",
+   "kuyruk": "Kısa",
+   "renk": "Kum-gri, karın açık"
+  },
+  "ortam": "Batı kıyısı sisli step, dağınık sis-vahası bitki yaması",
+  "tr": "Sekiz-on iki kiloluk bir kemirgen — bacakları uzun ve ince, kulakları orantısız büyük, hem işitme hem ısı atmaya hizmet ediyor. Kuyruğu kısa. Su içmiyor; bitki nemi ve metabolik su yetiyor. Kum-gri kürk, karnı açık. Çiftler halinde, sisin beslediği dağınık bitki yamalarını takip ederek, sisli kıyı stepinin geniş açık arazisinde geziniyor.",
+  "en": "An 8-12 kg rodent with long, slender legs and enormous ears serving both hearing and heat dissipation. Short tail. Doesn't drink — survives on plant moisture and metabolic water. Sand-grey coat, pale underside. Moving in pairs across a wide, foggy coastal steppe, tracking scattered fog-fed vegetation patches. Photorealistic wildlife photography, natural daylight, alert standing pose.",
+  "negatif": "A recognisable large caviomorph rodent body plan is the intended template, with disproportionately huge ears as the key distinguishing feature.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 11, 11-A"
+ },
+ "11-B@0@11": {
+  "tur": "11-B",
+  "faz": 0,
+  "bolge": 11,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    60,
+    80
+   ],
+   "govde": "Uzun bacaklı, ince gövdeli artiodaktil",
+   "burun": "AŞIRI BÜYÜMÜŞ burun boşluğu — dışarıdan şişkin, sarkık bir burun",
+   "renk": "Kum-gri, saiga-benzeri ama farklı gövde"
+  },
+  "ortam": "Kurak güney step, sis kuşağı, gece/alacakaranlık",
+  "tr": "Altmış-seksen kiloluk, ince gövdeli bir artiodaktil. En dikkat çekici özelliği aşırı büyümüş burun boşluğu — dışarıdan şişkin, sarkık bir burun gibi görünüyor; soluk verirken nemi geri yoğuşturuyor ve sisli havadaki nemi yakalıyor. Kürkü kum-gri. Küçük gruplar halinde, kurak güney stepinin sis kuşağında, gece ve alacakaranlıkta hareket ederken.",
+  "en": "A 60-80 kg slender-bodied artiodactyl with a greatly enlarged nasal chamber that appears externally as a swollen, drooping nose — condensing moisture on exhale and capturing humidity from foggy air. Sand-grey coat. In small groups, moving through the fog belt of an arid southern steppe at dusk and night. Photorealistic wildlife photography, low light, standing group pose.",
+  "negatif": "Saiga-like swollen nose is the intended reference but keep the body distinctly different from both antelope and camel — an in-between form.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 11, 11-B"
+ },
+ "11-C@0@11": {
+  "tur": "11-C",
+  "faz": 0,
+  "bolge": 11,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    2,
+    3
+   ],
+   "govde": "Sparassodont ızgarası, küçük ve esnek",
+   "uzuvlar": "Kısa",
+   "renk": "Koyu kahve-gri"
+  },
+  "ortam": "Kıyı şeridi ve iç kesim geçişi, gececi dolaşırken",
+  "tr": "İki-üç kiloluk, küçük bir metateryan etobur — gövdesi esnek, bacakları kısa. Kürkü koyu kahve-gri. Kıyı şeridinde leş, yengeç ve deniz kuşu yumurtası ararken, iç kesimde böceğe kayarak, gececi olarak dolaşırken.",
+  "en": "A small 2-3 kg metatherian carnivore with a slender, flexible body and short legs. Dark brown-grey coat. Foraging nocturnally along a rocky coastline for carrion, crabs and seabird eggs, shifting to insects further inland. Photorealistic wildlife photography, night scene, low prowling pose.",
+  "negatif": "A recognisable small sparassodont-lineage body plan is the intended template — not a placental weasel or genet.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 11, 11-C"
+ },
+ "11-E@0@11": {
+  "tur": "11-E",
+  "faz": 0,
+  "bolge": 11,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    15,
+    25
+   ],
+   "boy_m": [
+    1.0,
+    1.2
+   ],
+   "govde": "Uçamayan dalgıç deniz kuşu — Plotopteridae ızgarası",
+   "kanat": "Kürek şeklinde küçülmüş, kemikler yoğunlaşmış",
+   "renk": "Siyah sırt, beyaz karın — penguen benzeri kontrast"
+  },
+  "ortam": "Upwelling kıyısı, büyük koloni, kayalık kıyı ve dalga içinde",
+  "tr": "On beş-yirmi beş kiloluk, uçamayan bir dalgıç deniz kuşu. Kanatları kürek biçiminde küçülmüş, kemikleri yoğunlaşmış — karada beceriksiz ama suda son derece hızlı. Sırtı siyah, karnı beyaz. Zengin upwelling akıntısının kıyısında, büyük bir kıyı kolonisi halinde, kayalık kıyıda ve dalgaların içinde.",
+  "en": "A 15-25 kg flightless diving seabird, 1-1.2 m tall. Wings reduced to paddle-like flippers with densified bones — clumsy on land but extremely fast underwater. Black back, white belly, a penguin-like contrast pattern. In a large coastal colony on rocky shore and in the surf of a rich upwelling coastline. Photorealistic wildlife photography, natural daylight, colony on rocky shore.",
+  "negatif": "A recognisable flightless diving seabird (plotopterid/penguin-convergent) body plan is the intended template.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 11, 11-E"
+ },
+ "12-A@0@12": {
+  "tur": "12-A",
+  "faz": 0,
+  "bolge": 12,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    1,
+    3
+   ],
+   "govde": "Dipodidae ızgarası, iki ayaklı çöl kemirgeni",
+   "uzuvlar": "AŞIRI UZUN arka bacaklar, sıçrama hareketi",
+   "kuyruk": "Uzun, dengeleyici, uçta tüy demeti",
+   "kulak": "Devasa, şişkin kulak kapsülü"
+  },
+  "ortam": "İç çöl vaha kenarı, gece, kum üzerinde sıçrarken",
+  "tr": "Bir-üç kiloluk, dev iki ayaklı bir çöl kemirgeni. Arka bacakları aşırı uzun, sıçrayarak hareket ediyor. Kuyruğu uzun, dengeleyici, ucunda bir tüy demeti var. Kulakları devasa, kulak kapsülü şişkin — kum üzerindeki en hafif titreşimi duyuyor. Hiç su içmiyor, tohumdan metabolik su üretiyor. Gündüzü derin yuvada geçiriyor, gece iç çölün vaha kenarında kum üzerinde sıçrarken.",
+  "en": "A giant 1-3 kg bipedal desert rodent with extremely long hind legs for hopping locomotion, a long balancing tail with a tuft at the tip, and huge ears with an inflated auditory bulla capable of detecting the faintest vibration in sand. Never drinks, deriving water metabolically from seeds. Spends daylight in a deep burrow, hopping across sand near a desert oasis edge at night. Photorealistic wildlife photography, night scene, mid-hop action pose.",
+  "negatif": "A recognisable giant jerboa body plan is the intended template.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 12, 12-A"
+ },
+ "12-B@0@12": {
+  "tur": "12-B",
+  "faz": 0,
+  "bolge": 12,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    25,
+    40
+   ],
+   "govde": "İnce, uzun bacaklı, hafif artiodaktil",
+   "kurk": "Kısa, açık kum rengi",
+   "davranis": "Aşırı su ekonomisi — gündüz vücut sıcaklığının 4-5°C yükselmesine izin veriyor"
+  },
+  "ortam": "İç çöl, patlamalı göçebe sürü, yağış izleyen dağınık grup",
+  "tr": "Yirmi beş-kırk kiloluk, ince ve uzun bacaklı hafif bir artiodaktil. Aşırı su ekonomisiyle yaşıyor: yoğun idrar, kuru dışkı, gündüz vücut sıcaklığının 4-5°C yükselmesine izin vererek terlemeden kaçınıyor. Kürkü kısa, açık kum rengi. Sürüler yağışın olduğu yere göre dağılıp birleşiyor; iç çölün açık arazisinde, patlamalı bir göç halinde hareket ederken.",
+  "en": "A 25-40 kg slender, long-legged, lightweight artiodactyl living on extreme water economy — concentrated urine, dry droppings, and allowing body temperature to rise 4-5°C during the day rather than sweating. Short, pale sand-coloured coat. Herds scatter and regroup following rainfall, moving in an explosive nomadic surge across the open desert. Photorealistic wildlife photography, natural daylight, herd moving across open desert.",
+  "negatif": "A recognisable lightweight desert antelope-like body plan is the intended template.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 12, 12-B"
+ },
+ "dev-varanid@0@12": {
+  "tur": "dev-varanid",
+  "faz": 0,
+  "bolge": 12,
+  "onceki": null,
+  "yapisal": {
+   "uzunluk_m": [
+    2.5,
+    3.0
+   ],
+   "govde": "Devasa varanid, güçlü pençeli",
+   "dil": "Çatal, koku algılama",
+   "renk": "Koyu gri-kahve, çöl kamuflajı"
+  },
+  "ortam": "İç çöl tuz düzlüğü ve vaha kenarı, güneşlenirken",
+  "tr": "İki buçuk-üç metrelik devasa bir varanid — bölgenin gerçek dominant yırtıcısı, memeli değil. Fırsatçı: leş, yumurta, küçük memeli avlıyor, kendinden büyük avı zehir/enfeksiyonla yıpratıyor. Uzun oruç dönemlerine dayanıklı. Koyu gri-kahve rengi, çöl zeminiyle kamufle. İç çölün tuz düzlüğünde, bir vaha kenarında, güneşlenirken.",
+  "en": "A massive 2.5-3 m monitor lizard, the true dominant predator of this region rather than any mammal. An opportunist taking carrion, eggs and small mammals, and capable of wearing down larger prey through venom and infection over days. Tolerates long fasting periods. Dark grey-brown, camouflaged against the desert floor. Basking at the edge of a salt flat near a desert oasis. Photorealistic wildlife photography, natural daylight, basking pose.",
+  "negatif": "A recognisable giant monitor lizard body plan is the intended template.",
+  "kaynak": "fauna-ekleri-primatlar-ve-sürüngenler.md#İstisna 4 · fauna-kucuk-kita-atasal-stok.md#Bölge 12"
+ },
+ "13-A@0@13": {
+  "tur": "13-A",
+  "faz": 0,
+  "bolge": 13,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    3,
+    5
+   ],
+   "govde": "Tıknaz, kısa kuyruklu kayalık kemirgen",
+   "ayak": "Geniş tabanlı — kayada tutunma",
+   "renk": "Gri-kahve, kayaya yakın ton"
+  },
+  "ortam": "Maki ve kayalık yamaç, koloni halinde, yaz sıcağında",
+  "tr": "Üç-beş kiloluk, tıknaz bir kayalık kemirgen — kuyruğu kısa, ayakları geniş tabanlı, kayaya tutunmaya uyarlı. Kürkü gri-kahve, kayaya yakın bir ton. Koloniler halinde yaşıyor, nöbetçi sistemiyle keskin uyarı sesleri veriyor. Akdeniz makisinin kayalık yamacında, yazın azalan aktiviteyle, bir kaya kovuğunun ağzında.",
+  "en": "A 3-5 kg stocky rock-dwelling rodent with a short tail and broad-based feet for gripping rock surfaces. Grey-brown coat close to the colour of the rock itself. Lives in colonies with a sentinel system and sharp alarm calls. On a rocky slope in Mediterranean maquis scrubland, at the mouth of a rock crevice, reduced summer activity. Photorealistic wildlife photography, natural daylight, alert pose at burrow entrance.",
+  "negatif": "A recognisable pika/rock-dwelling small rodent body plan is the intended template.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 13, 13-A"
+ },
+ "13-B@0@13": {
+  "tur": "13-B",
+  "faz": 0,
+  "bolge": 13,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    40,
+    60
+   ],
+   "govde": "Dağ keçisi nişini dolduran artiodaktil, boynuzsuz",
+   "dis": "Erkeklerde aşağı uzayan, dışarıdan görünen UZUN ÜST KÖPEK DİŞLERİ",
+   "ayak": "Sağlam, ayrılabilen toynak, kayada iz bırakan sert dış kenar"
+  },
+  "ortam": "Dik kayalık yamaç, sert yapraklı çalılık, tırmanırken",
+  "tr": "Kırk-altmış kiloluk bir dağ artiodaktili — boynuzu yok, bunun yerine erkeklerde aşağı doğru uzayan, ağız kapalıyken bile dışarıdan görünen uzun üst köpek dişleri var. Tüm dövüş bu dişlerle ve yandan yapılıyor. Toynağı sağlam ve ayrılabilen, kayada tutunan sert bir dış kenarı var. Akdeniz makisinin dik kayalık yamacında, sert yapraklı çalılıkta tırmanırken.",
+  "en": "A 40-60 kg mountain artiodactyl, entirely hornless — males instead carry long, downward-projecting upper canine tusks visible even with the mouth closed, used for sideways sparring. Sturdy, splayable hooves with a hard gripping outer edge. Climbing a steep rocky slope amid hard-leaved Mediterranean scrub. Photorealistic wildlife photography, natural daylight, climbing pose on rock.",
+  "negatif": "NOT horned like a goat — the tusks replace horns entirely as the weapon and display feature.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 13, 13-B"
+ },
+ "13-D@0@13": {
+  "tur": "13-D",
+  "faz": 0,
+  "bolge": 13,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    2,
+    4
+   ],
+   "govde": "Sparassodont ızgarası, küçük ve esnek",
+   "renk": "Koyu benekli-kahve, maki kamuflajı"
+  },
+  "ortam": "Maki içi, gececi, kurak yaz",
+  "tr": "İki-dört kiloluk, küçük bir metateryan etobur. Maki içinde gececi olarak dolaşıyor, hepçil-etçil besleniyor. Kurak yazda diyeti meyve ve böceğe kayıyor. Kürkü koyu benekli-kahve, maki kamuflajına uygun. Akdeniz makisinin içinde, gece, yere yakın hareket ederken.",
+  "en": "A small 2-4 kg metatherian carnivore, omnivorous-leaning carnivore. Shifts toward fruit and insects during the dry summer. Dark mottled brown coat camouflaged against maquis scrub. Moving low through Mediterranean maquis at night. Photorealistic wildlife photography, night scene, low prowling pose.",
+  "negatif": "A recognisable small sparassodont-lineage body plan is the intended template — not a placental genet or marten.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 13, 13-D"
+ },
+ "13-F@0@13": {
+  "tur": "13-F",
+  "faz": 0,
+  "bolge": 13,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    5,
+    7
+   ],
+   "govde": "Geniş kanatlı kıyı yırtıcı kuşu",
+   "kanat": "Geniş, süzülmeye uyarlı",
+   "renk": "Koyu kahve, beyaz baş-boyun"
+  },
+  "ortam": "Kayalık burun, kıyı ve iç deniz üzerinde süzülürken",
+  "tr": "Beş-yedi kiloluk, geniş kanatlı bir kıyı yırtıcı kuşu. Balık, deniz kuşu ve 13-A'yı avlıyor. Kürkü koyu kahve, başı ve boynu beyaz. Yuvasını kayalık burunlara kuruyor. Akdeniz'in kıyısında ve iç denizin üzerinde, geniş kanatlarıyla süzülürken.",
+  "en": "A 5-7 kg broad-winged coastal raptor hunting fish, seabirds, and small rock-dwelling rodents. Dark brown body, white head and neck. Nests on rocky headlands. Soaring over the coast and inland sea on broad wings. Photorealistic wildlife photography, natural daylight, soaring in flight.",
+  "negatif": "A recognisable large sea-eagle body plan is the intended template.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 13, 13-F"
+ },
+ "13-primat@0@13": {
+  "tur": "13-primat",
+  "faz": 0,
+  "bolge": 13,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    4,
+    5
+   ],
+   "govde": "Robust platirin, gövdeye göre büyük beyin",
+   "el": "Çok güçlü çene ve el — taşla kırma davranışı",
+   "kuyruk": "Kavrayıcı ama kısa — yere sık iniyor",
+   "renk": "Kahverengi-gri"
+  },
+  "ortam": "Akdeniz makisi, kurak yaz, kaya üzerinde taş kırarken",
+  "tr": "Dört-beş kiloluk, alet kullanan bir platirin primat. Gövdesine göre büyük bir beyni, çok güçlü çenesi ve eli var; taşla kırma ve dalla dürtme davranışı yerleşik ve kültürel olarak aktarılıyor. Kavrayıcı kuyruğu var ama diğer platirinlerden daha kısa — yere sık iniyor. Sonbaharda belirgin yağ depoluyor. Kürkü kahverengi-gri. Akdeniz makisinde, kurak yaz mevsiminde, bir kayanın üzerinde taşla sert kabuklu bir tohumu kırarken.",
+  "en": "A 4-5 kg tool-using platyrrhine primate with a large brain relative to body size, a very powerful jaw and hand. Stone-cracking and stick-probing behaviour is habitual and culturally transmitted between groups. Prehensile tail present but shorter than other platyrrhines — comes to the ground often. Visible fat storage in autumn. Brown-grey coat. In Mediterranean maquis during the dry summer, on a rock, cracking a hard-shelled seed with a stone. Photorealistic wildlife photography, natural daylight, tool-use behaviour on rock.",
+  "negatif": "A recognisable robust capuchin-like platyrrhine body plan is the intended template.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 13 · fauna-ekleri-primatlar-ve-sürüngenler.md#B.2, Bölge 13"
+ },
+ "14-A@0@14": {
+  "tur": "14-A",
+  "faz": 0,
+  "bolge": 14,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    3,
+    5
+   ],
+   "govde": "Ağaç hyraxı, kompakt, tırmanıcı",
+   "ayak": "Yumuşak, kavrayıcı taban — dikey gövdeye tutunma",
+   "renk": "Koyu kahve-gri"
+  },
+  "ortam": "Tropikal yağmur ormanı kanopisi, ağaç gövdesinde",
+  "tr": "Üç-beş kiloluk, ağaca tırmanan kompakt bir otobur. Ayak tabanları yumuşak ve kavrayıcı, dikey ağaç gövdelerine tutunmaya uyarlı. Kürkü koyu kahve-gri. Tropikal yağmur ormanının kanopisinde, bir ağaç gövdesine yapışık halde beslenirken.",
+  "en": "A 3-5 kg compact, tree-climbing herbivore with soft, gripping foot pads adapted for clinging to vertical tree trunks. Dark brown-grey coat. Foraging while clinging to a tree trunk in the canopy of a tropical rainforest. Photorealistic wildlife photography, natural daylight, clinging to tree trunk.",
+  "negatif": "A recognisable tree-hyrax body plan is the intended template.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 14, 14-A"
+ },
+ "14-B@0@14": {
+  "tur": "14-B",
+  "faz": 0,
+  "bolge": 14,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    1500,
+    2500
+   ],
+   "govde": "Perissodaktil megaherbivor, hortumsuz",
+   "dudak": "Kavrayan, hareketli üst dudak",
+   "renk": "Koyu gri, kalın deri"
+  },
+  "ortam": "Tropikal yağmur ormanı zemini, gövde arasında beslenirken",
+  "tr": "Bin beş yüz-iki bin beş yüz kiloluk, bağımsız evrimleşmiş bir perissodaktil megaherbivor — hortumu yok, bunun yerine kavrayan ve çok hareketli bir üst dudakla yaprak topluyor. Derisi koyu gri ve kalın. Tropikal yağmur ormanının zemininde, ağaç gövdeleri arasında, dudağıyla bir dalı çekerken.",
+  "en": "A massive 1.5-2.5 tonne independently-evolved perissodactyl megaherbivore, entirely trunkless — instead using a highly mobile, prehensile upper lip to gather leaves. Thick dark grey hide. Moving among tree trunks on the floor of a tropical rainforest, lip curled around a branch. Photorealistic wildlife photography, natural daylight, browsing pose among trees.",
+  "negatif": "NOT an elephant: no trunk at all — the prehensile lip does that work instead. Body plan reads as a giant rhino-tapir hybrid rather than a proboscidean.",
+  "kaynak": "kararlar-10-13.md#Karar 13"
+ },
+ "14-C@0@14": {
+  "tur": "14-C",
+  "faz": 0,
+  "bolge": 14,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    2,
+    4
+   ],
+   "govde": "Genet tipi, uzun-esnek gövde",
+   "kuyruk": "Uzun, halkalı",
+   "renk": "Benekli sarı-gri"
+  },
+  "ortam": "Tropikal yağmur ormanı alt katmanı, gece, dal üzerinde",
+  "tr": "İki-dört kiloluk, uzun ve esnek gövdeli bir küçük etobur. Kuyruğu uzun ve halkalı. Kürkü benekli sarı-gri. Tropikal yağmur ormanının alt katmanında, gece, alçak bir dal üzerinde avını gözetlerken.",
+  "en": "A 2-4 kg small carnivore with a long, flexible, genet-like body and a long ringed tail. Spotted yellow-grey coat. Perched on a low branch in the understory of a tropical rainforest at night, watching for prey. Photorealistic wildlife photography, night scene, perched on branch.",
+  "negatif": "A recognisable genet-type body plan is the intended template.",
+  "kaynak": "fauna-duzeltmeleri-bolum6-sonrasi.md#Düzeltme 3"
+ },
+ "14-D@0@14": {
+  "tur": "14-D",
+  "faz": 0,
+  "bolge": 14,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    70,
+    90
+   ],
+   "govde": "Kompakt, alçak, çok kısa-kalın uzuvlu, geniş pençeli sparassodont",
+   "dis": "Üst köpek dişleri uzun-yandan basık (bıçak); alt çenede onları kapatan KEMİKTEN İKİ UZANTI",
+   "kafa": "Dar-uzun kafatası, plasentallerden farklı çene kası mimarisi",
+   "kuyruk": "Kısa"
+  },
+  "ortam": "Tropikal yağmur ormanı, alçak dal, pusu pozisyonu, gece",
+  "tr": "Yetmiş-doksan kiloluk, Küçük Kıta'nın metateryan apex'i — kompakt ve alçak gövdeli, uzuvları çok kısa ve kalın, pençeleri geniş. Ağız yapısı hiçbir plasental etobura benzemiyor: üst köpek dişleri uzun ve yanlardan basık, bıçak gibi; alt çenede o dişleri kapatan kemikten iki uzantı var, dişler ağız kapalıyken bile dışarıda görünüyor. Kafatası dar ve uzun. Kuyruğu kısa. Yalnız, gececi, ağaç dibinde ve alçak dallarda pusu kuruyor. Tropikal yağmur ormanında, gece, bir dal üzerinde pusu pozisyonunda.",
+  "en": "A 70-90 kg compact, low-slung apex predator with very short, thick limbs and broad claws. Its mouth resembles no placental carnivore: long, laterally flattened blade-like upper canines, permanently exposed even with the jaw shut, held in place by two bony flanges on the lower jaw. Narrow, elongated skull. Short tail. Solitary and nocturnal, ambushing from tree bases and low branches. In a tropical rainforest at night, poised in ambush on a low branch. Photorealistic wildlife photography, night scene, ambush pose on branch.",
+  "negatif": "NOT a cat, dog, or hyena: no feline skull, no feline jaw, and the lower-jaw bone flanges guarding the canines exist in no placental. Silhouette reads as a large predator but every detail up close is unfamiliar.",
+  "kaynak": "fauna-duzeltmeleri-bolum6-sonrasi.md#Düzeltme 3"
+ },
+ "14-E@0@14": {
+  "tur": "14-E",
+  "faz": 0,
+  "bolge": 14,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    20,
+    25
+   ],
+   "govde": "Örümcek maymunu iskeleti, gorilin kütlesi",
+   "uzuvlar": "Uzun kollar, asılarak hareket (brakiyasyon)",
+   "kuyruk": "TAMAMEN KAVRAYICI, ucunda tüysüz dokunma yastığı",
+   "renk": "Koyu kahve-siyah"
+  },
+  "ortam": "Tropikal yağmur ormanı kanopisi, asılarak hareket ederken",
+  "tr": "Yirmi-yirmi beş kiloluk — bugünkü en büyük Yeni Dünya maymununun iki katı. Kolları uzun, asılarak hareket ediyor (brakiyasyon), kuyruğu tamamen kavrayıcı ve ucunda tüysüz bir dokunma yastığı var, beşinci el gibi kullanılıyor. Meyve ağırlıklı, yaprakla tamamlanan beslenme. Kürkü koyu kahve-siyah. Tropikal yağmur ormanının kanopisinde, kuyruğuyla bir dala tutunup kollarıyla sallanarak hareket ederken.",
+  "en": "A 20-25 kg primate — twice the size of the largest living New World monkey. Long arms for brachiation, a fully prehensile tail with a bare touch-pad tip used as a fifth hand. Fruit-dominated diet supplemented with leaves. Dark brown-black coat. Swinging through the canopy of a tropical rainforest, tail anchored to a branch. Photorealistic wildlife photography, natural daylight, mid-swing brachiating pose.",
+  "negatif": "Larger than any living spider monkey or howler — combine a spider-monkey skeleton with gorilla-scale mass.",
+  "kaynak": "fauna-ekleri-primatlar-ve-sürüngenler.md#B.2, Bölge 14"
+ },
+ "14-F@0@14": {
+  "tur": "14-F",
+  "faz": 0,
+  "bolge": 14,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    2,
+    4
+   ],
+   "govde": "Miğferli boynuzgaga gövdesi (Bölge 8 ile paylaşılan tasarım)",
+   "gaga_migfer": "Devasa, sağlam kaska benzer boynuz çıkıntı",
+   "renk": "Siyah gövde, beyaz kuyruk ucu, kırmızı-sarı migfer"
+  },
+  "ortam": "Tropikal yağmur ormanı kanopisi, dalda otururken",
+  "tr": "İki-dört kiloluk bir orman kuşu — gagasının üstünde sağlam, kaska benzer devasa bir boynuz çıkıntı taşıyor. Gövdesi siyah, kuyruk ucu beyaz, migferi kırmızı-sarı. Tropikal yağmur ormanının kanopisinde, kalın bir dalın üzerinde otururken.",
+  "en": "A 2-4 kg spectacular forest bird carrying a massive, solid, helmet-like horn projection above its bill. Black body, white tail tip, red-yellow casque. Perched on a thick branch in the canopy of a tropical rainforest. Photorealistic wildlife photography, natural daylight, perched pose.",
+  "negatif": "A recognisable helmeted-hornbill body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 8 (Bölge 14 ile paylaşılan tasarım)"
+ },
+ "14-G@0@14": {
+  "tur": "14-G",
+  "faz": 0,
+  "bolge": 14,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    5,
+    8
+   ],
+   "govde": "Filipin kartalı gövdesi (Bölge 8 ile paylaşılan tasarım)",
+   "bas_tuy": "Belirgin ense tacı tüyleri",
+   "renk": "Kahverengi sırt, beyaz-krem baş ve alt"
+  },
+  "ortam": "Tropikal yağmur ormanı kanopisi, dalda otururken",
+  "tr": "Beş-sekiz kiloluk, gösterişli bir orman avcı kuşu. Ense tüyleri belirgin bir taç oluşturuyor, heyecanlandığında dikiliyor. Sırtı kahverengi, başı ve altı beyaz-krem. Tropikal yağmur ormanının kanopisinde, bir dalın üzerinde otururken.",
+  "en": "A 5-8 kg spectacular forest raptor. Prominent nape feathers form a crest that rises when alert. Brown back, white-cream head and underside. Perched on a branch in the canopy of a tropical rainforest. Photorealistic wildlife photography, natural daylight, perched pose.",
+  "negatif": "A recognisable Philippine-eagle-type body plan is the intended template.",
+  "kaynak": "gocler-oncesi-durum.md#Bölge 8 (Bölge 14 ile paylaşılan tasarım)"
+ },
+ "15-B@0@15": {
+  "tur": "15-B",
+  "faz": 0,
+  "bolge": 15,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    80,
+    100
+   ],
+   "govde": "Fıçı gövdeli, kısa bacaklı, perdeli parmaklı dev kemirgen",
+   "kafa": "Gözler-burun-kulaklar kafanın üstünde aynı hizada",
+   "renk": "Koyu kahve, ıslak parlak kürk"
+  },
+  "ortam": "Taşkın nehir ovası, sürü halinde suda yüzerken",
+  "tr": "Seksen-yüz kiloluk dev bir yarı-sucul kemirgen. Gövdesi fıçı biçimli, bacakları kısa, parmakları perdeli. Gözleri, burnu ve kulakları kafanın üstünde aynı hizada — yüzerken hepsi suyun üstünde kalıyor. On beş-yirmi beş bireylik sürüler halinde, sürekli sesli iletişim kurarak, batıdan doğuya taşan nehir ovasında yüzerken.",
+  "en": "A giant 80-100 kg semi-aquatic rodent with a barrel-shaped body, short legs, and webbed feet. Eyes, nose and ears aligned on top of the skull so all stay above the waterline while swimming. In herds of fifteen to twenty-five, constantly vocalising, swimming across the seasonally flooded plain of a river that runs west to east. Photorealistic wildlife photography, natural daylight, herd swimming in river.",
+  "negatif": "A recognisable capybara-like giant rodent body plan is the intended template, scaled larger.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 15, 15-B"
+ },
+ "15-D@0@15": {
+  "tur": "15-D",
+  "faz": 0,
+  "bolge": 15,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    800,
+    1200
+   ],
+   "omuz_yuksekligi_cm": [
+    260,
+    280
+   ],
+   "govde": "Uzun BACAKLAR ile yüksek tarayıcı — boyun normal uzunlukta",
+   "kafa": "Alçak-geniş, üst dudak kavrayıcı ve çok hareketli",
+   "kafatasi": "BOYNUZ YOK — kalınlaşmış kemiksi kafatası tavanı, erkekler kafa kafaya çarpışıyor"
+  },
+  "ortam": "Kapalı subtropikal orman, 4-6 m yaprak tabakasında beslenirken",
+  "tr": "Sekiz yüz-bin iki yüz kiloluk, dünyanın 4-6 metre yükseklikteki yaprak tabakasına ulaşan bir tarayıcı — ama Bölge 7'nin çözümünün tam tersi: boyun değil, BACAKLAR uzun. Omuz yüksekliği neredeyse üç metre, boynu gövdeye oranla normal. Kafası alçak ve geniş, üst dudağı kavrayıcı ve çok hareketli. Boynuzu yok — bunun yerine kalınlaşmış, kemiksi bir kafatası tavanı var, erkekler kafa kafaya çarpışarak dövüşüyor. Kapalı subtropikal ormanda, arka bacaklarının üzerinde gerinerek yüksek yaprak dalına uzanırken.",
+  "en": "An 800-1200 kg high browser reaching the 4-6 metre leaf layer through an entirely different solution than a long neck: extremely long LEGS instead, standing 2.6-2.8 m at the shoulder with a proportionally normal-length neck. Low, broad head with a highly mobile, prehensile upper lip. No horns at all — instead a thickened, bony skull roof used by males for head-butting contests. Stretching up on long legs to reach a high branch in a closed subtropical forest. Photorealistic wildlife photography, natural daylight, browsing on hind legs stretched up.",
+  "negatif": "NOT a giraffe: the neck is ordinary length, the legs are what's absurdly long. No horns or ossicones — a thickened skull dome instead.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 15, 15-D"
+ },
+ "15-E@0@15": {
+  "tur": "15-E",
+  "faz": 0,
+  "bolge": 15,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    3,
+    5
+   ],
+   "govde": "Uzun gövdeli, kısa bacaklı, çok esnek omurgalı sparassodont",
+   "renk": "Koyu benekli-kahve"
+  },
+  "ortam": "Kapalı orman alt katmanı, gece, dal üzerinde tırmanırken",
+  "tr": "Üç-beş kiloluk, küçük bir metateryan etobur — gövdesi uzun, bacakları kısa, omurgası çok esnek. Gececi, ağaca tırmanabiliyor. Böcek, küçük omurgalı ve yumurta yiyor. Kürkü koyu benekli-kahve. Kapalı subtropikal ormanın alt katmanında, gece, bir dala tırmanırken.",
+  "en": "A small 3-5 kg metatherian carnivore with an elongated body, short legs and a highly flexible spine. Nocturnal and capable of climbing. Feeds on insects, small vertebrates and eggs. Dark mottled brown coat. Climbing a branch in the understory of a closed subtropical forest at night. Photorealistic wildlife photography, night scene, climbing pose on branch.",
+  "negatif": "A recognisable small elongated sparassodont-lineage body plan is the intended template.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 15, 15-E"
+ },
+ "15-F@0@15": {
+  "tur": "15-F",
+  "faz": 0,
+  "bolge": 15,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    60,
+    80
+   ],
+   "boy_m": [
+    1.7,
+    2.0
+   ],
+   "govde": "Uçamayan koşucu avcı kuş — phorusrhacid ızgarası",
+   "gaga": "Devasa, yandan basık, kancalı — gaga darbesiyle öldürüyor",
+   "uzuvlar": "Güdük kanatlar, çok güçlü bacaklar"
+  },
+  "ortam": "Güney savanı açık arazi, gündüz, koşarken",
+  "tr": "Altmış-seksen kiloluk, bir buçuk-iki metre boyunda, uçamayan bir koşucu avcı kuş. Gagası devasa, yandan basık, kancalı — çene ile değil gaga darbesiyle öldürüyor. Kanatları güdük, bacakları çok güçlü. Yalnız ya da çift halinde, güney savanının açık arazisinde, gündüz koşarak avlanırken.",
+  "en": "A 60-80 kg, 1.7-2 m tall flightless running predator bird. Massive, laterally compressed, hooked beak that kills by striking blow rather than gripping bite. Reduced stub wings, extremely powerful legs. Solitary or in pairs, hunting by day at a run across the open savanna to the south. Photorealistic wildlife photography, natural daylight, dynamic running pose.",
+  "negatif": "A recognisable phorusrhacid 'terror bird' body plan is the intended template.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 15, 15-F"
+ },
+ "15-G@0@15": {
+  "tur": "15-G",
+  "faz": 0,
+  "bolge": 15,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    120,
+    150
+   ],
+   "govde": "Kompakt ve alçak, çok güçlü ön kollar",
+   "dis": "Üst köpek dişleri sürekli uzayan; alt çenede onları koruyan İKİ BÜYÜK KEMİK ÇIKINTI",
+   "renk": "Koyu kahve, açık zemin üzerinde büyük düzensiz lekeler"
+  },
+  "ortam": "Orman-savan geçiş kuşağı, gece, pusu pozisyonu",
+  "tr": "Yüz yirmi-yüz elli kiloluk, dominant bir metateryan yırtıcı. Kompakt ve alçak gövdeli, ön kolları çok güçlü. Üst köpek dişleri sürekli uzuyor ve alt çenede onları koruyan iki büyük kemik çıkıntı var — ağız kapalıyken bile dişler dışarıda. Bu yapı normal ısırığı imkânsız kılıyor; av tek bir hançer darbesiyle öldürülüyor. Kürkü koyu kahve, üzerinde açık zeminde büyük düzensiz lekeler. Orman-savan geçiş kuşağında, gece, pusu pozisyonunda.",
+  "en": "A 120-150 kg compact, low-built apex predator with very powerful forelimbs. Upper canines grow continuously and are permanently exposed even with the jaw shut, guarded by two large bony flanges on the lower jaw — a bite in the normal sense is impossible; prey dies from a single stabbing strike. Dark brown coat with large irregular patches over a paler ground. In the transition zone between forest and savanna at night, poised in ambush. Photorealistic wildlife photography, night scene, ambush pose.",
+  "negatif": "NOT a sabretooth cat: no feline skull, no feline jaw — the lower-jaw bone flanges guarding the teeth exist in no cat, living or extinct.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 15, 15-G"
+ },
+ "15-primat@0@15": {
+  "tur": "15-primat",
+  "faz": 0,
+  "bolge": 15,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    10,
+    12
+   ],
+   "govde": "Sağlam gövdeli, göreli kısa uzuvlu",
+   "kuyruk": "Kavrayıcı, korunmuş",
+   "boğaz": "Ulumaya uyarlanmış genişlemiş boğaz yapısı",
+   "renk": "Koyu kahve-kızıl"
+  },
+  "ortam": "Orman-savan-nehir mozaiği, yerde grup halinde, gündüz",
+  "tr": "On-on iki kiloluk, sağlam gövdeli bir yarı-karasal hepçil primat. Uzuvları göreli kısa, yerde dört ayak yürüyor ama kavrayıcı kuyruğu korunmuş ve ağaca kaçış refleksi çok hızlı. Boğazı ulumaya uyarlanmış, genişlemiş — grup içi ve gruplar arası iletişimde çok gürültülü, açık arazide yırtıcı uyarısı için işlevsel. Kök, tohum, meyve, böcek, yumurta ve küçük omurgalı yiyor. Kürkü koyu kahve-kızıl. Yirmi-kırk bireylik büyük karma bir grup halinde, orman-savan-nehir mozaiğinde, gündüz yerde beslenirken.",
+  "en": "A 10-12 kg sturdy-bodied, semi-terrestrial omnivorous primate with relatively short limbs, walking quadrupedally on the ground with a preserved prehensile tail and a very fast tree-escape reflex. An enlarged throat structure adapted for howling makes group communication extremely loud — functional as predator warning in open terrain. Feeds on roots, seeds, fruit, insects, eggs and small vertebrates. Dark brown-red coat. In a large mixed group of twenty to forty, foraging on the ground across a forest-savanna-river mosaic by day. Photorealistic wildlife photography, natural daylight, group foraging on ground.",
+  "negatif": "A recognisable howler-monkey-lineage body plan pushed toward ground-dwelling behaviour is the intended template.",
+  "kaynak": "fauna-ekleri-primatlar-ve-sürüngenler.md#B.2, Bölge 15"
+ },
+ "halic-timsahi@0@15": {
+  "tur": "halic-timsahi",
+  "faz": 0,
+  "bolge": 15,
+  "onceki": null,
+  "yapisal": {
+   "uzunluk_m": [
+    5,
+    7
+   ],
+   "govde": "Geniş burunlu, ağır gövdeli, mangrov ve haliç uzmanı",
+   "bez": "Tuz bezleri — deniz suyunu uzun süre tolere ediyor",
+   "renk": "Koyu zeytin-gri"
+  },
+  "ortam": "Mangrov ve haliç, sığ tuzlu suda yarı batık",
+  "tr": "Beş-yedi metrelik, geniş burunlu ve ağır gövdeli bir mangrov-haliç timsahı. Tuz bezleri sayesinde deniz suyunu uzun süre tolere ediyor ve okyanusu bir otoyol gibi kullanabiliyor — genç bireyler açık denize sürükleniyor. Koyu zeytin-gri rengi. Mangrovun sığ tuzlu suyunda, kök arasında yarı batık halde beklerken.",
+  "en": "A 5-7 m broad-snouted, heavily built mangrove-and-estuary crocodile. Salt glands allow it to tolerate seawater for extended periods, using the open ocean as a dispersal highway — juveniles routinely drift far out to sea. Dark olive-grey. Lying half-submerged in the shallow saltwater among mangrove roots. Photorealistic wildlife photography, natural daylight, half-submerged among mangrove roots.",
+  "negatif": "A recognisable saltwater-crocodile-type body plan is the intended template.",
+  "kaynak": "fauna-ekleri-primatlar-ve-sürüngenler.md#İstisna 2"
+ },
+ "16-A@0@16": {
+  "tur": "16-A",
+  "faz": 0,
+  "bolge": 16,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    20,
+    30
+   ],
+   "govde": "Kısa, güçlü, yaylanan bacaklar — sıçrama için, koşu için değil",
+   "boynuz": "BEŞ BOYNUZ — iki çift yandan, bir tek burun üstünde",
+   "dis": "Erkeklerde kısa kılıç dişleri",
+   "gozler": "Kafanın yanında, GÖRME ZAYIFLAMIŞ"
+  },
+  "ortam": "Ada kayalık arazisi, dikey sıçrama, memeli yırtıcısız ortam",
+  "tr": "Yirmi-otuz kiloluk, cüceleşmiş bir ada artiodaktili. Bacakları kısa ve güçlü, yaylanan — koşmak için değil dikey sıçramak için. Beş boynuzu var: iki çift yandan, bir tek burun üstünde. Erkeklerde ayrıca kısa kılıç dişleri var. Gözleri kafanın yanında ve görmesi zayıflamış — ada üzerinde uzaktan tehdit algılamaya gerek kalmamış, koku ve işitme baskın. Kayalık ada arazisinde, kaya çatlakları arasında dikey sıçrayarak hareket ederken.",
+  "en": "A dwarfed 20-30 kg island artiodactyl with short, powerful, spring-loaded legs built for vertical leaping rather than running. Five horns total: two lateral pairs plus a single horn on the nose bridge. Males also carry short sabre-like tusks. Eyes set to the sides of the head with reduced vision — no need for distant threat detection on an island, scent and hearing dominate instead. Leaping vertically between rock crevices on rocky island terrain. Photorealistic wildlife photography, natural daylight, mid-leap among rocks.",
+  "negatif": "NOT a modern deer or goat: five horns total is the defining unfamiliar feature, plus visible sabre tusks in males — a combination no living ungulate has.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 16, 16-A"
+ },
+ "16-B@0@16": {
+  "tur": "16-B",
+  "faz": 0,
+  "bolge": 16,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    5,
+    10
+   ],
+   "govde": "Gövde bir kediden büyük ama orantılar bir yer faresininki",
+   "kuyruk": "Uzun, kürklü",
+   "davranis": "Yavaş, ürkeklikten yoksun — kaçmayı öğrenmemiş"
+  },
+  "ortam": "Ada batı yamacı nemli ormanı, ağaçsıl, gececi",
+  "tr": "Beş-on kiloluk devleşmiş bir ada kemirgeni — gövdesi bir kediden büyük ama orantıları bir yer faresininki gibi. Kuyruğu uzun ve kürklü. Batı yamacın nemli ormanında ağaçsıl ve gececi yaşıyor. Yavaş hareket ediyor ve ürkeklikten yoksun — kaçmayı hiç öğrenmemiş, çünkü memeli yırtıcı yok. Adanın nemli batı ormanında, gece, bir dalın üzerinde otururken.",
+  "en": "A dwarf-island-rule reversed giant rodent, 5-10 kg — body bigger than a cat but proportioned like a common mouse scaled up. Long, furred tail. Arboreal and nocturnal in the humid western-slope forest of the island. Slow-moving and unwary — has never learned to flee, since no mammalian predator exists here. Sitting on a branch in the island's humid western forest at night, calm and unbothered. Photorealistic wildlife photography, night scene, calm perched pose on branch.",
+  "negatif": "A recognisable giant-dormouse-scale rodent body plan is the intended template — proportions of a mouse, size of a small dog.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 16, 16-B"
+ },
+ "16-C@0@16": {
+  "tur": "16-C",
+  "faz": 0,
+  "bolge": 16,
+  "onceki": null,
+  "yapisal": {
+   "kutle_kg": [
+    2,
+    5
+   ],
+   "govde": "Uçamayan yer kuşu, işlevsiz kanatlar",
+   "bacak": "Güçlü, eşeleme için",
+   "renk": "Toprak-kahve, kamuflajlı"
+  },
+  "ortam": "Ada orman zemini, yaprak altını eşelerken",
+  "tr": "İki-beş kiloluk, uçamayan bir ada yer kuşu. Kanatları işlevsiz, bacakları güçlü. Yerde yaprak altını eşeleyerek omurgasız ve tohum yiyor, yuvasını yerde kuruyor. Kürkü toprak-kahve, kamuflajlı. Adanın orman zemininde, yaprak döküntüsünü eşelerken.",
+  "en": "A 2-5 kg flightless island ground bird with non-functional wings and strong legs. Forages by scratching through leaf litter for invertebrates and seeds, nests on the ground. Earth-brown, camouflaged plumage. Scratching through leaf litter on the forest floor of the island. Photorealistic wildlife photography, natural daylight, foraging on forest floor.",
+  "negatif": "A recognisable flightless rail-type ground bird body plan is the intended template.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md#Bölge 16, 16-C"
+ },
+ "ada-timsahi@0@16": {
+  "tur": "ada-timsahi",
+  "faz": 0,
+  "bolge": 16,
+  "onceki": null,
+  "yapisal": {
+   "uzunluk_m": [
+    3,
+    4
+   ],
+   "govde": "Küçülmüş, karasal timsah",
+   "bacak": "Göreli uzun, gövdenin altına dik yerleşmiş",
+   "burun": "Kısa ve derin",
+   "renk": "Koyu gri-kahve, kayalık kamuflajı"
+  },
+  "ortam": "Ada kayalık ve maki arazisi, pusu, su dışında",
+  "tr": "Üç-dört metrelik, küçülmüş bir karasal timsah — adanın tek dominant yırtıcısı. Bacakları göreli uzun ve gövdenin altına dik yerleşmiş, burnu kısa ve derin. Suda değil, kayalık ve maki arazide pusu kuran karasal bir avcı. Kürkü koyu gri-kahve, kayalık zeminle kamufle. Adanın kayalık maki arazisinde, su dışında, bir kaya arkasında pusu kurarken.",
+  "en": "A dwarfed, 3-4 m fully terrestrial crocodilian, the island's sole dominant predator. Relatively long legs held more upright beneath the body than a typical crocodile, with a short, deep snout. Hunts by ambush on rocky, scrub-covered terrain rather than in water. Dark grey-brown, camouflaged against rock. Waiting in ambush behind a rock in the island's rocky maquis terrain, away from water. Photorealistic wildlife photography, natural daylight, terrestrial ambush pose on rock.",
+  "negatif": "NOT a water-dwelling crocodile: shown on dry rocky land with an upright terrestrial stance, not floating or basking at a waterline.",
+  "kaynak": "fauna-ekleri-primatlar-ve-sürüngenler.md#İstisna 3"
  }
 }
