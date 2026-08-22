@@ -13,7 +13,7 @@ KAPI = {k['id'] for k in W['kapilar']}
 FAZ = {f['no'] for f in W['fazlar']}
 OZEL = {'@ortu', '@taban', '@kiyi', '@deniz'}
 TIP = {'avlanma', 'les', 'rekabet', 'habitat-etkisi', 'kleptoparazitizm'}
-SONUC = {'yerlesti', 'kaynak-kuyu', 'nabiz', 'sondu', 'durdu'}
+SONUC = {'yerlesti', 'kaynak-kuyu', 'nabiz', 'sondu', 'cekildi', 'durdu'}
 
 hata, uyari = [], []
 def H(m): hata.append(m)
@@ -74,7 +74,7 @@ for yol in fazlar:
         if not h.get('evrim') and not h.get('degisim_yok'): H(yer + ': ne evrim ne degisim_yok')
         e = h.get('evrim')
         if e:
-            if e.get('kapi') and e['kapi'] not in KAPI and not e['kapi'].startswith('b'):
+            if e.get('kapi') and e['kapi'] not in KAPI and e['kapi'] != 'ucucu' and not e['kapi'].startswith('b'):
                 U(yer + ': tanimsiz kapi -> ' + e['kapi'])
             if not e.get('basamaklar'): H(yer + ': evrim var ama basamak yok')
             if not e.get('besin_zinciri_etkisi'): U(yer + ': besin_zinciri_etkisi bos')

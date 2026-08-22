@@ -1,0 +1,369 @@
+{
+ "faz": 3,
+ "not": "DELTA dosyasi. Kaynak: faz-03.md",
+
+ "bolgeler": {
+  "3": {
+   "durum": "ayristi",
+   "ee": 13, "tur_ee": 0.54,
+   "ortu": "Dfb/Dfc nemli kıta ovası. **Düz alüvyal ova — örtü sadece nehir galerilerinde.** Bu, fazın belirleyici coğrafi gerçeği.",
+   "notlar": [
+    {"baslik": "🔴 Basınç boşaldı — ve çözen eksen beklenen eksen değildi",
+     "metin": "Faz 2 beş yırtıcı bırakmıştı ve Bölüm 5.5'in bir-faz gecikmesi doldu. Ama ayrışmayı **av boyu** çözmedi: *Homotherium* (>67-90 kg) ile *Pachycrocuta* (>58-79 kg) neredeyse aynı aralıkta ve kütleleri de örtüşüyor. Çözen şey **kleptoparazitizm** oldu.",
+     "kaynak": "faz-03.md#§1.1"},
+    {"baslik": "🔴 Bölüm 6'ya beşinci denetim: D5 — TUTABİLİRLİK",
+     "metin": "Denetim \"kim neyi yiyor\" diye soruyordu; asıl soru **\"kim yediğini elinde tutabiliyor.\"** Bir yırtıcının av havuzu yeterli olsa bile avını elinde tutamıyorsa enerji dengesi tutmaz. Belirleyici üç şey: **sosyal yapı** (yalnız avcı sürüye karşı leşini savunamaz), **yeme hızı**, **örtü** (kapalı arazide öldüren daha az kaybeder).",
+     "kaynak": "faz-03.md#§1.2"},
+    {"baslik": "Homotherium'un dört seçeneğinden üçü kapalıydı",
+     "metin": "**Sosyalleşmek:** merdivenin 6. basamağı, üreme biyolojisine bağlı, 2-3 faz sürer — basınç şimdi. **Örtüye çekilmek:** Bölge 3 düz ova, örtü sadece dar nehir galerilerinde ve *Chasmaporthetes* oraya da girer. **Yukarı kaçmak:** Bölge 3'te >200 kg av yok. Geriye tek seçenek kaldı: **çekilmek.**",
+     "kaynak": "faz-03.md#§1.3"},
+    {"baslik": "⚠️ 'Göçmen daha iyiydi' değil — Bölüm 5.6 denetimi",
+     "metin": "*Chasmaporthetes* ve *Pachycrocuta* daha iyi avcılar **değil.** *Homotherium* onlardan daha büyük, daha güçlü, daha etkili bir öldürücü. Kaybetme sebebi tamamen yapısal: yalnız, yavaş üreyen (E:6), ve **düz örtüsüz arazide** avlanıyor. Ve Bölge 3'te milyonlarca yıl rakipsiz yaşadığı için sürü hâlinde leş çalan bir baskıya karşı hiçbir savunma geliştirmemiş.",
+     "kaynak": "faz-03.md#§1.3"},
+    {"baslik": "Bölüm 3.4'ün öngörüsünün tam karşılığı",
+     "metin": "*\"İlk gelen ile kalıcı olan çoğu zaman aynı tür değildir. Sırayı D belirler, ödülü E korur.\"* *Homotherium* D:9-10 ile ilk gelmişti; **E:6 ile tutamadı.**",
+     "kaynak": "faz-03.md#§1.3"},
+    {"baslik": "Dört yırtıcı, dört ayrı eksen",
+     "metin": "*Gyps* **ortam** (uçucu) · *Vulpes* **av boyu** (5-8 kg) · *Chasmaporthetes* **av boyu + sosyal** · *Pachycrocuta* **avın farklı parçası**. Beşten dörde indi — sistem kendini düzeltti. Faz 2'nin \"kapı komşusunda geçici fazlalık normaldir\" kuralı doğrulandı.",
+     "kaynak": "faz-03.md#§1.4"},
+    {"baslik": "⚠️ Ve yeni bir boşluk açıldı",
+     "metin": "Bölge 3'te artık **>150 kg aktif avcı yok.** *Pachycrocuta* bir avcı-leşçil, saf avcı değil. *Euceratherium*'un (600 kg) erişkinleri **avcısız.** Faz 4+ için bir T5 boşluğu.",
+     "kaynak": "faz-03.md#Bölüm 6 denetimi"}
+   ]
+  },
+
+  "5": {
+   "durum": "yeniden-duzenlendi",
+   "ee": 100, "tur_ee": 0.14,
+   "ortu": "BSk kısa/orta boy step + kayalık vadi kenarları. Bölgenin iki katmanlı olması bu fazın anahtarı: step tabanı ve dağlık kuşak ayrı arazi.",
+   "notlar": [
+    {"baslik": "🔴 Beş yırtıcı, üç eksen — Bölüm 5.5 sırayla ve tam olarak işledi",
+     "metin": "*Chasmaporthetes* girdi ve dört türü birden yeniden konumlandırdı. **Eksen 1 (av boyu):** *Homotherium* yukarı kaçtı. **Eksen 2 (zaman):** *Lynx* geceye kaydı. **Eksen 3 (mekân):** *Panthera blytheae* dağa kilitlendi. **Hiçbir çift üç eksende birden örtüşmüyor.**",
+     "kaynak": "faz-03.md#§2.2"},
+    {"baslik": "🔴 Aynı tür, aynı baskı, iki bölgede iki farklı sonuç",
+     "metin": "*Homotherium* Bölge 3'te kleptoparazitizme yenildi, Bölge 5'te **kazandı** — çünkü burada kaçılacak bir üst av kademesi vardı: 600-800 kg *Leptobos* ızgarası ve 1.000 kg dev deve. Bölge 3'te yoktu. **Belirleyici olan türün özellikleri değil, bölgenin av yapısı.**",
+     "kaynak": "faz-03.md#§2.2"},
+    {"baslik": "Ve yukarı kaçış kleptoparazitizmi de çözdü",
+     "metin": "800 kg'lık bir leş, 8-15 bireylik bir sırtlan sürüsünün bile bir öğünde tüketemeyeceği kadar büyük. *Homotherium* payını alıyor, gerisini bırakıyor. **Rekabet, kaynak fazlalığıyla ortadan kalkıyor** — dışlamayla değil.",
+     "kaynak": "faz-03.md#§2.2"},
+    {"baslik": "🔴 Panthera blytheae — Faz 2 değerlendirmem yanlıştı, düzeltiyorum",
+     "metin": "Faz 2'de \"yok oluş adayı\" demiştim. Tam tersi oldu. *Chasmaporthetes* bir **koşan** sırtlan: uzun bacaklı, açık arazi kovalayıcısı, **dik kayalık yamaçta işe yaramaz.** Step tabanını ele geçirdi, *Lynx*'i geceye itti, *Homotherium*'u yukarı itti — **ama dağlık kesime giremedi.** *Panthera blytheae*'yi zayıf yapan şey (dar niş, D:5) onu **koruyan** şey oldu.",
+     "kaynak": "faz-03.md#§2.2"},
+    {"baslik": "🔴 Bölüm 1'e eklenen kural: D-skoru hayatta kalma şansı değildir",
+     "metin": "D-skoru **yayılım kapasitesini** ölçüyor. Düşük D'li bir uzman, uzmanlaştığı ortam bir rakip için erişilemez olduğu sürece **en güvenli türdür.** Bölüm 1'in \"D düşük + E orta = yerinde kalır, endemikleşir\" hücresi bir zayıflık gibi okunuyordu — **o hücre aynı zamanda bir zırh.**",
+     "kaynak": "faz-03.md#§2.2"},
+    {"baslik": "⚠️ Bölüm 1'in yırtıcı listesi ikinci kez hatalı çıktı",
+     "metin": "Bölge 5 \"tek dominant yırtıcı\" listesindeydi; artık **beş** yırtıcı var. Kural yanlış değil, **listesi** yanlış: kural düşük biyokütle varsayıyor ve Bölge 5 dünyanın en yüksek biyokütleli bölgesi (EE 100). \"Düz arazi → tek dominant\" kısmı, \"düşük biyokütle\" koşulu sağlanmadığında geçmiyor.",
+     "kaynak": "faz-03.md#Bölüm 6 denetimi"}
+   ]
+  },
+
+  "6": {
+   "durum": "tamamlandi",
+   "ee": 6, "tur_ee": 0.83,
+   "ortu": "Dfb/Dfc kapalı tayga ve karışık orman, ıslak soğuk kıyı. **Permafrost YOK** — kış donuyor, yaz çözülüyor. Bu fazda bir adaptasyonu işlevsiz kılan şey bu.",
+   "notlar": [
+    {"baslik": "🔴 Üç fazda sıfırdan beş türe — Bölge 6 tamamlandı",
+     "metin": "Karar 3'ün \"alıcı bölge\" tanımı fiilen gerçekleşti: Bölge 6'nın **tüm** faunası dışarıdan geldi, ve **dört farklı bölgeden**: Bölge 3 üzerinden Bölge 5'ten (dev leporid), doğrudan Bölge 5'ten (geyik, vaşak), Bölge 7'den (*Vishnuonyx*), Bölge 4'ten (dev kuzgun). İlk kez tam dolu bir bölge.",
+     "kaynak": "faz-03.md#§5.3"},
+    {"baslik": "Nem filtresi bu kez geçirdi — ve sebebi türde",
+     "metin": "Faz 1'de `5↔6` kapısı altı otoburdan beşini elemişti. Dev leporid geçti çünkü lagomorflar nem toleranslı ve habitat esnek. Filtre değişmedi; geçen türün özelliği farklı.",
+     "kaynak": "faz-03.md#§5.1"},
+    {"baslik": "🔴 Kütle iki kez ters yöne gitti — ve ikisi de doğru",
+     "metin": "Dev leporid Bölge 3'te 5-8 kg, Bölge 5'te dzud baskısıyla 7-11 kg'a çıktı, Bölge 6'da kaynak kıtlığıyla (EE 100 → EE 6) **−%15** düştü. Net birikim hâlâ +%10-15. Bölüm 5.7: **Bergmann otomatik değil.** Aynı tür, iki faz, iki zıt yön.",
+     "kaynak": "faz-03.md#§5.1"},
+    {"baslik": "Uçucu için kara bariyerleri geçersiz",
+     "metin": "Bölge 6'nın büyük kuş kademesi üç fazdır boştu çünkü kara komşularının kuşları uymuyordu (Bölge 5'inki açık step avcısı, Bölge 7'ninki subtropikal). Dev kuzgun Bölge 4'ten geldi — ve **Bölge 4 ile Bölge 6 komşu bile değil.** M2 atlama.",
+     "kaynak": "faz-03.md#§5.2"},
+    {"baslik": "🔴 Bölüm 5'e eklenen kural: GEVŞEMİŞ SEÇİLİM",
+     "metin": "Dev kuzgunun tanımlayıcı adaptasyonu leşi **donmuş zemine gömmekti** — permafrost doğal bir dondurucu. Bölge 6'da permafrost yok; gömülen et bozuluyor. **Adaptasyon işlevini yitirdi.** Bölüm 5.3 baskıya cevabı modelliyordu; ama bir baskının **kalkması** da bir olaydır. Sıra: **işlev kaybı → yeniden kullanım → körelme**, ve körelme en yavaş kısımdır (3-5 faz) çünkü onu iten aktif bir seçilim yok, sadece maliyetin olmayışı.",
+     "kaynak": "faz-03.md#§5.2"},
+    {"baslik": "Ve gevşemiş seçilimin bağlı bir yan etkisi var",
+     "metin": "Uzun süreli depo hafızası işe yaramaz hâle gelince, yerini **kalabalık toplanma ve hemen yeme** davranışı aldı — grup boyu arttı. Bir adaptasyonun kaybı, başka bir davranışı güçlendirdi. Bu mekanizma Bölge 16'nın yarı-kör artiodaktili ve ürkeklikten yoksun dev kemirgeni için de aynı; orada 50-80 milyon yıl işlemiş hâli.",
+     "kaynak": "faz-03.md#§5.2"}
+   ]
+  },
+
+  "7": {
+   "durum": "duraklama",
+   "ortu": "Cfa/Cfb alüvyal ova, **kapalı ormanlı**. Bu fazda bu ayrıntı bir türün hayatını kurtarıyor.",
+   "notlar": [
+    {"baslik": "🔴 Aynı vücut planı, iki bölgede iki kader",
+     "metin": "*Megantereon* üçüncü fazdır delta düğümünde. Ve artık gitmemesi bir şans: gireceği niş **zaten çöktü.** *Homotherium* (E:6) Bölge 3'te tam o nişte (yalnız, pusucu, 150-200 kg) başarısız oldu; *Megantereon* E:5 ile daha hızlı çökerdi. Ama Bölge 7 **kapalı ormanlı** — D5'in üçüncü değişkeni (örtü) onun lehine çalışıyor. **Fark türde değil, arazide.**",
+     "kaynak": "faz-03.md#§3"},
+    {"baslik": "Üçüncü faz, sıfır değişim",
+     "metin": "Bölge 7'nin tamamı bu fazda hareket etmedi ve evrimleşmedi. Bölüm 5.0: duraklama normdur.",
+     "kaynak": "faz-03.md#Sıfır evrim alan türler"}
+   ]
+  },
+
+  "4": {
+   "durum": "kaynak",
+   "ee": 10,
+   "ortu": "Boreal-ılıman, EE 10'a hafif düşüş. **Permafrost var** — dev kuzgunun gömme adaptasyonunun anlamlı olduğu tek yer.",
+   "notlar": [
+    {"baslik": "İkinci kez taşırdı, bu kez uçarak",
+     "metin": "Faz 2'de *Chasmaporthetes*, Faz 3'te dev kuzgun. İkisi de kaynak popülasyonu yerinde bırakarak. Bölge 4, Perde I boyunca kıtanın en verimli ihracatçısı.",
+     "kaynak": "faz-03.md#§5.2"},
+    {"baslik": "⚠️ Ve EE düşmeye başladı",
+     "metin": "10-12'den 10'a. Faz 4'te 6'ya inecek. İki megaherbivor (mamut, *Elasmotherium*) barınabilecek mi — Karar 11'in faza bağlı örtü mekanizması ilk sınavını verecek.",
+     "kaynak": "faz-03.md#Faz 4'ün izlemesi gerekenler"}
+   ]
+  },
+
+  "13": {
+   "durum": "degisti",
+   "ee": 10, "tur_ee": 0.9,
+   "ortu": "Csa/Csb Akdeniz — **kurak yaz, nemli kış.** Maki ve kayalık; kanopi yok. Yarımada.",
+   "notlar": [
+    {"baslik": "🔴 İlk ağlar arası geçiş — ve kavşağı sadece savan geçebiliyor",
+     "metin": "Faz 2'de Küçük Kıta'nın iki ayrı ağı tanımlanmıştı (kurak 11-12-13, orman 14-15) ve tek kesişim `13↔15`. Bu fazda ilk yolcu geçti: Bölge 15'in savan otlayıcısı. Sebep basit — **savan, orman ile kurak arazi arasındaki tek ortak zemin.** Bölge 13'ün kurak yaz/nemli kış ritmi bir savan otoburunun kuru/yaş mevsim ritmine yakın.",
+     "kaynak": "faz-03.md#§6.1"},
+    {"baslik": "Ve geçemeyenler kavşağın geçirgenliğini ölçüyor",
+     "metin": "Dev yarı-sucul kemirgen → Bölge 13'te o ölçekte taşkın ovası yok. Uzun bacaklı yüksek tarayıcı → kanopi altı türü, Bölge 13'te kanopi yok. *Dinomys* ızgarası → kapalı orman tabanı. Kılıç dişli metateryan ve phorusrhacid → sınırda, geçemedi. **Yaklaşık on türden biri.** Faz 1'in \"filtre mesafeden belirleyici\" eğilimi **dördüncü kez** doğrulandı.",
+     "kaynak": "faz-03.md#§6.1"},
+    {"baslik": "Yarımada etkisi — ada kuralının zayıf hâli",
+     "metin": "Savan otlayıcısı Bölge 13'te −%10-15 küçüldü. Ada kuralı değil ama aynı mekanizmanın zayıf hâli: sınırlı alan. Ve kuru mevsim göçü yerini **yerleşik mevsimsel düzene** bıraktı — yarımadada uzun mesafe göç için yer yok.",
+     "kaynak": "faz-03.md#§6.2"}
+   ]
+  },
+
+  "11": {"durum": "bagli-ag", "notlar": [
+    {"baslik": "⚠️ Çöl kapısının ritmi ilk kez düzensizleşti",
+     "metin": "MIS M2 tipi kısa soğuma denemeleri nemli dönemleri hafifçe bastırıyor. Kurak ağın (11-12-13) gen akışı henüz kesilmedi ama düzenliliğini kaybetti. **Kurak ağ zayıflayacak mı — Faz 4'te izlenecek.**",
+     "kaynak": "faz-03.md#§7"}]},
+
+  "12": {"durum": "bagli-ag", "notlar": [
+    {"baslik": "Kapı ritmi bozuluyor",
+     "metin": "Aynı sebep. Bölge 12 hâlâ bir hedef değil, bir elek.",
+     "kaynak": "faz-03.md#§7"}]},
+
+  "1": {"durum": "duraklama", "notlar": [
+    {"baslik": "Üç fazdır hiç değişmedi",
+     "metin": "Bölge 1, 2, 8, 9, 10, 16 ile birlikte. Bunlar Perde I'i mi bitirecek, yoksa Perde II'yi mi bekliyorlar? Faz 4'ün sorusu. ⚠️ Bölge 1'in *Sarkastodon*'u hâlâ avsız (Bölüm 6 düzeltme listesi, sıra 2).",
+     "kaynak": "faz-03.md#Genel değerlendirme"}]},
+
+  "9": {"durum": "duraklama", "notlar": [
+    {"baslik": "Üç fazdır hiç değişmedi",
+     "metin": "Dünyanın en dolu bölgesi (Tür/EE 3,0) ve en fakiri (EE 2). Hiçbir yere gidemiyor, hiçbir yerden gelen yok. Boğaz sürekli açık ama sweepstakes rotası — ve üç fazda tek bir bilet çıkmadı.",
+     "kaynak": "faz-03.md#Genel değerlendirme"}]}
+ },
+
+ "giris": [
+  {"bolge": 5,  "tur": "chasmaporthetes", "kaynak_bolge": 3, "kaynak_kalir": true},
+  {"bolge": 6,  "tur": "dev-leporid",     "kaynak_bolge": 5, "kaynak_kalir": true},
+  {"bolge": 6,  "tur": "dev-kuzgun",      "kaynak_bolge": 4, "kaynak_kalir": true},
+  {"bolge": 13, "tur": "15-C",            "kaynak_bolge": 15, "kaynak_kalir": true}
+ ],
+ "cikis": [
+  {"bolge": 3, "tur": "homotherium",
+   "sebep": "D5 tutabilirlik. Kleptoparazitizm nedeniyle avlanma başına aldığı enerji düştü; sosyalleşemedi, örtüye çekilemedi, yukarı kaçamadı. **Yok olmadı — Bölge 5'e kilitlendi.**"}
+ ],
+ "sondu": [],
+
+ "hucreler": [
+  {"bolge": 5, "tur": "homotherium", "durum": "yerlesik",
+   "form_adi": "megaherbivor uzmanı", "kutle_kg": [240, 310], "gorunum": "homotherium@3@5",
+   "evrim": {
+    "tetikleyici": ["T3", "T5"], "mod": "M1", "baski": "guclu", "butce": "%20-40",
+    "epizot_tipi": ["B2", "B4"], "devam": "faz-02",
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "**Sürü kenarındaki genç ve zayıf megaherbivorları ayırma.** Tek derin darbe, sonra bekleme — av kan kaybından düşene kadar takip. Bu, uzun yorma stratejisinin üstüne binen ikinci bir katman."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "**+%15-20 daha: 200-260 → 240-310 kg.** İki fazlık birikim: 150-200'den 240-310'a, toplam **+%60.**"},
+     {"no": 5, "ad": "Diş ve sindirim 🔄 yeniden yönlendi", "metin": "Faz 2'de \"kalın deri için pala diş kalınlaşması\" olarak başlamıştı. Hedef değişti: artık megaherbivor. Pala dişler daha da uzuyor ama asıl güçlenen **kesici kenar** — tek derin kesikle kan kaybı. Boyun ve ön kol kası aşırı gelişiyor.", "tamamlanmadi": true}
+    ],
+    "besin_zinciri_etkisi": "🔴 Bölge 5'in 600-1.000 kg kademesi ilk kez bir avcıya bağlandı. Dev deve dört fazdır avcısızdı. Ve *Homotherium* alt kademeyi (300-400 kg step atı) bırakınca *Chasmaporthetes*'e yer açtı.",
+    "not": "Aynı faz içinde ikinci epizot: birincisi Bölge 3'ten çekilme (T3), ikincisi burada yukarı kaçış. Epizot Faz 2'den beri kapanmadı çünkü baskı kalkmadı — sadece hedef değişti."}},
+
+  {"bolge": 5, "tur": "chasmaporthetes", "durum": "yerlesik",
+   "form_adi": "step formu", "kutle_kg": [60, 75], "gorunum": "chasmaporthetes@3@5",
+   "evrim": {
+    "tetikleyici": ["T6", "T5"], "kapi": "delta", "mod": "M3", "baski": "guclu",
+    "butce": "%20-40", "epizot_tipi": ["B1", "B2"], "devam": "faz-02",
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "**Sürü boyu 5-10'dan 8-15'e çıkıyor.** Açık arazide daha büyük sürü hem av hem savunma için gerekli — Bölge 3'ün ormanlı-otlaklı zemininde 5-10 yetiyordu."},
+     {"no": 2, "ad": "Esneklik", "metin": "Kürk daha kalın, ve mevsimsel salınımı sertleşiyor: Bölge 5'in aynı ay içindeki +25 / −40 farkı için."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "+%10 (55-70 → 60-75 kg). Birikim: Bölge 4'teki 50-60'tan toplam +%25."}
+    ],
+    "besin_zinciri_etkisi": "🔴 Step tabanının gündüz yırtıcısı oldu ve dört türü birden yeniden konumlandırdı: *Homotherium* yukarı, *Lynx* geceye, *Panthera blytheae* dağa. Tek bir girişin üç ekseni birden tetiklediği ilk vaka.",
+    "not": "K1 sorunsuz: arktik kökenli (Bölge 4), soğuk zaten sorunu değil, ve kuruluk bir sırtlan için avantaj — **nem filtresi burada ters yönde çalışmıyor.**"}},
+
+  {"bolge": 5, "tur": "lynx-issiodorensis", "durum": "yerlesik",
+   "form_adi": "gece formu", "gorunum": "lynx-issiodorensis@3@5",
+   "evrim": {
+    "tetikleyici": ["T3"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B2"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Gündüz-alacakaranlık karışık düzenden **tamamen gececi** düzene. Bölüm 5.5'in 2. ekseni: zaman."},
+     {"no": 4, "ad": "Oranlar 🔄 başlıyor", "metin": "Göz küresi büyüyor, tapetum lucidum gelişiyor, kulak kepçesi genişliyor.", "tamamlanmadi": true}
+    ],
+    "besin_zinciri_etkisi": "Gündüz av havuzunu *Chasmaporthetes*'e bıraktı, gece havuzunu tekeline aldı. Ve Faz 2'nin kazanımı bunu mümkün kıldı: dev leporid tabanı sayesinde rakibinin ana avına (*Tossunnoria*) bağımlı değil.",
+    "not": "Bölge 5 kaynak popülasyonu. Bölge 6'daki kıyı formu ayrı bir hat — orada bu değişim yok."}},
+
+  {"bolge": 5, "tur": "panthera-blytheae", "durum": "yerlesik",
+   "form_adi": "dağ formu", "gorunum": "panthera-blytheae@3@5",
+   "evrim": {
+    "tetikleyici": ["T3"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B2"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Step tabanına inişler tamamen kesiliyor. Yıl boyu dağlık kuşakta. Bölüm 5.5'in 3. ekseni: mekân."},
+     {"no": 4, "ad": "Oranlar 🔄", "metin": "Pençeler genişliyor, arka bacak sıçrama gücü artıyor, kuyruk uzuyor — dik yamaçta denge.", "tamamlanmadi": true}
+    ],
+    "besin_zinciri_etkisi": "*Tossunnoria*'nın kayalık popülasyonunu tekeline aldı. Step tabanındaki *Tossunnoria* artık *Chasmaporthetes*'in; iki popülasyon iki farklı yırtıcıya bağlandı.",
+    "not": "🔴 Faz 2'de \"yok oluş adayı\" diye işaretlemiştim. Yanlıştı. Onu zayıf yapan şey (dar niş) onu kurtaran şey oldu — çünkü gelen rakip bir **koşucu** ve dik kayalıkta işe yaramıyor."}},
+
+  {"bolge": 3, "tur": "pachycrocuta", "durum": "yerlesik",
+   "kutle_kg": [130, 175], "gorunum": "pachycrocuta@3@3",
+   "evrim": {
+    "tetikleyici": ["T5"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B4"],
+    "devam": "faz-02",
+    "basamaklar": [
+     {"no": 4, "ad": "Oranlar 🔄 başladı", "metin": "Çene kası bağlanma yüzeyleri genişliyor, kafatası tepesindeki kemik kreti yükseliyor, elmacık kemerleri dışa açılıyor — *Euceratherium*'un (600 kg) ağır kemikleri için. Kafa kütlesi artmadan çene kuvveti artıyor.", "tamamlanmadi": true}
+    ],
+    "besin_zinciri_etkisi": "*Homotherium* çekilince Bölge 3'ün en büyük leş üreticisi kayboldu — ama aynı anda *Euceratherium*'un erişkinleri avcısız kaldı ve doğal ölümle biriken leş arttı. *Pachycrocuta* kaynağını kaybetmedi, **kaynağın tipi değişti**: taze av leşi yerine iri ve kemikli doğal ölüm.",
+    "not": "Faz 2'de basamak 3'te kalmıştı; baskı sürdüğü için merdiven inmeye devam ediyor."}},
+
+  {"bolge": 6, "tur": "tarak-boynuzlu-geyik", "durum": "yerlesik",
+   "form_adi": "orman formu (tam)", "kutle_kg": [250, 300], "gorunum": "tarak-boynuzlu-geyik@3@6",
+   "evrim": {
+    "tetikleyici": ["T5"], "baski": "orta", "butce": "%10-25", "epizot_tipi": ["B4"],
+    "devam": "faz-02",
+    "basamaklar": [
+     {"no": 5, "ad": "Diş ve sindirim ✅ TAMAMLANDI", "metin": "Diş taçları tam yükseldi, mine kalınlaştı, ön mide hacmi **~%30 arttı.** İğne yapraklı sürgün, liken ve bodur çalıdan artık verim alabiliyor. **Üç fazlık birikim tamamlandı.**"}
+    ],
+    "besin_zinciri_etkisi": "Bölge 6'nın en düşük kaliteli bitki biyokütlesi ilk kez tam olarak işleniyor. EE 6'lık bir bölgenin 250-300 kg'lık bir otoburu taşıyabilmesinin sebebi bu.",
+    "not": "🔴 Üç fazın birikim tablosu: **Faz 1** kütle −%25, kürk ıslak-soğuğa, sürü→dağınık (basamak 1-3) · **Faz 2** boynuz tarak→kompakt, bacak kısaldı, toynak genişledi (basamak 4) · **Faz 3** diş taçları yükseldi, mine kalınlaştı, ön mide +%30 (basamak 5). **Hiçbir katman silinmedi.** Altı ayrı özellikte atasından farklı — ve hâlâ aynı tür."}},
+
+  {"bolge": 6, "tur": "dev-leporid", "durum": "yerlesik",
+   "form_adi": "orman formu", "kutle_kg": [6, 9], "gorunum": "dev-leporid@3@6",
+   "evrim": {
+    "tetikleyici": ["T5", "T6"], "kapi": "b5-b6", "mod": "M1", "baski": "guclu",
+    "butce": "%20-40", "epizot_tipi": ["B1", "B4"], "devam": "faz-02",
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Açık stepte koşarak kaçmaktan **orman tabanında donup gizlenmeye.** Kaçış stratejisinin tamamı değişti."},
+     {"no": 2, "ad": "Esneklik", "metin": "Kürk su akıtan dış katmana geçiyor — Faz 2'nin kalın kışlık kürkünün **üstüne**, onu silmeden."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "**−%15** (7-11 → 6-9 kg). Bölge 6 EE 6, Bölge 5 EE 100. Faz 2'nin +%25-35'ini kısmen geri alıyor; net birikim hâlâ +%10-15."},
+     {"no": 4, "ad": "Oranlar 🔄", "metin": "Arka bacak sıçrama oranı azalıyor — ormanda uzun sıçrama işe yaramıyor. Kulak Faz 2'de kısalmıştı, **kısa kalıyor** (burada sebebi soğuk değil, çalı arasında hareket).", "tamamlanmadi": true}
+    ],
+    "besin_zinciri_etkisi": "Bölge 6'nın küçük otobur kademesi üç fazlık boşluktan sonra doldu. *Lynx*'in av tabanı genişledi ve ilk kez geyik yavrusuna bağımlı olmaktan çıktı.",
+    "not": "🔴 Üç bölgeli iki fazlı birikim: Bölge 3'ün ova tavşanı → Bölge 5'in irileşmiş, kısa kulaklı, kalın kürklü step formu → Bölge 6'nın kısmen küçülmüş, su akıtan kürklü, kısa sıçramalı orman formu. **Kütle iki kez ters yöne gitti ve ikisi de doğru** (Bölüm 5.7: Bergmann otomatik değil)."}},
+
+  {"bolge": 6, "tur": "dev-kuzgun", "durum": "yerlesik",
+   "form_adi": "kıyı formu", "gorunum": "dev-kuzgun@3@6",
+   "evrim": {
+    "tetikleyici": ["T5"], "kapi": "ucucu", "mod": "M2", "baski": "orta",
+    "butce": "%10-25", "epizot_tipi": ["B1", "B3"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "🔴 **Depolama davranışı korunuyor ama substratı değişiyor:** donmuş zemin yerine ağaç kovuğu ve kaya çatlağı. Ve depo süresi aylardan **günlere** düşüyor."},
+     {"no": 1, "ad": "Sosyal (bağlı değişim)", "metin": "Uzun süreli depo hafızası artık işe yaramıyor → **kalabalık toplanma ve hemen yeme** davranışı güçleniyor. Grup boyu artıyor. Bir yeteneğin kaybı, başka bir davranışı büyüttü."},
+     {"no": 2, "ad": "Esneklik", "metin": "Bölge 6'nın yaz sisi ve kışlık nemi için tüy yağlanması artıyor."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "Değişim yok — kaynak bol ama **uçuş kütleyi sınırlıyor.** Bölüm 5'in bütçe kuralı burada fiziksel bir tavana çarpıyor."}
+    ],
+    "besin_zinciri_etkisi": "🔴 Bölge 6'nın kıyı kaynağı (karaya vuran deniz memelileri, fok kolonileri, deniz kuşu yuvaları) ilk kez **havadan** işleniyor. *Lynx*'in leş payı düştü — ama kuzgun havadan buluyor, vaşak karadan; Bölge 3'ün *Gyps*-*Chasmaporthetes* ilişkisinin aynısı, **sıralı kullanım.**",
+    "not": "Bölge 4 ile Bölge 6 komşu değil. Bölüm 1: uçucu → kara bariyerleri geçersiz. Üç fazlık boşluk kara komşularından değil, **üç bölge öteden** doldu."}},
+
+  {"bolge": 13, "tur": "15-C", "durum": "yerlesik",
+   "form_adi": "Akdeniz formu", "kutle_kg": [130, 215], "gorunum": "15-C@3@13",
+   "evrim": {
+    "tetikleyici": ["T5"], "kapi": "b13-b15", "mod": "M1", "baski": "orta",
+    "butce": "%10-25", "epizot_tipi": ["B1"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Kuru mevsim göçünden **yerleşik mevsimsel düzene** — Bölge 13 bir yarımada, uzun mesafe göç için yer yok. Sürüler küçülüyor ve yıl boyu aynı vadi sisteminde kalıyor."},
+     {"no": 2, "ad": "Esneklik", "metin": "Kış yağışlı dönemde yağ deposu, kurak yazda tüketim. Mevsim ritmi ters çevrildi: savan yaz yağmurluydu, Akdeniz kış yağmurlu."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "−%10-15 (150-250 → 130-215 kg). Yarımada etkisi — ada kuralının zayıf hâli, sınırlı alan."}
+    ],
+    "besin_zinciri_etkisi": "🔴 Bölge 13'ün 150-250 kg açık arazi otlayıcı kademesi doldu. **Dominant metateryan** (40-60 kg, av >18-27 kg) yeni bir av tabanı kazandı — protoceratid yavruları. Ve alet kullanan primat için yeni bir leş kaynağı.",
+    "not": "İki ağın kavşağını geçen ilk tür. Geçebilmesinin sebebi savan olması: savan, orman ile kurak arazi arasındaki tek ortak zemin."}},
+
+  {"bolge": 7, "tur": "megantereon", "durum": "yerlesik",
+   "evrim": null,
+   "degisim_yok": {"gerekce": "🔴 Üçüncü faz, aynı yer, üç ayrı engel. **(1) D:6** — *Pachycrocuta*'nın D:9'una göre çok yavaş. **(2) E:5** — envanterin en düşüklerinden; yalnız, uzman, yavaş üreyen. **(3) Gireceği niş zaten çöktü** — Bölge 3'te *Homotherium* (E:6) tam o nişte başarısız oldu, *Megantereon* E:5 ile daha hızlı çökerdi. Ve Bölge 7'de kalması avantajlı: kapalı orman, D5'in üçüncü değişkeni (örtü) onun lehine.",
+    "kural": "Bölüm 1 — D düşük + E düşük = 'yerinde kalır, endemikleşir' hücresi"}},
+
+  {"bolge": 6, "tur": "vishnuonyx", "durum": "kaynak-kuyu",
+   "evrim": null,
+   "degisim_yok": {"gerekce": "Üçüncü faz, aynı durum. Gen akışı yerel seçilimi silmeye devam ediyor. ⚠️ C2 MVP denetimi hâlâ marjinal — **dört fazdır kırılgan.** Kaynak-kuyu sonsuza kadar sürebilir mi, yoksa bir noktada kopar mı? (Faz 4'te koptu.)",
+    "kural": "Bölüm 5 — kaynak-kuyu popülasyonları evrimleşmez"}}
+ ],
+
+ "trofik": {
+  "3": [
+   {"a": "pachycrocuta", "b": "soguk-step-ati", "tip": "avlanma", "siddet": "orta"},
+   {"a": "pachycrocuta", "b": "euceratherium", "tip": "avlanma", "siddet": "zayif", "not": "yavrular"},
+   {"a": "chasmaporthetes", "b": "dev-leporid", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "chasmaporthetes", "b": "soguk-step-ati", "tip": "avlanma", "siddet": "orta", "not": "yavrular, sürüyle"},
+   {"a": "gyps-melitensis", "b": "chasmaporthetes", "tip": "les", "siddet": "guclu", "not": "leş üreticisi değişti: Homotherium gitti"},
+   {"a": "pachycrocuta", "b": "chasmaporthetes", "tip": "les", "siddet": "orta"},
+   {"a": "pachycrocuta", "b": "euceratherium", "tip": "les", "siddet": "guclu", "not": "🔴 erişkinler artık AVCISIZ — doğal ölümle biriken iri kemikli leş, Pachycrocuta'nın yeni ana kaynağı"},
+   {"a": "chasmaporthetes", "b": "gyps-melitensis", "tip": "kleptoparazitizm", "siddet": "guclu"},
+   {"a": "pachycrocuta", "b": "chasmaporthetes", "tip": "rekabet", "siddet": "zayif", "not": "avın farklı parçası ekseniyle çözülü"},
+   {"a": "vulpes-alopecoides", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "euceratherium", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "⚠️ >150 kg aktif avcı kalmadı — otlatma baskısı denetimsiz"},
+   {"a": "soguk-step-ati", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"},
+   {"a": "dev-leporid", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"}
+  ],
+  "5": [
+   {"a": "homotherium", "b": "toplu-otlayici", "tip": "avlanma", "siddet": "guclu", "not": "🔴 artık ana av — yavrular değil ERİŞKİNLER. Faz 1'de 'orta/yavrular'dı"},
+   {"a": "homotherium", "b": "dev-deve", "tip": "avlanma", "siddet": "orta", "not": "🔴 Faz 1-2'de 'yok'tu (erişkinler fazla büyük). +%60 kütle bunu değiştirdi — dört fazlık avcısızlık bitti"},
+   {"a": "homotherium", "b": "step-ati-b5", "tip": "avlanma", "siddet": "zayif", "not": "yukarı kaçtı, alt kademeyi bıraktı"},
+   {"a": "chasmaporthetes", "b": "tossunnoria-b5", "tip": "avlanma", "siddet": "guclu", "not": "GÜNDÜZ, step tabanı popülasyonu"},
+   {"a": "chasmaporthetes", "b": "step-ati-b5", "tip": "avlanma", "siddet": "orta", "not": "yavrular — Homotherium'un bıraktığı kademe"},
+   {"a": "chasmaporthetes", "b": "dev-leporid", "tip": "avlanma", "siddet": "orta"},
+   {"a": "lynx-issiodorensis", "b": "dev-leporid", "tip": "avlanma", "siddet": "guclu", "not": "GECE"},
+   {"a": "lynx-issiodorensis", "b": "tossunnoria-b5", "tip": "avlanma", "siddet": "zayif", "not": "gece, sınırlı"},
+   {"a": "panthera-blytheae", "b": "tossunnoria-b5", "tip": "avlanma", "siddet": "guclu", "not": "🔴 DAĞLIK kesim popülasyonu — tekeline aldı"},
+   {"a": "lynx-issiodorensis", "b": "panthera-blytheae", "tip": "rekabet", "siddet": "zayif", "not": "Faz 2'de 'güçlü'ydü. Zaman (gece/gündüz) ve mekân (step/dağ) eksenleri ayrıldı — gerilim düştü"},
+   {"a": "chasmaporthetes", "b": "lynx-issiodorensis", "tip": "rekabet", "siddet": "orta", "not": "zaman ekseniyle çözüldü: koşucu gündüzcü olmak zorunda, pusucu geceye kayabildi"},
+   {"a": "chasmaporthetes", "b": "homotherium", "tip": "kleptoparazitizm", "siddet": "zayif", "not": "🔴 Bölge 3'te GÜÇLÜYDÜ, burada zayıf: 800 kg'lık leş 8-15 bireylik sürünün bir öğünde tüketemeyeceği kadar büyük. Rekabet dışlamayla değil, kaynak fazlalığıyla çözüldü"},
+   {"a": "zodiolestes", "b": "palaeocastor", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "zodiolestes", "b": "dev-leporid", "tip": "avlanma", "siddet": "orta", "not": "genç bireyler"},
+   {"a": "b5-step-kusu", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "toplu-otlayici", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu"},
+   {"a": "dev-leporid", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu"},
+   {"a": "tarak-boynuzlu-geyik", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif"}
+  ],
+  "6": [
+   {"a": "lynx-issiodorensis", "b": "dev-leporid", "tip": "avlanma", "siddet": "guclu", "not": "🔴 yeni — ilk kez geyik yavrusuna bağımlı değil"},
+   {"a": "lynx-issiodorensis", "b": "tarak-boynuzlu-geyik", "tip": "avlanma", "siddet": "orta", "not": "yavrular; Faz 1-2'de 'güçlü'ydü"},
+   {"a": "lynx-issiodorensis", "b": "@kiyi", "tip": "les", "siddet": "orta", "not": "payı düştü — kuzgun havadan önce buluyor"},
+   {"a": "dev-kuzgun", "b": "@kiyi", "tip": "les", "siddet": "guclu", "not": "🔴 kıyı kaynağı ilk kez HAVADAN işleniyor"},
+   {"a": "dev-kuzgun", "b": "lynx-issiodorensis", "tip": "les", "siddet": "orta"},
+   {"a": "dev-kuzgun", "b": "lynx-issiodorensis", "tip": "rekabet", "siddet": "zayif", "not": "aynı kaynak, farklı arama yöntemi — sıralı kullanım (Bölge 3'ün Gyps-Chasmaporthetes modeli)"},
+   {"a": "vishnuonyx", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "tarak-boynuzlu-geyik", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta", "not": "diş ve ön mide tamamlandı — en düşük kaliteli biyokütle artık işleniyor"},
+   {"a": "dev-leporid", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"}
+  ],
+  "13": [
+   {"a": "13-E", "b": "13-B", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "13-E", "b": "15-C", "tip": "avlanma", "siddet": "orta", "not": "🔴 yeni av tabanı — yavrular (av >18-27 kg)"},
+   {"a": "13-E", "b": "13-A", "tip": "avlanma", "siddet": "zayif"},
+   {"a": "13-D", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "13-D", "b": "13-A", "tip": "avlanma", "siddet": "orta", "not": "kayalık kemirgen 3-5 kg — sınırda ama alınabiliyor"},
+   {"a": "13-F", "b": "@taban", "tip": "avlanma", "siddet": "guclu", "not": "kıyı"},
+   {"a": "13-primat", "b": "@taban", "tip": "avlanma", "siddet": "orta", "not": "mevsimsel hepçil"},
+   {"a": "13-primat", "b": "15-C", "tip": "les", "siddet": "zayif", "not": "yeni leş kaynağı — alet kullanan primat için"},
+   {"a": "15-C", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "🔴 açık arazi otlayıcı kademesi doldu"},
+   {"a": "13-C", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "guclu", "not": "400-500 kg pençeli yüksek tarayıcı"},
+   {"a": "13-B", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "orta"}
+  ]
+ },
+
+ "rotalar": [
+  {"id": "r03-homotherium-cekildi", "tur": "homotherium",
+   "yol": ["n-b3", "n-kapi-delta", "n-b5"], "kapi": "delta", "mod": "M1",
+   "sonuc": "cekildi", "not": "🔴 Simülasyonun ilk geri çekilmesi. Yok oluş değil — Bölge 3 kaybedildi, Bölge 5'e kilitlenildi. Sebep av havuzu değil TUTABİLİRLİK (D5): yalnız, düz örtüsüz arazide, sürü hâlinde leş çalan iki rakibe karşı."},
+  {"id": "r03-chasmaporthetes", "tur": "chasmaporthetes",
+   "yol": ["n-b3", "n-kapi-delta", "n-b5"], "kapi": "delta", "mod": "M3",
+   "sonuc": "yerlesti", "not": "İki fazlık göçün ikinci adımı (4 → 3 → 5). Girdiği anda bölgenin tüm yırtıcı yapısını üç eksende yeniden düzenledi."},
+  {"id": "r03-leporid", "tur": "dev-leporid",
+   "yol": ["n-b5", "n-kapi-56", "n-b6"], "kapi": "b5-b6", "mod": "M1",
+   "sonuc": "yerlesti", "not": "İki fazlık göçün ikinci adımı (3 → 5 → 6). Faz 1'de altı otoburdan beşini eleyen nem filtresini geçti — lagomorf olduğu için."},
+  {"id": "r03-kuzgun", "tur": "dev-kuzgun",
+   "yol": ["n-b4", "n-b6"], "kapi": "ucucu", "mod": "M2",
+   "sonuc": "yerlesti", "not": "Bölge 4 ile Bölge 6 KOMŞU DEĞİL. Uçucu için kara bariyerleri geçersiz — ara bölgeleri aşarak. Üç fazlık boşluk üç bölge öteden doldu."},
+  {"id": "r03-15c", "tur": "15-C",
+   "yol": ["n-b15", "n-b13"], "kapi": "b13-b15", "mod": "M1",
+   "sonuc": "yerlesti", "not": "İki ağın kavşağını geçen ilk tür. Bölge 15'in yaklaşık on türünden biri — savan, orman ile kurak arazi arasındaki tek ortak zemin."},
+  {"id": "r03-megantereon-bekliyor", "tur": "megantereon",
+   "yol": ["n-b7", "n-kapi-delta"], "kapi": "delta", "mod": "M3",
+   "sonuc": "durdu", "not": "Üçüncü faz, aynı yer. Ve artık gitmemesi bir şans: gireceği niş Bölge 3'te zaten çöktü. D:6 / E:5, ve Bölge 7'nin kapalı ormanı D5 açısından onun lehine."}
+ ]
+}

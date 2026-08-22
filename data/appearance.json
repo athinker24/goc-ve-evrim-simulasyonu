@@ -541,5 +541,322 @@
   "en": "The same forest-floor rodent, one region west. 11-16 kg, slightly larger. The body plan is unchanged: stocky, cylindrical, short-legged, broad blunt head, very long whiskers. What changed is the COAT. In this region humidity and temperature are constant year-round, which made the thick coarse pelage unnecessary: the hair is shorter, softer and sparser, and bare skin has appeared behind the ears, along the mid-belly and on the inner legs — dark slate skin. A side effect: through the thinned fur the ROWS OF SPOTS are retained and have gained contrast, reading more sharply than before. Its behaviour has regressed too — in its home region it cached food for the dry season; here it does not, because the supply never stops, so it finds fallen fruit and eats it on the spot. As a result the seasonal weight swing has disappeared and it holds the same mass all year. On a permanently wet, deeply shaded rainforest floor among wet leaf litter and fungi. Photorealistic wildlife photography, full body three-quarter view.",
   "negatif": "NOT a capybara, NOT a porcupine (no quills), NOT an agouti or paca in build, NOT a rat, NOT an opossum. Keep the spots in REGULAR LONGITUDINAL ROWS and make them MORE visible than before, not less. Thinner fur does NOT mean hairless — it is a sparse coarse coat with a few bare patches, not naked skin. Do not make it long-legged or agile. No open ground, no water, no dry-season look — permanently wet closed rainforest.",
   "kaynak": "faz-02.md#§6.3"
+ },
+ "homotherium@3@5": {
+  "tur": "homotherium",
+  "faz": 3,
+  "bolge": 5,
+  "onceki": "homotherium@2@5",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    132,
+    145
+   ],
+   "kutle_kg": [
+    240,
+    310
+   ],
+   "govde": "İki fazlık toplam birikim **+%60** (150-200 → 240-310). Ama hâlâ ağır değil: uzayan bir gövde, kalınlaşan değil. Göğüs kafesi Faz 2'deki derinliğini koruyor",
+   "boyun": "**AŞIRI GELİŞMİŞ.** Ense ve omuz kütlesi siluetin en belirgin parçası oldu — bir megaherbivoru tek darbeyle kesip sonra tutmak bunu istiyor",
+   "on_uzuv": "Ön kol kası aşırı gelişmiş; ön ayak bileği kalın, pençeler geniş. Yandan bakıldığında ön beden arka bedenden belirgin ağır",
+   "disler_boynuzlar": "🔄 YENİDEN YÖNLENDİ. Faz 2'de kalınlaşıyordu; şimdi **uzuyor** ve asıl güçlenen **kesici kenar** — testere dişleri daha keskin ve daha derin oyuklu. Tek derin kesikle kan kaybı yaratmak için. Hâlâ geniş ve pala biçimli, ince sivri hançer değil",
+   "uzuvlar": "Faz 2'nin abartılı eğik sırt hattı ve uzun distal segmentleri **korunuyor**",
+   "kurk": "Keskin mevsimsel; değişmedi",
+   "renk": "Solmuş dağınık lekeler kum-sarı zeminde; değişmedi",
+   "durus": "Devasa bir otoburun leşinin başında, ense kütlesi belirgin, kanlı bir ağız"
+  },
+  "ortam": "Açık kısa boy step platosu; büyük bir ceset, toz, uzakta dağılan bir megaherbivor sürüsü, sert ışık",
+  "tr": "Aynı pala dişli kedi, ama artık dünyanın en büyük hayvanlarını avlıyor ve gövdesi bunu söylüyor. İki yüz kırk-üç yüz on kilo — üç fazlık birikimde toplam yüzde altmış irileşti. Yine de ağır bir hayvan değil; uzayan bir gövde, kalınlaşan değil. Değişen asıl şey ön beden: ense ve omuz kütlesi siluetin en belirgin parçası oldu, ön kol kası aşırı gelişti, ön ayak bileği kalınlaştı, pençeler genişledi. Yandan bakıldığında ön bedeni arka bedeninden belirgin ağır. Sebep basit — altı yüz ila bin kiloluk bir hayvanı tek darbeyle kesip sonra tutmak bunu istiyor. Ve dişleri yön değiştirdi: Faz 2'de kalınlaşıyorlardı, şimdi uzuyorlar ve asıl güçlenen kesici kenar. Testere dişleri daha keskin, oyukları daha derin. Bu bir delici değil, bir kesici: tek derin kesik, sonra bekleme, av kan kaybından düşene kadar takip. Faz 2'nin abartılı eğik sırtı ve uzun distal bacak segmentleri olduğu gibi duruyor. Devasa bir otoburun leşinin başında, tozlu bir platoda.",
+  "en": "The same scimitar-toothed cat, now hunting the largest animals in its world, and the body says so. 240-310 kg — a cumulative 60% increase over three phases. Still not a heavy animal: it has lengthened, not thickened, and keeps the deep ribcage from before. What changed is the FOREBODY. The nape and shoulder mass is now the most conspicuous part of the silhouette, the forearm musculature is hypertrophied, the wrist is thick and the paws broad, so in side view the front half is visibly heavier than the rear — because cutting a 600-1000 kg animal in one strike and then holding it demands exactly that. And the teeth have changed direction: in the previous phase they were thickening, now they are LENGTHENING, and what has strengthened most is the CUTTING EDGE — the serrations are sharper and more deeply cut. This is a slasher, not a stabber: one deep cut, then waiting, then following the prey until blood loss brings it down. The exaggerated sloping back and long distal limb segments are unchanged. Standing over the carcass of a huge herbivore on a dusty open plateau, muzzle bloodied, hard light. Photorealistic wildlife photography, full body side view.",
+  "negatif": "Still NOT Smilodon: the canines are BROAD, FLAT and SERRATED scimitars — longer than before, but never thin smooth round-sectioned sabres, and never reaching far below the jawline. NOT a lion: no mane, no tuft tail; the tail stays SHORT. The back MUST slope from high shoulders to low hips. Do not make the whole body bulky and bear-like — only the FOREBODY is heavy; the hindquarters and distal limbs stay long and lean. No forest, no snow.",
+  "kaynak": "faz-03.md#§2.1"
+ },
+ "chasmaporthetes@3@5": {
+  "tur": "chasmaporthetes",
+  "faz": 3,
+  "bolge": 5,
+  "onceki": "chasmaporthetes@2@3",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    83,
+    94
+   ],
+   "kutle_kg": [
+    60,
+    75
+   ],
+   "kurk": "🔄 DAHA KALIN, ve mevsimsel salınımı SERTLEŞTİ. Bölge 5'te aynı ay içinde gündüz +25, gece −40 — kış postu Bölge 4'tekinden bile ağır, yaz postu ise çok kısa",
+   "renk": "Faz 2'nin mevsimsel deseni sürüyor ama zemin **kum-griye** kaydı: kışın soluk kum, yazın koyu lekeli gri-kahve. Açık plato zemini için",
+   "govde": "+%10 (55-70 → 60-75 kg). Bölge 4'ten toplam birikim +%25. Plan değişmedi: hafif, uzun bacaklı, öne eğimli sırt",
+   "kafa": "Hâlâ kısa yüzlü, dik alınlı, dar konik premolarlı. Üç fazdır kemik kırıcı donanım YOK — ve bu türü tanımlayan şey bu",
+   "sosyal": "**Sürü boyu 5-10'dan 8-15'e çıktı.** Görselde tek birey değil, dağılmış bir hat olarak okunmalı",
+   "durus": "Açık platoda, 8-15 bireylik dağınık bir hattın önünde, koşu hâlinde"
+  },
+  "ortam": "Uçsuz bucaksız kısa boy step platosu; toz, alçak kuru ot, uzakta bir at sürüsü, sert öğle ışığı",
+  "tr": "Aynı koşucu sırtlan, iki bölge güneyde ve envanterin en yüksek yayılma skorunu hak ettiğini kanıtlamış hâlde. Altmış-yetmiş beş kilo; Bölge 4'teki hâlinden toplam yüzde yirmi beş iri. Gövde planı hiç değişmedi — hafif, uzun bacaklı, tamamen parmak ucunda, sırtı öne eğimli. Kafası da değişmedi: kısa yüz, dik alın, dar konik premolarlar. Üç fazdır kemik kırıcı bir donanımı yok ve bu onu tanımlayan şey. Değişen kürk ve sürü. Kürkü kalınlaştı ve mevsimsel salınımı sertleşti, çünkü burada aynı ay içinde gündüz yirmi beş derece, gece eksi kırk oluyor — kış postu Bölge 4'tekinden bile ağır, yaz postu ise çok kısa. Rengin zemini kum-griye kaydı: kışın soluk kum, yazın koyu lekeli gri-kahve. Ve sürü boyu beş-ondan sekiz-on beşe çıktı; açık arazide daha büyük sürü hem avlanmak hem savunmak için gerekli. Tozlu bir plato bozkırında, dağınık bir hattın önünde koşuyor.",
+  "en": "The same cursorial hyaenid, two regions south. 60-75 kg, a cumulative 25% larger than its northern ancestor. The body plan has not changed at all — light, long-limbed, fully digitigrade, back sloping forward — and neither has the skull: short face, steep forehead, narrow conical premolars. Three phases in, it still has NO bone-cracking apparatus, and that is what defines it. What changed is the coat and the pack. The coat is thicker and its seasonal swing has sharpened, because here the same month runs +25°C by day and −40°C by night: the winter pelage is heavier than its northern ancestor ever carried, while the summer pelage is very short. The ground colour has shifted to sand-grey — pale sand in winter, dark mottled grey-brown in summer. And the pack has grown from 5-10 to 8-15, because on open ground a larger group is needed both to hunt and to defend a kill. Running at the head of a loose line across a dusty short-grass plateau, hard midday light. Photorealistic wildlife photography, full body side view, pack visible behind.",
+  "negatif": "NOT a spotted hyena: no neat round spots, no massive domed bone-cracking skull, no huge round ears, no extreme slump, no laughing gape. NOT a striped or brown hyena. NOT a wolf and NOT a dog: short hyaenid face, shoulders above hips, short bushy tail, four toes. Do not thicken the jaw or skull — this animal must NOT look like a bone-cracker. Do not draw it alone; the pack is part of the identity.",
+  "kaynak": "faz-03.md#§2.1"
+ },
+ "lynx-issiodorensis@3@5": {
+  "tur": "lynx-issiodorensis",
+  "faz": 3,
+  "bolge": 5,
+  "onceki": "lynx-issiodorensis@0@5",
+  "yapisal": {
+   "kutle_kg": [
+    30,
+    40
+   ],
+   "gozler": "🔄 GÖZ KÜRESİ BÜYÜDÜ. Gövdeye göre belirgin iri gözler; tapetum lucidum gelişiyor — düşük ışıkta parlayan bir göz tabanı. Gözbebeği geniş açılabiliyor",
+   "kulak": "Kepçeler genişledi ve biraz uzadı; kulak uçlarındaki püsküller korunuyor ama kepçenin kendisi daha büyük — karanlıkta ses yerini bulma",
+   "kafa": "Yüz oranları kaydı: göz çukurları büyüdüğü için kafa **daha yuvarlak ve daha kısa yüzlü** görünüyor",
+   "govde": "Kütle değişmedi (30-40 kg). Bu bir duyu epizodu, bir kütle epizodu değil",
+   "kurk": "Step formu: kalın ama kuru-soğuk mimarisi (Bölge 6'daki ıslak-soğuk kıyı formundan farklı)",
+   "renk": "Kum-gri zemin, soluk rozet lekeler; gece avcısına doğru genel ton **koyulaşıyor**",
+   "durus": "Alacakaranlıkta, alçak bir tümsekte, gözleri açık, dinliyor"
+  },
+  "ortam": "Kısa boy step, gün batımından hemen sonra; uzun gölgeler, soğuk mavi ışık, ufukta son kızıllık",
+  "tr": "Aynı vaşak, ama artık gündüzün hayvanı değil. Kütlesi değişmedi — otuz-kırk kilo; bu bir duyu epizodu, bir kütle epizodu değil. Değişen kafası. Göz küreleri belirgin büyüdü, gözbebeği daha geniş açılıyor, göz tabanında ışığı geri yansıtan bir katman gelişiyor. Kulak kepçeleri genişledi ve biraz uzadı; uçlarındaki püsküller duruyor ama kepçenin kendisi daha büyük, çünkü karanlıkta av sesle bulunuyor. Bu iki değişim yüz oranlarını kaydırdı: göz çukurları büyüdüğü için kafası daha yuvarlak ve daha kısa yüzlü görünüyor. Sebebi rekabet: bölgeye giren koşucu sırtlan açık arazide görerek avlanıyor, yani gündüzcü olmak zorunda — ve vaşak zaten pusucu, gece görüşü zaten üstün. Gündüz havuzunu bıraktı, gece havuzunu tekeline aldı. Kürkü kuru soğuğun kalın postu, rengi kum-gri üstünde soluk rozetler, ve genel tonu bir gece avcısına doğru koyulaşıyor. Gün batımından hemen sonra, alçak bir tümsekte, dinliyor.",
+  "en": "The same lynx, but no longer a daytime animal. Its mass is unchanged at 30-40 kg — this is a sensory episode, not a size episode. What changed is the head. The eyeballs have grown noticeably large for the body, the pupil opens wider, and a reflective tapetum is developing behind the retina. The ear pinnae have broadened and lengthened slightly — the tufts remain, but the shells themselves are larger, because in darkness prey is found by sound. Together these shift the facial proportions: with enlarged orbits the head reads ROUNDER and SHORTER-FACED than before. The cause is competition — a cursorial hyaenid entered this region and hunts by sight on open ground, so it must be diurnal, while a lynx is an ambusher whose night vision was already superior. It gave up the daylight prey pool and took sole possession of the night. Thick dry-cold steppe coat, sand-grey ground with faint rosettes, the overall tone darkening toward a nocturnal animal. Sitting on a low rise just after sunset, listening. Photorealistic wildlife photography, full body three-quarter view, cold blue twilight.",
+  "negatif": "NOT a modern Eurasian lynx portrait: this is a heavier, longer-bodied Pliocene form with a shorter, thicker tail and comparatively shorter legs. NOT a bobcat, NOT a caracal, NOT a domestic cat. The enlarged eyes must not become cartoonish or owl-like — they are a big cat's eyes, simply larger in proportion. Do not shorten the ear tufts away, and do not add a lion-like ruff. No forest, no snowfield — open short-grass steppe at dusk.",
+  "kaynak": "faz-03.md#§2.2"
+ },
+ "panthera-blytheae@0@5": {
+  "tur": "panthera-blytheae",
+  "faz": 0,
+  "bolge": 5,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    58,
+    68
+   ],
+   "kutle_kg": [
+    40,
+    60
+   ],
+   "govde": "Kompakt ve derin göğüslü bir kedi — bir leoparın kütlesinde ama daha kısa bacaklı ve daha ağır kemikli. **En eski panterin gövde planı:** modern büyük kedilerin hiçbirine tam benzemiyor",
+   "kafa": "Kısa ve geniş; burun köprüsü kısa, çene derin. Kafatası gövdeye göre iri",
+   "uzuvlar": "Kısa ve kalın; ön ayaklar geniş, tırnaklar tam geri çekilebilir ve büyük",
+   "kuyruk": "Uzun ve kalın, ucu hafif küt — dik arazide denge",
+   "kurk": "Kalın, uzun, yoğun alt katmanlı — yüksek irtifa kışı",
+   "renk": "Duman grisi zemin üzerinde büyük, seyrek, düzensiz **rozet** lekeler; kayalık ve kar lekeli yamaç için kırıcı desen. Karın krem",
+   "gozler": "Açık gri-yeşil, orta büyüklükte",
+   "durus": "Kayalık bir vadi kenarında, taş çıkıntısında, aşağıyı izlerken"
+  },
+  "ortam": "Kısa boy step ile kayalık vadi kenarının kesiştiği kuşak; taş bloklar, seyrek bodur çalı, sert dağ ışığı",
+  "tr": "Kırk-altmış kiloluk, kompakt ve derin göğüslü bir kedi. Bir leoparın kütlesinde ama daha kısa bacaklı ve daha ağır kemikli — modern büyük kedilerin hiçbirine tam benzemiyor, çünkü hepsinin atasal yakınındaki bir gövde planı. Kafası kısa ve geniş, burun köprüsü kısa, çenesi derin; kafatası gövdeye göre iri. Bacakları kısa ve kalın, ön ayakları geniş, tırnakları tam geri çekilebilir ve büyük. Kuyruğu uzun, kalın ve ucu hafif küt — dik arazide denge için. Kürkü kalın, uzun ve yoğun alt katmanlı; yüksek irtifa kışının postu. Rengi duman grisi bir zemin üzerinde büyük, seyrek ve düzensiz rozetler; kayalık ve kar lekeli bir yamaçta siluetini kıran bir desen. Karnı krem, gözleri açık gri-yeşil. Kısa boy step ile kayalık vadi kenarının kesiştiği kuşakta, bir taş çıkıntısında aşağıyı izliyor.",
+  "en": "A compact, deep-chested cat of 40-60 kg. It has a leopard's mass but shorter legs and heavier bone — it matches no living big cat exactly, because this is a body plan near the ancestry of all of them. The skull is short and broad with a short nasal bridge and a deep jaw, and it is large relative to the body. Legs short and thick, forepaws broad, claws fully retractile and large. The tail is long and thick with a slightly blunt tip, for balance on steep ground. The coat is long, dense and heavily underfurred — high-altitude winter pelage. Colour is a smoke-grey ground carrying large, sparse, irregular ROSETTES that break the outline against rock and patchy snow; belly cream, eyes pale grey-green. Perched on a rock outcrop where short-grass steppe meets a rocky valley rim, watching downslope, hard mountain light. Photorealistic wildlife photography, full body three-quarter view.",
+  "negatif": "NOT a snow leopard: the tail is long but NOT enormously thick and plumed, the coat is not silvery-white, and the muzzle is shorter and broader. NOT a modern leopard: the rosettes are LARGER and SPARSER, the legs shorter, the skull proportionally bigger. NOT a jaguar, NOT a clouded leopard, NOT a puma. No mane, no tail tuft. Do not place it on flat open grassland — it belongs on rock.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 5"
+ },
+ "panthera-blytheae@3@5": {
+  "tur": "panthera-blytheae",
+  "faz": 3,
+  "bolge": 5,
+  "onceki": "panthera-blytheae@0@5",
+  "yapisal": {
+   "kutle_kg": [
+    40,
+    60
+   ],
+   "ayak": "🔄 PENÇELER GENİŞLEDİ. Ön ayak tabanı belirgin yayvan, parmak yastıkları kalınlaştı ve sertleşti — çıplak kayada tutunma yüzeyi",
+   "arka_uzuv": "Sıçrama gücü arttı: uyluk ve sağrı kası kalınlaştı, arka bacak öne göre biraz daha uzun. Kayadan kayaya dikey atlama",
+   "kuyruk": "UZADI ve uç kısmı daha kalın — dik yamaçta havada dengeyi düzeltmek için bir denge çubuğu",
+   "govde": "Kütle aynı. Bu bir arazi epizodu, bir kütle epizodu değil",
+   "renk": "Rozetler daha da seyrekleşti ve büyüdü; zemin biraz açıldı — sürekli kayalık kuşakta yaşamak deseni daha kırıcı yaptı",
+   "durus": "Dik bir kayalık yamaçta, iki taş bloğun arasında, aşağıdaki stebe bakarken"
+  },
+  "ortam": "Kayalık vadi kenarı; dik yamaç, taş bloklar, aşağıda uzanan açık step — hayvan artık oraya inmiyor",
+  "tr": "Aynı kedi, ve bu fazın en beklenmedik hikâyesi. Kütlesi değişmedi — kırk-altmış kilo; bu bir arazi epizodu. Değişen ayakları ve kuyruğu. Pençeleri genişledi, ön ayak tabanı yayvanlaştı, parmak yastıkları kalınlaşıp sertleşti; çıplak kayada tutunma yüzeyi. Arka bacaklarının sıçrama gücü arttı, uyluk ve sağrı kası kalınlaştı, arka bacak öne göre biraz daha uzadı — kayadan kayaya dikey atlama için. Ve kuyruğu uzadı, ucu kalınlaştı: dik yamaçta havadayken dengeyi düzelten bir çubuk. Rozetleri daha da seyrekleşip büyüdü, zemini biraz açıldı. Sebep şu: bölgeye giren koşucu sırtlan step tabanını ele geçirdi, ama dik kayalık yamaçta işe yaramıyor. Bu kedi step tabanına inmeyi tamamen bıraktı ve yıl boyu dağlık kuşağa kilitlendi. Onu zayıf yapan şey — dar niş, dar yayılım — onu kurtaran şey oldu. Aşağıdaki stebe bakıyor ve artık oraya inmiyor.",
+  "en": "The same cat, and this phase's most unexpected story. Its mass has not changed at 40-60 kg — this is a terrain episode. What changed are the feet and the tail. The paws have BROADENED, the forefoot sole is conspicuously splayed, and the digital pads have thickened and hardened into a gripping surface for bare rock. The hindlimbs have gained leaping power — thigh and rump musculature thickened, hind legs now slightly longer than the fore — for vertical jumps between boulders. And the TAIL has lengthened with a thicker terminal section, working as a balance pole to correct attitude in mid-air on steep ground. The rosettes have grown larger and sparser and the ground colour has lightened a shade. The reason: a cursorial hyaenid entered this region and took the steppe floor, but a runner is useless on a steep rock face. This cat stopped descending to the flats entirely and locked itself into the mountain belt year-round. What made it weak — a narrow niche, a narrow range — became what saved it. Standing between two boulders on a steep rocky slope, looking down at the steppe it no longer enters. Photorealistic wildlife photography, full body three-quarter view.",
+  "negatif": "NOT a snow leopard, despite the rock setting and long tail: the tail must NOT be enormously thick and plumed, and the coat must not be silvery-white — it stays smoke-grey with large sparse rosettes. NOT a modern leopard (rosettes too small and dense), NOT a jaguar, NOT a puma (it is rosetted, not plain). No mane, no tail tuft. Do not lengthen the legs — the build stays short-legged and heavy-boned, only the paws and tail changed.",
+  "kaynak": "faz-03.md#§2.2"
+ },
+ "pachycrocuta@3@3": {
+  "tur": "pachycrocuta",
+  "faz": 3,
+  "bolge": 3,
+  "onceki": "pachycrocuta@2@3",
+  "yapisal": {
+   "kutle_kg": [
+    130,
+    175
+   ],
+   "kafa": "🔄 KAFA SİLUETİ DEĞİŞİYOR — kütle artmadan. Kafatası tepesindeki kemik kreti YÜKSELDİ, elmacık kemerleri DIŞA AÇILDI, çene kası bağlanma yüzeyleri genişledi. Yukarıdan bakıldığında kafa üçgen değil, **armut biçiminde**: arkada çok geniş, önde dar",
+   "boyun": "Boyun daha da kalınlaştı; kafayla boyun arasındaki geçiş neredeyse kayboldu",
+   "govde": "Kütle değişmedi — bu bir çene epizodu",
+   "kurk": "Faz 2'nin iki katmanlı kış postu korunuyor",
+   "renk": "Kül-gri kahve, kış postunda neredeyse desensiz",
+   "durus": "Karlı ovada, iri bir uzun kemiği çapraz kavramış, kafa yukarıdan görünecek açıda"
+  },
+  "ortam": "Nemli kıta ovası, kış; çıplak huş, kar, gri ışık, uzakta bir otobur leşi",
+  "tr": "Aynı kısa yüzlü dev sırtlan, ve bu fazda değişen tek şey kafası. Kütlesi aynı kaldı — yüz otuz-yüz yetmiş beş kilo. Ama kafatasının tepesindeki kemik kreti yükseldi, elmacık kemerleri dışa açıldı, çene kaslarının bağlandığı yüzeyler genişledi. Sonuç: kafa büyümeden çene kuvveti arttı. Yukarıdan bakıldığında kafası artık üçgen değil, armut biçiminde — arkada çok geniş, önde dar. Boynu daha da kalınlaştı ve kafayla boyun arasındaki geçiş neredeyse kayboldu; tek bir kütle gibi görünüyorlar. Sebebi bu bölgede olan bir şey: bölgenin altı yüz kiloluk otoburunun erişkinleri artık avcısız kaldı, doğal ölümle biriken iri ve ağır kemikli leş arttı. Kaynağını kaybetmedi, kaynağının tipi değişti. Kışlık iki katmanlı postu ve kül-gri kahve rengi duruyor. Karlı bir ovada iri bir uzun kemiği çapraz kavramış.",
+  "en": "The same short-faced giant hyena, and this phase only the head changed. Mass is unchanged at 130-175 kg. But the bony crest on top of the skull has RISEN, the zygomatic arches have FLARED OUTWARD, and the jaw-muscle attachment surfaces have broadened — bite force increased without the head getting bigger. Seen from above the skull now reads not triangular but PEAR-SHAPED: very wide at the back, narrow at the front. The neck has thickened further until the transition from head to neck has nearly vanished; they read as a single mass. The cause is local: the adults of this region's 600 kg herbivore are now without a predator, so heavy-boned carcasses accumulating from natural death have increased. It did not lose its resource, the TYPE of its resource changed. The two-layer winter coat and ash-grey-brown colour are unchanged. Gripping a large long bone crosswise on a snowy plain. Photorealistic wildlife photography, three-quarter view from slightly above so the skull shape reads.",
+  "negatif": "NOT a spotted hyena scaled up — the face must be conspicuously SHORT, the skull DOMED and rear-broadened, the legs SHORT and heavy. No neat round spots (the winter coat is almost patternless), no huge rounded ears. NOT a bear: digitigrade, hyaenid, never a long snout. Do not increase the body size — only the skull architecture changed. Do not make the crest into a fin or a ridge of hair; it is bone under muscle and skin.",
+  "kaynak": "faz-03.md#§4"
+ },
+ "tarak-boynuzlu-geyik@3@6": {
+  "tur": "tarak-boynuzlu-geyik",
+  "faz": 3,
+  "bolge": 6,
+  "onceki": "tarak-boynuzlu-geyik@2@6",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    140,
+    155
+   ],
+   "kutle_kg": [
+    250,
+    300
+   ],
+   "kafa": "✅ TAMAMLANDI. Çene **çok derin** — alt çene kolu bir geyik için alışılmadık yükseklikte; yanaklar dolgun (büyümüş çiğneme kası). Burun köprüsü kalın, yüz kısa ve kütlü",
+   "disler_boynuzlar": "Diş taçları tam yükseldi ve mine kalınlaştı — dıştan görünmüyor ama çeneyi ve yüzü yeniden biçimlendiren şey bu",
+   "govde": "Karın **belirgin derin ve sarkık**; ön mide hacmi ~%30 arttı. Yandan bakıldığında gövde armut gibi: omuz dar, karın geniş",
+   "boynuz": "Faz 2'nin dar dikey paleti korunuyor — 4-5 uç, gövdeye yakın, yukarı açılan",
+   "uzuvlar": "Kısa bacaklar, geniş toynaklar; korunuyor",
+   "kurk": "Islak-soğuk mimarisi; korunuyor",
+   "durus": "Bir liken kaplı devrik gövdenin yanında, alçak bir çalıyı çiğnerken"
+  },
+  "ortam": "Yoğun ıslak tayga; liken sarkan dallar, kalın yosun, sis, çok düşük ışık",
+  "tr": "Üç fazın sonunda tamamlanmış hayvan. Kütle ve boynuz değişmedi — iki yüz elli-üç yüz kilo, dar dikey palet, dört-beş uç. Bu fazda değişen çene ve karın. Alt çene kolu bir geyik için alışılmadık yükseklikte, yanakları büyümüş çiğneme kasıyla dolgun, burun köprüsü kalın, yüzü kısa ve kütlü. Görünmeyen sebep: diş taçları tam yükseldi ve mine kalınlaştı. Ve karnı belirgin derinleşip sarktı, çünkü ön mide hacmi yaklaşık yüzde otuz arttı — iğne yapraklı sürgün, liken ve bodur çalı uzun fermentasyon istiyor. Yandan bakıldığında gövdesi armut gibi: omuz dar, karın geniş. Üç fazın birikimi tamamlandı ve hiçbir katman silinmedi: birinci fazda küçüldü, kürk mimarisi değişti, sürüden dağınığa geçti; ikinci fazda boynuz yeniden kuruldu, bacak kısaldı, toynak genişledi; üçüncü fazda diş, çene ve sindirim tamamlandı. Atasından altı ayrı özellikte farklı, ve hâlâ aynı tür. Liken sarkan bir taygada, devrik bir gövdenin yanında alçak bir çalıyı çiğniyor.",
+  "en": "The finished animal at the end of three phases. Mass and antler are unchanged — 250-300 kg, a narrow upright palm with 4-5 tines. This phase changed the jaw and the belly. The lower jaw ramus is unusually TALL for a deer, the cheeks are full with enlarged masseter muscle, the nasal bridge is thick and the face short and blocky. The invisible cause: the tooth crowns have finished rising and the enamel thickened. And the belly has deepened and slackened conspicuously, because the forestomach volume has grown by about 30% — conifer shoots, lichen and dwarf shrub demand long fermentation. In side view the body is pear-shaped: narrow at the shoulder, wide at the gut. Three phases of accumulation are complete and no layer was erased: phase one shrank it, rebuilt its coat architecture and broke the herd into scattered individuals; phase two rebuilt the antler and shortened the legs while broadening the hooves; phase three finished the teeth, jaw and gut. It differs from its ancestor in six separate features and is still the same species. Chewing a low shrub beside a fallen trunk in lichen-draped taiga, deep mist, very low light. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a moose and NOT an elk/red deer: a NARROW UPRIGHT palm with only 4-5 tines, never a broad forward moose paddle, never a many-tined branching rack. No bell/dewlap, no overhanging moose muzzle. Legs SHORT for the body. The deep belly must read as gut volume, not as pregnancy or obesity — the animal is otherwise lean. No open meadow, no herd, no snowfield.",
+  "kaynak": "faz-03.md#§4"
+ },
+ "dev-leporid@3@6": {
+  "tur": "dev-leporid",
+  "faz": 3,
+  "bolge": 6,
+  "onceki": "dev-leporid@2@5",
+  "yapisal": {
+   "kutle_kg": [
+    6,
+    9
+   ],
+   "uzunluk_cm": [
+    58,
+    72
+   ],
+   "govde": "**−%15** (7-11 → 6-9 kg). Step formunun yuvarlaklığı kısmen geri alındı; gövde biraz daha uzun ve daha az fıçı. Net birikim ova atasına göre hâlâ +%10-15",
+   "kulak": "Faz 2'de kısalmıştı, **KISA KALIYOR** — ama sebebi değişti: artık soğuk değil, çalı arasında hareket. Aynı biçim, yeni gerekçe",
+   "kurk": "🔄 Faz 2'nin kalın kışlık postunun ÜSTÜNE su akıtan bir dış katman geldi. Dış kıllar uzun, yağlı ve parlak; alt katman yün gibi kaldı. İki katman da orada, hiçbiri silinmedi",
+   "arka_uzuv": "🔄 Sıçrama oranı azalıyor: arka bacak kısalıyor, uyluk kütlesi düşüyor. Ormanda uzun sıçrama işe yaramıyor",
+   "renk": "Mevsimsel kırılma kayboldu — orman tabanında kar zemin değil. Yıl boyu koyu ceviz-kahve, sağrıda kızıl, boğaz krem",
+   "durus": "Yosunlu orman tabanında, alçak bir eğrelti öbeğinin dibinde **donmuş hâlde** — koşmuyor, gizleniyor"
+  },
+  "ortam": "Islak tayga tabanı; kalın yosun, eğrelti, devrik gövdeler, sızan alacakaranlık ışığı",
+  "tr": "Aynı tavşangil, üçüncü bölgesinde. Altı-dokuz kilo — Bölge 5'teki step formundan yüzde on beş küçüldü, çünkü Bölge 5'in enerji endeksi yüz, Bölge 6'nınki altı. Step formunun yuvarlaklığı kısmen geri alındı; gövdesi biraz daha uzun ve daha az fıçı. Ama ova atasına göre net birikim hâlâ artı. Kulakları Faz 2'de kısalmıştı ve kısa kalıyor — sebebi değişti, biçimi değil: artık soğuk değil, çalı arasında hareket. Kürkü en açık kümülatif örnek: Faz 2'nin kalın kışlık postunun üstüne su akıtan bir dış katman geldi. Dış kıllar uzun, yağlı ve parlak; alt katman yün gibi kaldı. İki katman da orada, hiçbiri silinmedi. Arka bacakları kısaldı ve uyluk kütlesi düştü, çünkü ormanda uzun sıçrama işe yaramıyor. Ve mevsimlik renk kırılması kayboldu — orman tabanında kar zemin değil; yıl boyu koyu ceviz-kahve. Kaçış stratejisinin tamamı değişti: açık stepte koşarak kaçıyordu, burada donup gizleniyor. Yosunlu bir orman tabanında, bir eğrelti öbeğinin dibinde kımıldamadan duruyor.",
+  "en": "The same lagomorph, in its third region. 6-9 kg — 15% smaller than the steppe form, because that region's energy index was 100 and this one is 6. The steppe form's roundness is partly given back; the body is a little longer and less barrel-like, though net accumulation over its lowland ancestor is still positive. The ears shortened in the previous phase and STAY SHORT — the reason changed, not the shape: no longer heat loss, now movement through undergrowth. The coat is the clearest cumulative example: on TOP of the thick winter pelage of the steppe form, a water-shedding outer layer has grown. The guard hairs are long, oily and glossy while the undercoat stayed woolly. Both layers are present; neither was erased. The hindlimbs have shortened and the thigh mass dropped, because long leaps are useless in forest. And the seasonal colour break has disappeared — snow is not the ground here — so it is dark walnut-brown year-round. Its entire escape strategy changed: on open steppe it ran, here it FREEZES and hides. Motionless at the base of a fern clump on a mossy forest floor, filtered twilight. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a domestic or pet rabbit, NOT a hare (ears must stay SHORT and thick), NOT an arctic hare, NOT a pika, NOT a marmot, NOT a rodent — it must read as a lagomorph with a split upper lip. Do not make it white or seasonally pale here; it is dark year-round. Do not restore long hindlegs or a leaping pose — this is a crouching, freezing animal. No snow, no steppe, no open ground.",
+  "kaynak": "faz-03.md#§5.1"
+ },
+ "dev-kuzgun@0@4": {
+  "tur": "dev-kuzgun",
+  "faz": 0,
+  "bolge": 4,
+  "yapisal": {
+   "kutle_kg": [
+    4,
+    6
+   ],
+   "kanat_acikligi_cm": [
+    175,
+    205
+   ],
+   "govde": "Bir kuzgun gövde planının çok büyütülmüş hâli — ama orantılı değil: gövde ağır, göğüs kası kütlesi büyük, bacaklar kalın. Uçuşu yavaş ve ağır, süzülmeye dayanıyor",
+   "gaga": "**ÇOK İRİ, kalın ve keskin kancalı.** Bir kuzgunun gagasından oransal olarak daha derin — kalın deriyi kendi başına yırtabilecek kadar. Üst gaga tabanında kıl benzeri tüyler",
+   "bacaklar": "Kalın ve güçlü, tırnaklar iri ve künt — **kazma tırnakları.** Kavrama için değil, donmuş toprağı eşelemek için",
+   "tuyler": "Kalın ve sıkı; boyun ve göğüste uzun sivri tüyler kabartılabiliyor (gösteriş ve yalıtım)",
+   "renk": "Kömür siyahı, ama düz mat değil: ışıkta koyu mor ve çelik mavisi yanardönerlik. Gaga ve bacaklar siyah",
+   "kuyruk": "Uzun ve kama biçimli — kuzgun kuyruğu, karga kuyruğu değil",
+   "durus": "Karlı boreal açıklıkta yerde, donmuş toprağı eşelerken; yanında kısmen gömülü bir et parçası"
+  },
+  "ortam": "Boreal-ılıman açıklık; permafrost, kar, seyrek ladin, alçak kuzey ışığı",
+  "tr": "Bir kuzgunun çok büyütülmüş hâli — dört-altı kilo, kanat açıklığı iki metreye yakın. Ama büyütme orantılı değil: gövdesi ağır, göğüs kası kütlesi büyük, bacakları kalın; uçuşu yavaş ve süzülmeye dayanıyor. En dikkat çekici yeri gagası. Çok iri, kalın ve keskin kancalı; bir kuzgunun gagasından oransal olarak daha derin — kalın deriyi kendi başına yırtabilecek kadar güçlü. Bacakları kalın ve güçlü, tırnakları iri ve künt: bunlar kavrama tırnakları değil, kazma tırnakları. Çünkü bu kuşun tanımlayıcı davranışı leşi parçalayıp donmuş zemine gömmek — permafrost doğal bir dondurucu ve gömülen et aylarca bozulmuyor. Tüyleri kalın ve sıkı, boyun ve göğsündeki uzun sivri tüyler kabartılabiliyor. Rengi kömür siyahı ama düz mat değil: ışıkta koyu mor ve çelik mavisi yanardönerlik veriyor. Kuyruğu uzun ve kama biçimli. Karlı bir boreal açıklıkta yerde, donmuş toprağı eşeliyor; yanında kısmen gömülü bir et parçası var.",
+  "en": "A greatly enlarged raven — 4-6 kg with a wingspan close to two metres — but the enlargement is not proportional: the body is heavy, the pectoral mass large, the legs thick, and the flight slow and gliding. The most striking feature is the BILL: very large, deep, thick and sharply hooked, proportionally deeper than a raven's, strong enough to open thick hide unaided, with bristle-like feathers over the base of the upper mandible. The legs are thick and powerful with large BLUNT claws — these are digging claws, not gripping claws, because this bird's defining behaviour is to dismember a carcass and BURY the pieces in frozen ground, where permafrost acts as a natural freezer and the meat keeps for months. The plumage is thick and tight, with long lanceolate hackles on throat and breast that can be raised. The colour is coal-black but not flat matte: in light it throws deep purple and steel-blue iridescence. The tail is long and wedge-shaped. On the ground in a snowy boreal clearing, raking at frozen soil beside a partly buried piece of meat. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT an ordinary raven or crow at normal size — the proportions must read heavy and oversized, with an exaggeratedly deep hooked bill and thick digging legs. NOT a vulture: it is fully feathered, no bare head, no bare neck, no ruff of down. NOT an eagle: no raptor talons, no hooked raptorial feet — the claws are blunt. The tail must be WEDGE-shaped, not fan-shaped. Do not make the plumage flat dull black; keep the purple-blue iridescence. No forest interior, no warm setting.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 4"
+ },
+ "dev-kuzgun@3@6": {
+  "tur": "dev-kuzgun",
+  "faz": 3,
+  "bolge": 6,
+  "onceki": "dev-kuzgun@0@4",
+  "yapisal": {
+   "kutle_kg": [
+    4,
+    6
+   ],
+   "govde": "DEĞİŞMEDİ — kaynak bol ama **uçuş kütleyi sınırlıyor.** Bölüm 5'in bütçe kuralı burada fiziksel bir tavana çarpıyor",
+   "bacaklar": "🔄 Kazma tırnakları hâlâ orada ama **körelmeye başlamadı bile** — sadece işlevi değişti: donmuş toprak yerine ağaç kovuğu ve kaya çatlağı eşeleniyor. Bu, gevşemiş seçilimin ilk aşaması: işlev kaybı → yeniden kullanım",
+   "tuyler": "🔄 Tüy yağlanması belirgin arttı. Bölge 6'nın yaz sisi ve kışlık nemi için — tüyler daha parlak, su damlacıkları üstünde duruyor",
+   "renk": "Yanardönerlik güçlendi (artan yağ tabakası): koyu mor ve çelik mavisi daha keskin. Islak tüyde neredeyse metalik",
+   "sosyal": "🔴 GRUP BOYU ARTTI. Uzun süreli depo hafızası işe yaramadığı için **kalabalık toplanma ve hemen yeme** davranışı güçlendi. Tek birey yerine 6-12 bireylik gürültülü bir küme olarak görülüyor",
+   "gaga": "Değişmedi — çok iri, kalın, keskin kancalı",
+   "durus": "Islak kayalık bir kıyıda, karaya vurmuş bir deniz memelisinin üstünde, birkaç bireyle birlikte"
+  },
+  "ortam": "Sisli soğuk kıyı; ıslak siyah kaya, deniz yosunu, karaya vurmuş bir gövde, düşük gri ışık",
+  "tr": "Aynı dev kuzgun, ama tanımlayıcı yeteneğini kaybetmiş hâlde. Kütlesi değişmedi — dört-altı kilo; kaynak bol ama uçuş kütleyi sınırlıyor, bu fiziksel bir tavan. Değişen tüy ve davranış. Tüy yağlanması belirgin arttı, çünkü Bölge 6'nın yazı sisli ve kışı nemli; tüyleri daha parlak, su damlacıkları üstünde duruyor, ve artan yağ tabakası yanardönerliği güçlendirdi — ıslak tüyde neredeyse metalik bir mor-mavi. Ama asıl değişim görünmeyen yerde. Bu kuşun tanımlayıcı adaptasyonu leşi donmuş zemine gömmekti; Bölge 6'da permafrost yok, kış donuyor ama yaz çözülüyor, gömülen et bozuluyor. Adaptasyon işlevini yitirdi. Kazma tırnakları hâlâ duruyor ve körelmeye başlamadı bile — sadece işlevi değişti: artık ağaç kovuğu ve kaya çatlağı eşeleniyor, ve depo süresi aylardan günlere düştü. Bunun bir yan etkisi oldu: uzun süreli depo hafızası işe yaramaz hâle gelince kalabalık toplanma ve hemen yeme davranışı güçlendi. Artık tek birey olarak değil, altı-on iki bireylik gürültülü bir küme olarak görülüyor. Sisli ıslak bir kayalık kıyıda, karaya vurmuş bir deniz memelisinin üstünde.",
+  "en": "The same giant raven, now stripped of its defining ability. Mass unchanged at 4-6 kg — food is abundant, but FLIGHT caps the body size; this is a physical ceiling, not an ecological one. What changed is plumage and behaviour. Feather oiling has increased markedly for this region's summer fog and winter damp: the plumage is glossier, water beads on the surface, and the heavier oil film has intensified the iridescence to an almost metallic purple-blue on wet feathers. But the real change is invisible. This bird's defining adaptation was burying carcass pieces in FROZEN ground; here there is no permafrost — winter freezes, summer thaws, and buried meat spoils. The adaptation lost its function. The digging claws are still there and have not even begun to reduce; only their use changed, now raking out tree hollows and rock crevices, with cache duration dropping from months to days. That had a side effect: with long-term cache memory made useless, gathering in crowds and eating on the spot strengthened instead. It is now seen not as a single bird but as a noisy cluster of 6-12. On a wet rocky fog-bound shore over a stranded marine mammal, low grey light. Photorealistic wildlife photography, several birds, one in sharp focus.",
+  "negatif": "NOT an ordinary raven at normal size — keep the heavy oversized proportions, the exaggeratedly deep hooked bill, and the thick blunt-clawed digging legs. NOT a vulture: fully feathered head and neck, no bare skin, no down ruff. NOT an eagle: no raptor talons. Wedge-shaped tail, not fan-shaped. Do not reduce or thin the claws — they are unchanged, only repurposed. Do not show it burying anything in soil, and do not show snow or permafrost.",
+  "kaynak": "faz-03.md#§5.2"
+ },
+ "15-C@0@15": {
+  "tur": "15-C",
+  "faz": 0,
+  "bolge": 15,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    105,
+    125
+   ],
+   "kutle_kg": [
+    150,
+    250
+   ],
+   "govde": "Uzun bacaklı, derin göğüslü, ince belli bir açık arazi otlayıcısı. Bir geyikten daha ağır kemikli, bir sığırdan daha ince — protoceratid gövde planı",
+   "boynuz": "**ÜÇ ÇİFT DEĞİL, İKİ AYRI SET.** Gözlerin hemen üstünde kısa ve konik bir çift; ve burun ucunda **çatallı, öne uzanan tek bir kemik çıkıntı** — kafatasından çıkan, deriyle kaplı, boynuz kılıfı olmayan yapılar. Sadece erkekte",
+   "kafa": "Uzun ve dar; göz çukurları geride ve yanda. Üst kesici diş yok (otlayıcı damak yastığı)",
+   "uzuvlar": "Uzun ve ince, iki toynaklı; koşucu. Bacaklar gövdeye göre uzun — açık savan hayvanı",
+   "boyun": "Uzun ve düz taşınıyor",
+   "kuyruk": "Kısa, uçta seyrek kıl",
+   "kurk": "Kısa ve sık; tropikal",
+   "renk": "Sıcak kum-kahve; boyun ve sağrıda daha koyu; **yanlarda soluk dikey şeritler** ve kalçada beyaz bir ayna. Boğaz beyaz",
+   "durus": "Açık savanda, sürünün kenarında, başı kaldırılmış"
+  },
+  "ortam": "Mevsimsel savan; uzun sarı otlar, dağınık şemsiye ağaçlar, kuru mevsim sonu, sıcak ışık",
+  "tr": "Yüz elli-iki yüz elli kiloluk, açık arazinin uzun bacaklı otlayıcısı. Bir geyikten daha ağır kemikli, bir sığırdan daha ince: derin göğüslü, ince belli, bacakları gövdeye göre uzun. Ama tanınmaz kılan şey boynuzları. İki ayrı set var: gözlerin hemen üstünde kısa ve konik bir çift, ve burun ucunda çatallı, öne uzanan tek bir kemik çıkıntı. Bunlar kafatasından çıkan, deriyle kaplı yapılar — boynuz kılıfı yok, geyik boynuzu gibi dökülmüyorlar. Ve sadece erkekte var. Kafası uzun ve dar, göz çukurları geride ve yanda, üst kesici dişleri yok — yerinde bir otlayıcı damak yastığı var. Boynu uzun ve düz taşınıyor, kuyruğu kısa. Kürkü kısa ve sık, rengi sıcak kum-kahve; boynu ve sağrısı daha koyu, yanlarında soluk dikey şeritler, kalçasında beyaz bir ayna, boğazı beyaz. Kuru mevsimin sonunda, uzun sarı otların arasında, sürünün kenarında başını kaldırmış.",
+  "en": "A long-legged open-country grazer of 150-250 kg: deeper-chested and heavier-boned than a deer, slimmer than cattle, with legs long for the body. What makes it unmistakable are the horns — TWO SEPARATE SETS, not a single pair. A short conical pair sits directly above the eyes, and a single FORKED bony projection extends FORWARD from the tip of the nose. These are skin-covered outgrowths of the skull with no keratin sheath, and they are not shed like antlers. Males only. The head is long and narrow with the orbits set far back and to the side; there are no upper incisors, only a grazer's dental pad. The neck is long and carried level, the tail short with a sparse tuft. Short dense tropical coat, warm sand-brown, darker over neck and rump, with faint pale vertical striping on the flanks, a white rump patch and a white throat. Standing at the edge of a herd in tall yellow grass at the end of the dry season, scattered umbrella trees, warm light. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a deer or an antelope: the nasal horn is the identifying feature and must be present, FORKED and forward-pointing, with a second short conical pair above the eyes. No branching antlers, no spiral horns, no keratin horn sheaths. NOT a giraffe (the neck is long but normal-proportioned), NOT a pronghorn (horns are not sheathed or shed), NOT a rhinoceros (the nasal structure is a paired bony fork, not a keratin horn). No forest, no water.",
+  "kaynak": "fauna-kucuk-kita-atasal-stok.md · Bölge 15"
+ },
+ "15-C@3@13": {
+  "tur": "15-C",
+  "faz": 3,
+  "bolge": 13,
+  "onceki": "15-C@0@15",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    98,
+    116
+   ],
+   "kutle_kg": [
+    130,
+    215
+   ],
+   "govde": "−%10-15. Yarımada etkisi — ada kuralının zayıf hâli, sınırlı alan. Bacaklar gövdeye göre biraz kısaldı: uzun mesafe göç bitti",
+   "deri": "🔄 Kış yağışlı dönemde belirgin yağ deposu (sağrı ve kuyruk dibi), kurak yazın sonunda tüketilmiş. Mevsim ritmi **ters çevrildi**: savan yaz yağmurluydu, Akdeniz kış yağmurlu",
+   "kurk": "Kısa tropikal post yerini biraz daha uzun ve daha kaba bir posta bıraktı; kış nemi ve serin gece için",
+   "renk": "Zemin soluklaştı: sıcak kum-kahveden **kül-bej**e. Yanlardaki soluk dikey şeritler neredeyse kayboldu — maki ve kayalıkta dikey şerit işe yaramıyor. Kalça aynası korunuyor",
+   "boynuz": "Değişmedi — göz üstü konik çift ve burun ucundaki çatallı kemik çıkıntı",
+   "sosyal": "Sürüler küçüldü ve yıl boyu aynı vadi sisteminde kalıyor",
+   "durus": "Kayalık bir makilikte, kuru yaz sonunda, küçük bir grubun içinde"
+  },
+  "ortam": "Akdeniz maki ve kayalık; bodur sert yapraklı çalı, açık taş, kurak yaz sonu, sert beyaz ışık",
+  "tr": "Aynı otlayıcı, ama artık başka bir kıtanın ağında. Yüz otuz-iki yüz on beş kilo — yüzde on-on beş küçüldü. Sebep bir ada değil bir yarımada: sınırlı alan, ada kuralının zayıf hâli. Bacakları da gövdeye göre biraz kısaldı, çünkü uzun mesafe göç bitti; Bölge 13 bir yarımada, gidecek yer yok. Sürüler küçüldü ve yıl boyu aynı vadi sisteminde kalıyor. En ilginç değişim mevsim ritminde: geldiği savan yaz yağmurluydu, burası kış yağmurlu — ritim ters çevrildi. Şimdi kış yağışlı döneminde sağrısında ve kuyruk dibinde belirgin bir yağ deposu biriktiriyor, kurak yazın sonunda tüketilmiş oluyor. Kısa tropikal postu yerini biraz daha uzun ve kaba bir posta bıraktı. Rengi soluklaştı, sıcak kum-kahveden kül-bejye kaydı, ve yanlarındaki soluk dikey şeritler neredeyse kayboldu — maki ve kayalıkta dikey şerit işe yaramıyor. Kalça aynası ve boynuzları değişmedi. Kurak yazın sonunda, kayalık bir makilikte, küçük bir grubun içinde.",
+  "en": "The same grazer, now inside another continent's network. 130-215 kg — 10-15% smaller. The cause is not an island but a PENINSULA: limited area, the weak form of the island rule. The legs have also shortened slightly relative to the body, because long-distance migration has ended; there is nowhere to go here. Herds are smaller and stay in the same valley system year-round. The most interesting change is in seasonal rhythm: the savanna it came from was summer-wet, this land is winter-wet, so the rhythm INVERTED. It now lays down a conspicuous fat store over the rump and tail base during the winter rains and has spent it by the end of the dry summer. The short tropical coat has given way to a slightly longer, coarser one for winter damp and cool nights. The ground colour has faded from warm sand-brown to ASH-BEIGE, and the faint vertical flank striping has almost disappeared — vertical stripes do nothing in scrub and rock. Rump patch and horns unchanged. Standing in a small group in rocky maquis at the end of a dry summer, hard white light. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a deer, antelope or goat: keep the FORKED forward-pointing NASAL bony projection and the short conical pair above the eyes. No branching antlers, no spiral or sheathed horns. NOT a pronghorn, NOT a rhinoceros. Do not restore the tropical warm colour or the flank stripes. No savanna grass, no umbrella trees, no forest — Mediterranean scrub and bare rock.",
+  "kaynak": "faz-03.md#§6.2"
  }
 }

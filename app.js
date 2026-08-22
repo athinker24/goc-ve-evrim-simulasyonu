@@ -42,6 +42,7 @@ const dugum = id => W.dugumler.find(d => d.id === id);
 function kapi(id) {
   const k = W.kapilar.find(k => k.id === id);
   if (k) return k;
+  if (id === 'ucucu') return { ad: 'kapı yok — uçucu' };
   const m = /^b(\d+)-b(\d+)$/.exec(id || '');            // ic sinirlar world.json'da kayitli degil
   return m ? { ad: 'Bölge ' + m[1] + ' ↔ ' + m[2] + ' sınırı' } : null;
 }
@@ -213,6 +214,7 @@ const ROTA_STIL = {
   'kaynak-kuyu': { renk: '#4a8dc8', kesik: [3, 9],   kalin: 4 },
   nabiz:         { renk: '#e0a860', kesik: [12, 7],  kalin: 4 },
   sondu:         { renk: '#a8463a', kesik: [8, 8],   kalin: 4 },
+  cekildi:       { renk: '#9c6a8a', kesik: [10, 5],  kalin: 4 },
   durdu:         { renk: '#8a7360', kesik: [8, 8],   kalin: 3 },
 };
 
@@ -351,7 +353,8 @@ function nokUzak(px, py, a, b) {
 function rotaGoster(rt, px, py) {
   const s = SP[rt.tur], k = kapi(rt.kapi), n = $('#rota-etiket');
   const sonucAd = { yerlesti: 'yerleşti', 'kaynak-kuyu': 'kaynak-kuyu (yerleşik değil)',
-    nabiz: 'M5 nabız', sondu: 'söndü', durdu: 'geçemedi — kapıda durdu' }[rt.sonuc] || rt.sonuc;
+    nabiz: 'M5 nabız', sondu: 'söndü', cekildi: 'çekildi — bölgeyi kaybetti',
+    durdu: 'geçemedi — kapıda durdu' }[rt.sonuc] || rt.sonuc;
   n.innerHTML = '<span class="kapat">✕</span><b>' + esc(s ? s.ad : rt.tur) + '</b><br>'
     + '<span style="color:#a3907a;font-size:12px">' + esc(k ? k.ad : rt.kapi) + ' · ' + esc(rt.mod || '')
     + ' · <b style="color:' + (ROTA_STIL[rt.sonuc] || {}).renk + '">' + esc(sonucAd) + '</b></span>'
@@ -546,6 +549,7 @@ function anahtarKur() {
     + sat(ROTA_STIL['kaynak-kuyu'].renk, 1, 'kaynak-kuyu', 'kalıcı ama bağımsız değil — evrim sayacı işlemez')
     + sat(ROTA_STIL.nabiz.renk, 1, 'M5 nabız', 'çevrimin bir yarısında girer, diğerinde çekilir')
     + sat(ROTA_STIL.sondu.renk, 1, 'söndü', 'vardı, tutunamadı')
+    + sat(ROTA_STIL.cekildi.renk, 1, 'çekildi', 'bölgeyi kaybetti, başka bölgeye kilitlendi')
     + sat(ROTA_STIL.durdu.renk, 1, 'geçemedi', 'kapıya ulaştı, filtreyi aşamadı')
     + '<div class="an-ayrac"></div>'
     + '<div class="an-sat"><u class="an-r dolu">5</u>bu fazda kayıt var</div>'
