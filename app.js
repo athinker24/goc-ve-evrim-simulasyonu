@@ -43,6 +43,7 @@ function kapi(id) {
   const k = W.kapilar.find(k => k.id === id);
   if (k) return k;
   if (id === 'ucucu') return { ad: 'kapı yok — uçucu' };
+  if (id === 'yok') return { ad: 'kapı yok — bölge içi hareket' };
   const m = /^b(\d+)-b(\d+)$/.exec(id || '');            // ic sinirlar world.json'da kayitli degil
   return m ? { ad: 'Bölge ' + m[1] + ' ↔ ' + m[2] + ' sınırı' } : null;
 }

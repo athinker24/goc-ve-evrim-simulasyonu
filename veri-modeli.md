@@ -12,7 +12,7 @@
 
 Ve on iki fazın en çok tekrarlanan dersi şemaya yazılıyor:
 
-> ⚠️ **Hücrelerin çoğu BOŞ.** ~73 tür × 12 faz = ~876 hücre, **~90'ı dolu.** Bu bir eksiklik değil, simülasyonun ana bulgusu (*durağanlık kuraldır*). Şema boş hücreyi saklamıyor — **yokluk, kaydın olmamasıyla ifade ediliyor.** Uygulama bunu bir hata gibi değil, veri gibi gösterecek.
+> ⚠️ **Hücrelerin çoğu BOŞ.** 107 tür × 12 faz = 1.284 hücre, **102’si dolu (%8).** Bu bir eksiklik değil, simülasyonun ana bulgusu (*durağanlık kuraldır*). Şema boş hücreyi saklamıyor — **yokluk, kaydın olmamasıyla ifade ediliyor.** Uygulama bunu bir hata gibi değil, veri gibi gösterecek.
 
 ---
 
@@ -23,7 +23,7 @@ Ve on iki fazın en çok tekrarlanan dersi şemaya yazılıyor:
 ```
 /data
   world.json            # fazlar, bölgeler, kapılar, harita düğümleri   (1 kez yazılır)
-  species.json          # tür kataloğu, ~73 kayıt                        (1 kez yazılır)
+  species.json          # tür kataloğu, 107 kayıt                        (1 kez yazılır)
   appearance.json       # görünüm anlıkları TR+EN, ~155 kayıt            ← TÜR TÜR üretilir
   /phases
     01.json ... 12.json # her fazın: bölge notları, hücreler,            ← FAZ FAZ üretilir
@@ -137,15 +137,12 @@ Bir kez yazılır, sonra neredeyse hiç değişmez.
     "sablon": "Mammuthus primigenius",      // ⚠️ Mutlak Kural 1: vücut şablonu, TARİH DEĞİL
     "aile": "Elephantidae",
     "kademe": "cok-buyuk-otobur",
-    "kutle_baz_kg": [6000, 8000],
-    "nesil_suresi_yil": 22,                 // ⚠️ Faz 11: türleşme sayacı NESİLLE işler
+    "kutle_kg": [6000, 8000],
+    "nesil_yil": 22,                 // ⚠️ Faz 11: türleşme sayacı NESİLLE işler
     "koken_bolge": 4,
     "ilk_faz": 0,
     "d_skor": 9, "e_skor": 6,
-    "ozel_kapilar": ["K3-hortumlu"],
-    "ata": null, "ayrilma_fazi": null, "ayrilma_bolgesi": null,
-    "son_durum": "yerlesik",
-    "gorunum_baz": "mamut@0@4"
+    "ata": null, "ayrilma_fazi": null, "ayrilma_bolgesi": null
   },
 
   "b9-primat-guney": {
@@ -153,20 +150,25 @@ Bir kez yazılır, sonra neredeyse hiç değişmez.
     "sablon": "Aotus/Cheirogaleus ızgarası",
     "aile": "Platyrrhini paraleli",
     "kademe": "kucuk-hepcil",
-    "kutle_baz_kg": [0.45, 0.55],
-    "nesil_suresi_yil": 1,
+    "kutle_kg": [0.45, 0.55],
+    "nesil_yil": 1,
     "koken_bolge": 9,
     "ilk_faz": 12,
     "ata": "b9-primat",                     // ⚠️ AYRILMA DÜĞÜMÜ — Faz 10'da eklendi
     "ayrilma_fazi": 12,
     "ayrilma_bolgesi": 9,
-    "ayrilma_sebebi": "cografi",            // cografi | iklimsel
-    "son_durum": "yerlesik"
+    "ayrilma_sebebi": "cografi"             // cografi | iklimsel
   }
 }
 ```
 
 **Soy ağacı** `ata` + `ayrilma_fazi` üçlüsünden türetilir; ayrı bir ağaç dosyası gerekmiyor.
+
+> ⚠️ **TÜRETİLEN, SAKLANMAYAN İKİ ALAN.** Taslakta `son_durum` ve `gorunum_baz` vardı; ikisi de **kaldırıldı.**
+> - **Yaşıyor mu / nerede yaşıyor** → `mevcut(bolge, faz)` roster türetiminden okunur. Saklansaydı her faz dosyası eklendiğinde 107 kaydın elle güncellenmesi gerekirdi — ve bir gün unutulurdu.
+> - **Baz görünüm** → `gorunumBul(tur, faz, bolge)` fazdan geriye en yakın anlığı bulur; ayrı bir işaretçiye gerek yok.
+>
+> Kural: **iki kaynaktan türetilebilen hiçbir şey üçüncü kez yazılmaz.**
 
 ---
 

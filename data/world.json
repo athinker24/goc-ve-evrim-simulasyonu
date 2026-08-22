@@ -586,7 +586,8 @@
    ],
    "komsular": [
     8,
-    10
+    10,
+    15
    ],
    "ic_deniz_rimi": false
   },
@@ -735,7 +736,6 @@
    ],
    "komsular": [
     9,
-    12,
     14
    ],
    "ic_deniz_rimi": true

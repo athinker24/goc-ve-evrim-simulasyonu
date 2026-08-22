@@ -33,7 +33,16 @@ for k, v in AP.items():
     if v['bolge'] not in BOL: H('gorunum %s: bilinmeyen bolge' % k)
     if v['faz'] and v['faz'] not in FAZ: H('gorunum %s: gecersiz faz' % k)
     if k != '%s@%s@%s' % (v['tur'], v['faz'], v['bolge']): H('gorunum %s: anahtar alanlarla uyusmuyor' % k)
-    if v.get('onceki') and v['onceki'] not in AP: H('gorunum %s: onceki bulunamadi -> %s' % (k, v['onceki']))
+    if v.get('onceki'):
+        o = v['onceki']
+        if o not in AP: H('gorunum %s: onceki bulunamadi -> %s' % (k, o))
+        else:
+            ov = AP[o]
+            # farkli tur ancak TURLESME ise mesru: onceki, bu turun atasinin anligi olmali
+            if ov['tur'] != v['tur'] and SP.get(v['tur'], {}).get('ata') != ov['tur']:
+                H('gorunum %s: onceki baska tur (%s) ve atasi da degil' % (k, ov['tur']))
+            if ov['faz'] >= v['faz']: H('gorunum %s: onceki faz geride degil (%s >= %s)' % (k, ov['faz'], v['faz']))
+    elif v['faz'] != 0: H('gorunum %s: faz %s ama onceki yok — zincir koksuz' % (k, v['faz']))
     for alan in ('tr', 'en', 'negatif'):
         if not v.get(alan): H('gorunum %s: %s bos' % (k, alan))
 
@@ -73,7 +82,10 @@ for yol in fazlar:
         if h['tur'] not in TUR: H(yer + ': tur katalogda yok')
         elif h['tur'] not in mevcut.get(h['bolge'], set()) and (h['bolge'], h['tur']) not in ayrilan:
             H(yer + ': tur o bolgede mevcut degil')
-        if h.get('gorunum') and h['gorunum'] not in AP: H(yer + ': gorunum anligi yok -> ' + h['gorunum'])
+        if h.get('gorunum'):
+            if h['gorunum'] not in AP: H(yer + ': gorunum anligi yok -> ' + h['gorunum'])
+            # faz/bolge kasten sapabilir (uydu populasyon kaynagin anligini gosterir) ama TUR sapamaz
+            elif AP[h['gorunum']]['tur'] != h['tur']: H(yer + ': gorunum baska turun -> ' + h['gorunum'])
         if not h.get('evrim') and not h.get('degisim_yok'): H(yer + ': ne evrim ne degisim_yok')
         e = h.get('evrim')
         if e:
@@ -100,8 +112,22 @@ for yol in fazlar:
             if d not in DUG: H(yer + ': dugum yok -> ' + d)
         if len(r['yol']) < 2: H(yer + ': yol en az iki dugum olmali')
 
-    for bid in (P.get('bolgeler') or {}):
-        if int(bid) not in BOL: H('%s bolgeler: bilinmeyen bolge %s' % (ad, bid))
+    for bid, bd in (P.get('bolgeler') or {}).items():
+        if int(bid) not in BOL: H('%s bolgeler: bilinmeyen bolge %s' % (ad, bid)); continue
+        ger = len(mevcut.get(int(bid), set()))
+        if bd.get('tur_sayisi') is not None and bd['tur_sayisi'] != ger:
+            H('%s B%s: tur_sayisi %s yazili, roster %d' % (ad, bid, bd['tur_sayisi'], ger))
+        if bd.get('tur_ee') is not None and bd.get('ee') and bd.get('tur_sayisi') is not None:
+            bek = round(bd['tur_sayisi'] / float(bd['ee']), 2)
+            if abs(bek - bd['tur_ee']) > 0.06:
+                H('%s B%s: tur_ee %s yazili, %s/%s=%s' % (ad, bid, bd['tur_ee'], bd['tur_sayisi'], bd['ee'], bek))
+
+# --- komsuluk simetrisi (world.json kendi icinde) ---
+kom = {b['id']: set(b.get('komsular', [])) for b in W['bolgeler']}
+for a in sorted(kom):
+    for n in sorted(kom[a]):
+        if n not in kom: H('B%s: bilinmeyen komsu %s' % (a, n))
+        elif a not in kom[n]: H('komsuluk ASIMETRIK: B%s->B%s var, ters yok' % (a, n))
 
 print('tur: %d  ·  gorunum anligi: %d  ·  faz dosyasi: %d' % (len(TUR), len(AP) - 1, len(fazlar)))
 for u in uyari: print('UYARI ', u)
