@@ -1,0 +1,215 @@
+{
+ "faz": 1,
+ "not": "DELTA dosyasi. Mevcut roster species.json'daki koken_bolge'den turetilir; bu dosya sadece DEGISENI tasir. Bos hucre kaydedilmez (seyreklik = veri).",
+
+ "bolgeler": {
+  "3": {
+   "durum": "kaynak",
+   "ortu": "Dfb/Dfc nemli kıta ovası; batıda step-orman ekotonu, kuzeyde tayga geçişi",
+   "notlar": [
+    {"baslik": "Kaynak bölge — ve kaynak yerinde kalıyor",
+     "metin": "*Homotherium* Bölge 5'e geçti ama Bölge 3'ten AYRILMADI: yayılım alanı genişledi, kaynak popülasyon yerinde. Bölüm 3'ün M3 koridor akışı bir boşaltma değil bir uzatma.",
+     "kaynak": "faz-01.md#§2.3"},
+    {"baslik": "Delta düğümünde ilk temas",
+     "metin": "Bölge 7'nin *Megantereon* ve *Pachycrocuta*'sı delta düğümüne ulaştı ve **durdu**. Yayılım sınırı coğrafyayla değil K1 ile çizildi.",
+     "kaynak": "faz-01.md#§2.2"}
+   ]
+  },
+
+  "5": {
+   "durum": "degisti",
+   "ee": 100, "tur_ee": 0.13,
+   "ortu": "BSk kısa/orta boy step. ⚠️ Ansiklopedi 'tallgrass' diyor — ESKİ/YANLIŞ.",
+   "notlar": [
+    {"baslik": "Dünyanın en büyük boş yırtıcı nişi doldu",
+     "metin": "Bölge 5'in büyük yırtıcı kademesi kasıtlı boş bırakılmıştı (Fauna Düzeltmesi 1-B) ve Faz 1'in ilk olayı bu oldu. Üç aday vardı; K1 ikisini eledi.",
+     "kaynak": "faz-01.md#§2"},
+    {"baslik": "K1 üç adayı birden çözdü",
+     "metin": "*Megantereon* ve *Pachycrocuta* (Bölge 7, Cfa/Cfb, **don nadir**) Bölge 5'in −30/−40'ına geçemedi. *Homotherium* (Bölge 3, Dfb/Dfc) geçti. **Koridor açık, filtre iklim.**",
+     "kaynak": "faz-01.md#§2.2"},
+    {"baslik": "Altı otobur, altı yem stratejisi",
+     "metin": "Bölüm 6 · A2 denetimi geçiyor. Ama D1'de bir kırılganlık var: *Lynx* ile *Panthera blytheae* aynı kütle sınıfında ve sadece MEKÂN ekseniyle ayrışıyorlar (step tabanı / dağlık). Bölüm 5.5: mekân en son denenen eksen, kırılgan. **İzlenmeli.**",
+     "kaynak": "faz-01.md#Bölüm 6 denetimi"}
+   ]
+  },
+
+  "6": {
+   "durum": "yeni-kuruldu",
+   "ee": 6, "tur_ee": 0.5,
+   "ortu": "Dfb/Dfc; kapalı tayga ve karışık orman, yaz sisi, ıslak soğuk kıyı",
+   "notlar": [
+    {"baslik": "Sıfırdan kuruldu — iki yönden",
+     "metin": "Karar 3'ün 'alıcı bölge' tanımı fiilen gerçekleşti: Bölge 6'nın **tüm** faunası dışarıdan geldi. `5↔6` iç kesim/orman formlarını (geyik, vaşak), `6↔7` kıyı/sucul formu (su samuru) taşıdı. **Karar 10 doğrulandı.**",
+     "kaynak": "faz-01.md#§1.5"},
+    {"baslik": "Nem filtresi altı otoburdan beşini eledi",
+     "metin": "Bölge 5 (BSk kuru) → Bölge 6 (Dfb/Dfc ıslak). Altı büyük otoburdan sadece **tarak boynuzlu nehir geyiği** geçti — çünkü zaten nehir kenarı/galeri orman türüydü. Bu, on iki faz boyunca sekiz kez tekrarlanacak bulgunun ilki: **nem, bu dünyanın gizli ana filtresi.**",
+     "kaynak": "faz-01.md#§1.1"},
+    {"baslik": "İki kademe boş — ve gerekçeli",
+     "metin": "Küçük otobur: Bölge 5'in tek adayı *Palaeocastor* ve o **K4 kazıcı kapısında** takıldı. Büyük kuş: Bölge 5'in hibrit avcı kuşu açık step avcısı, kapalı taygaya ve sisli kıyıya uymuyor. Bölüm 6 · D3 geçti.",
+     "kaynak": "faz-01.md#§1.5"},
+    {"baslik": "⚠️ Kırılganlık: Vishnuonyx marjinal",
+     "metin": "Sadece güney kıyı şeridinde, dar bir alanda. MVP sınırında ve **Bölge 7'nin kaynak popülasyonuna bağımlı.** Koridor bozulursa hemen yok olur. (Faz 4'te tam bu oldu.)",
+     "kaynak": "faz-01.md#Bölüm 6 denetimi"}
+   ]
+  },
+
+  "7": {
+   "durum": "kaynak",
+   "ortu": "Cfa/Cfb alüvyal ova; muson + iç deniz yağışı, galeri orman",
+   "notlar": [
+    {"baslik": "Kuzeye geçemiyor",
+     "metin": "Bölge 7'nin subtropikal faunası delta koridoruna ulaşabiliyor ama kuzeye geçemiyor (don nadir → −40). Bölge 5'in kuru-step faunası da güneye geçemiyor (Cfa'nın 28-35°C yazları). **Düğüm bir temas bölgesi, değişim bölgesi değil.**",
+     "kaynak": "faz-01.md#§2.2"},
+    {"baslik": "Bölge 3'ün dönüşüm odası rolü doğrulandı",
+     "metin": "Bölge 7'den Bölge 5'e doğrudan gidilmiyor. Tek yol: `7 → delta → Bölge 3'te nesiller boyu soğuğa uyum → 5`.",
+     "kaynak": "faz-01.md#§2.2"}
+   ]
+  },
+
+  "11": {"durum": "bagli-ag", "notlar": [
+    {"baslik": "Çöl kapısı 15 kez açıldı",
+     "metin": "Bölge 11-12-13 sürekli gen akışı hâlinde. Tür ayrışması yok — kapı çok sık açılıyor. Bölge 15 bu ağa **katılmıyor** (12↔15 duvarı geçilemez).",
+     "kaynak": "faz-01.md#§3.2"}]},
+
+  "12": {"durum": "bagli-ag", "notlar": [
+    {"baslik": "Elek çalışıyor",
+     "metin": "Bölge 12 bir hedef değil, bir geçit. Kendi faunası üç tür; asıl işlevi kimin GEÇEMEDİĞİNİ belirlemek.",
+     "kaynak": "faz-01.md#§3.2"}]},
+
+  "13": {"durum": "bagli-ag", "notlar": [
+    {"baslik": "Kurak yaz toleransı geçiş bileti",
+     "metin": "Bölge 13'ün maki ve kayalık faunası (kayalık kemirgen, dişli dağ artiodaktili, pençeli tarayıcı, metateryan genelci) çöl kapısını kullanabiliyor.",
+     "kaynak": "faz-01.md#§3.1"}]},
+
+  "14": {"durum": "muhurlu", "notlar": [
+    {"baslik": "🔒 Kapı açık ama K2 kapalı",
+     "metin": "Çöl kapısı 15 kez açıldı ve Bölge 14'ün **hiçbir türü** geçemedi: kapalı tropikal yağmur ormanı faunası (dev atelid, ağaç hyraxı, perissodaktil tarayıcı, sparassodont) kurak-açık araziye giremiyor. **Bölge 14 on iki faz boyunca hiç göçmen almayacak** — ve sebebi mesafe değil, tek bir nem duvarı.",
+     "kaynak": "faz-01.md#§3.1"}]}
+ },
+
+ "giris": [
+  {"bolge": 6, "tur": "tarak-boynuzlu-geyik", "kaynak_bolge": 5, "kaynak_kalir": true},
+  {"bolge": 6, "tur": "lynx-issiodorensis",   "kaynak_bolge": 5, "kaynak_kalir": true},
+  {"bolge": 6, "tur": "vishnuonyx",           "kaynak_bolge": 7, "kaynak_kalir": true},
+  {"bolge": 5, "tur": "homotherium",          "kaynak_bolge": 3, "kaynak_kalir": true}
+ ],
+ "cikis": [],
+ "sondu": [],
+
+ "hucreler": [
+  {"bolge": 6, "tur": "tarak-boynuzlu-geyik", "durum": "yerlesik",
+   "form_adi": "orman formu", "kutle_kg": [250, 300], "gorunum": "tarak-boynuzlu-geyik@1@6",
+   "evrim": {
+    "tetikleyici": ["T5"], "kapi": "b5-b6", "mod": "M1", "baski": "guclu",
+    "butce": "%20-40", "epizot_tipi": ["B1", "B4"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Galeri boyunca çizgisel hareketten orman içinde dağınık beslenmeye. Grup boyu 3-8 → 1-3; kapalı ormanda sürü savunması işe yaramıyor."},
+     {"no": 2, "ad": "Esneklik", "metin": "Kürk MİMARİSİ değişiyor. Bölge 5'in KURU soğuğu hava hapseden kalın alt katman ister; Bölge 6'nın ISLAK soğuğu suyu akıtan yağlı dış katman. Alt katman inceliyor, dış kıllar uzuyor, yağ salgısı artıyor."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "−%20-25 (300-400 → 250-300 kg). İki sebep: Bölge 6'nın EE'si 5 — Bölge 5'in yirmide biri; ve kapalı ormanda manevra."},
+     {"no": 4, "ad": "Oranlar", "metin": "Tarak boynuz DARALMAYA BAŞLIYOR — açık galeride gösteriş için işe yarayan geniş yatay tarak kapalı ormanda dallara takılıyor. ⏳ Basamak 4 = 1-2 faz, Faz 2'de tamamlanacak.", "tamamlanmadi": true}
+    ],
+    "besin_zinciri_etkisi": "Bölge 6'nın büyük otobur kademesi ilk kez doldu. Av tabanı oluştu — *Lynx*'in girişini mümkün kılan şey bu.",
+    "not": "Altı otoburdan geçen tek tür. Zaten nehir kenarı/galeri orman türü olması nem filtresini geçirdi."}},
+
+  {"bolge": 6, "tur": "lynx-issiodorensis", "durum": "yerlesik",
+   "form_adi": "kıyı formu", "kutle_kg": [35, 45], "gorunum": "lynx-issiodorensis@1@6",
+   "evrim": {
+    "tetikleyici": ["T5"], "kapi": "b5-b6", "mod": "M1", "baski": "orta",
+    "butce": "%10-25", "epizot_tipi": ["B1", "B4"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "KIYI HATTINA KAYIŞ. İç ormanda geyik avlamaktan gelgit ve mevsim ritmine bağlı kıyı devriyesine. Bölüm 5.4: serbestleşmenin ilk ve en güvenilir çıktısı davranıştır."},
+     {"no": 2, "ad": "Esneklik", "metin": "Islak soğuğa karşı yağlı dış kürk — geyiktekinin AYNISI. Paralel baskı, paralel cevap. Kış öncesi yağ deposu."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "+%10-15 (30-40 → 35-45 kg). Deniz kaynaklı ek besin (karaya vuran, fok kolonisi) izin veriyor."},
+     {"no": 4, "ad": "Oranlar", "metin": "Pençeler genişliyor, parmak arası deri artıyor — kayalık, ıslak, gelgit arası zeminde tutunma ve sığ suda hareket.", "tamamlanmadi": true}
+    ],
+    "besin_zinciri_etkisi": "Bölge 6'nın dominant yırtıcısı oldu. Av havuzunun bir kısmı KARA DIŞINDAN geliyor (deniz kaynağı) — bu yüzden EE 6'lık bir bölge iki yırtıcı taşıyabiliyor.",
+    "not": "D-skoru rakibinin neredeyse iki katı (9 vs 5)."}},
+
+  {"bolge": 6, "tur": "vishnuonyx", "durum": "kaynak-kuyu",
+   "form_adi": "soğuk formu", "kutle_kg": [13, 25], "gorunum": "vishnuonyx@1@6",
+   "evrim": {
+    "tetikleyici": ["T5", "T6"], "kapi": "b6-b7", "mod": "M3", "baski": "orta",
+    "butce": "%10-25", "epizot_tipi": ["B1"],
+    "basamaklar": [
+     {"no": 2, "ad": "Esneklik", "metin": "Soğuk suya karşı kürk yoğunluğu ve yağ katmanı artıyor."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "+%20-30. Soğuk suda yüzey/hacim oranı — ve daha büyük balık."}
+    ],
+    "besin_zinciri_etkisi": "Taban katmanı (balık, omurgasız) ilk kez bir yırtıcıya bağlandı.",
+    "not": "⚠️ Sadece güney kıyı şeridinde. MVP sınırında ve Bölge 7'nin kaynağına bağımlı — Faz 4'te koridor kırılınca söndü."}},
+
+  {"bolge": 5, "tur": "homotherium", "durum": "yerlesik",
+   "kutle_kg": [200, 260], "gorunum": "homotherium@1@5",
+   "evrim": {
+    "tetikleyici": ["T5"], "kapi": "delta", "mod": "M3", "baski": "guclu",
+    "butce": "%20-40", "epizot_tipi": ["B1", "B4"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Bölge 3'ün orman-step ekotonunda kısa mesafeli PUSU-ATILIM'dan, Bölge 5'in açık platosunda UZUN YAKLAŞMA'ya. Örtü yok; strateji sürüyü YORMAYA ve zayıf bireyi ayırmaya kayıyor."},
+     {"no": 2, "ad": "Esneklik", "metin": "Mevsimsel kürk değişimi keskinleşiyor. Belirleyici olan ortalama sıcaklık değil GÜNLÜK SALINIM: aynı ay içinde gündüz +25, gece −40."},
+     {"no": 3, "ad": "Vücut boyu", "metin": "+%25-30 (150-200 → 200-260 kg). Serbestleşme + çok daha büyük av (300-1.000 kg kademesi)."},
+     {"no": 4, "ad": "Oranlar", "metin": "Uzun ön bacak / kısa arka bacak / eğik sırt oranı açık arazide DAYANIKLILIĞA doğru abartılıyor; distal bacak segmentleri uzuyor. ⏳ Faz 2'de tamamlanacak.", "tamamlanmadi": true}
+    ],
+    "besin_zinciri_etkisi": "Dünyanın en büyük boş yırtıcı nişi doldu. Dört otoburda T4 davranış cevabı tetikledi.",
+    "not": "Simülasyonun ilk büyük göçü. Bu türün hikâyesi 12 faz sürecek: Faz 3'te Bölge 3'ten kovulacak, Faz 4'te dönecek, Faz 10'da kıta değiştirecek."}},
+
+  {"bolge": 5, "tur": "tossunnoria-b5", "durum": "yerlesik",
+   "evrim": {"tetikleyici": ["T4"], "baski": "zayif", "butce": "%5-15",
+    "basamaklar": [{"no": 1, "ad": "Davranış", "metin": "Kayalık kesime daha sıkı bağlanma; açık platoda geçirilen süre azalıyor."}],
+    "besin_zinciri_etkisi": "Yeni apex yırtıcıya davranışsal cevap.", "not": "Sadece davranış — görünür morfoloji değişmedi, görünüm anlığı üretilmiyor."}},
+
+  {"bolge": 5, "tur": "step-ati-b5", "durum": "yerlesik",
+   "evrim": {"tetikleyici": ["T4"], "baski": "zayif", "butce": "%5-15",
+    "basamaklar": [{"no": 1, "ad": "Davranış", "metin": "Sürü boyu büyüyor, nöbetçi davranışı keskinleşiyor; su başında geçirilen süre kısalıyor."}],
+    "besin_zinciri_etkisi": "*Homotherium*'un ana av sınıfı.", "not": "Sadece davranış."}},
+
+  {"bolge": 5, "tur": "toplu-otlayici", "durum": "yerlesik",
+   "evrim": {"tetikleyici": ["T4"], "baski": "zayif", "butce": "%5-15",
+    "basamaklar": [{"no": 1, "ad": "Davranış", "metin": "Sıkı sürü savunması; yavrular merkeze alınıyor."}],
+    "besin_zinciri_etkisi": "600-800 kg — erişkinleri *Homotherium* için sınırda, yavruları ana hedef.", "not": "Sadece davranış."}},
+
+  {"bolge": 5, "tur": "dev-deve", "durum": "yerlesik",
+   "evrim": null,
+   "degisim_yok": {"gerekce": "900-1.100 kg. *Homotherium* (200-260 kg) için erişkinleri FAZLA BÜYÜK — av/avcı oranı dışında kalıyor. Baskı almadığı için cevap da vermiyor.",
+    "kural": "Bölüm 5.0 — duraklama normdur, değişim istisnadır"}}
+ ],
+
+ "trofik": {
+  "6": [
+   {"a": "lynx-issiodorensis", "b": "tarak-boynuzlu-geyik", "tip": "avlanma", "siddet": "guclu", "not": "yavrular"},
+   {"a": "lynx-issiodorensis", "b": "@kiyi", "tip": "les", "siddet": "guclu", "not": "karaya vuran deniz memelisi, fok kolonisi"},
+   {"a": "vishnuonyx", "b": "@taban", "tip": "avlanma", "siddet": "guclu", "not": "balık, omurgasız"},
+   {"a": "tarak-boynuzlu-geyik", "b": "@ortu", "tip": "habitat-etkisi", "siddet": "zayif", "not": "orman altı otlatma"}
+  ],
+  "5": [
+   {"a": "homotherium", "b": "step-ati-b5", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "homotherium", "b": "toplu-otlayici", "tip": "avlanma", "siddet": "orta", "not": "yavrular"},
+   {"a": "homotherium", "b": "tarak-boynuzlu-geyik", "tip": "avlanma", "siddet": "orta"},
+   {"a": "homotherium", "b": "dev-deve", "tip": "avlanma", "siddet": "yok", "not": "erişkinler fazla büyük — av/avcı oranı dışında"},
+   {"a": "lynx-issiodorensis", "b": "tossunnoria-b5", "tip": "avlanma", "siddet": "orta"},
+   {"a": "panthera-blytheae", "b": "tossunnoria-b5", "tip": "avlanma", "siddet": "orta"},
+   {"a": "lynx-issiodorensis", "b": "panthera-blytheae", "tip": "rekabet", "siddet": "guclu", "not": "⚠️ aynı kütle sınıfı, SADECE mekân ekseniyle ayrışıyorlar — kırılgan (Bölüm 5.5)"},
+   {"a": "zodiolestes", "b": "palaeocastor", "tip": "avlanma", "siddet": "guclu", "not": "yuva uzmanı"},
+   {"a": "homotherium", "b": "lynx-issiodorensis", "tip": "kleptoparazitizm", "siddet": "zayif"}
+  ]
+ },
+
+ "rotalar": [
+  {"id": "r01-geyik", "tur": "tarak-boynuzlu-geyik",
+   "yol": ["n-b5", "n-kapi-56", "n-b6"], "kapi": "b5-b6", "mod": "M1",
+   "sonuc": "yerlesti", "not": "Bölge 5'in altı otoburundan geçen TEK tür — nem filtresi diğer beşini eledi."},
+  {"id": "r01-lynx", "tur": "lynx-issiodorensis",
+   "yol": ["n-b5", "n-kapi-56", "n-b6"], "kapi": "b5-b6", "mod": "M1",
+   "sonuc": "yerlesti", "not": "Av tabanı kurulduktan sonra geldi."},
+  {"id": "r01-vishnuonyx", "tur": "vishnuonyx",
+   "yol": ["n-b7", "n-kapi-67", "n-b6"], "kapi": "b6-b7", "mod": "M3",
+   "sonuc": "kaynak-kuyu", "not": "Dar kıyı geçidi. Yarı-sucul olduğu için soğuk sıçramasını geçebildi — su havadan sıcak."},
+  {"id": "r01-homotherium", "tur": "homotherium",
+   "yol": ["n-b3", "n-kapi-delta", "n-b5"], "kapi": "delta", "mod": "M3",
+   "sonuc": "yerlesti", "not": "Simülasyonun ilk büyük göçü. Delta düğümünden dolanıp Bölge 5'in güneybatı köşesinden girdi."},
+  {"id": "r01-megantereon-durdu", "tur": "megantereon",
+   "yol": ["n-b7", "n-kapi-delta"], "kapi": "delta", "mod": "M3",
+   "sonuc": "durdu", "not": "Düğüme ULAŞTI, geçemedi. K1: don nadir → −40. Yayılım sınırı coğrafyayla değil iklimle çizildi."},
+  {"id": "r01-pachycrocuta-durdu", "tur": "pachycrocuta",
+   "yol": ["n-b7", "n-kapi-delta"], "kapi": "delta", "mod": "M3",
+   "sonuc": "durdu", "not": "Aynı sebep. Faz 2'de Bölge 3'ün güney kenarına farklı bir yoldan geçecek."}
+ ]
+}

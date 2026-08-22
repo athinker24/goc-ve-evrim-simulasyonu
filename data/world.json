@@ -1,0 +1,1241 @@
+{
+ "meta": {
+  "ad": "Göç ve Evrim Simülasyonu",
+  "faz_sayisi": 12,
+  "toplam_my": 3.96,
+  "surum": 1,
+  "not": "Tür isimleri VÜCUT ŞABLONUDUR, tarih değil (Mutlak Kural 1)."
+ },
+ "harita": {
+  "boyut": 4096,
+  "km_per_px": 2.52,
+  "katmanlar": {
+   "bolge": {
+    "src": "maps/region-{res}.webp",
+    "res": [
+     1024,
+     2048,
+     4096
+    ],
+    "ad": "Bölge haritası"
+   },
+   "fiziksel": {
+    "src": "maps/phys-{res}.webp",
+    "res": [
+     1024,
+     2048,
+     4096
+    ],
+    "ad": "Fiziksel harita"
+   }
+  },
+  "maske": {
+   "src": "maps/region-mask-1024.png",
+   "boyut": 1024,
+   "not": "Piksel değeri = bölge id, 0 = deniz/harita dışı"
+  }
+ },
+ "fazlar": [
+  {
+   "no": 1,
+   "ad": "Sıcak Dünya",
+   "perde": "I",
+   "alt_perde": null,
+   "bas_my": -4.0,
+   "bit_my": -3.67,
+   "ritim": "stabil",
+   "buzul_kyr": null,
+   "ds_m": [
+    10,
+    25
+   ],
+   "kopru_esik_ustu_m": null,
+   "kopru_nabiz": null,
+   "col_kapisi_acilma": 15,
+   "refugia": "yok",
+   "b4_ee": [
+    10,
+    12
+   ],
+   "iklim": "Pliyosen sıcak dönemi. Küresel sıcaklık bugünden 2-3°C yüksek, buz tabakası yok.",
+   "anlati": "faz-01.md"
+  },
+  {
+   "no": 2,
+   "ad": "Sıcak Dünya II",
+   "perde": "I",
+   "alt_perde": null,
+   "bas_my": -3.67,
+   "bit_my": -3.34,
+   "ritim": "stabil",
+   "buzul_kyr": null,
+   "ds_m": [
+    10,
+    25
+   ],
+   "kopru_esik_ustu_m": null,
+   "kopru_nabiz": null,
+   "col_kapisi_acilma": 15,
+   "refugia": "yok",
+   "b4_ee": [
+    10,
+    12
+   ],
+   "iklim": "Aynı. Sıcak, stabil, düşük değişkenlik.",
+   "anlati": "faz-02.md"
+  },
+  {
+   "no": 3,
+   "ad": "Sıcak Dünya III",
+   "perde": "I",
+   "alt_perde": null,
+   "bas_my": -3.34,
+   "bit_my": -3.01,
+   "ritim": "stabil",
+   "buzul_kyr": null,
+   "ds_m": [
+    5,
+    20
+   ],
+   "kopru_esik_ustu_m": null,
+   "kopru_nabiz": null,
+   "col_kapisi_acilma": 15,
+   "refugia": "yok",
+   "b4_ee": [
+    10,
+    10
+   ],
+   "iklim": "Sıcak dönemin sonu. İlk zayıf soğuma sinyalleri (MIS M2 tipi kısa denemeler).",
+   "anlati": "faz-03.md"
+  },
+  {
+   "no": 4,
+   "ad": "Bozulma",
+   "perde": "I",
+   "alt_perde": null,
+   "bas_my": -3.01,
+   "bit_my": -2.68,
+   "ritim": "gecis",
+   "buzul_kyr": null,
+   "ds_m": [
+    -60,
+    0
+   ],
+   "kopru_esik_ustu_m": null,
+   "kopru_nabiz": null,
+   "col_kapisi_acilma": 14,
+   "refugia": "zayif",
+   "b4_ee": [
+    6,
+    10
+   ],
+   "iklim": "Plio-Pleyistosen geçişi. İklim değişkenliği belirgin artıyor, kuzey soğuyor.",
+   "anlati": "faz-04.md"
+  },
+  {
+   "no": 5,
+   "ad": "Buz Geliyor",
+   "perde": "II",
+   "alt_perde": "su",
+   "bas_my": -2.68,
+   "bit_my": -2.35,
+   "ritim": "41kyr",
+   "buzul_kyr": [
+    20,
+    25
+   ],
+   "ds_m": [
+    -70,
+    0
+   ],
+   "kopru_esik_ustu_m": null,
+   "kopru_nabiz": null,
+   "col_kapisi_acilma": 10,
+   "refugia": "baslar",
+   "b4_ee": [
+    4,
+    12
+   ],
+   "iklim": "NHG başlangıcı (~2,7 My). Kuzey Yarımküre'de ilk kalıcı buz; 41 bin yıllık ritim kuruluyor.",
+   "anlati": "faz-05.md"
+  },
+  {
+   "no": 6,
+   "ad": "41 Bin Yıllık Ritim",
+   "perde": "II",
+   "alt_perde": "su",
+   "bas_my": -2.35,
+   "bit_my": -2.02,
+   "ritim": "41kyr",
+   "buzul_kyr": [
+    20,
+    25
+   ],
+   "ds_m": [
+    -80,
+    0
+   ],
+   "kopru_esik_ustu_m": null,
+   "kopru_nabiz": null,
+   "col_kapisi_acilma": 9,
+   "refugia": "duzenli",
+   "b4_ee": [
+    6,
+    10
+   ],
+   "iklim": "41 kyr eğiklik ritmi yerleşti. Buzullar orta şiddette, kısa, sık (~8 çevrim/faz).",
+   "anlati": "faz-06.md"
+  },
+  {
+   "no": 7,
+   "ad": "41 Bin Yıllık Ritim II",
+   "perde": "II",
+   "alt_perde": "su",
+   "bas_my": -2.02,
+   "bit_my": -1.69,
+   "ritim": "41kyr",
+   "buzul_kyr": [
+    20,
+    25
+   ],
+   "ds_m": [
+    -85,
+    0
+   ],
+   "kopru_esik_ustu_m": null,
+   "kopru_nabiz": null,
+   "col_kapisi_acilma": 8,
+   "refugia": "duzenli",
+   "b4_ee": [
+    6,
+    10
+   ],
+   "iklim": "Aynı ritim, hafif şiddetlenme. İnsan katmanı bu fazda başlıyor (~2 My, Bölge 10).",
+   "anlati": "faz-07.md"
+  },
+  {
+   "no": 8,
+   "ad": "Şiddetleniyor",
+   "perde": "II",
+   "alt_perde": "su",
+   "bas_my": -1.69,
+   "bit_my": -1.36,
+   "ritim": "41kyr",
+   "buzul_kyr": [
+    25,
+    25
+   ],
+   "ds_m": [
+    -95,
+    0
+   ],
+   "kopru_esik_ustu_m": null,
+   "kopru_nabiz": null,
+   "col_kapisi_acilma": 8,
+   "refugia": "guclu",
+   "b4_ee": [
+    5,
+    11
+   ],
+   "iklim": "41 kyr ritmi sürüyor ama genlik artıyor. Deniz eşiğe 5 m kalıyor — ve yetmiyor.",
+   "anlati": "faz-08.md"
+  },
+  {
+   "no": 9,
+   "ad": "Köprü Açılıyor",
+   "perde": "II",
+   "alt_perde": "kara",
+   "bas_my": -1.36,
+   "bit_my": -1.03,
+   "ritim": "MPT",
+   "buzul_kyr": [
+    30,
+    60
+   ],
+   "ds_m": [
+    -105,
+    0
+   ],
+   "kopru_esik_ustu_m": 5,
+   "kopru_nabiz": {
+    "adet": 3,
+    "uzunluk_kyr": 10
+   },
+   "col_kapisi_acilma": 6,
+   "refugia": "guclu",
+   "b4_ee": [
+    4,
+    12
+   ],
+   "iklim": "Orta Pleyistosen Geçişi başlıyor (1,2 My). 41 kyr ile 100 kyr ritimleri karışıyor.",
+   "anlati": "faz-09.md"
+  },
+  {
+   "no": 10,
+   "ad": "Ana Değişim Dalgası",
+   "perde": "II",
+   "alt_perde": "kara",
+   "bas_my": -1.03,
+   "bit_my": -0.7,
+   "ritim": "MPT",
+   "buzul_kyr": [
+    60,
+    90
+   ],
+   "ds_m": [
+    -115,
+    0
+   ],
+   "kopru_esik_ustu_m": 15,
+   "kopru_nabiz": {
+    "adet": 3,
+    "uzunluk_kyr": 12
+   },
+   "col_kapisi_acilma": 5,
+   "refugia": "guclu",
+   "b4_ee": [
+    4,
+    13
+   ],
+   "iklim": "MPT sonu. 100 kyr ritmi hâkim oluyor; buzullar uzuyor ve derinleşiyor.",
+   "anlati": "faz-10.md"
+  },
+  {
+   "no": 11,
+   "ad": "Yüz Bin Yıllık Dünya",
+   "perde": "III",
+   "alt_perde": null,
+   "bas_my": -0.7,
+   "bit_my": -0.37,
+   "ritim": "100kyr",
+   "buzul_kyr": [
+    70,
+    90
+   ],
+   "ds_m": [
+    -130,
+    0
+   ],
+   "kopru_esik_ustu_m": 30,
+   "kopru_nabiz": {
+    "adet": 3,
+    "uzunluk_kyr": 15
+   },
+   "col_kapisi_acilma": 4,
+   "refugia": "azami",
+   "b4_ee": [
+    4,
+    15
+   ],
+   "iklim": "Tam 100 kyr çevrimi. Buzul çevrimin %85-90'ı — buzul normal, buzularası bir kesinti.",
+   "anlati": "faz-11.md"
+  },
+  {
+   "no": 12,
+   "ad": "Şimdi",
+   "perde": "III",
+   "alt_perde": null,
+   "bas_my": -0.37,
+   "bit_my": 0.0,
+   "ritim": "100kyr",
+   "buzul_kyr": [
+    70,
+    90
+   ],
+   "ds_m": [
+    -130,
+    0
+   ],
+   "kopru_esik_ustu_m": 30,
+   "kopru_nabiz": {
+    "adet": 3,
+    "uzunluk_kyr": 15
+   },
+   "col_kapisi_acilma": 3,
+   "refugia": "azami",
+   "b4_ee": [
+    4,
+    15
+   ],
+   "iklim": "Son buzul maksimumu −20,5 kyr. Köprünün son nabzı ~15 bin yıl önce kapandı. Şu an buzularası.",
+   "anlati": "faz-12.md"
+  }
+ ],
+ "bolgeler": [
+  {
+   "id": 1,
+   "ad": "Batı Kıyısı Kuzey",
+   "analog": "Britanya / Batı Norveç",
+   "kita": "buyuk",
+   "iklim": "Cfb kıyı / Dfb iç",
+   "yagis_mm": [
+    700,
+    1200
+   ],
+   "alan_km2": 900000,
+   "ee_baz": 10,
+   "heterojenlik": "orta",
+   "yirtici_sistemi": "bolunmus",
+   "merkez": [
+    712,
+    1452
+   ],
+   "komsular": [
+    2,
+    3,
+    4
+   ],
+   "ic_deniz_rimi": false
+  },
+  {
+   "id": 2,
+   "ad": "Batı Kıyısı Güney",
+   "analog": "Kuzey İspanya / Portekiz",
+   "kita": "buyuk",
+   "iklim": "Csb/Csa batı, BSk iç",
+   "yagis_mm": [
+    400,
+    800
+   ],
+   "alan_km2": 1000000,
+   "ee_baz": 13,
+   "heterojenlik": "orta",
+   "yirtici_sistemi": "bolunmus",
+   "merkez": [
+    864,
+    1880
+   ],
+   "komsular": [
+    1,
+    3,
+    13
+   ],
+   "ic_deniz_rimi": true
+  },
+  {
+   "id": 3,
+   "ad": "Kuzey İç Ova",
+   "analog": "Polonya / Belarus + tayga",
+   "kita": "buyuk",
+   "iklim": "Dfb/Dfc",
+   "yagis_mm": [
+    500,
+    700
+   ],
+   "alan_km2": 1300000,
+   "ee_baz": 13,
+   "heterojenlik": "orta",
+   "yirtici_sistemi": "coklu",
+   "merkez": [
+    1452,
+    1320
+   ],
+   "komsular": [
+    1,
+    2,
+    4,
+    5,
+    7
+   ],
+   "ic_deniz_rimi": false
+  },
+  {
+   "id": 4,
+   "ad": "Kuzey Şerit",
+   "analog": "Kuzey Norveç / Finlandiya",
+   "kita": "buyuk",
+   "iklim": "Dfc/ET",
+   "yagis_mm": [
+    300,
+    500
+   ],
+   "alan_km2": 800000,
+   "ee_baz": 4,
+   "heterojenlik": "dusuk",
+   "yirtici_sistemi": "tek",
+   "merkez": [
+    960,
+    1040
+   ],
+   "komsular": [
+    1,
+    3,
+    5
+   ],
+   "ic_deniz_rimi": false
+  },
+  {
+   "id": 5,
+   "ad": "İç Yüksek Plato / Step",
+   "analog": "Moğolistan / Kazakistan",
+   "kita": "buyuk",
+   "iklim": "BSk",
+   "yagis_mm": [
+    150,
+    350
+   ],
+   "alan_km2": 6800000,
+   "ee_baz": 100,
+   "heterojenlik": "dusuk",
+   "yirtici_sistemi": "coklu",
+   "merkez": [
+    2556,
+    1232
+   ],
+   "komsular": [
+    3,
+    4,
+    6,
+    7
+   ],
+   "ic_deniz_rimi": false
+  },
+  {
+   "id": 6,
+   "ad": "Doğu Şerit",
+   "analog": "Bölge 5'in doğu uzantısı",
+   "kita": "buyuk",
+   "iklim": "Dfb/Dfc",
+   "yagis_mm": [
+    500,
+    800
+   ],
+   "alan_km2": 1400000,
+   "ee_baz": 5,
+   "heterojenlik": "orta",
+   "yirtici_sistemi": "tek",
+   "merkez": [
+    3600,
+    1408
+   ],
+   "komsular": [
+    5,
+    7
+   ],
+   "ic_deniz_rimi": false
+  },
+  {
+   "id": 7,
+   "ad": "Kuzey Ova",
+   "analog": "Kuzey Hindistan / Po Vadisi",
+   "kita": "buyuk",
+   "iklim": "Cfa/Cfb",
+   "yagis_mm": [
+    900,
+    1800
+   ],
+   "alan_km2": 5240000,
+   "ee_baz": 40,
+   "heterojenlik": "yuksek",
+   "yirtici_sistemi": "coklu",
+   "merkez": [
+    2756,
+    1908
+   ],
+   "komsular": [
+    3,
+    5,
+    6,
+    8,
+    10
+   ],
+   "ic_deniz_rimi": true
+  },
+  {
+   "id": 8,
+   "ad": "Güney Yarımada D. Kıyı",
+   "analog": "Bengal Körfezi / kıyı Vietnam",
+   "kita": "buyuk",
+   "iklim": "Aw/Cwa",
+   "yagis_mm": [
+    1200,
+    2000
+   ],
+   "alan_km2": 1500000,
+   "ee_baz": 13,
+   "heterojenlik": "yuksek",
+   "yirtici_sistemi": "coklu",
+   "merkez": [
+    2780,
+    2864
+   ],
+   "komsular": [
+    7,
+    9,
+    10
+   ],
+   "ic_deniz_rimi": false
+  },
+  {
+   "id": 9,
+   "ad": "Boğaz Bölgesi",
+   "analog": "Kıyı Peru / Atacama",
+   "kita": "buyuk",
+   "iklim": "BWh/BSh",
+   "yagis_mm": [
+    50,
+    250
+   ],
+   "alan_km2": 900000,
+   "ee_baz": 2,
+   "heterojenlik": "yuksek",
+   "yirtici_sistemi": "coklu",
+   "merkez": [
+    2364,
+    2744
+   ],
+   "komsular": [
+    8,
+    10
+   ],
+   "ic_deniz_rimi": false
+  },
+  {
+   "id": 10,
+   "ad": "Güney Yarımada İç Vadi",
+   "analog": "Rain-shadow iç step",
+   "kita": "buyuk",
+   "iklim": "BSh",
+   "yagis_mm": [
+    200,
+    400
+   ],
+   "alan_km2": 500000,
+   "ee_baz": 5,
+   "heterojenlik": "orta",
+   "yirtici_sistemi": "tek",
+   "merkez": [
+    2564,
+    2400
+   ],
+   "komsular": [
+    7,
+    8,
+    9
+   ],
+   "ic_deniz_rimi": false
+  },
+  {
+   "id": 11,
+   "ad": "Batı Kıyısı",
+   "analog": "Orta Portekiz / Endülüs",
+   "kita": "kucuk",
+   "iklim": "Csb/Csa K, BSh G",
+   "yagis_mm": [
+    200,
+    700
+   ],
+   "alan_km2": 1110000,
+   "ee_baz": 5,
+   "heterojenlik": "yuksek",
+   "yirtici_sistemi": "tek",
+   "merkez": [
+    376,
+    2496
+   ],
+   "komsular": [
+    12,
+    13,
+    14
+   ],
+   "ic_deniz_rimi": false
+  },
+  {
+   "id": 12,
+   "ad": "İç Çöl",
+   "analog": "Death Valley / İç İran",
+   "kita": "kucuk",
+   "iklim": "BWh/BWk",
+   "yagis_mm": [
+    25,
+    150
+   ],
+   "alan_km2": 1400000,
+   "ee_baz": 1.5,
+   "heterojenlik": "dusuk",
+   "yirtici_sistemi": "tek",
+   "merkez": [
+    972,
+    2864
+   ],
+   "komsular": [
+    11,
+    13,
+    14
+   ],
+   "ic_deniz_rimi": false
+  },
+  {
+   "id": 13,
+   "ad": "İç Deniz Yarımadası",
+   "analog": "İtalya / Yunanistan",
+   "kita": "kucuk",
+   "iklim": "Csa/Csb",
+   "yagis_mm": [
+    500,
+    800
+   ],
+   "alan_km2": 1200000,
+   "ee_baz": 10,
+   "heterojenlik": "orta",
+   "yirtici_sistemi": "coklu-sinirli",
+   "merkez": [
+    852,
+    2452
+   ],
+   "komsular": [
+    2,
+    11,
+    12
+   ],
+   "ic_deniz_rimi": true
+  },
+  {
+   "id": 14,
+   "ad": "Güneybatı Yarımada",
+   "analog": "Batı Afrika / Batı Ghatları",
+   "kita": "kucuk",
+   "iklim": "Af/Am",
+   "yagis_mm": [
+    1500,
+    3000
+   ],
+   "alan_km2": 1680000,
+   "ee_baz": 5,
+   "heterojenlik": "yuksek",
+   "yirtici_sistemi": "coklu",
+   "merkez": [
+    728,
+    3192
+   ],
+   "komsular": [
+    11,
+    12,
+    15
+   ],
+   "ic_deniz_rimi": true
+  },
+  {
+   "id": 15,
+   "ad": "Doğu Muson Ovası",
+   "analog": "Güney Çin / Florida",
+   "kita": "kucuk",
+   "iklim": "Cfa/Cfb K, Cfa/Cwa G",
+   "yagis_mm": [
+    900,
+    4000
+   ],
+   "alan_km2": 2600000,
+   "ee_baz": 21,
+   "heterojenlik": "yuksek",
+   "yirtici_sistemi": "coklu",
+   "merkez": [
+    1600,
+    2976
+   ],
+   "komsular": [
+    9,
+    12,
+    14
+   ],
+   "ic_deniz_rimi": true
+  },
+  {
+   "id": 16,
+   "ad": "Volkanik Ada / Kıta Parçası",
+   "analog": "Girit / Korsika / Sicilya",
+   "kita": "ada",
+   "iklim": "Csa/Csb kıyı, iç yayla",
+   "yagis_mm": [
+    300,
+    1500
+   ],
+   "alan_km2": 250000,
+   "ee_baz": 4,
+   "heterojenlik": "yuksek",
+   "yirtici_sistemi": "tek",
+   "merkez": [
+    1564,
+    2180
+   ],
+   "komsular": [],
+   "ic_deniz_rimi": true
+  }
+ ],
+ "kapilar": [
+  {
+   "id": "kara-koprusu",
+   "ad": "Kuzeybatı kara köprüsü",
+   "tip": "filtre-kopru",
+   "a": 2,
+   "b": 13,
+   "esik_m": -100,
+   "acik_fazlar": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "yon": "tek-yonlu-kuzey-guney",
+   "filtre": [
+    "soguk",
+    "nemli",
+    "acik-arazi"
+   ],
+   "dugum": "n-kapi-koprusu",
+   "not": "Filtre sertliği eşik üstü yüksekliğiyle TERS orantılı (Faz 9 §1.2). Faz 9-11-12'de üç kez denetlendi: %100 tek yönlü. Son nabız ~15 kyr önce kapandı."
+  },
+  {
+   "id": "guney-bogazi",
+   "ad": "Güney boğazı",
+   "tip": "sweepstakes",
+   "a": 9,
+   "b": 15,
+   "esik_m": -200,
+   "acik_fazlar": "hepsi",
+   "yon": "asimetrik-15-9",
+   "filtre": [
+    "k3-torpor",
+    "k3-hortumlu",
+    "k3-timsah"
+   ],
+   "dugum": "n-kapi-bogaz",
+   "not": "Hep açık, hep neredeyse geçilmez. Simülasyonun TEK türleşme motoru — kolay kapı kolonileşmeyi engeller, zor kapı türleşme üretir (Faz 8)."
+  },
+  {
+   "id": "delta",
+   "ad": "3/5/7 delta koridoru",
+   "tip": "koridor",
+   "a": 5,
+   "b": 7,
+   "ucuncu": 3,
+   "acik_fazlar": "hepsi",
+   "yon": "cift",
+   "filtre": [
+    "k1-iklim"
+   ],
+   "dugum": "n-kapi-delta",
+   "not": "Fiziksel olarak filtresiz ama dar; iklim filtresi sert. 5↔7 duvarı (7-8000 m) batı ucunda bitiyor."
+  },
+  {
+   "id": "col-kapisi",
+   "ad": "Çöl kapısı (Bölge 12)",
+   "tip": "filtre-koridor",
+   "a": 13,
+   "b": 14,
+   "ucuncu": 11,
+   "acik_fazlar": "hepsi",
+   "yon": "cift",
+   "filtre": [
+    "kuru-step-toleransi"
+   ],
+   "dugum": "n-kapi-col",
+   "not": "12 faz boyunca EN SIK açılan kapı (~100 açılma) ve SIFIR kalıcı yerleşim. Presesyona bağlı (~21 kyr), kara köprüsüyle ZIT fazda."
+  },
+  {
+   "id": "b10-vadi",
+   "ad": "Bölge 10 kuru vadi",
+   "tip": "filtre-koridor",
+   "a": 7,
+   "b": 9,
+   "acik_fazlar": "hepsi",
+   "yon": "cift",
+   "filtre": [
+    "kuru-step-toleransi"
+   ],
+   "dugum": "n-kapi-b10",
+   "not": "Bölge 9'u yarı-izole tutan şey. İnsanın ve küçükbaşın kökeni aynı vadi."
+  },
+  {
+   "id": "b8-b9",
+   "ad": "8↔9 nem duvarı",
+   "tip": "filtre-koridor",
+   "a": 8,
+   "b": 9,
+   "acik_fazlar": "hepsi",
+   "yon": "cift",
+   "filtre": [
+    "nem"
+   ],
+   "dugum": "n-kapi-89",
+   "not": "1200-2000 mm ↔ 50-250 mm. Fiziksel engel zayıf (900-1000 m tepe), asıl filtre NEM."
+  },
+  {
+   "id": "b11-b14",
+   "ad": "11↔14 kıyı koridoru",
+   "tip": "koridor",
+   "a": 11,
+   "b": 14,
+   "acik_fazlar": "hepsi",
+   "yon": "cift",
+   "filtre": [
+    "nem",
+    "ortu",
+    "d5"
+   ],
+   "dugum": "n-kapi-1114",
+   "not": "FİZİKSEL OLARAK AÇIK (~90 km, duvarın batı ucunda — 3/5/7 delta yapısı). K1+K2+D5 ile kapalı: 200-400 mm → 1500-3000 mm, dünyanın en büyük tek adımlık nem sıçraması. denetim-11-14-kapisi.md"
+  },
+  {
+   "id": "b12-b15",
+   "ad": "12↔15 duvarı",
+   "tip": "kapali",
+   "a": 12,
+   "b": 15,
+   "acik_fazlar": [],
+   "yon": null,
+   "filtre": [
+    "yukseklik"
+   ],
+   "dugum": "n-kapi-1215",
+   "not": "6000-7000 m, geçit yok. Bölge 15'i kara yolundan tamamen ayıran şey."
+  },
+  {
+   "id": "b16",
+   "ad": "Bölge 16 (kapalı ada)",
+   "tip": "kapali",
+   "a": 16,
+   "b": null,
+   "acik_fazlar": "hepsi",
+   "yon": null,
+   "filtre": [
+    "ucan-yuzen"
+   ],
+   "dugum": "n-b16",
+   "not": "Sadece uçan ya da yüzen. İç deniz rimi: 2, 7, 13, 15, 16 — KAPI KOMŞULUĞU ≠ KAPI ERİŞİMİ (Faz 6)."
+  }
+ ],
+ "dugumler": [
+  {
+   "id": "n-b1",
+   "tip": "bolge",
+   "x": 712,
+   "y": 1452,
+   "bolge": 1
+  },
+  {
+   "id": "n-b2",
+   "tip": "bolge",
+   "x": 864,
+   "y": 1880,
+   "bolge": 2
+  },
+  {
+   "id": "n-b3",
+   "tip": "bolge",
+   "x": 1452,
+   "y": 1320,
+   "bolge": 3
+  },
+  {
+   "id": "n-b4",
+   "tip": "bolge",
+   "x": 960,
+   "y": 1040,
+   "bolge": 4
+  },
+  {
+   "id": "n-b5",
+   "tip": "bolge",
+   "x": 2556,
+   "y": 1232,
+   "bolge": 5
+  },
+  {
+   "id": "n-b6",
+   "tip": "bolge",
+   "x": 3600,
+   "y": 1408,
+   "bolge": 6
+  },
+  {
+   "id": "n-b7",
+   "tip": "bolge",
+   "x": 2756,
+   "y": 1908,
+   "bolge": 7
+  },
+  {
+   "id": "n-b8",
+   "tip": "bolge",
+   "x": 2780,
+   "y": 2864,
+   "bolge": 8
+  },
+  {
+   "id": "n-b9",
+   "tip": "bolge",
+   "x": 2364,
+   "y": 2744,
+   "bolge": 9
+  },
+  {
+   "id": "n-b10",
+   "tip": "bolge",
+   "x": 2564,
+   "y": 2400,
+   "bolge": 10
+  },
+  {
+   "id": "n-b11",
+   "tip": "bolge",
+   "x": 376,
+   "y": 2496,
+   "bolge": 11
+  },
+  {
+   "id": "n-b12",
+   "tip": "bolge",
+   "x": 972,
+   "y": 2864,
+   "bolge": 12
+  },
+  {
+   "id": "n-b13",
+   "tip": "bolge",
+   "x": 852,
+   "y": 2452,
+   "bolge": 13
+  },
+  {
+   "id": "n-b14",
+   "tip": "bolge",
+   "x": 728,
+   "y": 3192,
+   "bolge": 14
+  },
+  {
+   "id": "n-b15",
+   "tip": "bolge",
+   "x": 1600,
+   "y": 2976,
+   "bolge": 15
+  },
+  {
+   "id": "n-b16",
+   "tip": "bolge",
+   "x": 1564,
+   "y": 2180,
+   "bolge": 16
+  },
+  {
+   "id": "n-kapi-koprusu",
+   "tip": "kapi",
+   "x": 870,
+   "y": 2160,
+   "ad": "Kuzeybatı kara köprüsü"
+  },
+  {
+   "id": "n-kapi-bogaz",
+   "tip": "kapi",
+   "x": 2080,
+   "y": 2900,
+   "ad": "Güney boğazı"
+  },
+  {
+   "id": "n-kapi-delta",
+   "tip": "kapi",
+   "x": 1950,
+   "y": 1620,
+   "ad": "3/5/7 delta düğümü"
+  },
+  {
+   "id": "n-kapi-b10",
+   "tip": "kapi",
+   "x": 2564,
+   "y": 2400,
+   "ad": "Bölge 10 kuru vadi"
+  },
+  {
+   "id": "n-kapi-col",
+   "tip": "kapi",
+   "x": 972,
+   "y": 2864,
+   "ad": "Çöl kapısı"
+  },
+  {
+   "id": "n-kapi-56",
+   "tip": "kapi",
+   "x": 3380,
+   "y": 1350,
+   "ad": "5↔6 aşınmış sınır"
+  },
+  {
+   "id": "n-kapi-67",
+   "tip": "kapi",
+   "x": 3300,
+   "y": 1750,
+   "ad": "6↔7 dar kıyı geçidi"
+  },
+  {
+   "id": "n-kapi-78",
+   "tip": "kapi",
+   "x": 2820,
+   "y": 2500,
+   "ad": "7↔8 ova sistemi"
+  },
+  {
+   "id": "n-kapi-89",
+   "tip": "kapi",
+   "x": 2600,
+   "y": 2760,
+   "ad": "8↔9 nem duvarı"
+  },
+  {
+   "id": "n-kapi-1114",
+   "tip": "kapi",
+   "x": 440,
+   "y": 2890,
+   "ad": "11↔14 kıyı koridoru"
+  },
+  {
+   "id": "n-kapi-1215",
+   "tip": "kapi",
+   "x": 1300,
+   "y": 2950,
+   "ad": "12↔15 duvarı (geçilemez)"
+  },
+  {
+   "id": "n-kapi-1311",
+   "tip": "kapi",
+   "x": 700,
+   "y": 2500,
+   "ad": "13↔11 geçişi"
+  },
+  {
+   "id": "n-kapi-23",
+   "tip": "kapi",
+   "x": 1150,
+   "y": 1700,
+   "ad": "2↔3 sınırı"
+  },
+  {
+   "id": "n-b1-cep-k",
+   "tip": "alt-konum",
+   "x": 600,
+   "y": 1350,
+   "ad": "kuzey vadi cebi",
+   "bolge": 1
+  },
+  {
+   "id": "n-b1-cep-o",
+   "tip": "alt-konum",
+   "x": 750,
+   "y": 1420,
+   "ad": "orta vadi cebi",
+   "bolge": 1
+  },
+  {
+   "id": "n-b1-cep-g",
+   "tip": "alt-konum",
+   "x": 680,
+   "y": 1530,
+   "ad": "güney vadi cebi",
+   "bolge": 1
+  },
+  {
+   "id": "n-b2-cep-b",
+   "tip": "alt-konum",
+   "x": 760,
+   "y": 1800,
+   "ad": "batı vadi cebi",
+   "bolge": 2
+  },
+  {
+   "id": "n-b2-cep-o",
+   "tip": "alt-konum",
+   "x": 900,
+   "y": 1900,
+   "ad": "orta vadi cebi",
+   "bolge": 2
+  },
+  {
+   "id": "n-b2-cep-d",
+   "tip": "alt-konum",
+   "x": 950,
+   "y": 2000,
+   "ad": "doğu iç cep",
+   "bolge": 2
+  },
+  {
+   "id": "n-b4-kiyi",
+   "tip": "alt-konum",
+   "x": 700,
+   "y": 1000,
+   "ad": "batı kıyı şeridi",
+   "bolge": 4
+  },
+  {
+   "id": "n-b5-kuzey",
+   "tip": "alt-konum",
+   "x": 2500,
+   "y": 1080,
+   "ad": "kuzey kuşak (mamut stepi)",
+   "bolge": 5
+  },
+  {
+   "id": "n-b5-guney",
+   "tip": "alt-konum",
+   "x": 2600,
+   "y": 1400,
+   "ad": "güney kuşak (yarı-çöl)",
+   "bolge": 5
+  },
+  {
+   "id": "n-b7-etek",
+   "tip": "alt-konum",
+   "x": 2700,
+   "y": 1700,
+   "ad": "kuzey dağ eteği ormanı",
+   "bolge": 7
+  },
+  {
+   "id": "n-b9-lomas-k",
+   "tip": "alt-konum",
+   "x": 2300,
+   "y": 2650,
+   "ad": "kuzey lomas vahaları",
+   "bolge": 9
+  },
+  {
+   "id": "n-b9-lomas-g",
+   "tip": "alt-konum",
+   "x": 2420,
+   "y": 2860,
+   "ad": "güney lomas vahaları",
+   "bolge": 9
+  },
+  {
+   "id": "n-b11-guney",
+   "tip": "alt-konum",
+   "x": 420,
+   "y": 2700,
+   "ad": "güney sıcak step + sis",
+   "bolge": 11
+  },
+  {
+   "id": "n-b13-etek",
+   "tip": "alt-konum",
+   "x": 900,
+   "y": 2560,
+   "ad": "güney eteği karışık ormanı",
+   "bolge": 13
+  },
+  {
+   "id": "n-b16-bati",
+   "tip": "alt-konum",
+   "x": 1480,
+   "y": 2150,
+   "ad": "batı nemli yamaç",
+   "bolge": 16
+  },
+  {
+   "id": "n-b16-dogu",
+   "tip": "alt-konum",
+   "x": 1650,
+   "y": 2210,
+   "ad": "doğu kurak yamaç",
+   "bolge": 16
+  }
+ ]
+}

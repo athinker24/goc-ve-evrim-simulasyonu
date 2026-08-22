@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Göç ve Evrim Simülasyonu</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1a1613">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="ust">
+  <button id="geri" class="ikon" hidden>‹</button>
+  <div id="baslik">
+    <strong id="baslik-ad">Harita</strong>
+    <span id="baslik-alt"></span>
+  </div>
+  <button id="katman-dugme" class="ikon" title="Katman değiştir">◑</button>
+</header>
+
+<!-- ============ HARİTA ============ -->
+<section id="ekran-harita" class="ekran acik">
+  <canvas id="tuval"></canvas>
+  <div id="harita-ipucu">Bölgeye dokun · iki parmakla yakınlaştır</div>
+  <div id="rota-etiket" hidden></div>
+</section>
+
+<!-- ============ BÖLGE KARTI ============ -->
+<section id="ekran-bolge" class="ekran">
+  <div class="kaydir" id="bolge-govde"></div>
+</section>
+
+<!-- ============ TÜR SAYFASI ============ -->
+<section id="ekran-tur" class="ekran">
+  <div class="kaydir" id="tur-govde"></div>
+</section>
+
+<!-- ============ ANLATI ============ -->
+<section id="ekran-anlati" class="ekran">
+  <div class="kaydir" id="anlati-govde"></div>
+</section>
+
+<!-- ============ FAZ ŞERİDİ ============ -->
+<footer id="alt">
+  <div id="faz-bilgi">
+    <span id="faz-no">Faz 1</span>
+    <span id="faz-ad">Sıcak Dünya</span>
+    <span id="faz-my">−4,00 → −3,67 My</span>
+  </div>
+  <div id="faz-serit"></div>
+  <nav id="sekmeler">
+    <button data-ekran="harita" class="aktif">Harita</button>
+    <button data-ekran="anlati">Anlatı</button>
+    <button data-ekran="turler">Türler</button>
+  </nav>
+</footer>
+
+<div id="yukleniyor">yükleniyor…</div>
+
+<script src="app.js"></script>
+</body>
+</html>

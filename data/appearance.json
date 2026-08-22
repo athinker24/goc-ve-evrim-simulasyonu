@@ -1,0 +1,145 @@
+{
+ "_not": "Anahtar: tur@faz@bolge. Anlik SADECE gorunur morfoloji degistiginde yazilir; uygulama 'Faz P'de nasil gorunuyor?' sorusunu P'den GERIYE en yakin anligi bularak cevaplar. 'onceki' alani birikim zincirini gezilebilir yapar. 'negatif' ZORUNLU — Mutlak Kural 3 gorsel araclarda kendiliginden calismiyor.",
+
+ "tarak-boynuzlu-geyik@0@5": {
+  "tur": "tarak-boynuzlu-geyik", "faz": 0, "bolge": 5, "onceki": null,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [150, 165], "kutle_kg": [300, 400],
+   "govde": "Derin göğüslü, uzun bacaklı; nehir kenarı ve galeri ormanı için yapılmış atletik bir gövde",
+   "kafa": "Uzun ve dar, geniş burun deliği",
+   "boynuz": "TARAK BOYNUZ — kafadan öne doğru uzanan tek bir YATAY kiriş, ve o kirişin üstünden yukarı doğru fırlayan 8-12 adet neredeyse eşit boyda, düz, ince uç. Dallanma yok; bir tarağın dişleri gibi düzenli. Sadece erkeklerde",
+   "uzuvlar": "Uzun, ince, açık arazi koşucusu",
+   "kurk": "Kalın, hava hapseden ALT KATMAN + kısa dış kıl. Bölge 5'in kuru soğuğu için",
+   "renk": "Kum-kahve, karın altı açık, boyunda koyu şerit",
+   "durus": "Baş yukarıda, tetikte; sürü hâlinde (3-8 birey)"
+  },
+  "ortam": "Kuru step ovasında bir nehir kıyısı; seyrek galeri ağaçları, uzakta açık plato, sert kış ışığı",
+  "tr": "Boynuzları bir tarağa benzeyen, geyik boyunda bir hayvan. Kafasından öne doğru tek bir yatay boynuz kirişi uzuyor ve o kirişin üstünden sekiz-on iki tane düz, ince, neredeyse aynı boyda uç yukarı fırlıyor — normal bir geyik boynuzu gibi dallanmıyor, düzenli bir tarak gibi diziliyor. Üç yüz-dört yüz kiloluk, derin göğüslü, uzun bacaklı bir gövde. Kürkü iki katmanlı: içte hava hapseden kalın bir alt kat, dışta kısa kıl — kuru bozkır soğuğu için. Kum-kahve rengi, karnı açık. Kuru bir step ovasında, nehir kenarındaki seyrek ağaçların arasında, başı yukarıda, tetikte duruyor.",
+  "en": "A large deer-sized herbivore with extraordinary comb-like antlers: a single horizontal beam extends forward from the skull, and from the top of that beam rise eight to twelve straight, slender, nearly equal-length tines in a regular row — like the teeth of a comb, with no branching whatsoever. Deep-chested athletic body, 300-400 kg, long slender running legs. Dense two-layer coat: thick air-trapping underfur beneath short guard hairs, adapted to dry cold. Sand-brown coloration with a pale belly and a darker stripe along the neck. Standing alert, head high, among sparse gallery trees along a river cutting through open dry steppe, harsh low winter light, distant flat plateau. Photorealistic wildlife photography, full body side view, natural daylight.",
+  "negatif": "The antlers must NOT branch or fork like a red deer, elk, or moose — no palmate shovels, no curving tines, no crown. NOT a caribou or reindeer. The tines are straight, parallel and evenly spaced along one horizontal beam. No snow, no forest interior, no humans.",
+  "kaynak": "fauna-duzeltmeleri-bolum6-sonrasi.md"
+ },
+
+ "tarak-boynuzlu-geyik@1@6": {
+  "tur": "tarak-boynuzlu-geyik", "faz": 1, "bolge": 6, "onceki": "tarak-boynuzlu-geyik@0@5",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [135, 150], "kutle_kg": [250, 300],
+   "govde": "Ataya göre belirgin küçülmüş ve kısalmış; kapalı ormanda manevra için kompakt",
+   "boynuz": "Tarak DARALMIŞ: uçlar 8-12'den 6-8'e inmiş, yatay kirişin açıklığı belirgin azalmış. ⏳ Değişim yarım — Faz 2'de tamamlanacak",
+   "uzuvlar": "Göreli olarak kısalmış",
+   "kurk": "Kürk MİMARİSİ tersine dönmüş: alt katman incelmiş, dış kıllar UZAMIŞ ve YAĞLANMIŞ — su akıtıyor, hapsetmiyor. Islak soğuk için",
+   "renk": "Daha koyu, orman gölgesine uygun kahve; şerit silikleşmiş",
+   "durus": "Tek başına ya da 1-3 birey; başı alçak, örtü içinde"
+  },
+  "ortam": "Kapalı tayga ve karışık orman, yosunlu gövdeler, yaz sisi, ıslak zemin",
+  "tr": "Aynı tarak boynuzlu geyiğin orman formu — ama atasından belirgin şekilde farklı. Yüzde yirmi beş küçülmüş: iki yüz elli-üç yüz kilo, daha kısa bacaklı, daha kompakt. Tarak boynuzu daralmış, uçlar on ikiden altı-sekize inmiş ve kirişin açıklığı azalmış; çünkü açık galeride gösteriş için işe yarayan geniş tarak kapalı ormanda dallara takılıyor. Kürkü tamamen tersine dönmüş: bozkırdaki kalın alt katman incelmiş, dış kıllar uzamış ve yağlanmış — artık ısı hapsetmiyor, su akıtıyor. Rengi koyulaşmış. Sisli, yosunlu bir tayganın içinde, tek başına, başı alçak, örtünün içinde besleniyor.",
+  "en": "The forest form of a comb-antlered deer, visibly changed from its steppe ancestor. About 25% smaller at 250-300 kg, shorter-legged and more compact for manoeuvring in closed forest. The comb antler has NARROWED: only six to eight straight tines now rise from a shorter horizontal beam, the whole rack noticeably less wide. The coat architecture has inverted — the thick insulating underfur is thinned, while the outer guard hairs have grown long and greasy to shed water rather than trap air. Darker forest-shadow brown, the neck stripe faded. Alone, head lowered, feeding inside dense mossy taiga with summer fog drifting between wet trunks. Photorealistic wildlife photography, soft diffuse fog light, full body three-quarter view.",
+  "negatif": "NOT the wide-racked steppe form: the antler beam must be visibly shorter and carry fewer tines. Still NOT branching like a red deer — the tines remain straight and parallel. NOT a moose or elk. No open grassland, no herd, no snow.",
+  "kaynak": "faz-01.md#§1.2"
+ },
+
+ "lynx-issiodorensis@0@5": {
+  "tur": "lynx-issiodorensis", "faz": 0, "bolge": 5, "onceki": null,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [60, 70], "kutle_kg": [30, 40],
+   "govde": "Kompakt ama modern vaşaktan daha uzun gövdeli; 'genel kedi' silueti",
+   "kafa": "BÜYÜK ve geniş, gövdeye oranla belirgin iri",
+   "boyun": "UZUN — modern vaşakta olmayan bir özellik, atasal form işareti",
+   "uzuvlar": "KISA ve GÜÇLÜ, kalın kemikli. Modern vaşağın uzun bacakları yok",
+   "kuyruk": "Kısa ama güdük değil; modern vaşaktan uzun",
+   "kurk": "Yoğun kış kürkü, kuru soğuk için kalın alt katman",
+   "renk": "Kum-gri zemin üzerine silik, dağınık lekeler; yüzde belirgin desen yok",
+   "kulak": "Püskül var ama kısa ve ölçülü"
+  },
+  "ortam": "Açık kısa boy step, kayalık çıkıntılar, düşük kış güneşi",
+  "tr": "Bir vaşak — ama tanıdık vaşak değil. Kafası gövdesine göre fazla büyük, boynu fazla uzun, bacakları fazla kısa ve kalın. Otuz-kırk kiloluk, kompakt ama modern vaşaktan daha uzun gövdeli. Kulak püskülleri var ama kısa ve ölçülü; yüzünde modern vaşağın keskin deseni yok. Kuyruğu kısa ama güdük değil. Kum-gri kürkünde silik, dağınık lekeler. Kısa boylu bozkırda, kayalık bir çıkıntının üstünde, alçak kış güneşinde duruyor.",
+  "en": "An archaic lynx that reads as a generic cat rather than a modern one. Its head is noticeably OVERSIZED relative to the body, the neck distinctly LONG, and the legs SHORT and thick-boned — none of the leggy proportions of a living lynx. Compact but long-bodied, 30-40 kg. Ear tufts present but short and restrained; no sharp facial mask. The tail is short but not a stub — longer than a modern lynx's. Dense winter coat, sandy-grey with faint scattered blotches rather than crisp spots. Standing on a rocky outcrop in short dry steppe grass under low winter sun. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a modern Eurasian lynx: do not give it long legs, a stubby tail, dramatic long black ear tufts, a flared facial ruff, or a bold spotted coat. NOT a bobcat, caracal, or cougar. The head must look too big and the neck too long for a lynx. No snow, no forest.",
+  "kaynak": "gocler-oncesi-durum.md"
+ },
+
+ "lynx-issiodorensis@1@6": {
+  "tur": "lynx-issiodorensis", "faz": 1, "bolge": 6, "onceki": "lynx-issiodorensis@0@5",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [65, 75], "kutle_kg": [35, 45],
+   "govde": "+%10-15 iri; deniz kaynaklı ek besin izin veriyor",
+   "uzuvlar": "PENÇELER GENİŞLEMİŞ, parmak arası deri artmış — ıslak kaya ve sığ suda tutunma",
+   "kurk": "Dış kıllar uzamış ve YAĞLANMIŞ (geyiktekinin aynısı — paralel baskı, paralel cevap). Kış öncesi belirgin yağ deposu",
+   "renk": "Koyulaşmış, gri-kahve; lekeler daha da silik",
+   "durus": "Kıyı kayalıklarında, gelgit hattında"
+  },
+  "ortam": "Sisli soğuk kıyı, yosunlu gelgit kayaları, arkada tayga duvarı, karaya vurmuş bir gövde",
+  "tr": "Aynı atasal vaşağın kıyı formu. Yüzde on-on beş irileşmiş — otuz beş-kırk beş kilo — çünkü artık sadece geyik yavrusu değil, karaya vuran deniz memelisi ve fok kolonisi de yiyor. Pençeleri belirgin genişlemiş ve parmakları arasındaki deri artmış; ıslak kayada tutunmak ve sığ suya girmek için. Dış kılları uzamış ve yağlanmış — tam olarak aynı ormanda yaşayan geyiğin geçirdiği değişimin aynısı, çünkü baskı aynı: ıslak soğuk. Kürkü koyulaşmış, lekeleri iyice silikleşmiş. Sisli bir kıyıda, yosunlu gelgit kayalarının üstünde, arkasında tayga duvarı.",
+  "en": "The coastal form of the same archaic lynx, 10-15% heavier at 35-45 kg thanks to a marine food subsidy. Its PAWS are visibly BROADENED with increased webbing between the toes, for grip on wet rock and movement in shallow water. The outer guard hairs have lengthened and turned greasy and water-shedding, with a thick pre-winter fat layer. The coat has darkened to grey-brown and the faint blotches have almost disappeared. Still the archaic build: oversized head, long neck, short thick legs. Standing on kelp-slick tidal rocks on a cold foggy shore, a wall of dark taiga behind, a stranded carcass in the background. Photorealistic wildlife photography, flat grey fog light, full body view.",
+  "negatif": "NOT a modern lynx — keep the oversized head, long neck and short thick legs. NOT an otter or a seal; this is a terrestrial cat working a shoreline. Do not add long black ear tufts or a bold spotted coat. No snow, no bright sun.",
+  "kaynak": "faz-01.md#§1.3"
+ },
+
+ "vishnuonyx@0@7": {
+  "tur": "vishnuonyx", "faz": 0, "bolge": 7, "onceki": null,
+  "yapisal": {
+   "kutle_kg": [10, 20], "uzunluk_cm": [110, 130],
+   "govde": "Uzun, alçak, esnek; klasik su samuru silueti ama daha ağır yapılı",
+   "kafa": "Geniş ve yassı, güçlü çene — kabuklu ve büyük balık kıran azı dişleri",
+   "uzuvlar": "Kısa, perdeli",
+   "kuyruk": "Kalın tabanlı, kürek gibi",
+   "kurk": "Kısa, yoğun, su geçirmez",
+   "renk": "Koyu kahve, boğaz ve yanak açık krem"
+  },
+  "ortam": "Ilıman alüvyal ovada geniş bir nehir, kamış kenarı, sıcak muson ışığı",
+  "tr": "Ağır yapılı bir su samuru. On-yirmi kilo, uzun ve alçak gövdeli, kısa perdeli bacaklı. Kafası geniş ve yassı, çenesi belirgin güçlü — azı dişleri kabuklu ve iri balık kırmak için. Kuyruğu tabanda kalın, kürek gibi. Kürkü kısa, yoğun ve su geçirmez; koyu kahve, boğazı ve yanakları açık krem. Bereketli bir alüvyal ovanın geniş nehrinde, kamışların kenarında, sıcak muson ışığında.",
+  "en": "A heavily built river otter, 10-20 kg, long and low-slung with short webbed limbs. Its skull is broad and flattened with a notably powerful jaw and robust crushing molars for shellfish and large fish. Thick-based rudder-like tail. Short, dense, waterproof fur, dark brown with a pale cream throat and cheeks. At the reedy edge of a wide river crossing a fertile alluvial plain, warm monsoon light. Photorealistic wildlife photography, full body side view at the waterline.",
+  "negatif": "NOT a slender modern river otter — the build is heavier and the skull broader with a stronger jaw. NOT a sea otter (no floating on its back, no tool use). No cold, no fog, no ice.",
+  "kaynak": "gocler-oncesi-durum.md"
+ },
+
+ "vishnuonyx@1@6": {
+  "tur": "vishnuonyx", "faz": 1, "bolge": 6, "onceki": "vishnuonyx@0@7",
+  "yapisal": {
+   "kutle_kg": [13, 25],
+   "govde": "+%20-30 — soğuk suda yüzey/hacim oranı ve daha büyük av",
+   "kurk": "Belirgin daha yoğun; altında görünür bir yağ katmanı, gövde hattı yuvarlaklaşmış",
+   "renk": "Daha koyu, neredeyse siyaha yakın kahve"
+  },
+  "ortam": "Soğuk kıyı, buzlu olmayan ama sisli bir haliç ağzı; arkada iğne yapraklı orman",
+  "tr": "Aynı su samurunun soğuk formu. Yüzde yirmi-otuz irileşmiş; on üç-yirmi beş kilo. Kürkü belirgin şekilde yoğunlaşmış ve altında görünür bir yağ katmanı var — gövde hattı ataya göre yuvarlaklaşmış. Rengi koyulaşmış, neredeyse siyaha yakın kahve; boğazdaki krem leke küçülmüş. Soğuk, sisli bir haliç ağzında, arkasında iğne yapraklı orman duvarı.",
+  "en": "The cold-water form of the same heavy otter, 20-30% larger at 13-25 kg. The fur is markedly denser and a visible fat layer has rounded out the body outline compared with its warm-river ancestor. Colour darkened to a near-black brown; the cream throat patch is reduced. Still the broad flattened skull and powerful crushing jaw. At the mouth of a cold, fog-bound estuary with a wall of conifer forest behind. Photorealistic wildlife photography, cold flat light, full body at the waterline.",
+  "negatif": "NOT a sea otter and NOT a seal. Keep the broad heavy skull and short webbed limbs. No ice, no snow, no tropical vegetation.",
+  "kaynak": "faz-01.md#§1.4"
+ },
+
+ "homotherium@0@3": {
+  "tur": "homotherium", "faz": 0, "bolge": 3, "onceki": null,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [100, 110], "kutle_kg": [150, 200],
+   "govde": "SIRT HATTI EĞİK — omuz yüksek, kalça alçak. Sırtlanı andıran bir siluet ama kedi",
+   "kafa": "Kısa ve derin; üst köpek dişleri PALA biçimli: geniş, yassı, KISA ve kenarları TESTERE DİŞLİ. Uzun hançer değil",
+   "uzuvlar": "ÖN BACAKLAR uzun ve çok güçlü, ARKA BACAKLAR kısa",
+   "kuyruk": "KISA — kedi için beklenmedik biçimde kısa, neredeyse güdük",
+   "kurk": "Kalın kış kürkü, mevsimsel",
+   "renk": "Açık zemin üzerine büyük, dağınık, düzensiz LEKELER (benek değil) — orman-step ekotonu kamuflajı"
+  },
+  "ortam": "Orman ile step arasındaki geçiş kuşağı; seyrek ağaçlar, uzun kuru ot, alacakaranlık",
+  "tr": "Kılıç dişli bir kedi — ama tanıdık olan değil. Üst köpek dişleri uzun hançerler değil; geniş, yassı, kısa ve kenarları testere dişli PALA biçiminde. Sırt hattı eğik: omuzları yüksek, kalçası alçak, ön bacakları uzun ve çok güçlü, arka bacakları kısa. Kuyruğu bir kedi için beklenmedik şekilde kısa, neredeyse güdük. Yüz elli-iki yüz kilo. Kürkünde küçük benekler değil, büyük ve düzensiz lekeler var. Orman ile bozkırın buluştuğu geçiş kuşağında, seyrek ağaçların arasında, alacakaranlıkta.",
+  "en": "A scimitar-toothed cat, distinctly not the familiar sabre-tooth. Its upper canines are BROAD, FLATTENED, SHORT and COARSELY SERRATED along the edges — scimitar blades, not long daggers. The back slopes strongly: high shoulders, low hips, LONG powerful forelimbs and SHORT hindlimbs, giving an almost hyena-like silhouette on a cat's frame. The tail is strikingly SHORT for a cat, nearly a stub. 150-200 kg, thick seasonal winter coat. The pelt carries large irregular BLOTCHES, not small spots, on a pale ground. Standing at dusk in the transition belt where forest gives way to steppe, sparse trees and tall dry grass. Photorealistic wildlife photography, low golden dusk light, full body side view.",
+  "negatif": "NOT Smilodon: the canines must be short, broad and serrated, NOT long smooth daggers, and the build must be lean and long-legged rather than heavy and stocky. NOT a tiger, lion, or leopard — no stripes, no rosettes, no mane, no long tail. The tail must be short. Do not level the back; the shoulder-to-hip slope is essential.",
+  "kaynak": "gocler-oncesi-durum.md"
+ },
+
+ "homotherium@1@5": {
+  "tur": "homotherium", "faz": 1, "bolge": 5, "onceki": "homotherium@0@3",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [115, 125], "kutle_kg": [200, 260],
+   "govde": "+%25-30. Daha uzun, daha kuru bir gövde — ağırlaşmadan büyümüş",
+   "uzuvlar": "DİSTAL segmentler (ön kol ve incik) uzamış — dayanıklılık yönünde. Eğik sırt hattı ABARTILMIŞ. ⏳ Faz 2'de tamamlanacak",
+   "kurk": "Mevsimsel değişim KESKİNLEŞMİŞ: kış kürkü çok daha ağır, yaz kürkü çok daha kısa. Sebep ortalama sıcaklık değil, aynı ay içinde gündüz +25 / gece −40 salınımı",
+   "renk": "Lekeler SOLMUŞ ve dağılmış — açık plato zemininde kırıcı desen; genel ton kum-sarıya kaymış",
+   "durus": "Açık platoda, uzaktan bir sürüyü izlerken"
+  },
+  "ortam": "Uçsuz bucaksız kısa boy step platosu; ağaç yok, uzakta bir at sürüsü, sert ve berrak ışık",
+  "tr": "Aynı pala dişli kedinin bozkır formu — ve gövdesi tanınacak kadar değişmiş. Yüzde yirmi beş-otuz irileşmiş: iki yüz-iki yüz altmış kilo, ama ağırlaşmadan; daha uzun ve daha kuru bir gövde. Ön kol ve incik kemikleri uzamış, eğik sırt hattı abartılmış — çünkü artık pusu kurmuyor, sürüyü yorup zayıf bireyi ayırıyor. Kış kürkü ataya göre çok daha ağır, ama yaz kürkü çok daha kısa: bu bölgede aynı ay içinde gündüz yirmi beş derece, gece eksi kırk oluyor. Lekeleri solmuş ve dağılmış, genel tonu kum-sarıya kaymış. Ağaçsız, uçsuz bucaksız bir plato bozkırında, uzaktaki bir at sürüsünü izliyor.",
+  "en": "The steppe form of the same scimitar-toothed cat, visibly rebuilt. 25-30% larger at 200-260 kg but not heavier-set — longer and leaner. The DISTAL limb segments (forearm and shin) have lengthened and the sloping back line is EXAGGERATED, because it no longer ambushes from cover but runs prey down over distance. Winter coat far heavier than its ancestor's, summer coat far shorter — this plateau swings from +25°C by day to −40°C by night within one month. The large blotches have faded and dispersed into a disruptive pattern on a sandy-yellow ground. Broad flat serrated scimitar canines and the short stub tail are unchanged. Standing on a vast treeless short-grass plateau, watching a distant horse herd, hard clear light. Photorealistic wildlife photography, full body side view.",
+  "negatif": "Still NOT Smilodon — short broad serrated canines, never long smooth daggers, and a lean cursorial build. NOT a lion or a cheetah: no mane, no tear stripes, no long tail — the tail stays short. The back must slope from high shoulders to low hips. No forest, no trees, no snow.",
+  "kaynak": "faz-01.md#§2.3"
+ }
+}
