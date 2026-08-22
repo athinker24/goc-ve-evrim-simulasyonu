@@ -1,0 +1,225 @@
+{
+ "faz": 12,
+ "not": "DELTA dosyasi. Kaynak: faz-12.md. SON FAZ — simulasyon burada kapaniyor.",
+
+ "bolgeler": {
+  "13": {
+   "durum": "son-bilanco",
+   "ee": 10,
+   "ortu": "Csa/Csb Akdeniz; yarımada. Dünyanın en karmaşık faunası.",
+   "notlar": [
+    {"baslik": "🔒 Üç doğrulama noktası, üçü de tuttu",
+     "metin": "Kaynak belge: boğaz hikâye zamanında (buzularası) açık ✅ (DS ~0, köprü kapalı) · son kara köprüsü on binlerce yıl önce kapanmış ✅ (son nabız ~15 kyr önce) · insanlar 400-300 bin yıl önce Bölge 2'den Bölge 13'e geçti ✅ (Faz 11 sonu/Faz 12 başı, köprü o dönemde açık). Ve 'iki saat ters fazda' kuralının son testi: şu an köprü kapalı, çöl kapısı açık — Bölüm 4'ün tablosu on iki faz sonra, bugüne kadar geçerli.",
+     "kaynak": "faz-12.md#§0.1"},
+    {"baslik": "🔴 SON GÖÇMEN, YARIM KALMIŞ HÂLDE",
+     "metin": "*Eomellivora* köprüyü son nabızda geçti — dönüşümü tamamlanmadı ve tamamlanmayacak, arkasındaki kapı kapandı, önündeki zaman bitti. Hikâye zamanında Bölge 13'te kürkü hâlâ kuzey kalınlığında, Akdeniz yazında bunalan bir hayvan var. Bu bir hata değil bir tarih izi: dünyanın son kara köprüsü olayının canlı kanıtı. **Simülasyonun en güzel çıktısı belki bu: bugünün faunasında bitmemiş bir uyarlanma.**",
+     "kaynak": "faz-12.md#§1.1"},
+    {"baslik": "🔒 On iki fazın kapı bilançosu",
+     "metin": "Kara köprüsü (Faz 9-12, 4 faz): 7 tür, hepsi kuzeyden güneye. Su kapısı K3 (5-8): 3 olay, 3 farklı sonuç. Boğaz 9↔15 (Faz 8): 1 tür — ve tek türleşme sayacı. Çöl kapısı (1-12, sürekli): **~100 açılma, sıfır kalıcı yerleşim.** Delta koridoru (1-3): kıta içi, en yoğun kullanılan. Bölüm 4'ün tanımı doğrulandı: çöl kapısının asıl işlevi kimin geçemediğini belirlemek.",
+     "kaynak": "faz-12.md#§1.2"},
+    {"baslik": "İnsan Bölge 2'den geçti — fauna hattının aynısı, farklı sebeple",
+     "metin": "Rota tanıdık: Bölge 10 (köken) → kuzey → Bölge 2 → köprü → Bölge 13 → Bölge 11, faunanın kullandığı hattın aynısı çünkü aynı fizik. Ama fark: fauna için Bölge 3 bir dönüşüm odasıydı, insan için değil — ateş, giysi, barınak K1 iklim kapısını atlıyor. Karar 14'ün gerekçesi burada görünür: insan göçünü iklim kapıları değil kültür yönetiyor.",
+     "kaynak": "faz-12.md#§3.1"},
+    {"baslik": "Megafauna baskı altında ama ayakta — ölümcül değil",
+     "metin": "~400-300 kya *Homo erectus* paraleli bir form: grup avcısı, alet kullanan, ateşli, ama modern avcı değil. Megafauna (mamut, *Stegodon*, *Sivatherium*, hortumlular) davranışsal ve dağılımsal baskı alıyor, yok olmuyor. Leşçil kademe doğrudan rekabet görüyor. Kaynak belgenin hikâye zamanı envanteri megafaunayı tam kadro gösteriyor — simülasyon bunu bozmuyor.",
+     "kaynak": "faz-12.md#§3.2"},
+    {"baslik": "Dev leporid ve Vulpes tam tür oldu — köprü kapandığı için",
+     "metin": "Faz 11'de eşikte olan dev leporid kuzey/güney ayrımı tam türe geçti. *Vulpes alopecoides*'in Bölge 3 (kuzey) ve Bölge 13 (güney) kolları ayrı tür oldu — köprü kapandı, gen akışı kesin olarak bitti."
+     ,"kaynak": "faz-12.md#§5.1"}
+   ]
+  },
+
+  "4": {
+   "durum": "buzularasi-cokus",
+   "ee": 4,
+   "ortu": "Boreal-ılıman/tundra; buzularası, mamut stepi çekildi.",
+   "notlar": [
+    {"baslik": "Son buzul zirvesi (−20,5 kyr): EE 15, tarihinin ve dünyanın zirvesi",
+     "metin": "Mamut stepi azami, *Elasmotherium* ve mamutun arktik formu son büyük genişlemelerini yaptı. Sonra deniz yükseldi, kuşaklar kuzeye kaydı, mamut stepi tundraya döndü.",
+     "kaynak": "faz-12.md#§2.1, §2.2"},
+    {"baslik": "🔒 Bölge 4 paradoksu son sözünü söylüyor",
+     "metin": "Dünyanın geri kalanı buzularasında rahatlarken Bölge 4 çöküyor — EE 15→4. Hikâye zamanında on iki fazın en fakir hâlinde. *Elasmotherium* batı kıyı şeridine geri çekildi, **Faz 5'teki relikt konumuna.** Kaynak belgede Bölge 4'ün büyük otoburu olarak listeleniyor, ve simülasyon onu orada bırakıyor — ama şimdi neden orada olduğu ve neden başka hiçbir yerde olmadığı biliniyor: **on iki faz boyunca her kapı ona kapalıydı.**",
+     "kaynak": "faz-12.md#§2.2"}
+   ]
+  },
+
+  "11": {
+   "durum": "son-yok-olus",
+   "notlar": [
+    {"baslik": "🔴 11-D — simülasyonun son yok oluşu",
+     "metin": "Faz 11'de 14-19 kg'a inip dar sis kıyısı şeridine sıkışmıştı, tek kaynağı karaya vuran deniz memelisi, yengeç, kabuklu, ölü balık. İnsan Bölge 11'e ulaştı ve kıyıdaki beslenme biçimi tam olarak aynı — kalan dağınık kaynak da paylaşıldı.",
+     "kaynak": "faz-12.md#§3.3"},
+    {"baslik": "🔒 11-D'yi öldüren zincirin tamamı — dördüncü ve son kez dolaylı hasar",
+     "metin": "Faz 10: *Chasmaporthetes* geldi → iç kesimi terk etti, kıyıya sığındı. Faz 10: 11-E kolonileri adacıklara çekildi → ana kaynağı gitti. Faz 11: deniz −130 m → adacıklar kıyıya bağlandı → 11-E öldü. Faz 12: insan kıyıya geldi → kalan dağınık kaynak da paylaşıldı. **Dört darbe, dört farklı kaynak, hiçbiri onu doğrudan avlamadı.** Faz 10'un kuralı son kez doğrulandı: göçmenin asıl hasarı dolaylıdır.",
+     "kaynak": "faz-12.md#§3.3"},
+    {"baslik": "Karar 12'nin bilançosu kapandı",
+     "metin": "Küçük Kıta'nın metateryan yırtıcı hattı iki bölgede kırıldı (13'te kademe düşüşü, 11'de yok oluş), dört bölgede sağlam kaldı (12, 14, 15, 16). GABI draması gerçekleşti, ama kısmi.",
+     "kaynak": "faz-12.md#§3.3"}
+   ]
+  },
+
+  "12": {
+   "durum": "elek-islevi-tamamlandi",
+   "ee": 1.5,
+   "ortu": "İç çöl; BWh/BWk, 25-150 mm.",
+   "notlar": [
+    {"baslik": "Chasmaporthetes geçti — on iki faz sonra ilk plasental etobur",
+     "metin": "Bölge 11 güney kolunun iki fazlık dönüşümü (su bağımsızlığı, büyük kulaklar, açık renk kürk, gece aktivitesi) tamamlandı ve buzularası çöl kapısı açıldı.",
+     "kaynak": "faz-12.md#§4.1"},
+    {"baslik": "🔒 Bölge 12'nin işlevi on iki faz sonra tamamlandı",
+     "metin": "EE 1,5, dünyanın en fakiri; dominant yırtıcı dev varanid (ektoterm). Bir sürü hâlinde avlanan endoterm hiperkarnivor bu enerjide kalıcı popülasyon kuramaz — enerji yetmiyor. Nemli dönemde giriyor, çöl geri geldiğinde çekiliyor: yerleşik sayılmaz, sıfır ayrışma, **M5.** On iki faz, ~100 kapı açılışı, tek bir kalıcı yerleşim yok. Bölüm 4'ün tanımı doğrulandı: 'asıl işlevi kimin geçemediğini belirlemek.' Bölge 12 bir hedef değil, bir ölçü aleti.",
+     "kaynak": "faz-12.md#§4.2"}
+   ]
+  },
+
+  "9": {
+   "durum": "turlesme-merkezi",
+   "ee": 2,
+   "ortu": "Kıyı çölü; lomas sis vahaları, dağınık bir takımada.",
+   "notlar": [
+    {"baslik": "🔴 İkinci bölünme — sis vahaları bir takımada",
+     "metin": "Lomas vahaları dağınık, birbirinden ayrık yamalar. Buzulda sis güçlü, vahalar genişleyip birleşiyor; buzularasında sis zayıflıyor, vahalar büzülüp ayrılıyor. **Ama bu tersine çalışıyor: izolasyon buzularasında oluyor ve buzularası kısa** (10-30 kyr) — 20 kyr × 1 yıl nesil = 20.000 nesil, eşiğin tam alt sınırında.",
+     "kaynak": "faz-12.md#§5.2"},
+    {"baslik": "Güney kolu ayrıldı",
+     "metin": "Kuzey (daha nemli, geniş vaha): atasal form, daha büyük, daha çok meyve/tohum. Güney (en kurak, en dağınık): daha küçük (0,5 kg), torpor süresi daha uzun, diyet neredeyse tamamen omurgasız ve kertenkele.",
+     "kaynak": "faz-12.md#§5.2"},
+    {"baslik": "🔒 Simülasyonun türleşme merkezi, en fakir bölgesi çıktı",
+     "metin": "Bölge 9: EE 2, dünyanın bir öncekinden fakir bölgesi, yedi faz hiç değişmedi. Ve simülasyonun üç türünden ikisini o üretti. Sebebi enerji değil **parçalılık**: bir sis vahası takımadası, ada kurallarını karada üretiyor. Faz 8'in düzeltmesi (çeşitliliği enerji değil heterojenlik belirler) son fazda en uç örneğini buldu.",
+     "kaynak": "faz-12.md#§5.2"}
+   ]
+  },
+
+  "5": {"durum": "ic-ayrisik", "notlar": [
+    {"baslik": "Dev leporid tam tür oldu",
+     "metin": "Faz 11'de eşikte olan kuzey/güney ayrımı Faz 12'de tam tür seviyesine geçti.",
+     "kaynak": "faz-12.md#§5.1"}]},
+
+  "3": {"durum": "koridor", "notlar": []},
+  "1": {"durum": "refugia-son", "notlar": [
+    {"baslik": "Refugia cepleri son kez birleşti",
+     "metin": "Hikâye zamanı buzularası; Bölge 1 ve 2'nin cepleri son kez bir araya geldi.",
+     "kaynak": "faz-12.md#§2.2"}]},
+  "2": {"durum": "refugia-son", "notlar": []},
+  "6": {"durum": "duraklama", "notlar": []},
+  "7": {"durum": "dengede", "notlar": []},
+  "8": {"durum": "dengede", "notlar": []},
+  "10": {"durum": "insan-baskisi-suruyor", "notlar": []},
+  "16": {"durum": "denge", "notlar": []},
+
+  "14": {"durum": "hic-dokunulmadi", "notlar": [
+    {"baslik": "✅ Dört milyon yıl boyunca hiç göçmen almadı",
+     "metin": "Karar 2'yi koruyan şey köprü değil iki duvardı: taş duvar (`12↔15`, geçilemez) ve yağmur duvarı (`11↔14`, fiziksel olarak açık ama dünyanın en büyük nem sıçraması). Zincir dört oda ve `11↔14` kapısı açık — sonuç değişmiyor ama sebebi Faz 10'dakinden daha sert.",
+     "kaynak": "faz-12.md#§4.3"}]},
+  "15": {"durum": "hic-dokunulmadi", "notlar": [
+    {"baslik": "✅ Hiç göçmen almadı — ve verdi",
+     "metin": "Küçük Kıta'nın en zengin bölgesi (EE 21) dört milyon yıl boyunca kara yoluyla ulaşılamadı, ama kendisi Faz 8'de gece primatını Bölge 9'a gönderdi — simülasyonun türleşme merkezinin kaynağı burası.",
+     "kaynak": "faz-12.md#§4.3"}]}
+ },
+
+ "giris": [
+  {"bolge": 13, "tur": "eomellivora", "kaynak_bolge": 1, "kaynak_kalir": true},
+  {"bolge": 12, "tur": "chasmaporthetes", "kaynak_bolge": 11, "kaynak_kalir": true,
+   "not": "M5 nabızlı yayılım — buzularasında geri çekiliyor, yerleşik değil."}
+ ],
+ "cikis": [
+  {"bolge": 13, "tur": "vulpes-alopecoides",
+   "not": "Köprü kapandı, gen akışı bitti — bu popülasyon artık vulpes-13 adı altında kayıtlı."}
+ ],
+ "sondu": [
+  {"bolge": 11, "tur": "11-D",
+   "sebep": "🔴 Simülasyonun son yok oluşu. Dört ayrı darbenin (Chasmaporthetes'in gelişi, 11-E'nin kolonilerinin adacıklara çekilmesi, adacıkların kıyıya bağlanıp 11-E'nin sönmesi, insanın kıyı kaynağını paylaşması) hiçbiri onu doğrudan avlamadı — göçmenin asıl hasarı son kez dolaylıydı."}
+ ],
+
+ "hucreler": [
+  {"bolge": 13, "tur": "eomellivora", "durum": "yerlesik-yarim-kalmis",
+   "form_adi": "yarım kalmış Akdeniz formu", "kutle_kg": [5, 15], "gorunum": "eomellivora@12@13",
+   "evrim": {
+    "tetikleyici": ["T1", "T5"], "kapi": "kara-koprusu", "mod": "M1", "baski": "orta",
+    "butce": "%10-25", "epizot_tipi": ["B1"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Turba-orman tabanından maki tabanına; kazma payı artıyor (kuru toprak)."},
+     {"no": 2, "ad": "Esneklik", "metin": "Kürk incelmeye **başlıyor** — ama tamamlanmıyor.", "tamamlanmadi": true}
+    ],
+    "besin_zinciri_etkisi": "Bölge 13'ün küçük etobur/genelci kademesine son ek.",
+    "not": "🔴 Simülasyonun son göçmeni ve tek kalıcı olarak yarım kalan dönüşüm. Köprüyü son nabızda geçti; arkasındaki kapı kapandı, önündeki zaman bitti. Hikâye zamanında kürkü hâlâ kuzey kalınlığında, Akdeniz yazında bunalan bir hayvan — bugünün faunasında bitmemiş bir uyarlanma, dünyanın son kara köprüsü olayının canlı kanıtı."}},
+
+  {"bolge": 12, "tur": "chasmaporthetes", "durum": "m5-nabiz",
+   "gorunum": "chasmaporthetes@10@13",
+   "evrim": {
+    "tetikleyici": ["T5"], "kapi": "col-kapisi", "mod": "M5", "baski": "zayif",
+    "butce": "%5-15", "epizot_tipi": ["B1"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Nemli dönemde çöle giriyor, çöl geri geldiğinde çekiliyor. On iki faz sonra Bölge 12'ye giren ilk plasental etobur — ama yerleşik değil."}
+    ],
+    "besin_zinciri_etkisi": "Dev varanidin ektoterm avantajını (bakım maliyeti ~onda bir) sınıyor — endoterm bir hiperkarnivor EE 1,5'te kalıcı popülasyon kuramıyor.",
+    "not": "Bölge 11 güney kolunun iki fazlık dönüşümü (su bağımsızlığı, büyük kulak, açık renk, gece aktivitesi) tamamlandı, ama Bölge 12'nin kendisi bir elek olarak kalıyor. Görünüm anlığı Bölge 13 formuyla aynı — sadece davranış nabızlı."}},
+
+  {"bolge": 11, "tur": "11-D", "durum": "sondu",
+   "evrim": {
+    "tetikleyici": ["T3"], "baski": "olumcul", "butce": "—", "epizot_tipi": ["B3"],
+    "basamaklar": [
+     {"no": 1, "ad": "Davranış", "metin": "Son kaynağı olan dağınık deniz artıklarını insanla paylaşmak zorunda kaldı — dar sis kıyısı şeridi artık iki tüketiciyi taşıyamadı."}
+    ],
+    "besin_zinciri_etkisi": "🔴 Karar 12'nin bilançosunun son ağır kaybı. Bölge 11'in metateryan hattı tamamen sona erdi.",
+    "not": "🔒 Simülasyonun son yok oluşu. Dört farklı fazdan dört farklı dolaylı darbe, hiçbiri doğrudan avlamadan."}},
+
+  {"bolge": 5, "tur": "dev-leporid-guney", "durum": "yerlesik",
+   "form_adi": "yeni tür", "gorunum": "dev-leporid-guney@12@5",
+   "evrim": {
+    "tetikleyici": ["T1"], "mod": "coğrafi izolasyon (iç ayrışma)", "baski": "yok — tür ayrılması",
+    "butce": "—", "epizot_tipi": ["türleşme"],
+    "basamaklar": [
+     {"no": 1, "ad": "Tür ayrılması", "metin": "Faz 11'de alt tür seviyesindeki güney (yarı-çöl) kolu, üçüncü buzul çevriminde kırılma noktasını geçti — artık `dev-leporid` ile serbestçe melezleşmiyor."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 5'in güney kuşağında kendi kademesini koruyor.",
+    "not": "On iki fazın son türleşmelerinden biri; nesil kuralı (küçük, hızlı üreyen) burada da doğrulandı."}},
+
+  {"bolge": 13, "tur": "vulpes-13", "durum": "yerlesik",
+   "form_adi": "yeni tür", "gorunum": "vulpes-13@12@13",
+   "evrim": {
+    "tetikleyici": ["T1"], "mod": "coğrafi izolasyon (köprü kapandı)", "baski": "yok — tür ayrılması",
+    "butce": "—", "epizot_tipi": ["türleşme"],
+    "basamaklar": [
+     {"no": 1, "ad": "Tür ayrılması", "metin": "Köprünün son nabzı kapanınca Bölge 13'teki popülasyon Bölge 3/2'deki kuzey formundan kalıcı olarak koptu — gen akışı kesin olarak bitti."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 13'ün küçük etobur/taban katmanında kendi kademesini koruyor.",
+    "not": "Kara köprüsünün kapanışının doğrudan ürettiği tek türleşme — dört fazlık bir kapının kapanma anı bir tür bırakıyor."}},
+
+  {"bolge": 9, "tur": "b9-primat-guney", "durum": "yerlesik",
+   "form_adi": "yeni tür", "gorunum": "b9-primat-guney@12@9",
+   "evrim": {
+    "tetikleyici": ["T1"], "mod": "coğrafi izolasyon (takımada)", "baski": "yok — tür ayrılması",
+    "butce": "—", "epizot_tipi": ["türleşme"],
+    "basamaklar": [
+     {"no": 1, "ad": "Tür ayrılması", "metin": "En kurak, en dağınık güney vahaları buzularasında (~20 bin yıl, ~20.000 nesil, eşiğin tam alt sınırı) izole kaldı ve kırılma noktasını geçti: daha küçük (0,5 kg), daha uzun torpor, diyet neredeyse tamamen omurgasız ve kertenkele."}
+    ],
+    "besin_zinciri_etkisi": "Bölge 9'un güney lomas vahalarında kendi kademesini koruyor — kuzey kolundan (b9-primat) ekolojik olarak ayrışmış.",
+    "not": "🔒 Simülasyonun üçüncü türü, ve ikinci kez aynı bölgeden (Bölge 9). Sebebi enerji değil parçalılık: sis vahası takımadası ada kurallarını karada üretiyor."}}
+ ],
+
+ "trofik": {
+  "13": [
+   {"a": "chasmaporthetes", "b": "13-B", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "homotherium", "b": "mamut", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "eomellivora", "b": "@taban", "tip": "avlanma", "siddet": "orta"},
+   {"a": "vulpes-13", "b": "@taban", "tip": "avlanma", "siddet": "guclu"},
+   {"a": "13-D", "b": "@taban", "tip": "avlanma", "siddet": "guclu"}
+  ],
+  "9": [
+   {"a": "arctotherium", "b": "palaeolama", "tip": "avlanma", "siddet": "orta"},
+   {"a": "b9-primat", "b": "@taban", "tip": "avlanma", "siddet": "orta", "not": "kuzey lomas, daha çok meyve/tohum"},
+   {"a": "b9-primat-guney", "b": "@taban", "tip": "avlanma", "siddet": "orta", "not": "🆕 güney lomas, neredeyse tamamen omurgasız ve kertenkele"},
+   {"a": "lycalopex", "b": "b9-primat", "tip": "avlanma", "siddet": "zayif"},
+   {"a": "lycalopex", "b": "b9-primat-guney", "tip": "avlanma", "siddet": "zayif"}
+  ]
+ },
+
+ "rotalar": [
+  {"id": "r12-eomellivora", "tur": "eomellivora",
+   "yol": ["n-b1", "n-b2-cep-b", "n-kapi-koprusu", "n-b13"], "kapi": "kara-koprusu", "mod": "M1",
+   "sonuc": "yerlesti", "not": "🔴 Simülasyonun son göçmeni — köprünün son nabzında geçti, dönüşümü tamamlanmadan kapı kapandı."},
+  {"id": "r12-chasmaporthetes-12", "tur": "chasmaporthetes",
+   "yol": ["n-b11-guney", "n-kapi-col", "n-b12"], "kapi": "col-kapisi", "mod": "M5",
+   "sonuc": "nabiz", "not": "On iki faz sonra Bölge 12'ye giren ilk plasental etobur — ama M5 nabızlı, hiçbir zaman yerleşmiyor. Bölge 12'nin 'kimin geçemediğini ölçen elek' işlevi son kez doğrulandı."}
+ ]
+}

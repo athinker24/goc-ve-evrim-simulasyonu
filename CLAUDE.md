@@ -292,6 +292,7 @@ Kullanıcının baştan beri tercih ettiği tarz: **yavaş, sıra sıra, bir kon
 
    **Uygulama:** HTML/CSS/JS, bağımlılıksız, PWA. `baslat.bat` → `http://localhost:8777`. GitHub'a **private** repo olarak gidecek (henüz gönderilmedi).
    **Doğrulama:** `python tools/dogrula.py` — tür/görünüm/faz dosyalarının çapraz bütünlüğünü denetler. Her faz dosyasından sonra çalıştırılmalı.
-   **Veri doldurma durumu:** **PERDE I TAMAM** (Faz 1-4 ✅) · **PERDE II TAMAM** (Faz 5-10 ✅) · Faz 11 ✅ · Faz 12 bekliyor (SON FAZ). Tür kataloğu 107. Görünüm anlığı: 78.
+   **Veri doldurma durumu: TAMAMLANDI.** Tüm 12 faz veriye geçti (`data/phases/01.json` … `12.json`). Tür kataloğu 107, görünüm anlığı 83. `python tools/dogrula.py` temiz.
+   Simülasyonun kapanış bilançosu (kaynak: `faz-12.md`): 4 milyon yıl · 16 bölge · ~65 tür · **8 yeni tür** (Proailurus, Leptomeryx, Palaeocastor ×2, dev leporid, Vulpes-13, Bölge 9 primatı ×2) · **5 yok oluş** (*Vishnuonyx* B6 kolu, 16-C, 11-E, 13-C, 11-D) · net +3. **Yol haritası adım 6 (veri modeli) TAMAMLANDI** — kalan iş uygulama/UI cilası ve varsa GitHub'a private push.
    ⚠️ Bölge 9'un türleşmesi (`b9-primat`, Faz 10) veride canlı işlendi: `cikis` ile atasal form (`15-primat-gece`) Bölge 9 rosterinden çıktı, `ilk_faz`/`ayrilma_bolgesi` mekanizması `b9-primat`'ı otomatik ekledi. Görünüm anlığı morfolojik olarak aynı kaldı (kimlik değişti, görünüş değişmedi) — `dogrula.py` bunu bir hata olarak görmüyor, kasıtlı.
    ⚠️ **Türleşme ürünlerinin `ilk_faz`'ı sıfır değil.** `vulpes-13` (Faz 12), `dev-leporid-guney`, `palaeocastor-kuzey/guney` (Faz 11) gibi türler erken faz dosyalarında KULLANILAMAZ. `dogrula.py` bunu yakalıyor.

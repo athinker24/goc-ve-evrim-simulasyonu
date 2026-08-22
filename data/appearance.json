@@ -2088,5 +2088,127 @@
   "en": "The same sparassodont, but having reversed two phases of decline in a single one. 40-58 kg — close to its pre-decline weight from Bölge 13, up 30%. The body has filled out again. The dentition has shifted back toward carnivory: cutting cusps sharpened, crushing molar share reduced — fruit and invertebrate share dropped from 60% to 35%. The eyes have shrunk, a trace of the shift from full nocturnality back to dusk activity. Colour has lightened, from closed-forest dark olive-brown to Bölge 11's more open coastal-steppe mid olive-grey. Tracking prey across open coastal steppe at dusk, once again carrying itself like a dominant predator. Photorealistic wildlife photography, full body three-quarter view.",
   "negatif": "NOT a hyena, NOT a mustelid, NOT a felid — generalist metatherian dentition, compact body. No spots or stripes. No closed dark forest — this form is back in open coastal steppe at dusk, carrying itself confidently, not subordinate.",
   "kaynak": "faz-11.md#§5.2"
+ },
+ "eomellivora@0@1": {
+  "tur": "eomellivora",
+  "faz": 0,
+  "bolge": 1,
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    30,
+    38
+   ],
+   "kutle_kg": [
+    5,
+    15
+   ],
+   "govde": "Kompakt ve güçlü — bir kunduzla bir porsuk arasında, alçak ve masif bir mustelid gövdesi. Sırt düz, omuzlar geniş",
+   "kafa": "Geniş ve kısa, çok güçlü çene kasları; genelci diş sırası — hem kesici hem ezici",
+   "uzuvlar": "Kısa ve çok kalın, geniş pençeli — hem kazabilen hem tırmanabilen genelci bir ayak",
+   "kuyruk": "Orta uzunlukta, gür kıllı",
+   "kurk": "Çok kalın, uzun dış kıllı, yoğun alt yün — Bölge 1'in nemli-soğuk turba ormanına uyumlu",
+   "renk": "Koyu kahve-siyah gövde, sırt boyunca geniş açık gri-krem bir bant — gerçek dünyadaki wolverine desenine yakın ama daha belirgin",
+   "durus": "Devrik bir gövdenin üstünde, ön ayaklarıyla çürük odunu parçalarken"
+  },
+  "ortam": "Turba-orman karışımı; nemli, yosunlu zemin, devrik gövdeler, soğuk gri ışık",
+  "tr": "Beş-on beş kiloluk, kompakt ve güçlü bir mustelid — bir kunduzla bir porsuk arasında, alçak ve masif bir gövde planı. Kafası geniş ve kısa, çene kasları çok güçlü; diş sırası genelci, hem kesici hem ezici. Bacakları kısa ve çok kalın, pençeleri geniş — hem kazabilen hem tırmanabilen bir ayak. Kuyruğu orta uzunlukta ve gür kıllı. Kürkü çok kalın, uzun dış kıllı, yoğun alt yünlü — Bölge 1'in nemli-soğuk turba ormanına uyumlu. Rengi koyu kahve-siyah, sırtı boyunca geniş açık gri-krem bir bant var — gerçek dünyadaki wolverine desenine yakın ama daha belirgin. Devrik bir gövdenin üstünde, ön ayaklarıyla çürük odunu parçalıyor.",
+  "en": "A compact, powerful mustelid of 5-15 kg — a low, massive body plan between a beaver and a badger. The head is broad and short with very strong jaw muscles; the dentition is generalist, both cutting and crushing. Legs short and very thick, with broad claws — a foot equally suited to digging and climbing. Medium bushy tail. The coat is very thick, long-guarded with a dense undercoat, suited to Bölge 1's humid-cold peat-forest. Colour dark brown-black with a broad pale grey-cream band along the spine — close to a real wolverine's pattern but more pronounced. Standing over a fallen trunk, tearing apart rotten wood with its forepaws. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a wolverine exactly — heavier-bodied, more compact, the pale dorsal band more pronounced and continuous. NOT a badger (legs more robust, head broader). NOT an otter — fully terrestrial, no webbing. No open plain — humid peat-forest mix, wet mossy ground.",
+  "kaynak": "gocler-oncesi-durum.md · Bölge 1"
+ },
+ "eomellivora@12@13": {
+  "tur": "eomellivora",
+  "faz": 12,
+  "bolge": 13,
+  "onceki": "eomellivora@0@1",
+  "yapisal": {
+   "kutle_kg": [
+    5,
+    15
+   ],
+   "uzuvlar": "🔄 Kazma payı artmaya başladı — kuru Akdeniz toprağı için ön pençe kullanımı değişiyor, ama yapı henüz değişmedi",
+   "kurk": "🔴 YARIM KALMIŞ — incelmeye BAŞLADI ama tamamlanmadı. Kuzeydeki kalın alt yün hâlâ büyük ölçüde yerinde, sadece dış kıllarda hafif bir seyrelme var",
+   "govde": "Değişmedi — aynı kompakt, masif gövde",
+   "renk": "Değişmedi — koyu kahve-siyah, açık sırt bandı",
+   "durus": "Akdeniz yazının sıcağında, gölgede, dili dışarıda, hâlâ kuzeyin kalın kürküyle bunalmış"
+  },
+  "ortam": "Akdeniz makisi, yaz öğle sıcağı; taşlık gölge, sert ışık, kuru toprak",
+  "tr": "Aynı kompakt mustelid, ama son kara köprüsü nabzıyla kıtayı değiştirmiş ve zamanın kendisi tarafından yarıda bırakılmış hâlde. Beş-on beş kilo, değişmedi. Kürkü incelmeye başladı ama tamamlanmadı — kuzeyin kalın alt yünü hâlâ büyük ölçüde yerinde, sadece dış kıllarda hafif bir seyrelme var. Kazma payı artmaya başladı, kuru Akdeniz toprağı için, ama ön pençe yapısı henüz değişmedi. Bu bir hata değil bir tarih izi: köprü kapandığı için dönüşüm hiçbir zaman tamamlanmayacak. Akdeniz yazının öğle sıcağında, gölgede duruyor, dili dışarıda — hâlâ kuzeyin kalın kürküyle bunalmış bir hayvan, dünyanın son kara köprüsü olayının canlı kanıtı.",
+  "en": "The same compact mustelid, but one that crossed a continent on the land bridge's last pulse and was left unfinished by time itself. 5-15 kg, unchanged. The coat has begun to thin but never completed the change — the thick northern undercoat is still largely in place, only the guard hairs show slight thinning. Digging behaviour has begun to shift for dry Mediterranean soil, but the forepaw structure hasn't changed yet. This is not an error but a trace of history: because the bridge closed, the transformation will never finish. Standing in the shade at midday in Mediterranean summer heat, panting — still an animal overdressed for the north, living proof of the world's last land-bridge event. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a wolverine exactly — same heavy compact body, same pronounced pale dorsal band as its ancestor. The coat must read as STILL THICK, only barely beginning to thin — this animal is visibly out of place, panting in heat, not comfortably adapted. No snow, no boreal forest — dry Mediterranean scrub in harsh summer light.",
+  "kaynak": "faz-12.md#§1.1"
+ },
+ "dev-leporid-guney@12@5": {
+  "tur": "dev-leporid-guney",
+  "faz": 12,
+  "bolge": 5,
+  "onceki": "dev-leporid@2@5",
+  "yapisal": {
+   "kutle_kg": [
+    4,
+    6
+   ],
+   "govde": "Atasal step formundan belirgin küçük ve daha ince — yarı-çölün kıt kaynağına karşılık",
+   "kulak": "Kısa kalıyor (atasal step formundan miras) ama kan damarları daha belirgin — sıcakta ısı atma için ikincil bir işlev kazandı",
+   "kurk": "İncelmiş, kısa; step formunun kalın kış postu gitti",
+   "renk": "Çok açık kum-bej — yarı-çölün açık zeminine tam kamuflaj",
+   "arka_uzuv": "Uzun ve güçlü — geniş açık zeminde hızlı kaçış için step formundan bile daha atletik",
+   "durus": "Açık, seyrek otlu bir yarı-çöl düzlüğünde, arka ayakları üzerinde dikilmiş, tetikte"
+  },
+  "ortam": "Yarı-çöl; seyrek kuru ot, açık kum-taş zemin, uzun gölgeler, kavurucu öğle güneşi",
+  "tr": "Bölge 5'in step formuna yakın ama artık ayrı bir tür — güney (yarı-çöl) kuşağının izolasyonu üçüncü buzul çevriminde kırılma noktasını geçti. Dört-altı kilo, atasal step formundan belirgin küçük ve daha ince, yarı-çölün kıt kaynağına karşılık. Kulakları kısa kalıyor ama kan damarları daha belirgin — sıcakta ısı atmak için ikincil bir işlev kazandı. Kürkü incelmiş ve kısalmış, step formunun kalın kış postu gitti. Rengi çok açık kum-bej, yarı-çölün açık zeminine tam kamuflaj. Arka bacakları uzun ve güçlü, geniş açık zeminde hızlı kaçış için step formundan bile daha atletik. Açık, seyrek otlu bir düzlükte, arka ayakları üzerinde dikilmiş, tetikte duruyor.",
+  "en": "Close to Bölge 5's steppe form but now a separate species — the isolation of the southern (semi-desert) belt crossed the breaking point in the third glacial cycle. 4-6 kg, noticeably smaller and leaner than the ancestral steppe form, against semi-desert's scarce resources. The ears stay short but the blood vessels are more prominent — gaining a secondary heat-dumping function in the heat. The coat has thinned and shortened, the steppe form's heavy winter pelage gone. Colour very pale sand-beige, full camouflage against open desert ground. The hindlimbs are long and powerful, even more athletic than the steppe form, for fast flight across open ground. Sitting up on its hindlegs on an open, sparsely grassed semi-desert plain, alert. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a domestic or pet rabbit. NOT a hare (ears stay short and thick). NOT a rodent — must read as a lagomorph with a split upper lip. Do not make it dark-coloured — this form is pale for open desert camouflage. No snow, no forest — dry open semi-desert with sparse dry grass.",
+  "kaynak": "faz-12.md#§5.1"
+ },
+ "vulpes-13@12@13": {
+  "tur": "vulpes-13",
+  "faz": 12,
+  "bolge": 13,
+  "onceki": "vulpes-alopecoides@11@13",
+  "yapisal": {
+   "kutle_kg": [
+    4,
+    7
+   ],
+   "govde": "Atasal formdan biraz daha hafif — Akdeniz yarımadasının sınırlı kaynağına uyum, tür ayrılmasıyla birlikte pekişmiş bir eğilim",
+   "kurk": "Kısa, Akdeniz'e uygun; kuzey formunun kalın kışlık postundan tamamen kopmuş",
+   "kuyruk": "Gür, ama kışlık yalıtımdan çok denge ve iletişim işlevinde",
+   "renk": "Sıcak kızıl-kahve, koyulaşmış — kuzey formunun soluk kışlık tonlarından kalıcı olarak ayrışmış",
+   "kafa": "Değişmedi — sivri burun, dik kulaklar, genelci diş sırası",
+   "durus": "Kayalık bir yarımada yamacında, gündüz, bir kertenkeleyi izlerken"
+  },
+  "ortam": "Akdeniz yarımadası; kayalık maki, deniz manzarası, sıcak gündüz ışığı",
+  "tr": "Bölge 3/2'nin kuzey tilkisine çok yakın görünüyor ama artık kalıcı olarak ayrı bir tür — köprünün son nabzı kapandığında gen akışı kesin olarak bitti. Dört-yedi kilo, atasal formdan biraz daha hafif. Kürkü kısa, Akdeniz'e uygun; kuzey formunun kalın kışlık postundan tamamen kopmuş. Kuyruğu hâlâ gür ama artık kışlık yalıtımdan çok denge ve iletişim işlevinde. Rengi sıcak kızıl-kahve, koyulaşmış — kuzey formunun soluk kışlık tonlarından kalıcı olarak ayrışmış. Kafası değişmedi: sivri burun, dik kulaklar, genelci diş sırası. Kayalık bir yarımada yamacında, gündüz, bir kertenkeleyi izliyor.",
+  "en": "Very close in appearance to the northern fox of regions 3/2, but now permanently a separate species — when the bridge's last pulse closed, gene flow ended for good. 4-7 kg, slightly lighter than the ancestral form. Coat short, suited to Mediterranean climate, fully diverged from the northern form's thick winter pelage. Tail still bushy but now serves balance and signalling more than winter insulation. Colour a warm, deepened reddish-brown — permanently diverged from the northern form's pale winter tones. Head unchanged: pointed muzzle, erect ears, generalist dentition. On a rocky peninsula slope in daylight, watching a lizard. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT an arctic fox, no white winter coat. Keep it clearly a fox. No snow, no boreal setting — dry rocky Mediterranean peninsula scrub, sea visible in the distance, bright daylight.",
+  "kaynak": "faz-12.md#§5.1"
+ },
+ "b9-primat-guney@12@9": {
+  "tur": "b9-primat-guney",
+  "faz": 12,
+  "bolge": 9,
+  "onceki": "b9-primat@10@9",
+  "yapisal": {
+   "kutle_kg": [
+    0.45,
+    0.55
+   ],
+   "uzunluk_cm": [
+    17,
+    21
+   ],
+   "govde": "Daha küçük ve daha ince atasından — en kurak, en dağınık vahaların kıtlığına karşılık",
+   "gozler": "Aynı devasa gece gözleri, orantısal olarak daha da büyük görünüyor küçülen gövdede",
+   "kuyruk": "Tam kavrayıcı, korunuyor",
+   "disler_boynuzlar": "🔄 Diyet neredeyse tamamen omurgasız ve kertenkeleye kaydı — kesici dişler daha keskin uçlu, meyve/tohum için gerekli ezici yüzey küçüldü",
+   "kurk": "İnce, açık kum tonuna kaymış",
+   "durus": "Kuru bir çalı yamasında, gece, bir kertenkeleyi izlerken, kuyruğu gerilmiş bir dala sarılı"
+  },
+  "ortam": "En kurak güney lomas vahaları; dağınık çalı, çıplak kayalık zemin, yoğun gece sisi, çok az bitki",
+  "tr": "Kuzey kolundan (Bölge 9 gece primatı) çok yakın ama artık ayrı bir tür — en kurak, en dağınık güney vahalarının buzularası izolasyonu (yaklaşık 20 bin nesil, eşiğin tam alt sınırı) kırılma noktasını geçti. Kırk beş-elli beş gram, kuzey kolundan daha küçük ve daha ince. Gözleri aynı devasa gece gözleri, ama küçülen gövdede orantısal olarak daha da büyük görünüyor. Kuyruğu tam kavrayıcı, korunuyor. Diyeti neredeyse tamamen omurgasız ve kertenkeleye kaydı — bu en kurak vahalarda meyve neredeyse hiç yok. Kesici dişleri daha keskin uçlu, ezici yüzeyi küçülmüş. Kürkü ince, açık kum tonuna kaymış. Kuru bir çalı yamasında, gece, bir kertenkeleyi izliyor, kuyruğu gerilmiş bir dala sarılı.",
+  "en": "Very close to the northern branch (the Bölge 9 night primate) but now a separate species — the interglacial isolation of the driest, most fragmented southern oases (roughly 20,000 generations, right at the threshold) crossed the breaking point. 0.45-0.55 kg, smaller and leaner than the northern branch. The same enormous night eyes, but they look proportionally even larger on the shrunken body. The tail stays fully prehensile. Diet has shifted almost entirely to invertebrates and lizards — fruit is nearly absent in the driest oases. Incisors are sharper-tipped, the crushing molar surface reduced. Coat thin, shifted to a pale sand tone. Watching a lizard at night in a dry scrub patch, tail wrapped around a taut branch. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT a lemur, NOT a galago, NOT a tarsier — broad nose, no toothcomb. No lush vegetation — the driest, sparsest oasis scrub, almost bare rocky ground, heavy night fog. Eyes must read huge even at this smaller body size.",
+  "kaynak": "faz-12.md#§5.2"
  }
 }
