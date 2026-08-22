@@ -1221,5 +1221,61 @@
   "en": "A proboscidean of 2-3 tonnes standing 2.5-2.9 m at the shoulder — lighter than a mammoth but longer-legged and slimmer, an animal of humid subtropical forest and delta mud. The back line is gently arched, with neither a mammoth's shoulder hump nor an elephant's level back. The head is long and low, with no dome and no crown knob, the forehead broad and flat. But what makes it recognisable at a glance are the TUSKS: very long, nearly STRAIGHT, and set VERY CLOSE TOGETHER. They project forward, and the gap between them is too narrow for the trunk to pass comfortably, so the trunk must be carried over or beside them at an unusual angle. The trunk is long and thick with a single prominent finger at the tip. The ears are intermediate — not an elephant's fans, not a mammoth's buttons — rounded and thin. The skin is thick and slate-grey with sparse coarse hair, though it is so often caked in delta mud that it reads red-brown in practice. Standing in shallow water at a river edge in a monsoon delta, pulling branches with its trunk, heavy humid air, soft light. Photorealistic wildlife photography, full body side view.",
   "negatif": "NOT an African or Asian elephant: the tusks must be LONG, NEARLY STRAIGHT and set so close together that the trunk cannot pass between them — this is the defining feature. NOT a mammoth: no wool, no shoulder hump, no domed head, no spiral tusks, and the ears are larger than a mammoth's. NOT a mastodon. No savanna, no dry ground, no snow — humid delta and forest edge.",
   "kaynak": "gocler-oncesi-durum.md · Bölge 8"
+ },
+ "stegodon@6@7": {
+  "tur": "stegodon",
+  "faz": 6,
+  "bolge": 7,
+  "onceki": "stegodon@0@8",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    265,
+    305
+   ],
+   "kutle_kg": [
+    2400,
+    3750
+   ],
+   "govde": "+%20-25. Bölge 8'in yoğunluk baskısı altında küçülmüştü; Bölge 7'nin EE 40'ı bu kısıtı kaldırdı. Gövde daha derin, daha dolgun",
+   "dis_boynuz": "Değişmedi — çok uzun, neredeyse düz, birbirine çok yakın dişler; hortum hâlâ dişlerin üstünden/yanından taşınıyor. Yapısal katman",
+   "kurk_derisi": "Deri hâlâ kalın kurşuni; ama artık delta çamuru yerine nehir kenarı toprağıyla kaplı — ton daha açık, kızıl-kahve daha az baskın",
+   "durus": "Sığ bir taşkın kanalında, hortumuyla galeri ormanından bir dal çekip kırarken",
+   "kafa": "Değişmedi; uzun, alçak, kubbesiz",
+   "kulak": "Değişmedi; orta boy, yuvarlak, ince"
+  },
+  "ortam": "Alüvyal taşkın ovası; galeri orman kenarı, yer yer seyrelmiş kanopi, geniş sığ su kanalları, yumuşak ışık",
+  "tr": "Aynı hortumlu, bir bölge batıda ve belirgin irileşmiş hâlde. İki bin dört yüz-üç bin yedi yüz elli kilo — yüzde yirmi-yirmi beş büyüdü, çünkü geldiği bölgede dört fazlık yoğunluk baskısı onu küçültmüştü, burada enerji endeksi dört katı ve o kısıt kalktı. Gövdesi daha derin, daha dolgun. Dişleri değişmedi: çok uzun, neredeyse düz, birbirine öyle yakın ki hortumunu üstlerinden ya da yanlarından taşımak zorunda — türün en tanınır özelliği duruyor. Derisi hâlâ kalın ve kurşuni ama artık delta çamuru yerine nehir kenarı toprağıyla kaplı, tonu biraz daha açık. Sığ bir taşkın kanalında duruyor, hortumuyla galeri ormanının kenarından bir dalı çekip kırıyor — ve bu davranış, arkasındaki seyrelmiş kanopiyi açıklıyor: bu hayvan ormanı kendisi açıyor.",
+  "en": "The same proboscidean, one region west and markedly larger. 2,400-3,750 kg — up 20-25%, because four phases of crowding pressure in its home region had shrunk it, and here the energy index is four times higher with that constraint gone. The body is deeper, fuller. The tusks are unchanged: very long, nearly straight, set so close together that the trunk must be carried over or beside them — the species-defining feature intact. The skin is still thick slate-grey but now caked in riverbank soil rather than delta mud, a shade paler. Standing in a shallow floodplain channel, pulling and snapping a branch at the edge of the gallery forest — and that action explains the thinned canopy behind it: this animal opens the forest itself. Photorealistic wildlife photography, full body side view.",
+  "negatif": "NOT an African or Asian elephant: the tusks must be LONG, NEARLY STRAIGHT and set so close together the trunk cannot pass between them. NOT a mammoth: no wool, no shoulder hump, no domed head, no spiral tusks. NOT a mastodon. No dry savanna, no snow — humid floodplain with gallery forest, some canopy visibly thinned by browsing damage.",
+  "kaynak": "faz-06.md#§3.3"
+ },
+ "stegodon@6@16": {
+  "tur": "stegodon",
+  "faz": 6,
+  "bolge": 16,
+  "onceki": "stegodon@0@8",
+  "yapisal": {
+   "omuz_yuksekligi_cm": [
+    110,
+    130
+   ],
+   "kutle_kg": [
+    200,
+    300
+   ],
+   "govde": "🔴 **−%88 KÜTLE — ADA CÜCELEŞMESİ, fazın ilk yüzde birinde tamamlandı.** Hâlâ tanınabilir bir Stegodon gövde planı ama her ölçüde küçülmüş; sırt hattı aynı hafif kavis",
+   "uzuvlar": "🔴 Bacaklar gövdeye oranla **KISALDI VE KALINLAŞTI** — hız değil, dik yamaçta denge. Ayak tabanları belirgin genişledi, kaya üstünde tutuş için",
+   "kafa": "🔴 **ORANTISIZ BÜYÜK.** Cüceleşmede kafatası ve diş gövdeden daha yavaş küçülüyor; kafa artık gövdeye göre kocaman görünüyor — bir yetişkin hayvanın bebeksi orantısı",
+   "dis_boynuz": "Aynı yapı korunuyor (uzun, düz, birbirine yakın) ama boyu gövdeyle orantılı küçüldü — artık kısa ve kalınca güdükler gibi",
+   "disler_boynuzlar": "Azı dişlerinin taç yüksekliği arttı — kaba, silis yüklü ada bitki örtüsü (maki + kurak yamaç) için",
+   "hortum": "Gövdeye oranla UZUN kaldı — cüceleşmede orantısız kalan ikinci organ",
+   "kurk_derisi": "Kalın kurşuni deri korunuyor; toz ve kuru yaprakla kaplı, delta çamuru yok",
+   "durus": "Dik bir dağ yamacında, kısa bacaklarının üstünde sağlam durarak, hortumuyla bir çalıyı çekiyor"
+  },
+  "ortam": "Volkanik ada yamacı; taşlı kurak makilik, seyrek bodur ağaç, dik eğim, deniz manzarası arkada",
+  "tr": "Aynı Stegodon soyu, ama artık tanınmaz — beş fazlık bir müzenin ilk ve tek sakini. İki yüz-üç yüz kilo: bir önceki formundan yüzde seksen sekiz küçüldü, ve bu küçülme fazın ilk yüzde birinde tamamlandı. Hâlâ tanınabilir bir gövde planı ama her ölçüde küçülmüş. En çarpıcı şey oranlar: bacakları gövdesine göre kısaldı ve kalınlaştı — dik yamaçta denge için, hız için değil; ayak tabanları belirgin genişledi. Kafası ise TERSİNE orantısız büyük kaldı, çünkü cüceleşmede kafatası gövdeden daha yavaş küçülür — yetişkin bir hayvanın bebeksi bir orantısı var. Dişleri aynı yapıda (uzun, düz, birbirine yakın) ama artık kısa, kalınca güdükler gibi. Hortumu da gövdesine oranla uzun kaldı. Azı dişlerinin taç yüksekliği arttı, çünkü yediği şey kaba ve silis yüklü ada bitki örtüsü. Derisi kalın ve kurşuni, toz ve kuru yaprakla kaplı — burada delta çamuru yok. Dik bir dağ yamacında, kısa bacaklarının üstünde sağlam durarak bir çalıyı hortumuyla çekiyor.",
+  "en": "The same Stegodon lineage, but unrecognisable — the first and only resident of a five-phase museum. 200-300 kg: an 88% reduction from its previous form, completed within the first one percent of the phase. The body plan still reads as Stegodon but everything has shrunk. The most striking feature is the proportions: the legs are SHORTER and THICKER relative to the body — built for balance on a steep slope, not for speed — with conspicuously broadened feet for grip on rock. The head, conversely, stayed DISPROPORTIONATELY LARGE, because in dwarfing the skull shrinks more slowly than the body — an adult with almost juvenile proportions. The tusks keep the same form (long, straight, close-set) but now read as short, stubby projections. The trunk also stayed long relative to the body. Molar crown height has increased, because its food is coarse, silica-rich island scrub. The thick slate-grey skin is dusted with dry leaves and soil, no delta mud here. Standing solidly on short legs on a steep mountain slope, pulling at a shrub with its trunk, sea visible behind. Photorealistic wildlife photography, full body three-quarter view.",
+  "negatif": "NOT a normal-sized elephant or Stegodon shrunk uniformly — the head must read OVERSIZED relative to the tiny short-legged body, and the legs must be visibly short and thick, not slender. NOT an African or Asian elephant in any proportion. Do not give it long slender legs or a small head — that would be a scaled miniature, not a true island dwarf. No flat savanna — steep volcanic slope with scrub and rock.",
+  "kaynak": "faz-06.md#§4.3"
  }
 }
