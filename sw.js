@@ -8,7 +8,7 @@
    internet/PC hic gerekmez, tek bir ziyaret her seyi tohumluyor.
    Faz listesi world.json'dan dinamik okunuyor; yeni faz eklendiginde bu
    dosyada degisiklik gerekmez. */
-const AD = 'goc-sim-v11';  // v11: genel denetim -- tur listesi/faz bugu, rotasyonda harita ortalama, popstate dayaniklilik
+const AD = 'goc-sim-v12';  // v12: olu/ulasilamayan kaynakta ag istegi zaman asimiyla onbellege duser -- "yukleniyor" da takilma duzeltmesi
 const ONBELLEK_ONCE = /\.(webp|png|jpg|woff2?)$/i;
 const KABUK = [
   './', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest',
@@ -45,6 +45,17 @@ self.addEventListener('activate', e => e.waitUntil(
     .then(() => self.clients.claim())
 ));
 
+/* Kaynak (ör. gecici tunel) olebilir -- o zaman ag isteği ne temiz hata verir ne de
+   zamaninda doner, DNS/edge seviyesinde asilip kalabilir. Boyle bir durumda sayfa
+   sonsuza dek "yukleniyor" da kalmasin diye ag isteği bir sure sonra iptal edilip
+   onbellege dusuluyor. */
+const AG_ZAMAN_ASIMI_MS = 4000;
+function zamanAsimliFetch(istek, ms) {
+  const denetci = new AbortController();
+  const zt = setTimeout(() => denetci.abort(), ms);
+  return fetch(istek, { signal: denetci.signal }).finally(() => clearTimeout(zt));
+}
+
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   const onbellekOnce = ONBELLEK_ONCE.test(new URL(e.request.url).pathname);
@@ -52,9 +63,9 @@ self.addEventListener('fetch', e => {
     const hit = await c.match(e.request);
     if (onbellekOnce && hit) return hit;
     try {
-      const r = await fetch(e.request);
-      if (r.ok) c.put(e.request, r.clone());
-      return r;
+      const r = await zamanAsimliFetch(e.request, AG_ZAMAN_ASIMI_MS);
+      if (r.ok) { c.put(e.request, r.clone()); return r; }
+      return hit || r;               // sunucu hata dondu (ör. olu tunel) ama onbellek varsa ondan devam
     } catch (err) {
       if (hit) return hit;
       throw err;
