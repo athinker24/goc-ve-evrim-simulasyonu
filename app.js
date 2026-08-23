@@ -6,7 +6,7 @@
 let W = null, SP = null, AP = null;
 const PH = {};                       // faz no -> delta dosyasi
 const S = { faz: 1, katman: 'bolge', ekran: 'harita', bolge: null, tur: null, gorunumFaz: null,
-            arama: '', yolculuk: null, sirala: 'bolge', suz: '' };
+            arama: '', yolculuk: null, sirala: 'bolge', suz: '', kapi: null };
 
 const $ = s => document.querySelector(s);
 const el = (t, c, h) => { const n = document.createElement(t); if (c) n.className = c; if (h != null) n.innerHTML = h; return n; };
@@ -589,6 +589,19 @@ function bolgeAc(bid) {
       const n = bolge(k); if (!n) return;
       const c = el('span', null, k + ' · ' + n.ad);
       c.onclick = () => bolgeAc(k); ks.appendChild(c);
+    });
+    g.appendChild(ks);
+  }
+
+  // bu bolgeye degen tanimli kapilar
+  const bk = W.kapilar.filter(k => k.a === bid || k.b === bid || k.ucuncu === bid);
+  if (bk.length) {
+    const ks = el('div', 'zincir');
+    ks.appendChild(el('span', 'etiketsiz', 'kapılar:'));
+    bk.forEach(k => {
+      const c = el('span', null, (KAPI_KISA[k.id] || k.ad) + (kapiAcik(k, S.faz) ? '' : ' · kapalı'));
+      c.title = k.ad + ' — ' + (TIP_AD[k.tip] || k.tip);
+      c.onclick = () => kapilariAc(k.id); ks.appendChild(c);
     });
     g.appendChild(ks);
   }
@@ -1236,6 +1249,148 @@ function turListesi() {
   g.scrollTop = 0;
 }
 
+/* ============================ KAPI IZGARASI ============================
+   world.kapilar[]'daki 9 kapinin tip/esik/yon/filtre/acik_fazlar alanlari
+   uygulamada hic gorunmuyordu; kapi sadece rota kutusunda bir ad olarak
+   geciyordu. Izgara "hangi kapi ne zaman acikti VE gercekten kullanildi mi"
+   sorusunu tek ekranda cevapliyor -- ikisi ayni sey degil. */
+const TIP_AD = { 'filtre-kopru': 'filtre köprü', sweepstakes: 'sweepstakes rota',
+  koridor: 'koridor', 'filtre-koridor': 'filtre koridor', kapali: 'kapalı' };
+const YON_AD = { cift: 'çift yönlü', 'tek-yonlu-kuzey-guney': 'tek yönlü ↓ kuzey→güney',
+  'asimetrik-15-9': 'asimetrik — 15→9 baskın' };
+const FILTRE_AD = { soguk: 'soğuk', nemli: 'nemli', 'acik-arazi': 'açık arazi',
+  'k3-torpor': 'K3 torpor', 'k3-hortumlu': 'K3 hortumlu', 'k3-timsah': 'K3 timsah',
+  'k1-iklim': 'K1 iklim', 'kuru-step-toleransi': 'kuru step toleransı', nem: 'nem',
+  ortu: 'örtü', d5: 'D5 tutabilirlik', yukseklik: 'yükseklik', 'ucan-yuzen': 'sadece uçan / yüzen' };
+/* izgara satiri dar -- tam adlar sigmiyor */
+const KAPI_KISA = { 'kara-koprusu': '2↔13 köprü', 'guney-bogazi': '9↔15 boğaz',
+  delta: '3/5/7 delta', 'col-kapisi': 'çöl kapısı', 'b10-vadi': '7↔9 kuru vadi',
+  'b8-b9': '8↔9 nem duvarı', 'b11-b14': '11↔14 kıyı', 'b12-b15': '12↔15 duvar', b16: '16 ada' };
+
+const kapiAcik = (k, fz) => k.acik_fazlar === 'hepsi' ? true
+  : (Array.isArray(k.acik_fazlar) ? k.acik_fazlar.indexOf(fz) >= 0 : false);
+
+/** kapiId -> faz -> {gecti:[rota], durdu:[rota]} */
+let KAPI_KUL = null;
+function kapiKullanim() {
+  if (KAPI_KUL) return KAPI_KUL;
+  const m = {};
+  W.fazlar.forEach(f => ((PH[f.no] || {}).rotalar || []).forEach(rt => {
+    const g = (m[rt.kapi] = m[rt.kapi] || {});
+    const c = (g[f.no] = g[f.no] || { gecti: [], durdu: [] });
+    (rt.sonuc === 'durdu' ? c.durdu : c.gecti).push(rt);
+  }));
+  return (KAPI_KUL = m);
+}
+
+function kapilariAc(vurgula) {
+  S.kapi = vurgula || null; ekran('kapilar'); konumIt();
+  $('#baslik-ad').textContent = 'Kapılar';
+  $('#baslik-alt').textContent = W.kapilar.length + ' tanımlı kapı · 12 faz';
+  const g = $('#kapi-govde'); g.innerHTML = '';
+  const kul = kapiKullanim();
+
+  g.appendChild(el('div', 'bos', 'Bir kapının <b>açık</b> olması geçildiği anlamına gelmiyor — '
+    + 'ızgaranın asıl gösterdiği şey bu fark. Boş halka: açıktı, kimse kullanmadı. '
+    + 'Dolu kutu: kaç tür geçti. ✕: kapıya varıp geçemedi.'));
+
+  // ---- ızgara ----
+  const iz = el('div', 'kapi-izgara');
+  const bas = el('div', 'ki-sat ki-bas');
+  bas.appendChild(el('div', 'ki-ad', ''));
+  W.fazlar.forEach(f => {
+    const c = el('div', 'ki-h' + (f.no === S.faz ? ' simdi' : ''), String(f.no));
+    c.title = 'Faz ' + f.no + ' — ' + f.ad;
+    c.onclick = () => { S.faz = f.no; fazSerit(); kapilariAc(S.kapi); };
+    bas.appendChild(c);
+  });
+  iz.appendChild(bas);
+
+  W.kapilar.forEach(k => {
+    const sat = el('div', 'ki-sat' + (S.kapi === k.id ? ' vurgu' : ''));
+    const ad = el('div', 'ki-ad', esc(KAPI_KISA[k.id] || k.ad));
+    ad.title = k.ad; ad.onclick = () => kapiKarti.scrollTo(k.id);
+    sat.appendChild(ad);
+    W.fazlar.forEach(f => {
+      const acik = kapiAcik(k, f.no), u = (kul[k.id] || {})[f.no] || { gecti: [], durdu: [] };
+      const n = u.gecti.length, d = u.durdu.length;
+      // kapali kapida da hareket olabiliyor: mamut Faz 5-6'da kopruyu kullanmadi, YUZDU.
+      // bunu 'kapali' diye yutmak simulasyonun en onemli bulgularindan birini gizlerdi
+      const durum = !acik ? (n || d ? 'asti' : 'kapali') : n ? 'gecis' : d ? 'durdu' : 'bos';
+      const adlar = r2 => r2.map(r => (SP[r.tur] || {}).ad || r.tur).join(', ');
+      // ayni fazda hem gecen hem geçemeyen olabiliyor (Faz 1 delta: 1 gecti, 2 durdu)
+      const c = el('div', 'ki-h ' + durum + (n && d ? ' karisik' : ''), n ? String(n) : d ? '✕' : '');
+      c.title = 'Faz ' + f.no + ' · ' + k.ad + ' — '
+        + (durum === 'kapali' ? 'kapalı'
+          : durum === 'asti' ? 'KAPALIYDI ama geçildi (kapıyı kullanmadan): ' + adlar(u.gecti.concat(u.durdu))
+          : !n && !d ? 'açıktı, kullanılmadı'
+          : [n ? n + ' geçti: ' + adlar(u.gecti) : '', d ? d + ' geçemedi: ' + adlar(u.durdu) : '']
+              .filter(Boolean).join('  ·  '));
+      if (n || d) c.onclick = () => { S.faz = f.no; fazSerit(); kapilariAc(k.id); };
+      sat.appendChild(c);
+    });
+    iz.appendChild(sat);
+  });
+  g.appendChild(iz);
+  g.appendChild(el('div', 'kapi-anahtar',
+    '<span><u class="ka gecis">2</u>geçiş oldu (tür sayısı)</span>'
+    + '<span><u class="ka durdu">✕</u>kapıya vardı, geçemedi</span>'
+    + '<span><u class="ka asti">1</u>kapalıydı — kapıyı kullanmadan geçildi</span>'
+    + '<span><u class="ka gecis karisik">1</u>hem geçen hem geçemeyen var</span>'
+    + '<span><u class="ka bos"></u>açıktı, kullanılmadı</span>'
+    + '<span><u class="ka kapali"></u>kapalı</span>'));
+
+  // ---- kapı künyeleri ----
+  W.kapilar.forEach(k => {
+    const kart = el('div', 'evrim kapi-kart' + (S.kapi === k.id ? ' vurgu' : ''));
+    kart.id = 'kapi-' + k.id;
+    const nerede = 'Bölge ' + k.a + (k.b != null ? ' ↔ ' + k.b : '')
+      + (k.ucuncu != null ? ' (+ ' + k.ucuncu + ')' : '');
+    const toplam = Object.values(kul[k.id] || {}).reduce((s, c) => s + c.gecti.length, 0);
+    const durdu = Object.values(kul[k.id] || {}).reduce((s, c) => s + c.durdu.length, 0);
+    kart.innerHTML = '<div class="bas"><span class="rozet"><b>' + esc(k.ad) + '</b></span>'
+      + '<span class="rozet tip">' + esc(TIP_AD[k.tip] || k.tip) + '</span>'
+      + '<span class="rozet">' + esc(nerede) + '</span>'
+      + (k.yon ? '<span class="rozet">' + esc(YON_AD[k.yon] || k.yon) + '</span>' : '')
+      + (k.esik_m != null ? '<span class="rozet">eşik ' + my2(k.esik_m) + ' m</span>' : '')
+      + '<span class="rozet">' + (k.acik_fazlar === 'hepsi' ? '12 fazda açık'
+          : k.acik_fazlar.length ? 'açık: Faz ' + k.acik_fazlar.join(', ') : 'hiç açılmadı') + '</span>'
+      + '<span class="rozet' + (toplam ? ' olum' : '') + '" style="' + (toplam ? 'border-color:var(--vur2);color:var(--vur3)' : '') + '">'
+          + toplam + ' geçiş' + (durdu ? ' · ' + durdu + ' başarısız' : '') + '</span>'
+      + '</div>'
+      + '<div class="kapi-filtre">' + (k.filtre || []).map(f =>
+          '<span>' + esc(FILTRE_AD[f] || f) + '</span>').join('') + '</div>'
+      + (k.not ? '<p style="margin:8px 0 0;font-size:13.5px">' + md(k.not) + '</p>' : '');
+    // bu kapiyi kullanan turler
+    const gecenler = [];
+    Object.entries(kul[k.id] || {}).forEach(([fz, c]) => {
+      c.gecti.forEach(r => gecenler.push([fz, r, false]));
+      c.durdu.forEach(r => gecenler.push([fz, r, true]));
+    });
+    if (gecenler.length) {
+      const L = el('div', 'kapi-gecen');
+      gecenler.sort((a, b) => a[0] - b[0]).forEach(([fz, r, dur]) => {
+        const st = ROTA_STIL[r.sonuc] || ROTA_STIL.yerlesti;
+        const c = el('button', 'yol-cip' + (dur ? ' basarisiz' : ''),
+          '<i style="background:' + st.renk + '"></i>Faz ' + fz + ' · '
+          + esc((SP[r.tur] || {}).ad || r.tur));
+        c.title = r.sonuc + (r.mod ? ' · ' + r.mod : '');
+        c.onclick = () => turAc(r.tur);
+        L.appendChild(c);
+      });
+      kart.appendChild(L);
+    }
+    g.appendChild(kart);
+  });
+
+  if (vurgula) {
+    const t = $('#kapi-' + vurgula);
+    if (t) requestAnimationFrame(() => t.scrollIntoView({ behavior: 'auto', block: 'start' }));
+  }
+  if (!vurgula) g.scrollTop = 0;
+}
+const kapiKarti = { scrollTo: id => kapilariAc(id) };
+
 /* ============================ ANLATI ============================ */
 async function anlatiAc() {
   ekran('anlati'); konumIt();
@@ -1404,9 +1559,10 @@ function disaAktarTur(id) {
 let geriDondurmede = false;
 function konumIt() {
   if (geriDondurmede) return;
-  const yeni = { ekran: S.ekran, bolge: S.bolge, tur: S.tur };
+  const yeni = { ekran: S.ekran, bolge: S.bolge, tur: S.tur, kapi: S.kapi };
   const eski = history.state;
-  if (eski && eski.ekran === yeni.ekran && eski.bolge === yeni.bolge && eski.tur === yeni.tur)
+  if (eski && eski.ekran === yeni.ekran && eski.bolge === yeni.bolge && eski.tur === yeni.tur
+      && eski.kapi === yeni.kapi)
     history.replaceState(yeni, '');
   else
     history.pushState(yeni, '');
@@ -1421,6 +1577,7 @@ addEventListener('popstate', e => {
     if (st && st.ekran === 'bolge' && st.bolge) bolgeAc(st.bolge);
     else if (st && st.ekran === 'tur' && st.tur) turAc(st.tur);
     else if (st && st.ekran === 'tur') turListesi();
+    else if (st && st.ekran === 'kapilar') kapilariAc(st.kapi);
     else if (st && st.ekran === 'anlati') anlatiAc();
     else { S.bolge = null; S.tur = null; ekran('harita'); ciz(); }
   } finally {
@@ -1431,7 +1588,7 @@ addEventListener('popstate', e => {
 function ekran(ad) {
   S.ekran = ad;
   document.querySelectorAll('.ekran').forEach(e => e.classList.remove('acik'));
-  $('#ekran-' + (ad === 'turler' ? 'tur' : ad)).classList.add('acik');
+  $('#ekran-' + (ad === 'turler' ? 'tur' : ad === 'kapilar' ? 'kapi' : ad)).classList.add('acik');
   $('#geri').hidden = (ad === 'harita');
   $('#katman-dugme').hidden = (ad !== 'harita');
   document.querySelectorAll('#sekmeler button').forEach(b =>
@@ -1508,6 +1665,7 @@ function fazSerit() {
 function fazSec(n) {
   S.faz = n; fazSerit(); $('#rota-etiket').hidden = true;
   if (S.ekran === 'bolge' && S.bolge) bolgeAc(S.bolge);
+  else if (S.ekran === 'kapilar') kapilariAc(S.kapi);
   else if (S.ekran === 'anlati') anlatiAc();
   else if (S.ekran === 'tur' && S.tur) turAc(S.tur);
   else if (S.ekran === 'tur') turListesi();          // tür listesindeyken faz degistirmek haritaya firlatmasin
@@ -1533,6 +1691,7 @@ async function baslat() {
   document.querySelectorAll('#sekmeler button').forEach(b => b.onclick = () => {
     if (b.dataset.ekran === 'harita') { S.bolge = null; S.tur = null; yolculukKapat(); ekran('harita'); konumIt(); ciz(); }
     else if (b.dataset.ekran === 'anlati') anlatiAc();
+    else if (b.dataset.ekran === 'kapilar') kapilariAc();
     else turListesi();
   });
   // updateViaCache:'none' — tarayici sw.js'in KENDISINI onbellekten servis edip

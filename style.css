@@ -193,6 +193,43 @@ h3{font-size:15px;margin:22px 0 8px;color:var(--vur2);
 .rozet.olum{border-color:var(--kir)}
 .rozet.tip{border-color:var(--vur);color:var(--vur3);cursor:help}
 .rozet.devam{border-color:var(--sar);color:var(--sar)}
+
+/* ---------- kapı ızgarası ---------- */
+.kapi-izgara{margin:12px 0 6px;overflow-x:auto}
+.ki-sat{display:flex;gap:2px;align-items:center;margin-bottom:2px;min-width:320px}
+.ki-sat.vurgu .ki-ad{color:var(--vur3)}
+.ki-ad{flex:0 0 96px;font:11px system-ui,sans-serif;color:var(--kag2);cursor:pointer;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:4px}
+.ki-ad:hover{color:var(--vur3)}
+.ki-h{flex:1 1 0;min-width:17px;height:24px;display:flex;align-items:center;justify-content:center;
+  border-radius:4px;font:10.5px system-ui,sans-serif;font-weight:700}
+.ki-bas .ki-h{height:18px;color:var(--sol);font-weight:400;cursor:pointer;background:none}
+.ki-bas .ki-h.simdi{color:var(--vur3);font-weight:700}
+.ki-h.kapali{background:#191d1e}
+.ki-h.bos{background:none;border:1px solid var(--ciz)}
+.ki-h.gecis{background:var(--vur);color:#eaf5f4;cursor:pointer}
+.ki-h.durdu{background:#2b1f1e;border:1px solid var(--kir);color:var(--kir);cursor:pointer}
+.ki-h.asti{background:#191d1e;border:1px dashed var(--vur3);color:var(--vur3);cursor:pointer}
+/* ayni fazda hem gecen hem geçemeyen var — alt cizgi bunu isaretliyor */
+.ki-h.karisik{box-shadow:inset 0 -3px 0 var(--kir)}
+.kapi-anahtar{display:flex;flex-wrap:wrap;gap:12px;margin:2px 0 16px;
+  font:11px system-ui,sans-serif;color:var(--kag2)}
+.kapi-anahtar span{display:flex;align-items:center;gap:5px}
+.kapi-anahtar .ka{width:19px;height:17px;border-radius:4px;display:flex;align-items:center;
+  justify-content:center;font:10px system-ui,sans-serif;font-weight:700;text-decoration:none}
+.kapi-anahtar .ka.gecis{background:var(--vur);color:#eaf5f4}
+.kapi-anahtar .ka.durdu{background:#2b1f1e;border:1px solid var(--kir);color:var(--kir)}
+.kapi-anahtar .ka.asti{background:#191d1e;border:1px dashed var(--vur3);color:var(--vur3)}
+.kapi-anahtar .ka.bos{border:1px solid var(--ciz)}
+.kapi-anahtar .ka.kapali{background:#191d1e}
+.kapi-kart.vurgu{border-color:var(--vur2)}
+.kapi-filtre{display:flex;flex-wrap:wrap;gap:5px;margin-top:2px}
+.kapi-filtre span{background:var(--alt2);border:1px solid var(--ciz2);border-radius:5px;
+  padding:2px 7px;font:10.5px system-ui,sans-serif;color:var(--sar)}
+.kapi-gecen{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.kapi-gecen .yol-cip{background:var(--alt2);border-color:var(--ciz);color:var(--kag2)}
+.kapi-gecen .yol-cip:hover{background:var(--yuz2);border-color:var(--vur)}
+.kapi-gecen .yol-cip.basarisiz{opacity:.62;text-decoration:line-through}
 .evrim .bas{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:9px}
 .basamak{display:flex;gap:9px;padding:7px 0;border-top:1px solid var(--ciz2);font-size:14px}
 .basamak .no{
