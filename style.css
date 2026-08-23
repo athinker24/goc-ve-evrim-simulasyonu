@@ -81,6 +81,9 @@ body{
 #rota-etiket b{color:var(--vur3)}
 #rota-etiket .kapat{float:right;cursor:pointer;color:var(--sol);padding:0 2px;margin:-4px -2px 0 8px}
 
+/* display:flex ID ozgullugunde -- tarayicinin [hidden]{display:none} kuralini ezip
+   seridi kalici gorunur birakiyordu; hidden'i acikca geri kazandirmak gerekiyor */
+#yolculuk-serit[hidden]{display:none}
 #yolculuk-serit{
   position:absolute;left:8px;right:8px;top:8px;z-index:4;
   display:flex;align-items:center;gap:8px;

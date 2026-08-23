@@ -8,7 +8,7 @@
    internet/PC hic gerekmez, tek bir ziyaret her seyi tohumluyor.
    Faz listesi world.json'dan dinamik okunuyor; yeni faz eklendiginde bu
    dosyada degisiklik gerekmez. */
-const AD = 'goc-sim-v18';  // v18: tur listesine siralama+suzgec; yolculuk/refugia duzeltmeleri
+const AD = 'goc-sim-v19';  // v19: yolculuk seridi CSS ozgullugu yuzunden hep gorunuyordu
 const ONBELLEK_ONCE = /\.(webp|png|jpg|woff2?)$/i;
 const KABUK = [
   './', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest',
