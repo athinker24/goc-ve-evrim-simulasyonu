@@ -70,6 +70,8 @@ body{
 }
 .an-r.dolu{background:var(--vur);border-color:var(--vur);color:#eaf5f4}
 .an-r.ev{box-shadow:0 0 0 2px var(--vur2)}
+.an-c{flex:0 0 16px;height:16px;border-radius:50%;border:1.5px solid;display:inline-block}
+.an-c.kesik{border-style:dashed}
 
 #rota-etiket{
   position:absolute;max-width:min(88%,380px);

@@ -157,11 +157,48 @@ function ciz() {
   }
   if (S.bolge) bolgeVurgula(S.bolge);
   rotalariCiz();
+  refugiaCiz();
   bolgeIsaretleri();
 }
 
 /** Her bölgenin merkezine bir rozet: bu fazda kayıt var mı, evrim epizodu var mı.
     Ekran pikseli sabit — yakınlaştırmadan bağımsız okunur kalır. */
+/** Refugia cepleri — buzul sığınakları. Heightmap'ten çıkarıldı (Karar 7).
+    Sadece refugia'nın gerçekten oluştuğu fazlarda (faz.refugia != 'yok') çizilir. */
+const REFUGIA_STIL = {
+  turlesme:   { renk: '#5cc4ba', dolgu: 'rgba(92,196,186,.16)' },   // tür verdi
+  ayrisma:    { renk: '#bda87c', dolgu: 'rgba(189,168,124,.13)' },  // ayrıştı ama birleşti
+  potansiyel: { renk: '#6d7779', dolgu: 'rgba(109,119,121,.10)' },  // hiç ateşlenmedi
+};
+let refugiaEkran = [];
+
+function refugiaCiz() {
+  refugiaEkran = [];
+  const f = faz();
+  if (!f || f.refugia === 'yok') return;
+  const gucluMu = f.refugia === 'guclu' || f.refugia === 'azami';
+  ctx.save();
+  W.dugumler.filter(d => d.tip === 'refugia').forEach(d => {
+    const r = d.refugia || {};
+    // cep ancak izolasyonun basladigi fazdan itibaren anlamli
+    if (r.ilk_faz && S.faz < r.ilk_faz) return;
+    const st = REFUGIA_STIL[r.durum] || REFUGIA_STIL.potansiyel;
+    const [x, y] = m2e(d.x, d.y);
+    const yaric = 7 + Math.sqrt(d.bolge_yuzde || 3) * (gucluMu ? 2.6 : 1.9);
+    refugiaEkran.push({ dugum: d, x: x, y: y, r: yaric + 6 });
+    ctx.beginPath(); ctx.arc(x, y, yaric, 0, 7);
+    ctx.fillStyle = st.dolgu; ctx.fill();
+    ctx.setLineDash(r.durum === 'potansiyel' ? [3, 3] : []);
+    ctx.strokeStyle = st.renk; ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.setLineDash([]);
+    if (r.durum === 'turlesme' && S.faz >= (r.son_faz || 99)) {     // tür verdi -> ic nokta
+      ctx.beginPath(); ctx.arc(x, y, 2.6, 0, 7);
+      ctx.fillStyle = st.renk; ctx.fill();
+    }
+  });
+  ctx.restore();
+}
+
 function bolgeIsaretleri() {
   const P = PH[S.faz] || {}, bd = P.bolgeler || {};
   const evrimli = new Set((P.hucreler || []).filter(h => h.evrim).map(h => h.bolge));
@@ -362,11 +399,19 @@ function yakinlas(k, cx, cy) {
 }
 
 function dokun(px, py) {
-  // önce bölge rozeti mi? (küçük ölçekte maskeye nişan almak zor)
-  for (const m of isaretEkran)
-    if (Math.hypot(px - m.x, py - m.y) < m.r) {
-      $('#rota-etiket').hidden = true; S.bolge = m.id; ciz(); return bolgeAc(m.id);
-    }
+  // bolge rozeti ve refugia cebi ust uste binebiliyor (cep bolge merkezine cok yakin olabilir)
+  // -> sabit oncelik yerine EN YAKIN hedefi sec
+  let en = null;
+  for (const m of isaretEkran) {
+    const d = Math.hypot(px - m.x, py - m.y);
+    if (d < m.r && (!en || d < en.d)) en = { d: d, tip: 'bolge', m: m };
+  }
+  for (const m of refugiaEkran) {
+    const d = Math.hypot(px - m.x, py - m.y);
+    if (d < m.r && (!en || d < en.d)) en = { d: d, tip: 'refugia', m: m };
+  }
+  if (en && en.tip === 'refugia') return refugiaGoster(en.m.dugum, px, py);
+  if (en) { $('#rota-etiket').hidden = true; S.bolge = en.m.id; ciz(); return bolgeAc(en.m.id); }
   // sonra rota mı?
   for (const r of rotalarEkran) {
     let ep = r.noktalar.map(p => m2e(p[0], p[1]));
@@ -387,6 +432,31 @@ function nokUzak(px, py, a, b) {
   let t = L ? ((px - a[0]) * dx + (py - a[1]) * dy) / L : 0;
   t = Math.max(0, Math.min(1, t));
   return Math.hypot(px - (a[0] + t * dx), py - (a[1] + t * dy));
+}
+
+const REFUGIA_AD = { turlesme: 'tür verdi', ayrisma: 'ayrıştı, sonra birleşti', potansiyel: 'hiç ateşlenmedi' };
+
+function refugiaGoster(d, px, py) {
+  const r = d.refugia || {}, b = bolge(d.bolge), n = $('#rota-etiket');
+  const st = REFUGIA_STIL[r.durum] || REFUGIA_STIL.potansiyel;
+  const tur = (r.turler || []).map(t => SP[t] ? SP[t].ad : t).join(', ');
+  n.innerHTML = '<span class="kapat">✕</span><b>' + esc(d.ad) + '</b><br>'
+    + '<span style="color:var(--kag2);font-size:12px">Bölge ' + d.bolge + ' · ' + esc(b ? b.ad : '')
+    + ' · bölgenin %' + esc(d.bolge_yuzde)
+    + ' · <b style="color:' + st.renk + '">' + esc(REFUGIA_AD[r.durum] || r.durum) + '</b></span>'
+    + (tur ? '<div style="margin-top:7px;font-size:13px"><b>İzole kalan:</b> ' + esc(tur)
+        + (r.ilk_faz ? ' · Faz ' + r.ilk_faz + '-' + (r.son_faz || 12) : '') + '</div>' : '')
+    + (r.urun ? '<div style="margin-top:5px;font-size:13px"><b style="color:var(--vur3)">→ '
+        + esc(SP[r.urun] ? SP[r.urun].ad : r.urun) + '</b></div>' : '')
+    + (r.not ? '<div style="margin-top:7px">' + md(r.not) + '</div>' : '')
+    + (r.urun ? '<div style="margin-top:9px"><button class="dug" data-tur="' + esc(r.urun) + '">Tür sayfası ›</button></div>' : '');
+  const rect = tuval.getBoundingClientRect();
+  n.style.left = Math.max(8, Math.min(px - 60, rect.width - 300)) + 'px';
+  n.style.top = Math.max(8, py - 130) + 'px';
+  n.hidden = false;
+  n.querySelector('.kapat').onclick = () => n.hidden = true;
+  const btn = n.querySelector('button');
+  if (btn) btn.onclick = () => { n.hidden = true; turAc(r.urun); };
 }
 
 function rotaGoster(rt, px, py) {
@@ -469,6 +539,28 @@ function bolgeAc(bid) {
     });
   }
 
+
+  // refugia cepleri (buzul siginaklari)
+  const cepler = W.dugumler.filter(d => d.tip === 'refugia' && d.bolge === bid);
+  if (cepler.length && f.refugia !== 'yok') {
+    g.appendChild(el('h3', null, 'Buzul sığınakları (' + cepler.length + ')'));
+    g.appendChild(el('div', 'bos', 'Buzulda orman parçalanır, tür bu ceplere sıkışır. '
+      + 'Cepler yeterince uzun ayrı kalırsa ayrı tür verir. Bu faz: refugia ' + esc(f.refugia) + '.'));
+    cepler.forEach(d => {
+      const r = d.refugia || {}, st = REFUGIA_STIL[r.durum] || REFUGIA_STIL.potansiyel;
+      const tur = (r.turler || []).map(t => SP[t] ? SP[t].ad : t).join(', ');
+      const row = el('div', 'tur-satir',
+        '<span class="nokta" style="background:' + st.renk + '"></span>'
+        + '<span class="ad">' + esc(d.ad)
+        + '<small>' + esc(REFUGIA_AD[r.durum] || r.durum)
+        + (tur ? ' · ' + esc(tur) : '')
+        + (r.urun ? ' → ' + esc(SP[r.urun] ? SP[r.urun].ad : r.urun) : '') + '</small></span>'
+        + '<span class="kut">%' + esc(d.bolge_yuzde) + '</span>');
+      if (r.urun) row.onclick = () => turAc(r.urun);
+      else row.style.cursor = 'default';
+      g.appendChild(row);
+    });
+  }
 
   // besin zinciri
   const tro = (P.trofik || {})[String(bid)];
@@ -595,7 +687,14 @@ function anahtarKur() {
     + '<div class="an-ayrac"></div>'
     + '<div class="an-sat"><u class="an-r dolu">5</u>bu fazda kayıt var</div>'
     + '<div class="an-sat"><u class="an-r">5</u>kayıt yok — duraklama</div>'
-    + '<div class="an-sat"><u class="an-r dolu ev">5</u>evrim epizodu</div>';
+    + '<div class="an-sat"><u class="an-r dolu ev">5</u>evrim epizodu</div>'
+    + '<div class="an-ayrac"></div>'
+    + '<div class="an-sat"><u class="an-c" style="border-color:' + REFUGIA_STIL.turlesme.renk
+      + ';background:' + REFUGIA_STIL.turlesme.dolgu + '"></u>sığınak — tür verdi</div>'
+    + '<div class="an-sat"><u class="an-c" style="border-color:' + REFUGIA_STIL.ayrisma.renk
+      + ';background:' + REFUGIA_STIL.ayrisma.dolgu + '"></u>sığınak — ayrıştı, birleşti</div>'
+    + '<div class="an-sat"><u class="an-c kesik" style="border-color:' + REFUGIA_STIL.potansiyel.renk
+      + ';background:' + REFUGIA_STIL.potansiyel.dolgu + '"></u>sığınak — ateşlenmedi</div>';
 }
 
 const grafAciklama = () => el('div', 'graf-ac', Object.values(KENAR_STIL).map(st =>

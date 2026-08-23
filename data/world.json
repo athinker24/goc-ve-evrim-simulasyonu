@@ -1111,51 +1111,123 @@
   },
   {
    "id": "n-b1-cep-k",
-   "tip": "alt-konum",
-   "x": 600,
-   "y": 1350,
+   "tip": "refugia",
+   "x": 608,
+   "y": 1444,
    "ad": "kuzey vadi cebi",
-   "bolge": 1
+   "bolge": 1,
+   "ort_yukseklik": 51.3,
+   "refugia": {
+    "durum": "turlesme",
+    "turler": [
+     "leptomeryx"
+    ],
+    "ilk_faz": 4,
+    "son_faz": 11,
+    "urun": "leptomeryx-kuzey",
+    "not": "Bölgenin en yüksek ve en izole cebi — arazi verisi bunu bağımsız olarak doğruluyor: üç cebin en küçüğü ve en yükseği. Faz 4'te ayrışma başladı, 41 kyr rejiminde sekiz kez sıfırlandı, Faz 11'de 100 kyr rejiminde kırılma noktasını geçip ayrı tür verdi."
+   },
+   "bolge_yuzde": 2.9
   },
   {
    "id": "n-b1-cep-o",
-   "tip": "alt-konum",
-   "x": 750,
-   "y": 1420,
+   "tip": "refugia",
+   "x": 880,
+   "y": 1488,
    "ad": "orta vadi cebi",
-   "bolge": 1
+   "bolge": 1,
+   "ort_yukseklik": 50.1,
+   "refugia": {
+    "durum": "ayrisma",
+    "turler": [
+     "leptomeryx"
+    ],
+    "ilk_faz": 4,
+    "son_faz": 12,
+    "urun": null,
+    "not": "Her buzulda ayrıştı, her buzularasında komşu ceplerle yeniden melezleşti — yerel form birikti, tür bölünmesi olmadı."
+   },
+   "bolge_yuzde": 3.7
   },
   {
    "id": "n-b1-cep-g",
-   "tip": "alt-konum",
-   "x": 680,
-   "y": 1530,
-   "ad": "güney vadi cebi",
-   "bolge": 1
+   "tip": "refugia",
+   "x": 384,
+   "y": 1624,
+   "ad": "güney ova cebi",
+   "bolge": 1,
+   "ort_yukseklik": 34.1,
+   "refugia": {
+    "durum": "ayrisma",
+    "turler": [
+     "leptomeryx"
+    ],
+    "ilk_faz": 4,
+    "son_faz": 12,
+    "urun": null,
+    "not": "Bölgenin ana batı ovası — üç cebin açık ara en genişi (bölgenin dörtte biri). Geniş olduğu için en az izole olanı; atasal formda kaldı."
+   },
+   "bolge_yuzde": 27.1
   },
   {
    "id": "n-b2-cep-b",
-   "tip": "alt-konum",
-   "x": 760,
-   "y": 1800,
+   "tip": "refugia",
+   "x": 548,
+   "y": 2120,
    "ad": "batı vadi cebi",
-   "bolge": 2
+   "bolge": 2,
+   "ort_yukseklik": 20.9,
+   "refugia": {
+    "durum": "turlesme",
+    "turler": [
+     "proailurus"
+    ],
+    "ilk_faz": 5,
+    "son_faz": 11,
+    "urun": "proailurus-bati",
+    "not": "Deniz etkili, en nemli, en kapalı orman cebi — arazi verisinde de üç cebin en batıdaki ve en küçüğü. Faz 5'te ayrışma başladı; üç buzul boyunca doğu ceplerinden farkı birikip Faz 11'de ayrı tür verdi."
+   },
+   "bolge_yuzde": 1.7
   },
   {
    "id": "n-b2-cep-o",
-   "tip": "alt-konum",
-   "x": 900,
-   "y": 1900,
+   "tip": "refugia",
+   "x": 740,
+   "y": 2064,
    "ad": "orta vadi cebi",
-   "bolge": 2
+   "bolge": 2,
+   "ort_yukseklik": 22.2,
+   "refugia": {
+    "durum": "ayrisma",
+    "turler": [
+     "proailurus"
+    ],
+    "ilk_faz": 5,
+    "son_faz": 12,
+    "urun": null,
+    "not": "Her buzularasında batı ve doğu cepleriyle gen akışı sürdü."
+   },
+   "bolge_yuzde": 3.1
   },
   {
    "id": "n-b2-cep-d",
-   "tip": "alt-konum",
-   "x": 950,
-   "y": 2000,
+   "tip": "refugia",
+   "x": 1032,
+   "y": 2056,
    "ad": "doğu iç cep",
-   "bolge": 2
+   "bolge": 2,
+   "ort_yukseklik": 17.3,
+   "refugia": {
+    "durum": "ayrisma",
+    "turler": [
+     "proailurus"
+    ],
+    "ilk_faz": 5,
+    "son_faz": 12,
+    "urun": null,
+    "not": "BSk step kenarındaki en kurak cep. Atasal formda kaldı."
+   },
+   "bolge_yuzde": 7.1
   },
   {
    "id": "n-b4-kiyi",
@@ -1223,19 +1295,111 @@
   },
   {
    "id": "n-b16-bati",
-   "tip": "alt-konum",
-   "x": 1480,
-   "y": 2150,
+   "tip": "refugia",
+   "x": 1628,
+   "y": 2260,
    "ad": "batı nemli yamaç",
-   "bolge": 16
+   "bolge": 16,
+   "bolge_yuzde": 7.4,
+   "ort_yukseklik": 22.0,
+   "refugia": {
+    "durum": "potansiyel",
+    "turler": [],
+    "ilk_faz": null,
+    "son_faz": null,
+    "urun": null,
+    "not": "Adanın iki yamacı doğal bir refugia çifti (nemli batı / kurak doğu) ve arazi bunu birebir eşit iki cep olarak doğruluyor. Ama ada faunası zaten 50-80 My izole; buzul çevrimleri burada yeni bir bölünme üretmedi — ada kuralı çoktan işlemişti."
+   }
   },
   {
    "id": "n-b16-dogu",
-   "tip": "alt-konum",
-   "x": 1650,
-   "y": 2210,
+   "tip": "refugia",
+   "x": 1808,
+   "y": 2336,
    "ad": "doğu kurak yamaç",
-   "bolge": 16
+   "bolge": 16,
+   "bolge_yuzde": 7.4,
+   "ort_yukseklik": 23.9,
+   "refugia": {
+    "durum": "potansiyel",
+    "turler": [],
+    "ilk_faz": null,
+    "son_faz": null,
+    "urun": null,
+    "not": "Ateşlenmedi — aynı sebeple."
+   }
+  },
+  {
+   "id": "n-b13-cep-b",
+   "tip": "refugia",
+   "x": 396,
+   "y": 2256,
+   "ad": "batı vadi cebi",
+   "bolge": 13,
+   "ort_yukseklik": 25.1,
+   "refugia": {
+    "durum": "potansiyel",
+    "turler": [],
+    "ilk_faz": null,
+    "son_faz": null,
+    "urun": null,
+    "not": "Kural kitabı Bölge 13'ü refugia adayı listelemişti (yarımada + dağ) ve arazi de uygun: iki neredeyse eşit cep. Ama on iki faz boyunca hiçbir tür burada izole kalmadı — bölgeye gelenlerin hepsi açık araziye uyarlanmış göçmenlerdi, orman uzmanı yoktu."
+   },
+   "bolge_yuzde": 8.3
+  },
+  {
+   "id": "n-b13-cep-d",
+   "tip": "refugia",
+   "x": 836,
+   "y": 2300,
+   "ad": "doğu vadi cebi",
+   "bolge": 13,
+   "ort_yukseklik": 32.7,
+   "refugia": {
+    "durum": "potansiyel",
+    "turler": [],
+    "ilk_faz": null,
+    "son_faz": null,
+    "urun": null,
+    "not": "Ateşlenmedi — aynı sebeple."
+   },
+   "bolge_yuzde": 8.3
+  },
+  {
+   "id": "n-b14-cep-g",
+   "tip": "refugia",
+   "x": 928,
+   "y": 3408,
+   "ad": "güney orman cebi",
+   "bolge": 14,
+   "ort_yukseklik": 23.6,
+   "refugia": {
+    "durum": "potansiyel",
+    "turler": [],
+    "ilk_faz": null,
+    "son_faz": null,
+    "urun": null,
+    "not": "Ateşlenmedi — aynı sebeple."
+   },
+   "bolge_yuzde": 17.6
+  },
+  {
+   "id": "n-b14-cep-k",
+   "tip": "refugia",
+   "x": 548,
+   "y": 3140,
+   "ad": "kuzey orman cebi",
+   "bolge": 14,
+   "ort_yukseklik": 24.2,
+   "refugia": {
+    "durum": "potansiyel",
+    "turler": [],
+    "ilk_faz": null,
+    "son_faz": null,
+    "urun": null,
+    "not": "Bölge 14 refugia adayıydı (dağ duvarı önü) ama on iki fazın en stabil iklimine sahipti — tam bu yüzden orman hiç parçalanmadı. Refugia için önce ormanın bölünmesi gerekiyor."
+   },
+   "bolge_yuzde": 8.8
   }
  ]
 }
