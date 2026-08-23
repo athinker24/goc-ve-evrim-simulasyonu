@@ -108,8 +108,22 @@ body{
 #alt{flex:0 0 auto;background:var(--alt2);border-top:1px solid var(--ciz2);z-index:5}
 #faz-bilgi{
   display:flex;gap:9px;align-items:baseline;padding:8px 14px 3px;
-  font:12px/1 system-ui,sans-serif;color:var(--kag2);
+  font:12px/1 system-ui,sans-serif;color:var(--kag2);cursor:pointer;
 }
+#kunye-ok{color:var(--vur2);font-size:11px}
+
+/* fazın iklim künyesi — alt şeritten açılır, anlatı sayfasında kart olarak durur */
+#faz-kunye{border-bottom:1px solid var(--ciz2);padding:11px 14px;background:var(--alt)}
+.fk-kart{background:var(--yuz);border:1px solid var(--ciz2);border-radius:9px;padding:12px;margin:0 0 16px}
+.fk-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:3px 18px}
+.fk-sat{display:flex;gap:8px;align-items:baseline;font:12px system-ui,sans-serif;
+  border-bottom:1px solid var(--ciz2);padding:4px 0}
+.fk-sat b{flex:0 0 84px;color:var(--sol);font-weight:400;text-transform:uppercase;
+  font-size:10px;letter-spacing:.4px}
+.fk-sat span{color:var(--kag)}
+.fk-sat .acik{color:var(--vur3);font-weight:600}
+.fk-sat .kapali{color:var(--sol)}
+.fk-iklim{margin:9px 0 0;font:12.5px/1.5 system-ui,sans-serif;color:var(--kag2)}
 #faz-no{color:var(--vur2);font-weight:600}
 #faz-ad{color:var(--kag);flex:1;font-family:ui-serif,Georgia,serif;font-size:13px}
 #faz-serit{display:flex;gap:3px;padding:2px 12px 8px}
@@ -174,6 +188,11 @@ h3{font-size:15px;margin:22px 0 8px;color:var(--vur2);
 .d-gecici{background:var(--ciz)} .d-sondu{background:var(--kir)}
 
 .evrim{background:var(--yuz);border:1px solid var(--ciz2);border-radius:9px;padding:12px;margin:10px 0}
+.evrim.sonme{background:#1e1a19;border-color:var(--kir)}
+.rozet.olum,.rozet .olum{color:var(--kir);font-weight:600}
+.rozet.olum{border-color:var(--kir)}
+.rozet.tip{border-color:var(--vur);color:var(--vur3);cursor:help}
+.rozet.devam{border-color:var(--sar);color:var(--sar)}
 .evrim .bas{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:9px}
 .basamak{display:flex;gap:9px;padding:7px 0;border-top:1px solid var(--ciz2);font-size:14px}
 .basamak .no{

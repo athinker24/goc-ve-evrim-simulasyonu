@@ -927,17 +927,19 @@ function turAc(id) {
   tl.style.cssText = 'display:flex;gap:3px;margin:4px 0 10px';
   const aktifStil = 'outline:2px solid var(--vur3);outline-offset:1px';
   W.fazlar.forEach(f => {
-    const hs = hucreler(id, f.no);
+    const hs = hucreler(id, f.no), sn = sonmeler(id, f.no);
     const dolu = hs.some(h => h.evrim);
     const yok = !dolu && hs.some(h => h.degisim_yok);
     const c = el('div', null, String(f.no));
     c.dataset.faz = f.no;
     c.style.cssText = 'flex:1;text-align:center;padding:7px 0;border-radius:6px;font:11px system-ui,sans-serif;cursor:pointer;'
-      + (dolu ? 'background:var(--vur);color:#eaf5f4;font-weight:700'
+      + (sn.length ? 'background:var(--kir);color:#f6eceb;font-weight:700'
+        : dolu ? 'background:var(--vur);color:#eaf5f4;font-weight:700'
         : yok ? 'background:var(--yuz);color:var(--kag2);border:1px dashed var(--ciz)'
         : 'background:var(--alt2);color:var(--sol)')
       + (f.no === S.faz ? ';' + aktifStil : '');
-    c.title = (dolu ? 'evrim epizodu' : (yok ? 'değişim yok — gerekçeli' : 'kayıt yok'))
+    c.title = (sn.length ? 'söndü — Bölge ' + sn.map(x => x.bolge).join(', ') + (dolu ? ' · evrim epizodu' : '')
+        : dolu ? 'evrim epizodu' : (yok ? 'değişim yok — gerekçeli' : 'kayıt yok'))
       + (hs.length > 1 ? ' · ' + hs.length + ' bölgede kayıt' : '');
     c.onclick = () => {
       S.faz = f.no; fazSerit();
@@ -952,17 +954,23 @@ function turAc(id) {
   g.appendChild(el('div', 'bos', 'Dolu hücre = evrim epizodu. Boş hücreler bir eksiklik değil: '
     + 'duraklama bu simülasyonun ana bulgusu.'));
 
-  // epizotlar
-  W.fazlar.forEach(f => hucreler(id, f.no).forEach(h => {
-    let kart;
-    if (h.evrim) kart = epizotKarti(h, f);
-    else if (h.degisim_yok) kart = el('div', 'evrim',
-      '<div class="bas"><span class="rozet"><b>Faz ' + f.no + '</b> Bölge ' + h.bolge + '</span>'
-      + '<span class="rozet">değişim yok</span></div><p style="margin:0;font-size:14px">'
-      + md(h.degisim_yok.gerekce) + '</p><span class="kay" style="display:block;margin-top:7px;font:10px system-ui;color:var(--sol)">'
-      + esc(h.degisim_yok.kural) + '</span>');
-    if (kart) { kart.dataset.epizotFaz = f.no; g.appendChild(kart); }
-  }));
+  // epizotlar + sönme kayıtları, faz sırasında iç içe
+  W.fazlar.forEach(f => {
+    hucreler(id, f.no).forEach(h => {
+      let kart;
+      if (h.evrim) kart = epizotKarti(h, f);
+      else if (h.degisim_yok) kart = el('div', 'evrim',
+        '<div class="bas"><span class="rozet"><b>Faz ' + f.no + '</b> Bölge ' + h.bolge + '</span>'
+        + '<span class="rozet">değişim yok</span></div><p style="margin:0;font-size:14px">'
+        + md(h.degisim_yok.gerekce) + '</p><span class="kay" style="display:block;margin-top:7px;font:10px system-ui;color:var(--sol)">'
+        + esc(h.degisim_yok.kural) + '</span>');
+      if (kart) { kart.dataset.epizotFaz = f.no; g.appendChild(kart); }
+    });
+    sonmeler(id, f.no).forEach(s => {
+      const kart = el('div', 'evrim sonme', sonmeKartHtml(s, f.no));
+      kart.dataset.epizotFaz = f.no; g.appendChild(kart);
+    });
+  });
 
   // görünüm zinciri
   const zin = gorunumZinciri(id);
@@ -1010,10 +1018,41 @@ function turAc(id) {
   g.scrollTop = 0;
 }
 
+/** Bir türün bir fazdaki sönme kayıtları (bölge düzeyinde — CLAUDE.md, Faz 12 düzeltmesi). */
+const sonmeler = (tur, fz) => ((PH[fz] || {}).sondu || []).filter(s => s.tur === tur);
+
+function sonmeKartHtml(s, fazNo) {
+  const kalan = roster(fazNo)[s.tur] || [];          // sönmeden SONRA nerede yaşıyor
+  const b = bolge(s.bolge);
+  return '<div class="bas"><span class="rozet"><b>Faz ' + fazNo + '</b> Bölge ' + s.bolge
+    + ' · ' + esc(b ? b.ad : '') + '</span>'
+    + '<span class="rozet olum">söndü</span>'
+    + '<span class="rozet">' + (kalan.length
+        ? 'yerel kayıp — kalan: B' + kalan.join(', B')
+        : '<b class="olum">tür düzeyinde yok oluş</b>') + '</span></div>'
+    + (s.sebep ? '<p style="margin:0;font-size:14px">' + md(s.sebep) + '</p>' : '');
+}
+
+/* Kural kitabı Bölüm 5.1'in evrim tetikleyici sınıfları — 86 epizodun tamamında kayıtlı. */
+const EPIZOT_AD = {
+  B1: ['B1 yeni ortam', 'B1 — yeni fiziksel ortam: farklı iklim, arazi, örtü'],
+  B2: ['B2 yeni rakip', 'B2 — yeni rakip: bir tür geldi, aynı nişi hedefliyor'],
+  B3: ['B3 yırtıcı değişimi', 'B3 — yeni yırtıcı ya da yırtıcı kaybı: apex değişti'],
+  B4: ['B4 baskı kalktı', 'B4 — baskı kalkması: rakip ya da yırtıcı yok, kaynak serbest'],
+  'türleşme': ['türleşme', 'İzolasyon sayacı doldu — ayrı tür'],
+};
+
 function epizotKarti(h, f) {
   const e = h.evrim, b = bolge(h.bolge);
+  const tipler = e.epizot_tipi == null ? []
+    : (Array.isArray(e.epizot_tipi) ? e.epizot_tipi : [e.epizot_tipi]);
+  const devamFaz = e.devam ? (String(e.devam).match(/\d+/) || [])[0] : null;
   let s = '<div class="bas"><span class="rozet"><b>Faz ' + f.no + '</b> ' + esc(f.ad) + '</span>'
     + '<span class="rozet">Bölge ' + h.bolge + ' · ' + esc(b ? b.ad : '') + '</span>'
+    + tipler.map(t => '<span class="rozet tip" title="' + esc((EPIZOT_AD[t] || [])[1] || t) + '">'
+        + esc((EPIZOT_AD[t] || [])[0] || t) + '</span>').join('')
+    // ek yerine duz yazim: Turkce iyelik eki sayinin okunusuna gore degisiyor (1'in, 2'nin, 3'un)
+    + (devamFaz ? '<span class="rozet devam">↩ devamı — Faz ' + Number(devamFaz) + '</span>' : '')
     + (e.tetikleyici || []).map(t => '<span class="rozet"><b>' + esc(t) + '</b></span>').join('')
     + (e.mod ? '<span class="rozet">' + esc(e.mod) + '</span>' : '')
     + (e.baski ? '<span class="rozet">baskı: ' + esc(e.baski) + '</span>' : '')
@@ -1204,10 +1243,12 @@ async function anlatiAc() {
   $('#baslik-ad').textContent = 'Faz ' + f.no + ' — ' + f.ad;
   $('#baslik-alt').textContent = my(f.bas_my) + ' → ' + my(f.bit_my) + ' My · Perde ' + f.perde;
   const g = $('#anlati-govde'); g.innerHTML = '<div class="bos">yükleniyor…</div>';
+  const kunye = '<div class="fk-kart">' + fazKunyeHtml(f) + '</div>';
   try {
     const r = await fetch(f.anlati);
-    g.innerHTML = r.ok ? md(await r.text(), true) : '<div class="bos">Anlatı dosyası bulunamadı: ' + esc(f.anlati) + '</div>';
-  } catch (e) { g.innerHTML = '<div class="bos">Anlatı yüklenemedi.</div>'; }
+    g.innerHTML = kunye + (r.ok ? md(await r.text(), true)
+      : '<div class="bos">Anlatı dosyası bulunamadı: ' + esc(f.anlati) + '</div>');
+  } catch (e) { g.innerHTML = kunye + '<div class="bos">Anlatı yüklenemedi.</div>'; }
   g.scrollTop = 0;
 }
 
@@ -1345,6 +1386,13 @@ function disaAktarTur(id) {
       if (h.evrim.besin_zinciri_etkisi) o += '  ≈ Besin zinciri: ' + h.evrim.besin_zinciri_etkisi.replace(/\*\*/g, '') + '\n';
     } else if (h.degisim_yok) o += '  DEĞİŞİM YOK — ' + h.degisim_yok.gerekce.replace(/\*\*/g, '') + '\n';
   }));
+  W.fazlar.forEach(f => sonmeler(id, f.no).forEach(s => {
+    const kalan = roster(f.no)[id] || [];
+    o += '\n[ FAZ ' + f.no + ' · Bölge ' + s.bolge + ' — SÖNDÜ ]\n'
+      + '  ' + (kalan.length ? 'Yerel kayıp — kalan bölgeler: ' + kalan.join(', ')
+                             : 'TÜR DÜZEYİNDE YOK OLUŞ — hiçbir bölgede kalmadı') + '\n'
+      + (s.sebep ? '  ' + s.sebep.replace(/\*\*/g, '').replace(/`/g, '') + '\n' : '');
+  }));
   indir(id.replace(/[^a-zA-Z0-9-]/g, '_') + '_tum_fazlar.txt', o);
 }
 
@@ -1393,6 +1441,55 @@ function ekran(ad) {
 }
 const katmanAdi = () => W.harita.katmanlar[S.katman].ad;
 
+/* ---------- fazın iklim künyesi ----------
+   world.json'daki faz alanlarının (ritim, buzul_kyr, ds_m, kopru_nabiz,
+   col_kapisi_acilma, refugia, b4_ee, alt_perde) tamamı doluydu ama hiçbiri
+   ekranda görünmüyordu: uygulama "kim nerede"yi anlatıp "neden şimdi"yi
+   atlıyordu. Kural kitabının tamamı bu saatin üstüne kurulu. */
+const RITIM_AD = {
+  stabil: 'stabil — buzul çevrimi yok', gecis: 'geçiş — ilk buz',
+  '41kyr': '41 bin yıl (eğiklik)', MPT: 'MPT — ritim uzuyor',
+  '100kyr': '100 bin yıl (eksantriklik)',
+};
+const REFUGIA_SEVIYE = { yok: 'yok', zayif: 'zayıf', baslar: 'başlıyor',
+  duzenli: 'düzenli', guclu: 'güçlü', azami: 'azami' };
+const ALT_PERDE_AD = { su: 'su perdesi', kara: 'kara perdesi' };
+const isaretli = n => (n > 0 ? '+' : '') + my2(n);
+const my2 = n => String(n).replace('-', '−');
+
+function fazKunyeHtml(f) {
+  const kn = f.kopru_nabiz || {};
+  const sat = (k, v, vurgu) => '<div class="fk-sat"><b>' + k + '</b><span'
+    + (vurgu ? ' class="' + vurgu + '"' : '') + '>' + v + '</span></div>';
+  return '<div class="fk-izgara">'
+    + sat('perde', 'Perde ' + f.perde + (f.alt_perde ? ' · ' + ALT_PERDE_AD[f.alt_perde] : ''))
+    + sat('ritim', esc(RITIM_AD[f.ritim] || f.ritim || '—'))
+    + sat('buzul', f.buzul_kyr ? f.buzul_kyr[0] + '-' + f.buzul_kyr[1] + ' bin yıl' : '—')
+    + sat('deniz sev.', f.ds_m ? isaretli(f.ds_m[0]) + ' → ' + isaretli(f.ds_m[1]) + ' m' : '—')
+    + sat('kara köprüsü', f.kopru_esik_ustu_m == null ? 'kapalı'
+        : 'AÇIK · eşik üstü ' + f.kopru_esik_ustu_m + ' m'
+          + (kn.adet ? ' · ' + kn.adet + ' nabız × ' + kn.uzunluk_kyr + ' bin yıl' : ''),
+        f.kopru_esik_ustu_m == null ? 'kapali' : 'acik')
+    + sat('çöl kapısı', f.col_kapisi_acilma != null
+        ? 'faz boyunca ' + f.col_kapisi_acilma + ' kez açılır' : '—')
+    + sat('refugia', esc(REFUGIA_SEVIYE[f.refugia] || f.refugia || '—'))
+    + sat('Bölge 4 EE', f.b4_ee ? f.b4_ee[0] + '-' + f.b4_ee[1] + ' (ters yönlü bölge)' : '—')
+    + '</div>'
+    + (f.iklim ? '<p class="fk-iklim">' + md(f.iklim) + '</p>' : '');
+}
+
+function fazKunyeGuncelle() {
+  const n = $('#faz-kunye'); if (!n) return;
+  n.innerHTML = fazKunyeHtml(faz());
+}
+function fazKunyeAcKapa() {
+  const n = $('#faz-kunye');
+  n.hidden = !n.hidden;
+  $('#kunye-ok').textContent = n.hidden ? '▾' : '▴';
+  if (!n.hidden) fazKunyeGuncelle();
+  if (S.ekran === 'harita') requestAnimationFrame(boyutla);   // tuval boyu degisti
+}
+
 function fazSerit() {
   const c = $('#faz-serit'); c.innerHTML = '';
   W.fazlar.forEach(f => {
@@ -1406,6 +1503,7 @@ function fazSerit() {
   $('#faz-no').textContent = 'Faz ' + f.no;
   $('#faz-ad').textContent = f.ad;
   $('#faz-my').textContent = my(f.bas_my) + ' → ' + my(f.bit_my) + ' My';
+  if (!$('#faz-kunye').hidden) fazKunyeGuncelle();
 }
 function fazSec(n) {
   S.faz = n; fazSerit(); $('#rota-etiket').hidden = true;
@@ -1431,6 +1529,7 @@ async function baslat() {
     ciz();
   };
   $('#yolculuk-kapat').onclick = yolculukKapat;
+  $('#faz-bilgi').onclick = fazKunyeAcKapa;
   document.querySelectorAll('#sekmeler button').forEach(b => b.onclick = () => {
     if (b.dataset.ekran === 'harita') { S.bolge = null; S.tur = null; yolculukKapat(); ekran('harita'); konumIt(); ciz(); }
     else if (b.dataset.ekran === 'anlati') anlatiAc();
