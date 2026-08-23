@@ -5,7 +5,8 @@
 
 let W = null, SP = null, AP = null;
 const PH = {};                       // faz no -> delta dosyasi
-const S = { faz: 1, katman: 'bolge', ekran: 'harita', bolge: null, tur: null, gorunumFaz: null, arama: '', yolculuk: null };
+const S = { faz: 1, katman: 'bolge', ekran: 'harita', bolge: null, tur: null, gorunumFaz: null,
+            arama: '', yolculuk: null, sirala: 'bolge', suz: '' };
 
 const $ = s => document.querySelector(s);
 const el = (t, c, h) => { const n = document.createElement(t); if (c) n.className = c; if (h != null) n.innerHTML = h; return n; };
@@ -285,8 +286,10 @@ function turYolculugu(tur) {
 function yolculukAc(tur) {
   S.yolculuk = tur;
   $('#rota-etiket').hidden = true;
-  const s = SP[tur], adet = turYolculugu(tur).length;
-  $('#yolculuk-ad').textContent = (s ? s.ad : tur) + ' — ' + adet + ' fazlık yolculuk';
+  const s = SP[tur], yol = turYolculugu(tur);
+  const fazlar = [...new Set(yol.map(x => x.faz))];        // ayni fazda iki hareket olabilir
+  $('#yolculuk-ad').textContent = (s ? s.ad : tur) + ' — ' + yol.length + ' hareket · Faz '
+    + fazlar[0] + (fazlar.length > 1 ? '–' + fazlar[fazlar.length - 1] : '');
   $('#yolculuk-serit').hidden = false;
   ekran('harita'); konumIt(); ciz();
 }
@@ -317,7 +320,11 @@ function rotalariCiz() {
     const pts = (rt.yol || []).map(dugum).filter(Boolean).map(d => [d.x, d.y]);
     if (pts.length < 2) return;
     const k = anahtar(rt); sira[k] = (sira[k] || 0) + 1;
-    const kay = (sira[k] - 1 - (adet[k] - 1) / 2) * 13;      // dik kaydirma, ekran pikseli
+    // dik kaydirma yonu cizim yonunden hesaplaniyor -- ayni cifti TERS yonde kullanan
+    // rota (5->3 ile 3->5) ayni tarafa dusup ust uste biniyordu; sirali anahtara gore
+    // ters olanin kaydirmasi da tersleniyor
+    const yl = rt.yol || [], ters = yl[0] > yl[yl.length - 1];
+    const kay = (sira[k] - 1 - (adet[k] - 1) / 2) * 13 * (ters ? -1 : 1);   // ekran pikseli
     rotalarEkran.push({ rota: rt, faz: f, noktalar: pts, kay: kay });
     const st = ROTA_STIL[rt.sonuc] || ROTA_STIL.yerlesti;
     let ep = pts.map(p => m2e(p[0], p[1]));
@@ -594,7 +601,9 @@ function bolgeAc(bid) {
 
 
   // refugia cepleri (buzul siginaklari)
-  const cepler = W.dugumler.filter(d => d.tip === 'refugia' && d.bolge === bid);
+  // haritayla ayni kural: cep ancak izolasyonun basladigi fazdan itibaren gosterilir
+  const cepler = W.dugumler.filter(d => d.tip === 'refugia' && d.bolge === bid
+    && !((d.refugia || {}).ilk_faz > S.faz));
   if (cepler.length && f.refugia !== 'yok') {
     g.appendChild(el('h3', null, 'Buzul sığınakları (' + cepler.length + ')'));
     g.appendChild(el('div', 'bos', 'Buzulda orman parçalanır, tür bu ceplere sıkışır. '
@@ -636,9 +645,8 @@ function bolgeAc(bid) {
 
   // tür listesi
   g.appendChild(el('h3', null, 'Türler (' + turler.length + ')'));
-  const sira = ['cok-buyuk-otobur','buyuk-otobur','kucuk-otobur','primat','kucuk-etobur',
-                'dominant-etobur','buyuk-kus','taban-kus','surungen'];
-  turler.sort((a, c) => (sira.indexOf(SP[a].kademe) - sira.indexOf(SP[c].kademe)) || SP[a].ad.localeCompare(SP[c].ad, 'tr'));
+  turler.sort((a, c) => (KADEME_SIRA.indexOf(SP[a].kademe) - KADEME_SIRA.indexOf(SP[c].kademe))
+    || SP[a].ad.localeCompare(SP[c].ad, 'tr'));
   turler.forEach(id => {
     const s = SP[id], h = hucre(id, S.faz, bid);
     const d = h ? (h.durum || 'yerlesik') : 'yerlesik';
@@ -1019,47 +1027,149 @@ function gorunumHtml(k, v) {
 }
 
 /* ============================ TÜR LİSTESİ ============================ */
+const KADEME_SIRA = ['cok-buyuk-otobur','buyuk-otobur','kucuk-otobur','primat','kucuk-etobur',
+                     'dominant-etobur','buyuk-kus','taban-kus','surungen'];
+const KADEME_AD = {
+  'cok-buyuk-otobur':'Çok büyük otoburlar', 'buyuk-otobur':'Büyük otoburlar',
+  'kucuk-otobur':'Küçük otoburlar', primat:'Primatlar', 'kucuk-etobur':'Küçük etoburlar',
+  'dominant-etobur':'Dominant etoburlar', 'buyuk-kus':'Büyük kuşlar',
+  'taban-kus':'Taban kuşları', surungen:'Sürüngenler'
+};
+/* Kademe zaten sinifi tasiyor -- ayri bir taksonomi alanina gerek yok. */
+const sinif = s => s.kademe === 'surungen' ? 'surungen' : (/-kus$/.test(s.kademe) ? 'kus' : 'memeli');
+
+/** Tür başına göç (rota) ve evrim epizodu sayıları — bir kez sayılıp saklanır. */
+let SAYAC = null;
+function sayaclar() {
+  if (SAYAC) return SAYAC;
+  const goc = {}, evrim = {};
+  W.fazlar.forEach(f => {
+    const P = PH[f.no]; if (!P) return;
+    (P.rotalar || []).forEach(r => goc[r.tur] = (goc[r.tur] || 0) + 1);
+    (P.hucreler || []).forEach(h => { if (h.evrim) evrim[h.tur] = (evrim[h.tur] || 0) + 1; });
+  });
+  return (SAYAC = { goc: goc, evrim: evrim });
+}
+/** Bir fazda hangi tür hangi bölgelerde yaşıyor. mevcut() 16 bölge için pahalı — faz başına önbellek. */
+const ROSTER = {};
+function roster(fz) {
+  if (ROSTER[fz]) return ROSTER[fz];
+  const m = {};
+  W.bolgeler.forEach(b => mevcut(b.id, fz).forEach(id => (m[id] = m[id] || []).push(b.id)));
+  return (ROSTER[fz] = m);
+}
+
+const SUZGEC = {
+  '':       ['Tümü',                      () => true],
+  memeli:   ['Memeliler',                 s => sinif(s) === 'memeli'],
+  kus:      ['Kuşlar',                    s => sinif(s) === 'kus'],
+  surungen: ['Sürüngenler',               s => sinif(s) === 'surungen'],
+  otobur:   ['Otoburlar',                 s => /otobur$/.test(s.kademe)],
+  etobur:   ['Etoburlar',                 s => /etobur$/.test(s.kademe)],
+  primat:   ['Primatlar',                 s => s.kademe === 'primat'],
+  gocmen:   ['Göç etmiş olanlar',         (s, id) => (sayaclar().goc[id] || 0) > 0],
+  evrimli:  ['Evrim geçirmiş olanlar',    (s, id) => (sayaclar().evrim[id] || 0) > 0],
+  yeni:     ['Sonradan türeyenler',       s => !!s.ata],
+  yasayan:  ['Bu fazda yaşayanlar',       (s, id) => !!roster(S.faz)[id]],
+  yiten:    ['Bu fazda olmayanlar',       (s, id) => !roster(S.faz)[id]],
+};
+const SIRALAMA = {
+  bolge:   'Köken bölgesine göre',
+  goc:     'En çok göç eden',
+  degisim: 'En çok değişim yaşayan',
+  kademe:  'Kademeye göre (otobur → etobur)',
+  kutle:   'Kütleye göre (ağır → hafif)',
+  ad:      'Ada göre (A→Z)',
+};
+
 function turListesi() {
   S.tur = null; ekran('tur'); konumIt();
   $('#baslik-ad').textContent = 'Türler';
-  $('#baslik-alt').textContent = Object.keys(SP).length + ' tür · Faz ' + S.faz;
   const g = $('#tur-govde'); g.innerHTML = '';
 
   const ara = el('input', 'ara');
   ara.type = 'search'; ara.placeholder = 'tür, şablon veya aile ara…';
   ara.value = S.arama || '';
+
+  const kutu = el('div', 'suzgec');
+  const sec = (etiket, secenekler, deger) => {
+    const w = el('label', null, '<span>' + etiket + '</span>');
+    const s = el('select');
+    for (const [k, v] of Object.entries(secenekler)) {
+      const o = el('option', null, esc(Array.isArray(v) ? v[0] : v));
+      o.value = k; if (k === deger) o.selected = true;
+      s.appendChild(o);
+    }
+    w.appendChild(s); kutu.appendChild(w); return s;
+  };
+  const sSira = sec('sırala', SIRALAMA, S.sirala || 'bolge');
+  const sSuz  = sec('süz',    SUZGEC,   S.suz || '');
+
   const liste = el('div', null, '');
-  g.append(ara, liste);
+  g.append(ara, kutu, liste);
+
+  const adSirasi = (a, c) => SP[a].ad.localeCompare(SP[c].ad, 'tr');
 
   const ciz2 = () => {
     const q = (S.arama || '').toLocaleLowerCase('tr').trim();
+    const sr = S.sirala || 'bolge', sz = SUZGEC[S.suz || ''] || SUZGEC[''];
+    const say = sayaclar(), yer = roster(S.faz);
     liste.innerHTML = '';
-    const uy = ([id, s]) => !q || (s.ad + ' ' + s.sablon + ' ' + s.aile + ' ' + s.kademe)
-      .toLocaleLowerCase('tr').includes(q);
-    const gruplar = {};
-    Object.entries(SP).filter(uy).forEach(([id, s]) =>
-      (gruplar[s.koken_bolge] = gruplar[s.koken_bolge] || []).push(id));
-    const bidler = Object.keys(gruplar).map(Number).sort((a, b) => a - b);
-    if (!bidler.length) { liste.appendChild(el('div', 'bos', 'Eşleşen tür yok.')); return; }
-    let n = 0;
-    bidler.forEach(bid => {
-      const b = bolge(bid);
-      liste.appendChild(el('h3', null, 'Bölge ' + bid + ' — ' + (b ? b.ad : '')));
-      const rost = mevcut(bid, S.faz);                 // tur basina degil, bolge basina bir kez
-      gruplar[bid].sort((a, c) => SP[a].ad.localeCompare(SP[c].ad, 'tr')).forEach(id => {
-        const s = SP[id]; n++;
-        const varMi = rost.has(id);
+
+    const idler = Object.keys(SP).filter(id => {
+      const s = SP[id];
+      if (q && !(s.ad + ' ' + s.sablon + ' ' + s.aile + ' ' + s.kademe)
+        .toLocaleLowerCase('tr').includes(q)) return false;
+      return sz[1](s, id);
+    });
+
+    // gruplama: sadece bolge/kademe sıralamasında başlıklı, ötekilerde tek düz liste
+    let gruplar;
+    if (sr === 'bolge' || sr === 'kademe') {
+      const anah = sr === 'bolge' ? (id => SP[id].koken_bolge) : (id => SP[id].kademe);
+      const gr = {};
+      idler.forEach(id => (gr[anah(id)] = gr[anah(id)] || []).push(id));
+      const sirali = sr === 'bolge'
+        ? Object.keys(gr).map(Number).sort((a, b) => a - b)
+        : KADEME_SIRA.filter(k => gr[k]);
+      gruplar = sirali.map(k => ({
+        baslik: sr === 'bolge' ? 'Bölge ' + k + ' — ' + ((bolge(k) || {}).ad || '') : KADEME_AD[k] || k,
+        idler: gr[k].sort(adSirasi)
+      }));
+    } else {
+      const puan = { goc: id => say.goc[id] || 0, degisim: id => say.evrim[id] || 0,
+                     kutle: id => (SP[id].kutle_kg[0] + SP[id].kutle_kg[1]) / 2 }[sr];
+      const d = idler.slice();
+      d.sort(puan ? ((a, c) => (puan(c) - puan(a)) || adSirasi(a, c)) : adSirasi);
+      gruplar = [{ baslik: null, idler: d }];
+    }
+
+    if (!idler.length) { liste.appendChild(el('div', 'bos', 'Eşleşen tür yok.')); }
+    gruplar.forEach(gr => {
+      if (gr.baslik) liste.appendChild(el('h3', null, esc(gr.baslik) + ' <span style="color:var(--sol);font-weight:400">('
+        + gr.idler.length + ')</span>'));
+      gr.idler.forEach(id => {
+        const s = SP[id], bolgeler = yer[id], varMi = !!bolgeler;
+        // saga yazilan deger siralamayi izler -- neye gore siralandigi listede gorunsun
+        const kut = sr === 'goc' ? (say.goc[id] || 0) + ' göç'
+          : sr === 'degisim' ? (say.evrim[id] || 0) + ' evrim'
+          : kutle(s.kutle_kg);
+        const alt = esc(s.sablon)
+          + (sr === 'bolge' ? '' : ' · köken B' + s.koken_bolge)
+          + (varMi ? ' · şimdi B' + bolgeler.join(', B') : ' · bu fazda yok');
         const r = el('div', 'tur-satir' + (varMi ? '' : ' silik'),
           '<span class="nokta ' + (varMi ? 'd-yerlesik' : 'd-sondu') + '"></span><span class="ad">'
           + esc(s.ad) + (s.ata ? ' <b style="color:var(--vur3)">✷</b>' : '')
-          + '<small>' + esc(s.sablon) + '</small></span><span class="kut">' + kutle(s.kutle_kg) + '</span>');
+          + '<small>' + alt + '</small></span><span class="kut">' + kut + '</span>');
         r.onclick = () => turAc(id); liste.appendChild(r);
       });
     });
-    $('#baslik-alt').textContent = n + ' / ' + Object.keys(SP).length + ' tür · Faz ' + S.faz
-      + ' · soluk = bu fazda yok';
+    $('#baslik-alt').textContent = idler.length + ' / ' + Object.keys(SP).length + ' tür · Faz ' + S.faz
+      + ' · soluk = bu fazda hiçbir bölgede yok';
   };
   ara.oninput = () => { S.arama = ara.value; ciz2(); };
+  sSira.onchange = () => { S.sirala = sSira.value; ciz2(); };
+  sSuz.onchange  = () => { S.suz = sSuz.value; ciz2(); };
   ciz2();
   g.scrollTop = 0;
 }
@@ -1234,6 +1344,9 @@ addEventListener('popstate', e => {
   geriDondurmede = true;
   try {
     const st = e.state;
+    // yolculuk modu haritanin bir durumu -- haritadan (ve haritadan acilan bolge kartindan)
+    // baska bir yere geri donulduyse kapansin, yoksa arkada takili kaliyor
+    if (!st || (st.ekran !== 'harita' && st.ekran !== 'bolge')) yolculukKapat();
     if (st && st.ekran === 'bolge' && st.bolge) bolgeAc(st.bolge);
     else if (st && st.ekran === 'tur' && st.tur) turAc(st.tur);
     else if (st && st.ekran === 'tur') turListesi();

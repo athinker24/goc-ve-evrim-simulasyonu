@@ -246,6 +246,15 @@ h3{font-size:15px;margin:22px 0 8px;color:var(--vur2);
 .ara:focus{outline:0;border-color:var(--vur2)}
 .ara::placeholder{color:var(--sol)}
 
+.suzgec{display:flex;gap:8px;margin:0 0 10px}
+.suzgec label{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.suzgec label span{font:10px system-ui,sans-serif;color:var(--sol);text-transform:uppercase;letter-spacing:.4px;padding-left:2px}
+.suzgec select{
+  width:100%;background:var(--yuz);border:1px solid var(--ciz);border-radius:8px;color:var(--kag);
+  padding:8px 9px;font:13px system-ui,sans-serif;appearance:none;cursor:pointer;
+}
+.suzgec select:focus{outline:0;border-color:var(--vur2)}
+
 /* ---------- anlatı (markdown) ---------- */
 #anlati-govde{font-size:15px}
 #anlati-govde h1{font-size:20px;margin:0 0 12px}
