@@ -562,11 +562,24 @@ function bolgeAc(bid) {
     });
   }
 
-  // besin zinciri
-  const tro = (P.trofik || {})[String(bid)];
+  // besin zinciri — birikimli: en son tanımlandığı fazdan taşınır
+  const tro = trofikBul(bid, S.faz);
   g.appendChild(el('h3', null, 'Besin zinciri'));
-  if (tro && tro.length) { g.appendChild(grafCiz(tro, turler)); g.appendChild(grafAciklama()); }
-  else g.appendChild(el('div', 'bos', 'Bu faz için kenar kaydı yok.'));
+  if (tro && tro.kenarlar.length) {
+    const taze = tro.kaynakFaz === S.faz;
+    g.appendChild(el('div', 'trofik-bas',
+      (taze ? '<b class="taze">● Bu fazda güncellendi</b>'
+            : '<b class="tasindi">● Faz ' + tro.kaynakFaz + '\'ten taşındı</b> — o fazdan beri bu bölgede ağı değiştiren bir kayıt yok')
+      + (tro.dusen ? '<span class="dusen">' + tro.dusen + ' bağlantı düştü (türü bölgeden ayrıldı)</span>' : '')));
+    g.appendChild(trofikListe(tro.kenarlar));
+    const dtl = el('details', 'graf-kutu');
+    dtl.appendChild(el('summary', null, 'Şema olarak göster'));
+    dtl.appendChild(grafCiz(tro.kenarlar));
+    dtl.appendChild(grafAciklama());
+    g.appendChild(dtl);
+  } else {
+    g.appendChild(el('div', 'bos', 'Bu bölge için henüz besin zinciri kaydı yok.'));
+  }
 
   // tür listesi
   g.appendChild(el('h3', null, 'Türler (' + turler.length + ')'));
@@ -608,68 +621,166 @@ const KADEME_KAT = {
   'cok-buyuk-otobur': 2, 'buyuk-otobur': 2, 'kucuk-otobur': 2, 'taban-kus': 2,
 };
 
-function grafCiz(kenarlar, turler) {
+const OZEL_AD = { '@ortu': 'bitki örtüsü', '@taban': 'taban katman', '@kiyi': 'kıyı kaynağı', '@deniz': 'deniz kaynağı' };
+const KAT_AD = ['Dominant yırtıcılar', 'Küçük etobur · primat', 'Otoburlar', 'Ortam / taban'];
+
+/** Besin zinciri, roster gibi BİRİKİMLİ: bir bölgenin ağı en son tanımlandığı
+    fazdan taşınır. Ama taşınan kenarların uçları o fazda hâlâ orada olmalı —
+    bölgeden ayrılmış bir türün kenarı düşer (ve kaç tanesinin düştüğü raporlanır). */
+function trofikBul(bid, fz) {
+  for (let f = fz; f >= 1; f--) {
+    const t = ((PH[f] || {}).trofik || {})[String(bid)];
+    if (!t || !t.length) continue;
+    const rost = mevcut(bid, fz);
+    const gecerli = id => id[0] === '@' || rost.has(id);
+    const kenarlar = t.filter(e => gecerli(e.a) && gecerli(e.b));
+    return { kenarlar: kenarlar, kaynakFaz: f, dusen: t.length - kenarlar.length };
+  }
+  return null;
+}
+
+function grafCiz(kenarlar) {
   const dugumSet = new Map();
   const ekle = id => {
     if (dugumSet.has(id)) return;
-    if (id[0] === '@') dugumSet.set(id, { ad: { '@ortu': 'bitki örtüsü', '@taban': 'taban katman', '@kiyi': 'kıyı kaynağı' }[id] || id, kat: 3, ozel: true });
+    if (id[0] === '@') dugumSet.set(id, { ad: OZEL_AD[id] || id, kat: 3, ozel: true });
     else if (SP[id]) dugumSet.set(id, { ad: SP[id].ad, kat: KADEME_KAT[SP[id].kademe] != null ? KADEME_KAT[SP[id].kademe] : 2, kutle: SP[id].kutle_kg });
   };
   kenarlar.forEach(k => { ekle(k.a); ekle(k.b); });
+
   const kat = [[], [], [], []];
   dugumSet.forEach((v, k) => kat[v.kat].push(k));
 
-  const Wd = 700, satirH = 92, pad = 26;
-  const dolu = kat.filter(k => k.length);
-  const Hd = pad * 2 + (dolu.length - 1) * satirH + 40;
-  const yer = {};
-  let yi = 0;
-  kat.forEach(k => {
-    if (!k.length) return;
-    const y = pad + yi * satirH + 20; yi++;
-    k.forEach((id, i) => { yer[id] = [Wd / (k.length + 1) * (i + 1), y]; });
+  // her kat kendi icinde satirlara bolunur -- 4'ten fazlasi tek satirda okunmuyor
+  const SOL = 96, Wd = 760, SATIR = 84, PAD = 20, SUTUN_MAX = 4;
+  const yer = {}, katSatir = [];
+  let y = PAD + 26;
+  kat.forEach((liste, ki) => {
+    if (!liste.length) return;
+    const satirSayi = Math.ceil(liste.length / SUTUN_MAX);
+    katSatir.push({ kat: ki, y0: y - 26, yuk: satirSayi * SATIR });
+    for (let s = 0; s < satirSayi; s++) {
+      const dilim = liste.slice(s * SUTUN_MAX, (s + 1) * SUTUN_MAX);
+      const gen = (Wd - SOL - 30) / dilim.length;
+      dilim.forEach((id, i) => { yer[id] = [SOL + gen * (i + 0.5), y + s * SATIR]; });
+    }
+    y += satirSayi * SATIR;
   });
+  const Hd = y + 14;
 
   let s = '<svg id="graf" viewBox="0 0 ' + Wd + ' ' + Hd + '" xmlns="http://www.w3.org/2000/svg">';
   s += '<defs>';
   Object.entries(KENAR_STIL).forEach(([t, st]) =>
-    s += '<marker id="ok-' + t + '" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">'
+    s += '<marker id="ok-' + t + '" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">'
        + '<path d="M0 0 L10 5 L0 10 z" fill="' + st.renk + '"/></marker>');
   s += '</defs>';
-  // ayni cift arasinda birden fazla kenar olabilir (or. les + rekabet) -> kavisi ayir
-  const cift = {};
-  kenarlar.forEach(k => { const c = [k.a, k.b].sort().join('|'); cift[c] = (cift[c] || 0) + 1; });
+
+  // kat seritleri + etiketleri
+  katSatir.forEach((k, i) => {
+    if (i % 2 === 0) s += '<rect x="0" y="' + k.y0 + '" width="' + Wd + '" height="' + k.yuk + '" fill="#1c1f20"/>';
+    s += '<text x="10" y="' + (k.y0 + 18) + '" fill="#6d7779" font-family="system-ui,sans-serif" '
+       + 'font-size="10.5" font-weight="600">' + esc(KAT_AD[k.kat].toUpperCase()) + '</text>';
+  });
+
   const ciftSira = {};
-  kenarlar.forEach(k => {
+  kenarlar.forEach((k, ki) => {
     const a = yer[k.a], b = yer[k.b]; if (!a || !b) return;
     const c = [k.a, k.b].sort().join('|');
     ciftSira[c] = (ciftSira[c] || 0) + 1;
-    const kavis = 0.12 + (ciftSira[c] - 1) * 0.22;
     const st = KENAR_STIL[k.tip] || KENAR_STIL.avlanma;
-    const sol = k.siddet === 'yok' ? 0.25 : (k.siddet === 'zayif' ? 0.45 : 1);
-    const kal = k.siddet === 'guclu' ? 2.4 : (k.siddet === 'orta' ? 1.7 : 1.1);
-    const yatay = Math.abs(a[0] - b[0]) || 60;          // ayni satirdaki kenarlar da kavislensin
-    const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2 - yatay * kavis;
-    s += '<path d="M' + a[0] + ' ' + a[1] + ' Q' + mx + ' ' + my + ' ' + b[0] + ' ' + b[1] + '" fill="none" stroke="'
-      + st.renk + '" stroke-width="' + kal + '" stroke-dasharray="' + st.kesik + '" opacity="' + sol
-      + '" marker-end="url(#ok-' + k.tip + ')"><title>' + esc((SP[k.a] ? SP[k.a].ad : k.a) + ' → ' + (SP[k.b] ? SP[k.b].ad : k.b)
-      + ' · ' + st.ad + (k.not ? ' · ' + k.not : '')) + '</title></path>';
+    const sol = k.siddet === 'yok' ? 0.3 : (k.siddet === 'zayif' ? 0.5 : 0.92);
+    const kal = k.siddet === 'guclu' ? 2.6 : (k.siddet === 'orta' ? 1.8 : 1.1);
+    // ayni satirdaki kenarlar disari kavislensin, farkli satirdakiler duz-ish
+    const ayniSatir = Math.abs(a[1] - b[1]) < 6;
+    const kavis = (ciftSira[c] - 1) * 0.18 + (ayniSatir ? 0.42 : 0.1);
+    const mesafe = Math.hypot(b[0] - a[0], b[1] - a[1]) || 60;
+    const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2 - mesafe * kavis;
+    s += '<path class="gk" data-a="' + esc(k.a) + '" data-b="' + esc(k.b) + '"'
+      + ' d="M' + a[0].toFixed(1) + ' ' + a[1].toFixed(1) + ' Q' + mx.toFixed(1) + ' ' + my.toFixed(1)
+      + ' ' + b[0].toFixed(1) + ' ' + b[1].toFixed(1) + '" fill="none" stroke="' + st.renk
+      + '" stroke-width="' + kal + '" stroke-dasharray="' + st.kesik + '" opacity="' + sol
+      + '" marker-end="url(#ok-' + k.tip + ')"><title>' + esc(adOf(k.a) + ' → ' + adOf(k.b)
+      + ' · ' + st.ad + (k.siddet ? ' (' + (SIDDET_AD[k.siddet] || k.siddet) + ')' : '')
+      + (k.not ? ' · ' + k.not.replace(/\*\*/g, '') : '')) + '</title></path>';
   });
+
   dugumSet.forEach((v, id) => {
     const p = yer[id]; if (!p) return;
-    const r = v.ozel ? 7 : Math.max(6, Math.min(17, 6 + Math.log10(1 + (v.kutle ? (v.kutle[0] + v.kutle[1]) / 2 : 10)) * 4));
+    const r = v.ozel ? 8 : Math.max(7, Math.min(18, 7 + Math.log10(1 + (v.kutle ? (v.kutle[0] + v.kutle[1]) / 2 : 10)) * 4));
+    const ad = v.ad.length > 20 ? v.ad.slice(0, 19) + '…' : v.ad;
     s += '<g class="gd" data-tur="' + esc(id) + '" style="cursor:pointer">'
-      + '<circle cx="' + p[0] + '" cy="' + p[1] + '" r="' + r + '" fill="' + (v.ozel ? '#2b3134' : '#1d7873')
-      + '" stroke="' + (v.ozel ? '#3a4245' : '#38a49c') + '" stroke-width="1.5"/>'
-      + '<text x="' + p[0] + '" y="' + (p[1] + r + 13) + '" text-anchor="middle" fill="#9aa4a6" '
-      + 'font-family="system-ui,sans-serif" font-size="11">' + esc(v.ad.length > 22 ? v.ad.slice(0, 21) + '…' : v.ad) + '</text></g>';
+      + '<circle cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" r="' + r.toFixed(1) + '" fill="' + (v.ozel ? '#2b3134' : '#1d7873')
+      + '" stroke="' + (v.ozel ? '#3a4245' : '#38a49c') + '" stroke-width="1.6"/>'
+      + '<text x="' + p[0].toFixed(1) + '" y="' + (p[1] + r + 14).toFixed(1) + '" text-anchor="middle" fill="#c2cbcc" '
+      + 'font-family="system-ui,sans-serif" font-size="11.5">' + esc(ad) + '</text>'
+      + '<title>' + esc(v.ad + (v.kutle ? ' · ' + kutle(v.kutle) : '')) + '</title></g>';
   });
   s += '</svg>';
+
   const w = el('div', null, s);
+  // dokununca: o turun baglantilarini vurgula, digerlerini soluklastir
+  let secili = null;
+  const temizle = () => {
+    w.querySelectorAll('.gk').forEach(p => p.style.opacity = '');
+    w.querySelectorAll('.gd').forEach(g => g.style.opacity = '');
+    secili = null;
+  };
   w.querySelectorAll('.gd').forEach(g => {
-    const t = g.dataset.tur; if (SP[t]) g.onclick = () => turAc(t);
+    const t = g.dataset.tur;
+    g.onclick = ev => {
+      ev.stopPropagation();
+      if (secili === t) { temizle(); return; }
+      secili = t;
+      const bagli = new Set([t]);
+      kenarlar.forEach(k => { if (k.a === t) bagli.add(k.b); if (k.b === t) bagli.add(k.a); });
+      w.querySelectorAll('.gk').forEach(p =>
+        p.style.opacity = (p.dataset.a === t || p.dataset.b === t) ? '1' : '.08');
+      w.querySelectorAll('.gd').forEach(x =>
+        x.style.opacity = bagli.has(x.dataset.tur) ? '1' : '.18');
+    };
+    g.ondblclick = () => { if (SP[t]) turAc(t); };
   });
+  w.onclick = temizle;
   return w;
+}
+
+const adOf = id => id[0] === '@' ? (OZEL_AD[id] || id) : (SP[id] ? SP[id].ad : id);
+
+/** Grafiği okumaktan daha kolay: ilişkileri düz Türkçe cümlelere döker. */
+const ILISKI_METIN = {
+  avlanma: ['avlıyor', 'av'],
+  les: ['leşini kullanıyor', 'leş'],
+  rekabet: ['aynı kaynak için yarışıyor', 'rekabet'],
+  'habitat-etkisi': ['ortamı değiştiriyor', 'habitat'],
+  kleptoparazitizm: ['avını elinden alıyor', 'kleptoparazitizm'],
+};
+const SIDDET_AD = { guclu: 'güçlü', orta: 'orta', zayif: 'zayıf', yok: 'kesildi' };
+
+function trofikListe(kenarlar) {
+  const g = el('div', 'trofik-liste');
+  const grup = {};
+  kenarlar.forEach(k => { (grup[k.tip] = grup[k.tip] || []).push(k); });
+  ['avlanma', 'les', 'kleptoparazitizm', 'rekabet', 'habitat-etkisi'].forEach(tip => {
+    const liste = grup[tip]; if (!liste) return;
+    const st = KENAR_STIL[tip];
+    g.appendChild(el('h5', null, '<i style="background:' + st.renk + '"></i>' + esc(st.ad)
+      + ' <span>(' + liste.length + ')</span>'));
+    // kaynaga gore grupla
+    const kaynak = {};
+    liste.forEach(k => { (kaynak[k.a] = kaynak[k.a] || []).push(k); });
+    Object.entries(kaynak).forEach(([a, ks]) => {
+      const hedefler = ks.map(k => esc(adOf(k.b))
+        + (k.siddet && k.siddet !== 'orta' ? ' <em>(' + esc(SIDDET_AD[k.siddet] || k.siddet) + ')</em>' : '')
+        + (k.not ? ' <b title="' + esc(k.not.replace(/\*\*/g, '')) + '">ⓘ</b>' : '')).join(', ');
+      const satir = el('div', 'ti-sat',
+        '<b data-tur="' + esc(a) + '">' + esc(adOf(a)) + '</b> '
+        + ILISKI_METIN[tip][0] + ': ' + hedefler);
+      const b = satir.querySelector('b[data-tur]');
+      if (b && SP[a]) { b.style.cursor = 'pointer'; b.onclick = () => turAc(a); }
+      g.appendChild(satir);
+    });
+  });
+  return g;
 }
 function anahtarKur() {
   const g = $('#anahtar-govde'); if (!g) return;
@@ -990,12 +1101,22 @@ function disaAktarBolge(bid, fz, sadeceEn) {
       bd.notlar.forEach(n => o += '\n· ' + n.baslik + '\n  ' + n.metin.replace(/\*\*/g, '') + '\n  (' + (n.kaynak || '') + ')\n');
       o += '\n';
     }
-    const tro = (P.trofik || {})[String(bid)];
-    if (tro && tro.length) {
+    const tro = trofikBul(bid, fz);            // ekranla ayni birikimli mantik
+    if (tro && tro.kenarlar.length) {
       o += '[ BESİN ZİNCİRİ ]\n';
-      tro.forEach(k => {
-        const A = SP[k.a] ? SP[k.a].ad : k.a, B = SP[k.b] ? SP[k.b].ad : k.b;
-        o += '  ' + A + '  --' + k.tip + '(' + (k.siddet || '') + ')-->  ' + B + (k.not ? '   // ' + k.not : '') + '\n';
+      o += tro.kaynakFaz === fz ? '  (bu fazda güncellendi)\n'
+                                : '  (Faz ' + tro.kaynakFaz + '\'ten taşındı — o fazdan beri ağı değiştiren kayıt yok)\n';
+      if (tro.dusen) o += '  (' + tro.dusen + ' bağlantı düştü: türü bölgeden ayrıldı)\n';
+      const grup = {};
+      tro.kenarlar.forEach(k => { (grup[k.tip] = grup[k.tip] || []).push(k); });
+      ['avlanma', 'les', 'kleptoparazitizm', 'rekabet', 'habitat-etkisi'].forEach(tip => {
+        const liste = grup[tip]; if (!liste) return;
+        o += '\n  ' + ((KENAR_STIL[tip] || {}).ad || tip).toUpperCase() + '\n';
+        liste.forEach(k => {
+          o += '    ' + adOf(k.a) + '  ' + ILISKI_METIN[tip][0] + '  ' + adOf(k.b)
+             + (k.siddet ? '  (' + (SIDDET_AD[k.siddet] || k.siddet) + ')' : '')
+             + (k.not ? '\n        // ' + k.not.replace(/\*\*/g, '') : '') + '\n';
+        });
       });
       o += '\n';
     }

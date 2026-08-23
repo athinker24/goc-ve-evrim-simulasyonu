@@ -161,7 +161,34 @@ h3{font-size:15px;margin:22px 0 8px;color:var(--vur2);
 .bos{color:var(--sol);font-style:italic;padding:14px 4px;font-size:14px}
 
 /* ---------- besin zinciri ---------- */
-#graf{width:100%;height:auto;display:block;margin:6px 0 4px;background:#181b1c;border-radius:9px}
+.trofik-bas{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;font:11.5px system-ui,sans-serif;
+  color:var(--kag2);margin:2px 0 10px}
+.trofik-bas .taze{color:var(--vur3);font-weight:600}
+.trofik-bas .tasindi{color:var(--sar);font-weight:600}
+.trofik-bas .dusen{color:var(--kir);background:var(--yuz);border-radius:5px;padding:2px 7px}
+
+.trofik-liste h5{
+  display:flex;align-items:center;gap:7px;margin:13px 0 5px;font:12px system-ui,sans-serif;
+  color:var(--kag);font-weight:600;text-transform:none;
+}
+.trofik-liste h5 i{width:16px;height:3px;border-radius:2px;display:inline-block;flex:0 0 auto}
+.trofik-liste h5 span{color:var(--sol);font-weight:400}
+.ti-sat{
+  padding:6px 0 6px 23px;border-top:1px solid var(--ciz2);font-size:13.5px;line-height:1.5;
+}
+.ti-sat:first-of-type{border-top:0}
+.ti-sat b[data-tur]{color:var(--vur3);font-weight:600}
+.ti-sat b[data-tur]:hover{text-decoration:underline}
+.ti-sat em{color:var(--sol);font-style:normal;font-size:11.5px}
+.ti-sat b[title]{color:var(--sar);cursor:help;font-weight:400}
+
+.graf-kutu{margin:14px 0 4px;border:1px solid var(--ciz2);border-radius:9px;background:var(--yuz)}
+.graf-kutu summary{padding:9px 12px;cursor:pointer;font:12.5px system-ui,sans-serif;color:var(--kag2)}
+.graf-kutu summary:hover{color:var(--kag)}
+.graf-kutu[open] summary{border-bottom:1px solid var(--ciz2)}
+.graf-kutu > :not(summary){margin-left:10px;margin-right:10px}
+#graf{width:100%;height:auto;display:block;margin:8px 0 4px;background:#181b1c;border-radius:9px}
+#graf .gd,#graf .gk{transition:opacity .18s}
 .graf-ac{display:flex;flex-wrap:wrap;gap:10px;font:11px system-ui,sans-serif;color:var(--kag2);margin:2px 0 8px}
 .graf-ac i{display:inline-block;width:22px;height:0;border-top-width:2px;margin-right:4px;vertical-align:middle}
 
