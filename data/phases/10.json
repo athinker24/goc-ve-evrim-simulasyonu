@@ -691,6 +691,71 @@
     "tip": "habitat-etkisi",
     "siddet": "orta"
    }
+  ],
+  "9": [
+   {
+    "a": "arctotherium",
+    "b": "palaeolama",
+    "tip": "avlanma",
+    "siddet": "orta"
+   },
+   {
+    "a": "arctotherium",
+    "b": "@kiyi",
+    "tip": "les",
+    "siddet": "guclu"
+   },
+   {
+    "a": "protocyon",
+    "b": "prodolichotis",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "lycalopex",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "lycalopex",
+    "b": "b9-primat",
+    "tip": "avlanma",
+    "siddet": "zayif",
+    "not": "gece + çalı içi, erişim hâlâ zor"
+   },
+   {
+    "a": "b9-primat",
+    "b": "@taban",
+    "tip": "avlanma",
+    "siddet": "orta",
+    "not": "kertenkele, kıyı omurgasızı"
+   },
+   {
+    "a": "b9-primat",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "zayif",
+    "not": "tohum ve sakız tüketimi — bölgenin tek gece hepçili"
+   },
+   {
+    "a": "pelagornis-chilensis",
+    "b": "@deniz",
+    "tip": "avlanma",
+    "siddet": "guclu"
+   },
+   {
+    "a": "toxodon",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "guclu"
+   },
+   {
+    "a": "palaeolama",
+    "b": "@ortu",
+    "tip": "habitat-etkisi",
+    "siddet": "orta"
+   }
   ]
  },
  "rotalar": [
