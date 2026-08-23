@@ -609,6 +609,9 @@ function turAc(id) {
   $('#baslik-alt').textContent = s.sablon + ' · ' + s.aile;
   const g = $('#tur-govde'); g.innerHTML = '';
 
+  if (s.sonuc_faz12) g.appendChild(el('div', 'not sonuc',
+    '<h4>Faz 12 sonucu</h4><p>' + md(s.sonuc_faz12) + '</p>'));
+
   const rz = el('div', 'kunye');
   [['Kademe', s.kademe.replace(/-/g, ' ')], ['Kütle', kutle(s.kutle_kg)],
    ['Nesil', num(s.nesil_yil) + ' yıl'], ['Köken', 'Bölge ' + s.koken_bolge],
@@ -845,7 +848,8 @@ function md(t, blok) {
 
 /* ============================ EXPORT ============================ */
 function indir(ad, metin) {
-  const b = new Blob([metin], { type: 'text/plain;charset=utf-8' });
+  // BOM olmadan Notepad gibi araclar UTF-8'i ANSI sanip Turkce karakterleri bozuyor
+  const b = new Blob(['﻿' + metin], { type: 'text/plain;charset=utf-8' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(b); a.download = ad;
   document.body.appendChild(a); a.click();
@@ -916,6 +920,7 @@ function disaAktarTur(id) {
   let o = CIZ + '\n' + s.ad.toUpperCase() + ' — 12 FAZLIK GÖRÜNÜM ZİNCİRİ\n'
     + 'Şablon: ' + s.sablon + ' · Aile: ' + s.aile + '\n'
     + 'Kademe: ' + s.kademe + ' · Nesil: ' + num(s.nesil_yil) + ' yıl · Köken: Bölge ' + s.koken_bolge + '\n' + CIZ + '\n\n';
+  if (s.sonuc_faz12) o += '[ FAZ 12 SONUCU ]\n' + s.sonuc_faz12.replace(/\*\*/g, '') + '\n\n' + CIZ + '\n\n';
   if (!zin.length) o += '(Görünüm metni henüz üretilmedi.)\n';
   zin.forEach(([k, v]) => o += gorunumMetni(k, v) + '\n');
   o += '\n' + CIZ + '\nEVRİM KAYDI\n' + CIZ + '\n';

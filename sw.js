@@ -8,7 +8,7 @@
    internet/PC hic gerekmez, tek bir ziyaret her seyi tohumluyor.
    Faz listesi world.json'dan dinamik okunuyor; yeni faz eklendiginde bu
    dosyada degisiklik gerekmez. */
-const AD = 'goc-sim-v12';  // v12: olu/ulasilamayan kaynakta ag istegi zaman asimiyla onbellege duser -- "yukleniyor" da takilma duzeltmesi
+const AD = 'goc-sim-v13';  // v13: kod/veri fetch'i artik tarayicinin sezgisel HTTP onbellegini atlayip sunucuyla dogruluyor
 const ONBELLEK_ONCE = /\.(webp|png|jpg|woff2?)$/i;
 const KABUK = [
   './', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest',
@@ -50,10 +50,15 @@ self.addEventListener('activate', e => e.waitUntil(
    sonsuza dek "yukleniyor" da kalmasin diye ag isteği bir sure sonra iptal edilip
    onbellege dusuluyor. */
 const AG_ZAMAN_ASIMI_MS = 4000;
-function zamanAsimliFetch(istek, ms) {
+function zamanAsimliFetch(istek, ms, sunucuylaDogrula) {
   const denetci = new AbortController();
   const zt = setTimeout(() => denetci.abort(), ms);
-  return fetch(istek, { signal: denetci.signal }).finally(() => clearTimeout(zt));
+  // sunucu Cache-Control gondermiyorsa tarayici sezgisel bir sure onbellekleyip
+  // ayni URL'e tekrar fetch() cagrilsa bile ag'a hic cikmayabiliyor -- "her zaman taze"
+  // sozunu tutmak icin kod/veri katmaninda her seferinde sunucuyla dogrulat (304 ise ucuz)
+  const secenek = { signal: denetci.signal };
+  if (sunucuylaDogrula) secenek.cache = 'no-cache';
+  return fetch(istek, secenek).finally(() => clearTimeout(zt));
 }
 
 self.addEventListener('fetch', e => {
@@ -63,7 +68,7 @@ self.addEventListener('fetch', e => {
     const hit = await c.match(e.request);
     if (onbellekOnce && hit) return hit;
     try {
-      const r = await zamanAsimliFetch(e.request, AG_ZAMAN_ASIMI_MS);
+      const r = await zamanAsimliFetch(e.request, AG_ZAMAN_ASIMI_MS, !onbellekOnce);
       if (r.ok) { c.put(e.request, r.clone()); return r; }
       return hit || r;               // sunucu hata dondu (ör. olu tunel) ama onbellek varsa ondan devam
     } catch (err) {

@@ -15,7 +15,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Leptomeryx, Bölge 1'in kapalı ormanında üç ayrı vadi cebine bölünmüş hâlde dört milyon yıl yaşadı — her buzulda ayrışıp buzularasında yeniden birleşen bir form. Faz 12'de hâlâ Batı Kıyısı Kuzey'de; en izole cebi Faz 11'de ayrı bir tür (leptomeryx-kuzey) verdi, diğer iki cep atasal formda kaldı."
  },
  "bataklik-geyigi": {
   "ad": "Bataklık geyiği",
@@ -33,7 +34,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Bataklık geyiği, uzun bir yolculuğun ardından Bölge 13'ün kıyı sulak alanına yerleşti. Bölge 1'de turba bataklığında dokuz yüz kiloya kadar büyüdükten sonra Faz 11'de kara köprüsünü geçti, altı yüz-yedi yüz elli kiloya küçüldü ve boynuz kütlesi azaldı — köprüyü onu eleyen ıslaklığın ta kendisi sayesinde geçen tek tür oldu. Faz 12'de hem Bölge 1'de hem Bölge 13'te yaşıyor."
  },
  "eomellivora": {
   "ad": "Eomellivora",
@@ -51,7 +53,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "🔴 Simülasyonun son göçmeni, tek kalıcı olarak yarım kalmış dönüşümüyle. Bölge 1'de başlayan bu mustelid Faz 12'de kara köprüsünün son nabzında Bölge 13'e geçti; kürkü incelmeye başladı ama tamamlanmadı — Akdeniz yazında hâlâ kuzey kalınlığında bir kürkle bunalan, dünyanın son kara köprüsü olayının canlı kanıtı. Faz 12'de hem Bölge 1'de hem Bölge 13'te yaşıyor."
  },
  "sarkastodon": {
   "ad": "Sarkastodon",
@@ -69,7 +72,8 @@
   "e_skor": 4,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Sarkastodon, Bölge 1'in nemli-soğuk ormanında iki yüz elli-üç yüz kilo, dört milyon yıl değişmeden yaşadı — bataklık geyiğinin dokuz yüz kiloluk erişkinleri onun için hep fazla büyük kaldı, sadece yavrularla besleniyor. Faz 12'de hâlâ orada."
  },
  "pelagornis-b1": {
   "ad": "Pelagornis",
@@ -87,7 +91,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Pelagornis, Bölge 1'in soğuk kıyısında dört milyon yıl değişmeden yaşadı — kanat açıklığı beş metreye yaklaşan bir deniz avcısı. Faz 12'de hâlâ orada."
  },
  "b1-kucuk-kus": {
   "ad": "Kozalak kıran orman kuşu",
@@ -105,7 +110,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Kozalak kıran orman kuşu, Bölge 1'in nemli-soğuk ormanında dört milyon yıl değişmeden yaşadı — çapraz gagasıyla kozalak açan küçük bir ötücü. Faz 12'de hâlâ orada."
  },
  "pachyrukhos": {
   "ad": "Pachyrukhos",
@@ -123,7 +129,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Pachyrukhos, Bölge 2'nin açık makisinde dört milyon yıl değişmeden yaşadı — boynuzsuz, asimetrik sıçramalı bir notoungulate. Faz 12'de hâlâ orada; Bölge 2'nin vikaryans mirası, köprüden gelmedi, kıtaların ayrıldığı anda oradaydı."
  },
  "spirocerus": {
   "ad": "Spirocerus",
@@ -141,7 +148,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Spirocerus, Bölge 2'nin açık stepinde beş yüz-altı yüz kilo yaşadı. Faz 6'da mamutla rekabet yüzünden Akdeniz makisine çekildi ve diş taç yüksekliği tersine döndü — otlayıcılıktan tarayıcılığa geriledi. Faz 12'de hâlâ orada, artık makinin hayvanı."
  },
  "proailurus": {
   "ad": "Proailurus",
@@ -159,7 +167,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Proailurus, Bölge 2'nin dağlık orman vadilerinde üç ayrı cebe bölünmüş hâlde dört milyon yıl atasal formunu korudu — her buzulda ayrışıp buzularasında yeniden birleşen bir örüntü. Faz 12'de hâlâ Batı Kıyısı Güney'de; batı vadi cebi Faz 11'de ayrı bir tür (proailurus-batı) verdi, doğu cepleri atasal formda kaldı."
  },
  "hyaenodon": {
   "ad": "Hyaenodon",
@@ -177,7 +186,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Hyaenodon, Bölge 2'nin açık stepinde altmış-doksan kilo, sürü hâlinde, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada — Faz 6'da ilk kez megaherbivor yavrularına dokunabildi."
  },
  "bathornis": {
   "ad": "Bathornis",
@@ -195,7 +205,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Bathornis, Bölge 2'nin açık stepinde dört milyon yıl değişmeden yaşadı — uzun bacaklı, kısmen uçamayan bir kara avcı kuşu. Faz 12'de hâlâ orada; Bölge 2'nin yerlisi, Küçük Kıta'nın phorusrhacid'leriyle sadece yakınsama ilişkisi var."
  },
  "uc-parmakli-at": {
   "ad": "Üç parmaklı at",
@@ -213,7 +224,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Üç parmaklı at, Bölge 2'nin iç stepinde yaşadı. Faz 6'da mamutun açtığı otlağı paylaşırken yüzde on küçüldü ve sürü boyu ikiye katlandı — bir faz gecikmeli karakter yer değiştirmesinin ikinci örneği. Faz 12'de hâlâ orada, hâlâ üç parmaklı."
  },
  "dev-leporid": {
   "ad": "Dev leporid",
@@ -231,7 +243,8 @@
   "e_skor": 9,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "🔒 Dört bölgeli, sekiz fazlık bir birikim hikâyesi. Bölge 3'te başlayan dev leporid sırayla Bölge 5, 6, 4 (nabızlı) ve 13'e yayıldı; kütlesi iki kez ters yöne gitti (Bölge 5'te dzud baskısıyla büyüdü, Bölge 6'nın orman tabanında küçüldü), kürk mimarisi ve sıçrama oranı her yeni ortamda yeniden şekillendi. Faz 12'de Kuzey İç Ova, İç Yüksek Plato, Doğu Şerit ve İç Deniz Yarımadası'nda kalıcı, Kuzey Şerit'te buzul yarısında nabız gibi yaşıyor — ve Faz 11'de güney kolu (dev-leporid-güney) ayrı tür verdi."
  },
  "euceratherium": {
   "ad": "Euceratherium collinum",
@@ -249,7 +262,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Euceratherium collinum, Bölge 3'te başlayıp Faz 9'da Bölge 13'e, Faz 10'da oradan Bölge 11'e yayıldı. Akdeniz'e uyum sağlarken kütlesinin beşte birini kaybetti, çene kasları güçlendi; güney sıcak step kuşağına inemeyip üçüncü dönüşüm odasının girişinde takılı kaldı. Faz 12'de Kuzey İç Ova, İç Deniz Yarımadası ve Batı Kıyısı'nda (11) yaşıyor."
  },
  "vulpes-alopecoides": {
   "ad": "Vulpes alopecoides",
@@ -267,7 +281,8 @@
   "e_skor": 9,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Vulpes alopecoides, Bölge 3'te başlayıp Faz 11'de kara köprüsünü geçip Bölge 13'e yerleşti — kürkü inceldi, kütlesi yüzde on beş düştü. Faz 12'de köprünün son nabzında Bölge 13'teki kolu ayrı bir tür (vulpes-13) verdi; atasal form Faz 12'de yalnızca Kuzey İç Ova'da yaşıyor."
  },
  "homotherium": {
   "ad": "Homotherium",
@@ -285,7 +300,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "🔒 Simülasyonun en uzun ve en çok katmanlı tür hikâyesi. Bölge 3'te başlayan pala dişli kedi Faz 1'de Bölge 5'e yayıldı, orada üç fazda tam bir megaherbivor avcısına dönüştü, Faz 4'te Bölge 3'e döndü, Faz 10'da kara köprüsünü geçip Bölge 13'e yerleşti ve orada ilk kez küçük gruplar hâlinde avlanmaya başladı — hortumlu yavrusu ayırmak yalnız yapılamıyordu. Faz 12'de Kuzey İç Ova, İç Yüksek Plato ve İç Deniz Yarımadası'nda, üç bölgede/iki kıtada sekiz fazlık bir dönüşümün ardından hâlâ yaşıyor."
  },
  "gyps-melitensis": {
   "ad": "Gyps melitensis",
@@ -303,7 +319,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Gyps melitensis, Bölge 3'ün açık stepinde dört milyon yıl değişmeden yaşadı — termal yükselen hava akımına bağlı, büyütülmüş bir akbaba. Faz 12'de hâlâ orada; kuzey sınırı Bölge 4'ün soğuğunda çalışamadığı için hep bir termal sınırla belirlendi."
  },
  "soguk-step-ati": {
   "ad": "Soğuk step atı",
@@ -321,7 +338,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Soğuk step atı, Bölge 3'te başlayıp Faz 10'da kara köprüsünü geçip Bölge 13'e yerleşti — Bölge 2'nin kurak iç step formundan farklı olarak nem filtresini geçebildi. Faz 12'de hem Kuzey İç Ova'da hem İç Deniz Yarımadası'nda yaşıyor."
  },
  "mamut": {
   "ad": "Mamut",
@@ -342,7 +360,8 @@
   "ayrilma_bolgesi": null,
   "ozel_kapilar": [
    "K3-hortumlu"
-  ]
+  ],
+  "sonuc_faz12": "🔒 CLAUDE.md'nin öngörüsünün doğrulandığı tür. Bölge 4'te başlayan mamut Faz 4'te Bölge 3'e, Faz 5'te Bölge 2'ye yayıldı, aynı fazda başarısız bir yüzme denemesiyle Bölge 13'e ulaştı ve orada beş faz süren bir kaynak-kuyu döneminden sonra Faz 9'da nihayet yerleşik popülasyon kurdu — kütlesinin üçte birini kaybederek, yününü tamamen kaybederek, kulaklarını üç katına çıkararak. Faz 12'de Kuzey İç Ova, Batı Kıyısı Güney, Batı Kıyısı (11) ve İç Deniz Yarımadası'nda, dört bölgede, arktik devden Akdeniz'e uyarlanmış yünsüz bir forma dönüşmüş hâlde yaşıyor."
  },
  "elasmotherium": {
   "ad": "Elasmotherium sibiricum",
@@ -360,7 +379,8 @@
   "e_skor": 4,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "🔒 Bölge 4'ün ters yönlü bölge olduğunun kanıtı. Faz 4'te neredeyse yok oluyordu, Faz 5'te mamut stepine geri döndü ve 41 bin yıllık buzul-buzularası çevrime bağlı bir kütle salınımına girdi; bu salınım her fazda derinleşti. Faz 12'de Kuzey Şerit'te — dünyanın buzulda zenginleşen tek bölgesinde, buzul yarısında şişkin, buzularasında zayıf, tek alın boynuzuyla hâlâ yaşıyor."
  },
  "chasmaporthetes": {
   "ad": "Chasmaporthetes",
@@ -378,7 +398,8 @@
   "e_skor": 9,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "🔒 Dört milyon yılın en uzun tek-tür hikâyesi. Koşan sırtlan Bölge 4'te başladı, sırayla Bölge 3, 5, 13, 11 ve son olarak Faz 12'de Bölge 12'yi (nemli dönemde, kalıcı olmadan, nabız gibi) kullandı — altı bölgeyi, kıta değiştirerek dolaştı. Faz 12'de Kuzey İç Ova, Kuzey Şerit, İç Yüksek Plato, Batı Kıyısı (11) ve İç Deniz Yarımadası'nda kalıcı, İç Çöl'de nabızlı popülasyonlarla yaşıyor — Küçük Kıta'ya giren ilk ve tek sürü avcısı, dört milyon yılda kürkünü arktik beyazdan Akdeniz kum-benekli desenine çevirdi."
  },
  "puma-pardoides": {
   "ad": "Büyütülmüş Puma pardoides",
@@ -396,7 +417,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Büyütülmüş Puma pardoides, Bölge 4'ün arktik-permafrost şeridinde seksen-yüz on kilo, sürü hâlinde, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "dev-kuzgun": {
   "ad": "Dev kuzgun",
@@ -414,7 +436,8 @@
   "e_skor": 9,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev kuzgun, Bölge 4'te başlayıp Faz 3'te Bölge 6'ya bir kol gönderdi — kaynak popülasyonu Kuzey Şerit'te sürüyor. Bölge 6'da leşi havadan işleyen ve donmuş toprağa gömen bu dört-altı kiloluk kuş, Faz 12'de iki bölgede birden yaşıyor."
  },
  "palaeocastor": {
   "ad": "Palaeocastor",
@@ -436,7 +459,8 @@
   "kapali_kapilar": [
    "K4-kazici"
   ],
-  "not": "K4 on bir faz boyunca engeldi, Faz 11'de MOTOR oldu."
+  "not": "K4 on bir faz boyunca engeldi, Faz 11'de MOTOR oldu.",
+  "sonuc_faz12": "Palaeocastor, Bölge 5'in orta kuşağında spiral yuva kazan koloniler hâlinde dört milyon yıl atasal formunu korudu. Faz 11'de kuzey ve güney kuşakları ayrı tür verdi, orta kuşak atasal form olarak kaldı — Faz 12'de hâlâ İç Yüksek Plato'nun orta kesiminde."
  },
  "tossunnoria-b5": {
   "ad": "Tossunnoria (Bölge 5 kolu)",
@@ -454,7 +478,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Tossunnoria (Bölge 5 kolu), Bölge 5'in kayalık kenarlarında altmış-doksan kilo, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "step-ati-b5": {
   "ad": "Step atı",
@@ -472,7 +497,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Step atı, Bölge 5'in açık platosunda dört milyon yıl değişmeden yaşadı — Homotherium'un ana av sınıfı. Faz 12'de hâlâ orada."
  },
  "toplu-otlayici": {
   "ad": "Toplu otlayıcı",
@@ -490,7 +516,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Toplu otlayıcı, Bölge 5'in açık platosunda altı yüz-sekiz yüz kilo, sıkı sürü savunmasıyla, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "dev-deve": {
   "ad": "Dev deve",
@@ -508,7 +535,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev deve, Bölge 5'in çalı geçiş kuşağında dokuz yüz-bin yüz kilo, dört milyon yıl değişmeden yaşadı — erişkinleri hiçbir yırtıcı için erişilebilir olmadığından hiç baskı almadı. Faz 12'de hâlâ orada."
  },
  "tarak-boynuzlu-geyik": {
   "ad": "Tarak boynuzlu nehir geyiği",
@@ -526,7 +554,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "🔒 Altı ayrı özellikte atasından farklılaşan, üç fazlık bir birikim örneği. Bölge 5'te başlayıp Faz 1'de Bölge 6'ya yerleşti; kürk mimarisi tersine döndü, tarak boynuzu sekiz-on uçtan dört-beşe daralıp yukarı açılacak şekilde yeniden şekillendi, diş taçları yükseldi, ön mide hacmi yüzde otuz büyüdü. Faz 12'de hem İç Yüksek Plato'da hem Doğu Şerit'te yaşıyor — altı otobur arasından geçen tek tür oldu."
  },
  "lynx-issiodorensis": {
   "ad": "Lynx issiodorensis",
@@ -544,7 +573,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Lynx issiodorensis, Bölge 5'te başlayıp Faz 1'de Bölge 6'ya bir kıyı kolu gönderdi — kaynak popülasyonu İç Yüksek Plato'da sürüyor. Kıyı kolu tamamen gececi bir avcıya dönüştü, geniş pençeleriyle gelgit kayalıklarında avlanıyor. Faz 12'de iki bölgede birden yaşıyor, D-skoru rakibinin neredeyse iki katı."
  },
  "panthera-blytheae": {
   "ad": "Panthera blytheae",
@@ -562,7 +592,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Panthera blytheae, Bölge 5'in dağlık kesiminde dört milyon yıl yaşadı. Faz 3'te step tabanına inişlerini tamamen bırakıp yıl boyu dağlık kuşağa çekildi — dar niş onu önce zayıflatacak sanılmıştı ama tam tersine, kayalıkta işe yaramayan koşucu rakiplerinden onu koruyan bir sığınağa dönüştü. Faz 12'de hâlâ İç Yüksek Plato'nun dağlık kesiminde."
  },
  "zodiolestes": {
   "ad": "Zodiolestes",
@@ -580,7 +611,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Zodiolestes, Bölge 5'te başlayıp Faz 5'te Bölge 6'ya bir kol gönderdi — kaynak popülasyonu İç Yüksek Plato'da sürüyor. Bölge 6'da kazıcı-yuva uzmanlığını bırakıp orman tabanı genelciliğine geçti, kürkü su geçirmez hâle geldi. Faz 12'de iki bölgede birden yaşıyor."
  },
  "b5-step-kusu": {
   "ad": "Step avcı kuşu (hibrit)",
@@ -598,7 +630,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Step avcı kuşu, Bölge 5'in açık platosunda üç-beş kilo, yerde yürüyerek avlanan hibrit tasarımıyla dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "dorcatherium": {
   "ad": "Dorcatherium",
@@ -616,7 +649,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dorcatherium, Bölge 7'nin nehir kenarı galeri ormanında dört milyon yıl değişmeden yaşadı — torpor yapmadığı için sal kapısını hiç kullanamadı, Büyük Kıta'da kaldı. Faz 12'de hâlâ orada."
  },
  "sivatherium": {
   "ad": "Sivatherium giganteum",
@@ -634,7 +668,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Sivatherium giganteum, Bölge 7'nin taşkın ovasında bin iki yüz-üç bin kilo, dört ossicone boynuzuyla dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "vishnuonyx": {
   "ad": "Vishnuonyx",
@@ -652,7 +687,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Vishnuonyx, Bölge 7'de başlayıp Faz 1'de Bölge 6'ya bir kaynak-kuyu kolu gönderdi; bu kol dört faz boyunca sürekli dışarıdan beslenip hiç yerel uyum geliştiremedi ve Faz 4'te tükendi — onu dört faz yaşatan kural, onu öldüren kural oldu. Faz 12'de yalnızca Kuzey Ova'da, atasal formunda yaşıyor; Bölge 6 kolu kalıcı olarak kayboldu."
  },
  "megantereon": {
   "ad": "Megantereon falconeri",
@@ -670,7 +706,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Megantereon falconeri, Bölge 7'de başladı ve Faz 7'de ovadan kuzey dağ eteği kuşağına sıkıştı — yayılım alanı yüzde altmış daraldı, kütlesi yüzde on beş-yirmi düştü. Faz 12'de hâlâ Kuzey Ova'da, ama artık ovanın değil dağ eteğinin kılıç dişlisi; ovayı Huracan ve Pachycrocuta'ya bıraktı."
  },
  "pachycrocuta": {
   "ad": "Pachycrocuta brevirostris",
@@ -688,7 +725,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Pachycrocuta brevirostris, Bölge 7'de başlayıp Faz 2'de Bölge 3'e bir kol gönderdi — kaynak popülasyonu Kuzey Ova'da ana gövde olarak sürüyor. Kemik kırıp iliğe ulaşan bu sırtlan, Faz 12'de hem Kuzey İç Ova'da hem Kuzey Ova'da yaşıyor; ikinci bölgede ovanın hâkimi, Megantereon'u dağ eteğine sürdü."
  },
  "leptoptilos": {
   "ad": "Leptoptilos falconeri",
@@ -706,7 +744,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Leptoptilos falconeri, Bölge 7'nin sulak alanlarında dört milyon yıl değişmeden yaşadı — hem avcı hem leşçil dev bir leylek-marabu. Faz 12'de hâlâ orada."
  },
  "kolobin-primat": {
   "ad": "Yarı-karasal kolobin",
@@ -724,7 +763,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Yarı-karasal kolobin, Bölge 7'nin orman-ova mozaiğinde beş-sekiz kilo, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "dev-nehir-timsahi": {
   "ad": "Dev nehir timsahı",
@@ -742,7 +782,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev nehir timsahı, Bölge 7'nin taşkın nehirlerinde sekiz-on bir metre, dört milyon yıl değişmeden yaşadı — Hexaprotodon'un tek gerçek rakibi. Faz 12'de hâlâ orada."
  },
  "hexaprotodon-b7": {
   "ad": "Yarı-sucul megaherbivor",
@@ -760,7 +801,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Yarı-sucul megaherbivor, Bölge 7'nin taşkın ovasında sekiz yüz-bin iki yüz kilo, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "boselaphin-b7": {
   "ad": "Siwalik boselaphin",
@@ -778,7 +820,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Siwalik boselaphin, Bölge 7'nin açık otlağında dört yüz-beş yüz kilo, sürüler hâlinde, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "mangrov-chevrotain": {
   "ad": "Mangrov-chevrotain",
@@ -796,7 +839,8 @@
   "e_skor": 4,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Mangrov-chevrotain, Bölge 8'in mangrov ve delta kıyısında sekiz-on dört kilo, dört milyon yıl değişmeden yaşadı — torpor yapamadığı için Karar 8 gereği bölgeden hiç çıkamadı. Faz 12'de hâlâ orada."
  },
  "stegodon": {
   "ad": "Stegodon",
@@ -817,7 +861,8 @@
   "ayrilma_bolgesi": null,
   "ozel_kapilar": [
    "K3-hortumlu"
-  ]
+  ],
+  "sonuc_faz12": "🔒 Beş fazlık ada müzesinin ilk ziyaretçisi. Bölge 8'de başlayan Stegodon Faz 6'da hem Bölge 7'ye hem — kaynak popülasyonu koruyarak — Bölge 16 adasına ulaştı; adada beş fazda kütlesinin yüzde seksen sekizini kaybedip iki yüz-üç yüz kiloluk bir cüce hortumluya dönüştü. Faz 12'de Kuzey Ova, Güney Yarımada Doğu Kıyısı ve Bölge 16'da, üç bölgede üç farklı ölçekte yaşıyor — adadaki cüce formu dolaylı olarak bir türün (16-C) sonunu getirdi."
  },
  "dev-asya-civeti": {
   "ad": "Dev Asya civeti",
@@ -835,7 +880,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev Asya civeti, Bölge 8'de başlayıp Faz 8'de Bölge 7'ye yerleşti — kaynak popülasyonu tükendi, tamamen taşındı. Yoğunluk baskısı altında genelciliğe kayan bu civet, Faz 12'de Kuzey Ova'da bölgenin en esnek beslenme düğümü."
  },
  "huracan": {
   "ad": "Huracan qiui",
@@ -853,7 +899,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Huracan qiui, Bölge 8'de başlayıp Faz 7'de Bölge 7'ye tamamen taşındı — kaynak popülasyonu tükendi. Açık ovada dört-altı bireylik koordineli gruplar hâlinde avlanan bu koşucu pusu-yırtıcı, Faz 12'de Kuzey Ova'da, bölgenin boş kalan nişini dolduran üçüncü bir avcı ailesi olarak yaşıyor."
  },
  "boynuzgaga": {
   "ad": "Miğferli boynuzgaga",
@@ -871,7 +918,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Miğferli boynuzgaga, Bölge 8'in delta-mangrov ormanında dört milyon yıl değişmeden yaşadı — kaska benzer devasa boynuzuyla tanınan iki-dört kiloluk bir orman kuşu. Faz 12'de hâlâ orada."
  },
  "pithecophaga": {
   "ad": "Maymun yiyen kartal",
@@ -889,7 +937,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Maymun yiyen kartal, Bölge 8'in orman kanopisinde dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "paradolichopithecus": {
   "ad": "Dev karasal papionin",
@@ -907,7 +956,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev karasal papionin, Bölge 8'in çoklu yırtıcılı ormanında otuz-altmış kilo, dört milyon yıl değişmeden yaşadı — yoğunluk baskısına küçülerek değil büyüyerek ve gruplaşarak cevap verdi. Faz 12'de hâlâ orada."
  },
  "prodolichotis": {
   "ad": "Prodolichotis",
@@ -925,7 +975,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Prodolichotis, Bölge 9'un dağınık lomas vahalarında altı-on kilo, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "palaeolama": {
   "ad": "Palaeolama",
@@ -943,7 +994,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Palaeolama, Bölge 9'un kıyı çölünde iki yüz-üç yüz kilo, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "toxodon": {
   "ad": "Toxodon",
@@ -961,7 +1013,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Toxodon, Bölge 9'un kıyı çölünde dokuz yüz-iki bin kilo, dört milyon yıl değişmeden yaşadı — Küçük Kıta'nın vikaryans mirası, notoungulate hattının en büyük temsilcisi. Faz 12'de hâlâ orada."
  },
  "lycalopex": {
   "ad": "Lycalopex sechurae",
@@ -979,7 +1032,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Lycalopex sechurae, Bölge 9'un kıyı çölünde üç-altı kilo, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "arctotherium": {
   "ad": "Arctotherium bonariense",
@@ -997,7 +1051,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Arctotherium bonariense, Bölge 9'un kıyı çölünde iki yüz elli-dört yüz kilo, hem avcı hem leşçil, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "protocyon": {
   "ad": "Protocyon",
@@ -1015,7 +1070,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Protocyon, Bölge 9'un kıyı çölünde yirmi-yirmi beş kilo, sürü hâlinde, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "pelagornis-chilensis": {
   "ad": "Pelagornis chilensis",
@@ -1033,7 +1089,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Pelagornis chilensis, Bölge 9'un zengin upwelling kıyısında dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "procapra": {
   "ad": "Procapra cf. gutturosa",
@@ -1051,7 +1108,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Procapra cf. gutturosa, Bölge 10'un açık ovasında on sekiz-yirmi beş kilo, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "tossunnoria": {
   "ad": "Tossunnoria pseudibex",
@@ -1069,7 +1127,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Tossunnoria pseudibex, Bölge 10'un dik-kayalık vadi kenarında altmış-doksan kilo, dört milyon yıl değişmeden yaşadı — koyun ve keçinin henüz ayrışmamış kaynak popülasyonu, Bölge 5'e giden kolun çıkış noktası. Faz 12'de hâlâ orada, hâlâ evcilleştirilmemiş yaban formda."
  },
  "karakulak": {
   "ad": "Karakulak",
@@ -1087,7 +1146,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Karakulak, Bölge 10'un kayalık iç vadisinde sekiz-on dokuz kilo, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "plesiogulo": {
   "ad": "Plesiogulo",
@@ -1105,7 +1165,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Plesiogulo, Bölge 10'un iç vadisinde dört milyon yıl değişmeden yaşadı. Faz 7'de insan grubunun vadi tabanını kullanmaya başlamasıyla yamaç ve kayalığa çekildi, leşini saklama davranışı keskinleşti — Faz 12'de hâlâ orada, ilik nişini paylaşan iki türden biri."
  },
  "dev-eagle-owl": {
   "ad": "Dev fosil puhu",
@@ -1123,7 +1184,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev fosil puhu, Bölge 10'un kayalık-dağlık kesiminde dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "11-A": {
   "ad": "Sis-vahası takipçisi kemirgen",
@@ -1141,7 +1203,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Sis-vahası takipçisi kemirgen, dört milyon yıl boyunca hiç değişmeden Bölge 11'in batı kıyısında yaşadı. Sis kuşağının dağınık bitki yamalarını uzun ince bacaklarıyla dolaşan, hiç su içmeyen sekiz-on iki kiloluk bir kemirgen — Faz 12'de hâlâ o hayatta, bölgenin tek büyük çölsüz-otoburu."
  },
  "11-B": {
   "ad": "Sis-burunlu artiodaktil",
@@ -1159,7 +1222,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Sis-burunlu artiodaktil, Bölge 11'in kurak güney stepinde dört milyon yıl aynı formda kaldı. Şişkin, nem yoğunlaştıran burnuyla sisli havadan su çıkaran bu altmış-seksen kiloluk hayvan, Faz 12'de hâlâ bölgenin tek büyük otoburu."
  },
  "11-C": {
   "ad": "Küçük metateryan",
@@ -1177,7 +1241,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Küçük metateryan, Bölge 11'in kıyı şeridinde iki-üç kiloluk bir gececi fırsatçı olarak dört milyon yıl değişmeden kaldı — leş, yengeç ve deniz kuşu yumurtasıyla besleniyor, Faz 12'de hâlâ orada."
  },
  "11-D": {
   "ad": "Kıyı fırsatçısı metateryan",
@@ -1195,7 +1260,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "🔒 Simülasyonun son yok oluşu. Bölge 11'in kıyı fırsatçısı metateryanı, dört ayrı fazda dört ayrı dolaylı darbe aldı: önce dominant karasal yırtıcılıktan kıyı leşçiliğine geriledi, sonra beslendiği deniz kuşu kolonisi çöktü, sonra gövdesi yarı yarıya küçüldü. Faz 12'de son kaynağını insanla paylaşmak zorunda kalınca tükendi — Bölge 11'in metateryan hattı burada tamamen sona erdi."
  },
  "11-E": {
   "ad": "Uçamayan dalgıç deniz kuşu",
@@ -1213,7 +1279,8 @@
   "e_skor": 4,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Uçamayan dalgıç deniz kuşu, Faz 11'de Bölge 11'de yok oldu. Hiç memeli sürü avcısı görmemiş kıyı kolonileri, Chasmaporthetes'in gelişiyle bir fazda çöktü — kolonilerin açık kıyıdan adacıklara son çekilişi de onları kurtaramadı."
  },
  "12-A": {
   "ad": "Dev iki ayaklı çöl kemirgeni",
@@ -1231,7 +1298,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev iki ayaklı çöl kemirgeni, Bölge 12'nin iç çölünde dört milyon yıl aynı formda kaldı — vaha noktaları arasında sıçrayan, hiç su içmeyen bir-üç kiloluk bir gece hayvanı. Faz 12'de hâlâ orada, dev varanidin ana av tabanı."
  },
  "12-B": {
   "ad": "Göçebe artiodaktil",
@@ -1249,7 +1317,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Göçebe artiodaktil, Bölge 12'nin patlamalı yağış rejimini takip eden tek büyük otobur olarak dört milyon yıl aynı kaldı — yirmi beş-kırk kilo, aşırı su ekonomili. Faz 12'de hâlâ İç Çöl'ün kaynak-kuyu döngüsünün merkezinde."
  },
  "dev-varanid": {
   "ad": "Dev varanid",
@@ -1267,7 +1336,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev varanid, Bölge 12'nin iç çölünde iki buçuk-üç metre, dört milyon yıl bölgenin gerçek dominant yırtıcısı olarak değişmeden yaşadı. Faz 12'de hâlâ orada — ektotermin bakım avantajı sayesinde EE 1,5'lik dünyanın en fakir bölgesinde bile hiç sarsılmadı."
  },
  "13-A": {
   "ad": "Kayalık kemirgen",
@@ -1285,7 +1355,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Kayalık kemirgen, Bölge 13'ün maki ve kayalık yamacında dört milyon yıl koloniler hâlinde, üç-beş kilo, değişmeden yaşadı. Faz 12'de hâlâ İç Deniz Yarımadası'nda."
  },
  "13-B": {
   "ad": "Dişli dağ artiodaktili",
@@ -1303,7 +1374,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dişli dağ artiodaktili, Bölge 13'ün dik kayalık yamaçlarında boynuz yerine uzun köpek dişleriyle dövüşen kırk-altmış kiloluk bir tırmanıcı olarak dört milyon yıl değişmedi. Faz 12'de hâlâ orada."
  },
  "13-C": {
   "ad": "Pençeli yüksek tarayıcı",
@@ -1321,7 +1393,8 @@
   "e_skor": 4,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Pençeli yüksek tarayıcı, Faz 11'de Bölge 13'te yok oldu. Kara köprüsünden gelen mamutla 2-4 metrelik yaprak tabakası için rekabete girdi, dar ve tanenli bir nişe sıkıştı, popülasyonu yarıya indi — bir megaherbivor rekabetinden kaçış onu daha dar bir köşeye sürükledi ve orada tükendi."
  },
  "13-D": {
   "ad": "Küçük metateryan etobur",
@@ -1339,7 +1412,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Küçük metateryan etobur, Bölge 13'ün makisinde gececi, iki-dört kilo, dört milyon yıl değişmeden kaldı — kurak yazda meyve ve böceğe kayan bir genelci. Faz 12'de hâlâ orada."
  },
  "13-E": {
   "ad": "Dominant metateryan",
@@ -1357,7 +1431,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dominant metateryan, uzun bir iniş-çıkış hikâyesinin ardından Bölge 11'in batı kıyısına yerleşti. Bölge 13'te bir kara köprüsü göçmeniyle (Chasmaporthetes) rekabette dominant yırtıcılıktan gece hepçilliğine geriledi, sonra Bölge 11'e geçip aynı rakibin oradaki çöküşünden faydalanarak kırk-elli sekiz kiloya kadar büyüyüp yeniden orta-büyük av kademesine döndü — Faz 12'de Batı Kıyısı'nın karasal yırtıcısı."
  },
  "13-F": {
   "ad": "Kıyı yırtıcı kuşu",
@@ -1375,7 +1450,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Kıyı yırtıcı kuşu, Bölge 13'ün kayalık burunlarında dört milyon yıl değişmeden yaşadı — balık, deniz kuşu ve kayalık kemirgen avlayan beş-yedi kiloluk bir süzülücü. Faz 12'de hâlâ orada, Bölge 16 adasına ulaşabilen tek düzenli canlı."
  },
  "13-primat": {
   "ad": "Alet kullanan mevsimsel hepçil",
@@ -1393,7 +1469,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Alet kullanan mevsimsel hepçil primat, Bölge 13'ün Akdeniz makisinde dört milyon yıl aynı kaldı — taşla sert kabuk kıran, dört-beş kiloluk bir platirin. Faz 12'de hâlâ orada; kara köprüsüne hep en yakın ama hiç geçemeyen tür oldu."
  },
  "14-A": {
   "ad": "Ağaç hyraxı",
@@ -1411,7 +1488,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Ağaç hyraxı, Bölge 14'ün yağmur ormanı kanopisinde dört milyon yıl değişmeden yaşadı — üç-beş kilo, ağaç gövdelerine tutunan kompakt bir tırmanıcı. Faz 12'de hâlâ orada, Küçük Kıta'nın en izole kara bölgesinde."
  },
  "14-B": {
   "ad": "Perissodaktil megaherbivor",
@@ -1429,7 +1507,8 @@
   "e_skor": 4,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Perissodaktil megaherbivor, bağımsız evrimleşmiş bin beş yüz-iki bin beş yüz kiloluk hortumsuz devi, Bölge 14'ün yağmur ormanında dört milyon yıl değişmeden kaldı. Faz 12'de hâlâ orada — dünyanın en izole kara bölgesinin bağımsız megaherbivor hattı."
  },
  "14-C": {
   "ad": "Genet tipi küçük etobur",
@@ -1447,7 +1526,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Genet tipi küçük etobur, Bölge 14'ün yağmur ormanı alt katmanında iki-dört kilo, gececi, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "14-D": {
   "ad": "Pusucu-tırmanıcı metateryan",
@@ -1465,7 +1545,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Pusucu-tırmanıcı metateryan, Bölge 14'ün yağmur ormanında dört milyon yıl aynı kaldı — yetmiş-doksan kilo, kemikten iki uzantıyla korunan bıçak-diş bir metateryan apex. Faz 12'de hâlâ Küçük Kıta'nın en izole bölgesinin dominant yırtıcısı."
  },
  "14-E": {
   "ad": "Dev asılarak hareket eden meyveci",
@@ -1483,7 +1564,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev asılarak hareket eden meyveci primat, Bölge 14'ün kesintisiz kanopisinde dört milyon yıl hiç göç etmeden yaşadı — yirmi-yirmi beş kilo, tamamen kavrayıcı kuyruklu. Faz 12'de hâlâ orada; kanopi bağımlılığı onu K2 kapısında tuttu, hikâyesi göç değil yerinde çoğalma oldu."
  },
  "14-F": {
   "ad": "Miğferli boynuzgaga (B14)",
@@ -1501,7 +1583,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Miğferli boynuzgaga, Bölge 14'ün yağmur ormanı kanopisinde dört milyon yıl değişmeden yaşadı — Bölge 8'in aynı tasarımını paylaşan iki-dört kiloluk bir orman kuşu. Faz 12'de hâlâ orada."
  },
  "14-G": {
   "ad": "Orman kartalı (B14)",
@@ -1519,7 +1602,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Orman kartalı, Bölge 14'ün yağmur ormanı kanopisinde dört milyon yıl değişmeden yaşadı — Bölge 8'le paylaşılan beş-sekiz kiloluk bir avcı kuş. Faz 12'de hâlâ orada."
  },
  "14-H": {
   "ad": "Perissodaktil orman tarayıcısı",
@@ -1538,7 +1622,8 @@
   "ata": null,
   "ayrilma_fazi": null,
   "ayrilma_bolgesi": null,
-  "not": "Karar 13 · kararlar-10-13.md:83 — 14-D'nin ana avı. Faz 2'de 14→15 geçti."
+  "not": "Karar 13 · kararlar-10-13.md:83 — 14-D'nin ana avı. Faz 2'de 14→15 geçti.",
+  "sonuc_faz12": "Perissodaktil orman tarayıcısı, Faz 2'de Bölge 15'in güney nemli ormanına geçip orada kaldı; kaynak popülasyonu Bölge 14'te de sürüyor. Kuru mevsime yağ deposu ve mevsimsel kütle salınımıyla uyum sağladı — Faz 12'de hem Güneybatı Yarımada'da hem Doğu Muson Ovası'nda, boş bir orman-tabanı tarayıcı nişini dolduruyor."
  },
  "15-A": {
   "ad": "Orman tabanı kemirgeni",
@@ -1556,7 +1641,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Orman tabanı kemirgeni, Faz 2'de kapıyı ikinci yönde kullanıp Bölge 14'ün yıl boyu sabit ormanına da yerleşti; kaynak popülasyonu Bölge 15'te sürüyor. Yer tabanı kademesini ilk kez dolduran bu on-on beş kiloluk gececi kemirgen, Faz 12'de iki bölgede birden yaşıyor."
  },
  "15-B": {
   "ad": "Dev yarı-sucul kemirgen",
@@ -1574,7 +1660,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev yarı-sucul kemirgen, Bölge 15'in taşan nehir ovasında dört milyon yıl değişmeden yaşadı — seksen-yüz kilo, sürüler hâlinde yüzen, haliç timsahının ana avı. Faz 12'de hâlâ orada."
  },
  "15-C": {
   "ad": "Savan otlayıcısı",
@@ -1592,7 +1679,8 @@
   "e_skor": 7,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Savan otlayıcısı, Faz 3'te Bölge 13'e geçip orada kalıcı olarak yerleşti; kaynak popülasyonu Bölge 15'te de sürüyor. Yarımadaya özgü yüzde on-on beş küçülmeyle Faz 12'de iki bölgede birden yaşıyor — orman ile kurak arazi arasındaki ağı geçen ilk tür oldu."
  },
  "15-D": {
   "ad": "Uzun bacaklı yüksek tarayıcı",
@@ -1610,7 +1698,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Uzun bacaklı yüksek tarayıcı, Bölge 15'in kapalı ormanında dört milyon yıl değişmeden yaşadı — sekiz yüz-bin iki yüz kilo, boynuz yerine kalınlaşmış kafatasıyla dövüşen bir yakınsama örneği. Faz 12'de hâlâ orada."
  },
  "15-E": {
   "ad": "Küçük metateryan etobur",
@@ -1628,7 +1717,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Küçük metateryan etobur, Bölge 15'in kapalı ormanında üç-beş kilo, gececi, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada."
  },
  "15-F": {
   "ad": "Uçamayan koşucu avcı kuş",
@@ -1646,7 +1736,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Uçamayan koşucu avcı kuş, Bölge 15'in güney savanında dört milyon yıl değişmeden yaşadı — altmış-seksen kilo, gaga darbesiyle öldüren gündüz avcısı. Faz 12'de hâlâ orada."
  },
  "15-G": {
   "ad": "Kılıç dişli metateryan",
@@ -1664,7 +1755,8 @@
   "e_skor": 6,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Kılıç dişli metateryan, Bölge 15'in orman-savan geçiş kuşağında yüz yirmi-yüz elli kilo, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada, bölgenin dominant gece yırtıcısı."
  },
  "15-primat": {
   "ad": "Yarı-karasal hepçil primat",
@@ -1682,7 +1774,8 @@
   "e_skor": 8,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Yarı-karasal hepçil primat, Bölge 15'in orman-savan-nehir mozaiğinde on-on iki kilo, büyük gruplar hâlinde, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada — Küçük Kıta primatlarının en iyi göçmeni ama hiç göç etmedi."
  },
  "15-primat-gece": {
   "ad": "Gece yaşayan kış uykucusu primat",
@@ -1703,7 +1796,8 @@
   "ayrilma_bolgesi": null,
   "ozel_kapilar": [
    "K3-torpor"
-  ]
+  ],
+  "sonuc_faz12": "Gece yaşayan kış uykucusu primat, Bölge 15'in güney kıyısında dört milyon yıl değişmeden yaşadı. Faz 8'de bir kurucu grup sal ile Bölge 9'a geçti ve orada iki fazlık coğrafi izolasyondan sonra ayrı bir tür (b9-primat) verdi — Faz 12'de bu atasal form yalnızca Doğu Muson Ovası'nda, Küçük Kıta'dan Büyük Kıta'ya sal yoluyla geçen tek primat olarak tarihe geçmiş hâlde."
  },
  "halic-timsahi": {
   "ad": "Tuz bezeli haliç timsahı",
@@ -1724,7 +1818,8 @@
   "ayrilma_bolgesi": null,
   "ozel_kapilar": [
    "K3-timsah"
-  ]
+  ],
+  "sonuc_faz12": "Tuz bezeli haliç timsahı, Bölge 15'in mangrov ve haliçlerinde beş-yedi metre, dört milyon yıl değişmeden yaşadı. Faz 12'de hâlâ orada — tuz toleransı sayesinde okyanusu bir otoyol gibi kullanan, memelilerin asla geçemediği su kapısının asıl sahibi."
  },
  "16-A": {
   "ad": "Beş boynuzlu cüce artiodaktil",
@@ -1742,7 +1837,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Beş boynuzlu cüce artiodaktil, Bölge 16 adasında dört milyon yıl boyunca hep daha dik araziye çekilerek yaşadı. Faz 7'de alt yamaçları tamamen terk edip on yedi-yirmi beş kiloya küçüldü, arka bacakları kalınlaştı, tırnakları kayaya tutunacak şekilde sertleşti — Faz 12'de adanın en dik kayalık kuşağında, beş boynuzu ve kılıç dişleriyle hâlâ orada."
  },
  "16-B": {
   "ad": "Dev ada kemirgeni",
@@ -1760,7 +1856,8 @@
   "e_skor": 4,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Dev ada kemirgeni, Bölge 16 adasında dört milyon yıl yaşadı. Faz 7'de büyüyen timsah popülasyonunun baskısıyla kuyruğu kavrayıcılaşmaya ve dal köprüleriyle ağaçtan ağaca geçmeye başladı, ama Faz 8'de baskı hafifleyince bu dönüşüm yarım kaldı — Faz 12'de hâlâ orada, tamamlanmamış bir uyarlanmayla."
  },
  "16-C": {
   "ad": "Uçamayan yer kuşu",
@@ -1778,7 +1875,8 @@
   "e_skor": 3,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Uçamayan yer kuşu, Faz 8'de Bölge 16'da yok oldu. Yerde yaşayan, yerde yuvalayan bir kuş için kaçacak bir 'yukarı' yoktu — cüce hortumlunun beslediği aşırı büyümüş timsah popülasyonunun en kolay avı oldu, hiçbir şey onu doğrudan avlamadan iki fazda tükendi."
  },
  "ada-timsahi": {
   "ad": "Karasal ada timsahı",
@@ -1796,7 +1894,8 @@
   "e_skor": 5,
   "ata": null,
   "ayrilma_fazi": null,
-  "ayrilma_bolgesi": null
+  "ayrilma_bolgesi": null,
+  "sonuc_faz12": "Karasal ada timsahı, Bölge 16'nın kayalık-maki arazisinde dört milyon yıl dominant yırtıcı olarak değişmeden yaşadı — üç-dört metre, sudan çıkmış, pusu kuran bir avcı. Faz 12'de hâlâ adanın tek büyük yırtıcısı."
  },
  "b9-primat": {
   "ad": "Bölge 9 gece primatı",
@@ -1816,7 +1915,8 @@
   "ayrilma_fazi": 10,
   "ayrilma_bolgesi": 9,
   "ayrilma_sebebi": "cografi",
-  "not": "Simülasyonun ilk türü. Sal ile 15→9 (Faz 8), üç faz kesintisiz izolasyon."
+  "not": "Simülasyonun ilk türü. Sal ile 15→9 (Faz 8), üç faz kesintisiz izolasyon.",
+  "sonuc_faz12": "🔴 Simülasyonun ilk gerçek türleşmesi. Bölge 15'ten Faz 8'de sal ile Bölge 9'a geçen gece primatı popülasyonu, üç fazlık kesintisiz coğrafi izolasyondan sonra Faz 10'da atasal formundan (15-primat-gece) taksonomik olarak ayrıldı — morfolojisi değişmedi, değişen kimliği oldu. Faz 12'de Boğaz Bölgesi'nde kendi kademesini sürdürüyor, ve Faz 12'de kendisinden ikinci bir tür (b9-primat-güney) daha ayrıldı."
  },
  "b9-primat-guney": {
   "ad": "Güney lomas gece primatı",
@@ -1836,7 +1936,8 @@
   "ayrilma_fazi": 12,
   "ayrilma_bolgesi": 9,
   "ayrilma_sebebi": "cografi",
-  "not": "Lomas vahaları bir takımada; izolasyon buzularasında oluyor."
+  "not": "Lomas vahaları bir takımada; izolasyon buzularasında oluyor.",
+  "sonuc_faz12": "🔒 Simülasyonun üçüncü türü, ve ikinci kez aynı bölgeden. Bölge 9'un en kurak, en dağınık güney lomas vahaları buzularasında yirmi bin yıllık izolasyonla kırılma noktasını geçti — kuzey kolundan (b9-primat) ayrılan, yarım kilo, daha uzun torporlu, neredeyse tamamen omurgasız ve kertenkele yiyen bir form. Faz 12'de Boğaz Bölgesi'nin güney vahalarında kendi kademesini koruyor."
  },
  "proailurus-bati": {
   "ad": "Batı vadi Proailurus'u",
@@ -1856,7 +1957,8 @@
   "ayrilma_fazi": 11,
   "ayrilma_bolgesi": 2,
   "ayrilma_sebebi": "iklimsel",
-  "not": "Refugia. Tam ağaçsıl, uzun kuyruklu, geniş pençeli."
+  "not": "Refugia. Tam ağaçsıl, uzun kuyruklu, geniş pençeli.",
+  "sonuc_faz12": "🔴 Perde III'ün türleşme patlamasının ilk örneği. Batı vadi cebi, en nemli ve en kapalı ormanda üç buzul boyunca izole kalıp kırılma noktasını geçti — daha büyük, tam ağaçsıl, kuş ve ağaç kemirgeni avlayan bir form. Faz 12'de Bölge 2'nin orman kanopisinde, doğu formundan ekolojik olarak tamamen ayrışmış hâlde yaşıyor."
  },
  "leptomeryx-kuzey": {
   "ad": "Kuzey cep Leptomeryx'i",
@@ -1876,7 +1978,8 @@
   "ayrilma_fazi": 11,
   "ayrilma_bolgesi": 1,
   "ayrilma_sebebi": "iklimsel",
-  "not": "En izole cep. Kaçış stratejisi ani yön değiştirmeden DONUP KALMAYA döndü."
+  "not": "En izole cep. Kaçış stratejisi ani yön değiştirmeden DONUP KALMAYA döndü.",
+  "sonuc_faz12": "Kuzey cep Leptomeryx'i, Faz 11'de Bölge 1'in en yüksek ve en izole vadisinde atasal formundan ayrı bir tür olarak doğdu — daha küçük, kısa bacaklı, dar vadide donup kalan bir kaçış stratejisiyle. Faz 12'de Batı Kıyısı Kuzey'de dört fazlık en eski izlenen refugia'nın ürünü olarak yaşıyor."
  },
  "palaeocastor-kuzey": {
   "ad": "Kuzey Palaeocastor",
@@ -1896,7 +1999,8 @@
   "ayrilma_fazi": 11,
   "ayrilma_bolgesi": 5,
   "ayrilma_sebebi": "cografi",
-  "not": "K4 engel değil MOTOR: kazıcı tür hiç gen akışı yapmaz, popülasyonlar zaten ayrıydı."
+  "not": "K4 engel değil MOTOR: kazıcı tür hiç gen akışı yapmaz, popülasyonlar zaten ayrıydı.",
+  "sonuc_faz12": "Kuzey Palaeocastor, Faz 11'de Bölge 5'in mamut stepi kuşağında atasal formundan ayrı bir tür olarak doğdu — daha büyük, kalın kürklü, permafrost-üstü derin yuvalı. Faz 12'de İç Yüksek Plato'nun kuzey kuşağında yaşıyor; on bir faz boyunca sadece bir engel olan K4 kuralı burada motora dönüştü."
  },
  "palaeocastor-guney": {
   "ad": "Güney Palaeocastor",
@@ -1916,7 +2020,8 @@
   "ayrilma_fazi": 11,
   "ayrilma_bolgesi": 5,
   "ayrilma_sebebi": "cografi",
-  "not": "Yarı-çöl kuşağı. Daha küçük, açık renkli, çok daha derin yuva."
+  "not": "Yarı-çöl kuşağı. Daha küçük, açık renkli, çok daha derin yuva.",
+  "sonuc_faz12": "Güney Palaeocastor, Faz 11'de Bölge 5'in güney yarı-çöl kuşağında atasal formundan ayrı bir tür olarak doğdu — daha küçük, açık renkli, çok daha derin yuvalı. Faz 12'de İç Yüksek Plato'nun güney kuşağında kendi kademesini koruyor."
  },
  "dev-leporid-guney": {
   "ad": "Güney dev leporid",
@@ -1936,7 +2041,8 @@
   "ayrilma_fazi": 12,
   "ayrilma_bolgesi": 5,
   "ayrilma_sebebi": "cografi",
-  "not": "Faz 11'de alt tür, Faz 12'de ayrı tür."
+  "not": "Faz 11'de alt tür, Faz 12'de ayrı tür.",
+  "sonuc_faz12": "Güney dev leporid, Faz 11'de Bölge 5'in güney yarı-çöl kuşağında atasal formundan ayrı bir tür olarak doğdu — üçüncü buzul çevriminde kırılma noktasını geçti. Faz 12'de İç Yüksek Plato'nun güney kuşağında kendi kademesini koruyor."
  },
  "vulpes-13": {
   "ad": "Bölge 13 tilkisi",
@@ -1956,6 +2062,7 @@
   "ayrilma_fazi": 12,
   "ayrilma_bolgesi": 13,
   "ayrilma_sebebi": "cografi",
-  "not": "Köprü kapandı, gen akışı bitti."
+  "not": "Köprü kapandı, gen akışı bitti.",
+  "sonuc_faz12": "Bölge 13 tilkisi, Faz 12'de kara köprüsünün son nabzı kapanınca Bölge 3/2'deki kuzey formundan (Vulpes alopecoides) taksonomik olarak ayrıldı — kapının kapanma anının doğrudan ürettiği tek türleşme. Faz 12'de İç Deniz Yarımadası'nda kendi kademesini sürdürüyor."
  }
 }

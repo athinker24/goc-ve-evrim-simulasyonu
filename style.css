@@ -129,6 +129,8 @@ h3{font-size:15px;margin:22px 0 8px;color:var(--vur2);
   padding:10px 13px;margin:9px 0;
 }
 .not h4{margin:0 0 5px;font-size:14px;color:var(--vur3);font-weight:600}
+.not.sonuc{border-left-color:var(--sar)}
+.not.sonuc h4{color:var(--sar)}
 .not p{margin:0;font-size:14px}
 .not .kay{display:block;margin-top:7px;font:10px system-ui,sans-serif;color:var(--sol)}
 .tur-satir{
