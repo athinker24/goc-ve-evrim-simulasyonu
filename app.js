@@ -5,7 +5,7 @@
 
 let W = null, SP = null, AP = null;
 const PH = {};                       // faz no -> delta dosyasi
-const S = { faz: 1, katman: 'bolge', ekran: 'harita', bolge: null, tur: null, gorunumFaz: null, arama: '' };
+const S = { faz: 1, katman: 'bolge', ekran: 'harita', bolge: null, tur: null, gorunumFaz: null, arama: '', yolculuk: null };
 
 const $ = s => document.querySelector(s);
 const el = (t, c, h) => { const n = document.createElement(t); if (c) n.className = c; if (h != null) n.innerHTML = h; return n; };
@@ -273,19 +273,52 @@ const ROTA_STIL = {
   durdu:         { renk: '#7d8788', kesik: [4, 6],     kalin: 1.9 },
 };
 
+/** Bir türün tüm fazlardaki rotaları, faz sırasına göre. */
+function turYolculugu(tur) {
+  const out = [];
+  W.fazlar.forEach(f => (PH[f.no] && PH[f.no].rotalar || []).forEach(rt => {
+    if (rt.tur === tur) out.push({ faz: f.no, rota: rt });
+  }));
+  return out;
+}
+
+function yolculukAc(tur) {
+  S.yolculuk = tur;
+  $('#rota-etiket').hidden = true;
+  const s = SP[tur], adet = turYolculugu(tur).length;
+  $('#yolculuk-ad').textContent = (s ? s.ad : tur) + ' — ' + adet + ' fazlık yolculuk';
+  $('#yolculuk-serit').hidden = false;
+  ekran('harita'); konumIt(); ciz();
+}
+function yolculukKapat() {
+  S.yolculuk = null;
+  $('#yolculuk-serit').hidden = true;
+  ciz();
+}
+
 function rotalariCiz() {
   rotalarEkran = [];
-  const P = PH[S.faz]; if (!P || !P.rotalar) return;
-  // ayni dugum cifti (or. 14->15 ve 15->14) ust uste binmesin
+  let liste;                                    // [{faz, rota}]
+  if (S.yolculuk) {
+    liste = turYolculugu(S.yolculuk);
+  } else {
+    const P = PH[S.faz];
+    liste = P && P.rotalar ? P.rotalar.map(rt => ({ faz: S.faz, rota: rt })) : [];
+  }
+  if (!liste.length) return;
+
+  // ayni dugum cifti (or. 14->15 ve 15->14, ya da ayni tur farkli fazda ayni koprüyü kullanmışsa)
+  // ust uste binmesin diye dik kaydirma
   const anahtar = rt => (rt.yol || []).slice().sort().join('>');
   const adet = {}, sira = {};
-  P.rotalar.forEach(rt => { const k = anahtar(rt); adet[k] = (adet[k] || 0) + 1; });
-  P.rotalar.forEach(rt => {
+  liste.forEach(({ rota }) => { const k = anahtar(rota); adet[k] = (adet[k] || 0) + 1; });
+
+  liste.forEach(({ faz: f, rota: rt }) => {
     const pts = (rt.yol || []).map(dugum).filter(Boolean).map(d => [d.x, d.y]);
     if (pts.length < 2) return;
     const k = anahtar(rt); sira[k] = (sira[k] || 0) + 1;
     const kay = (sira[k] - 1 - (adet[k] - 1) / 2) * 13;      // dik kaydirma, ekran pikseli
-    rotalarEkran.push({ rota: rt, noktalar: pts, kay: kay });
+    rotalarEkran.push({ rota: rt, faz: f, noktalar: pts, kay: kay });
     const st = ROTA_STIL[rt.sonuc] || ROTA_STIL.yerlesti;
     let ep = pts.map(p => m2e(p[0], p[1]));
     if (kay) {
@@ -293,19 +326,38 @@ function rotalariCiz() {
       const L = Math.hypot(dx, dy) || 1;
       ep = ep.map(q => [q[0] - dy / L * kay, q[1] + dx / L * kay]);
     }
+    // yolculuk modunda: o anki faz tam parlak, digerleri sonuk (kronoloji hissi)
+    const soluk = S.yolculuk && f !== S.faz;
+    const alfaCarpan = soluk ? 0.4 : 1;
     ctx.save();
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-    // yumusak golge — cizgiyi zeminden ayirir ama kontur cizmez
     ctx.setLineDash([]); ctx.strokeStyle = 'rgba(10,12,13,.5)';
-    ctx.lineWidth = st.kalin + 2.4; ctx.globalAlpha = .8; egri(ep); ctx.stroke();
-    // asil cizgi
-    ctx.globalAlpha = .92;
+    ctx.lineWidth = st.kalin + 2.4; ctx.globalAlpha = .8 * alfaCarpan; egri(ep); ctx.stroke();
+    ctx.globalAlpha = .92 * alfaCarpan;
     ctx.setLineDash(st.kesik || []); ctx.strokeStyle = st.renk;
     ctx.lineWidth = st.kalin; egri(ep); ctx.stroke();
-    ctx.setLineDash([]); ctx.globalAlpha = 1;
+    ctx.setLineDash([]); ctx.globalAlpha = 1 * alfaCarpan;
     okUcu(ep[ep.length - 2], ep[ep.length - 1], st, rt.sonuc);
+    if (S.yolculuk) fazRozetiCiz(ep, f, soluk);
+    ctx.globalAlpha = 1;
     ctx.restore();
   });
+}
+
+/** Yolculuk modunda her segmentin ortasına küçük bir faz numarası rozeti. */
+function fazRozetiCiz(ep, fazNo, soluk) {
+  const orta = ep[Math.floor((ep.length - 1) / 2)];
+  const sonraki = ep[Math.min(ep.length - 1, Math.floor((ep.length - 1) / 2) + 1)];
+  const mx = (orta[0] + sonraki[0]) / 2, my = (orta[1] + sonraki[1]) / 2;
+  ctx.save();
+  ctx.globalAlpha = soluk ? 0.55 : 1;
+  ctx.beginPath(); ctx.arc(mx, my, 8, 0, 7);
+  ctx.fillStyle = soluk ? 'rgba(26,29,30,.88)' : '#1d7873';
+  ctx.fill(); ctx.strokeStyle = soluk ? '#3a4245' : '#5cc4ba'; ctx.lineWidth = 1.2; ctx.stroke();
+  ctx.fillStyle = '#eaf5f4'; ctx.font = '700 9.5px system-ui,sans-serif';
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillText(String(fazNo), mx, my + .5);
+  ctx.restore();
 }
 
 /** Düğüm polyline'ını yumuşat (quadratic, orta noktalardan). */
@@ -421,7 +473,7 @@ function dokun(px, py) {
       ep = ep.map(q => [q[0] - dy / L * r.kay, q[1] + dx / L * r.kay]);
     }
     for (let i = 0; i < ep.length - 1; i++)
-      if (nokUzak(px, py, ep[i], ep[i + 1]) < 14) return rotaGoster(r.rota, px, py);
+      if (nokUzak(px, py, ep[i], ep[i + 1]) < 14) return rotaGoster(r.rota, px, py, r.faz);
   }
   const [mx, my] = e2m(px, py), b = bolgeAt(mx, my);
   $('#rota-etiket').hidden = true;
@@ -459,13 +511,14 @@ function refugiaGoster(d, px, py) {
   if (btn) btn.onclick = () => { n.hidden = true; turAc(r.urun); };
 }
 
-function rotaGoster(rt, px, py) {
+function rotaGoster(rt, px, py, fazNo) {
   const s = SP[rt.tur], k = kapi(rt.kapi), n = $('#rota-etiket');
   const sonucAd = { yerlesti: 'yerleşti', 'kaynak-kuyu': 'kaynak-kuyu (yerleşik değil)',
     nabiz: 'M5 nabız', sondu: 'söndü', cekildi: 'çekildi — bölgeyi kaybetti',
     parcalandi: 'parçalandı — refugia cebine sıkıştı',
     durdu: 'geçemedi — kapıda durdu' }[rt.sonuc] || rt.sonuc;
-  n.innerHTML = '<span class="kapat">✕</span><b>' + esc(s ? s.ad : rt.tur) + '</b><br>'
+  n.innerHTML = '<span class="kapat">✕</span><b>' + esc(s ? s.ad : rt.tur) + '</b>'
+    + (fazNo ? ' <span style="color:var(--sol);font-weight:400">· Faz ' + fazNo + '</span>' : '') + '<br>'
     + '<span style="color:var(--kag2);font-size:12px">' + esc(k ? k.ad : rt.kapi) + ' · ' + esc(rt.mod || '')
     + ' · <b style="color:' + (ROTA_STIL[rt.sonuc] || {}).renk + '">' + esc(sonucAd) + '</b></span>'
     + (rt.not ? '<div style="margin-top:7px">' + esc(rt.not) + '</div>' : '')
@@ -914,7 +967,13 @@ function turAc(id) {
   }
 
   const d = el('div', 'dugmeler');
-  const b1 = el('button', 'dug ana', '⤓ Tüm fazların görünüm zinciri .txt');
+  const yolAdet = turYolculugu(id).length;
+  if (yolAdet) {
+    const b0 = el('button', 'dug ana', '🗺 Haritada yolculuğunu göster (' + yolAdet + ')');
+    b0.onclick = () => yolculukAc(id);
+    d.appendChild(b0);
+  }
+  const b1 = el('button', 'dug' + (yolAdet ? '' : ' ana'), '⤓ Tüm fazların görünüm zinciri .txt');
   b1.onclick = () => disaAktarTur(id);
   d.appendChild(b1); g.appendChild(d);
   g.scrollTop = 0;
@@ -1235,8 +1294,9 @@ async function baslat() {
     $('#baslik-alt').textContent = katmanAdi() + ' · Faz ' + S.faz;
     ciz();
   };
+  $('#yolculuk-kapat').onclick = yolculukKapat;
   document.querySelectorAll('#sekmeler button').forEach(b => b.onclick = () => {
-    if (b.dataset.ekran === 'harita') { S.bolge = null; S.tur = null; ekran('harita'); konumIt(); ciz(); }
+    if (b.dataset.ekran === 'harita') { S.bolge = null; S.tur = null; yolculukKapat(); ekran('harita'); konumIt(); ciz(); }
     else if (b.dataset.ekran === 'anlati') anlatiAc();
     else turListesi();
   });

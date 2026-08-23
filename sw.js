@@ -8,7 +8,7 @@
    internet/PC hic gerekmez, tek bir ziyaret her seyi tohumluyor.
    Faz listesi world.json'dan dinamik okunuyor; yeni faz eklendiginde bu
    dosyada degisiklik gerekmez. */
-const AD = 'goc-sim-v16';  // v16: Bolge 9 besin agi Faz 10'da turlesme kimligine guncellendi
+const AD = 'goc-sim-v17';  // v17: tur secilince 12 fazlik tum yolculugu haritada tek seferde cizme (veri-modeli.md spec'i)
 const ONBELLEK_ONCE = /\.(webp|png|jpg|woff2?)$/i;
 const KABUK = [
   './', 'index.html', 'app.js', 'style.css', 'manifest.webmanifest',

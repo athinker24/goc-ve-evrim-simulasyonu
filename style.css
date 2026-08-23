@@ -81,6 +81,17 @@ body{
 #rota-etiket b{color:var(--vur3)}
 #rota-etiket .kapat{float:right;cursor:pointer;color:var(--sol);padding:0 2px;margin:-4px -2px 0 8px}
 
+#yolculuk-serit{
+  position:absolute;left:8px;right:8px;top:8px;z-index:4;
+  display:flex;align-items:center;gap:8px;
+  background:rgba(29,120,115,.94);border:1px solid var(--vur2);border-radius:10px;
+  padding:8px 8px 8px 13px;box-shadow:var(--gol);
+}
+#yolculuk-ad{flex:1;min-width:0;font:13px system-ui,sans-serif;color:#eaf5f4;font-weight:600;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#yolculuk-serit .ikon{width:28px;height:28px;background:rgba(255,255,255,.12);border-color:transparent;font-size:14px}
+#yolculuk-serit .ikon:hover{background:rgba(255,255,255,.22)}
+
 /* ---------- alt şerit ---------- */
 #alt{flex:0 0 auto;background:var(--alt2);border-top:1px solid var(--ciz2);z-index:5}
 #faz-bilgi{
