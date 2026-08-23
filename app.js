@@ -283,13 +283,39 @@ function turYolculugu(tur) {
   return out;
 }
 
+/** Rota ucunu okunur etikete cevirir. Kapi disindaki her dugum bir bolgeye bagli;
+    kapiya varip gecemeyen rotalarin ucu kapinin kendisi. */
+function ucEtiket(id) {
+  const d = dugum(id);
+  if (!d) return id;
+  return d.bolge != null ? 'B' + d.bolge : 'kapı';
+}
+
 function yolculukAc(tur) {
   S.yolculuk = tur;
   $('#rota-etiket').hidden = true;
   const s = SP[tur], yol = turYolculugu(tur);
-  const fazlar = [...new Set(yol.map(x => x.faz))];        // ayni fazda iki hareket olabilir
-  $('#yolculuk-ad').textContent = (s ? s.ad : tur) + ' — ' + yol.length + ' hareket · Faz '
-    + fazlar[0] + (fazlar.length > 1 ? '–' + fazlar[fazlar.length - 1] : '');
+  $('#yolculuk-ad').textContent = (s ? s.ad : tur) + ' — ' + yol.length + ' hareket, 12 fazın tamamı';
+
+  // faz artik gorunumu degistirmiyor, sadece bilgi: her hareket "Faz N · B3→B5" olarak yaziliyor
+  const L = $('#yolculuk-liste'); L.innerHTML = '';
+  yol.forEach(({ faz: f, rota: rt }) => {
+    const y = rt.yol || [], st = ROTA_STIL[rt.sonuc] || ROTA_STIL.yerlesti;
+    const a = ucEtiket(y[0]), z = ucEtiket(y[y.length - 1]), sonD = dugum(y[y.length - 1]);
+    // bolge ici hareket (or. B7 -> B7 dag etegi) "B7→B7" diye okunmasin
+    const nereye = a === z ? a + ' içi · ' + ((sonD && sonD.ad) || '') : a + '→' + z;
+    const c = el('button', 'yol-cip', '<i style="background:' + st.renk + '"></i>Faz ' + f
+      + ' · ' + esc(nereye));
+    c.title = (bolge(dugum(y[0]) ? dugum(y[0]).bolge : 0) || {}).ad + ' → '
+      + ((bolge(dugum(y[y.length - 1]) ? dugum(y[y.length - 1]).bolge : 0) || {}).ad || (kapi(rt.kapi) || {}).ad || '')
+      + ' · ' + rt.sonuc;
+    c.onclick = () => {
+      const r = $('#yolculuk-serit').getBoundingClientRect(), t = tuval.getBoundingClientRect();
+      rotaGoster(rt, 10, r.bottom - t.top + 140, f);
+    };
+    L.appendChild(c);
+  });
+
   $('#yolculuk-serit').hidden = false;
   ekran('harita'); konumIt(); ciz();
 }
@@ -333,34 +359,31 @@ function rotalariCiz() {
       const L = Math.hypot(dx, dy) || 1;
       ep = ep.map(q => [q[0] - dy / L * kay, q[1] + dx / L * kay]);
     }
-    // yolculuk modunda: o anki faz tam parlak, digerleri sonuk (kronoloji hissi)
-    const soluk = S.yolculuk && f !== S.faz;
-    const alfaCarpan = soluk ? 0.4 : 1;
+    // yolculuk modu fazdan bagimsiz: butun hareketler ayni parlaklikta cizilir,
+    // faz bilgisi rozetle ve serit listesiyle veriliyor
     ctx.save();
     ctx.lineCap = 'round'; ctx.lineJoin = 'round';
     ctx.setLineDash([]); ctx.strokeStyle = 'rgba(10,12,13,.5)';
-    ctx.lineWidth = st.kalin + 2.4; ctx.globalAlpha = .8 * alfaCarpan; egri(ep); ctx.stroke();
-    ctx.globalAlpha = .92 * alfaCarpan;
+    ctx.lineWidth = st.kalin + 2.4; ctx.globalAlpha = .8; egri(ep); ctx.stroke();
+    ctx.globalAlpha = .92;
     ctx.setLineDash(st.kesik || []); ctx.strokeStyle = st.renk;
     ctx.lineWidth = st.kalin; egri(ep); ctx.stroke();
-    ctx.setLineDash([]); ctx.globalAlpha = 1 * alfaCarpan;
+    ctx.setLineDash([]); ctx.globalAlpha = 1;
     okUcu(ep[ep.length - 2], ep[ep.length - 1], st, rt.sonuc);
-    if (S.yolculuk) fazRozetiCiz(ep, f, soluk);
-    ctx.globalAlpha = 1;
+    if (S.yolculuk) fazRozetiCiz(ep, f);
     ctx.restore();
   });
 }
 
 /** Yolculuk modunda her segmentin ortasına küçük bir faz numarası rozeti. */
-function fazRozetiCiz(ep, fazNo, soluk) {
+function fazRozetiCiz(ep, fazNo) {
   const orta = ep[Math.floor((ep.length - 1) / 2)];
   const sonraki = ep[Math.min(ep.length - 1, Math.floor((ep.length - 1) / 2) + 1)];
   const mx = (orta[0] + sonraki[0]) / 2, my = (orta[1] + sonraki[1]) / 2;
   ctx.save();
-  ctx.globalAlpha = soluk ? 0.55 : 1;
   ctx.beginPath(); ctx.arc(mx, my, 8, 0, 7);
-  ctx.fillStyle = soluk ? 'rgba(26,29,30,.88)' : '#1d7873';
-  ctx.fill(); ctx.strokeStyle = soluk ? '#3a4245' : '#5cc4ba'; ctx.lineWidth = 1.2; ctx.stroke();
+  ctx.fillStyle = '#1d7873';
+  ctx.fill(); ctx.strokeStyle = '#5cc4ba'; ctx.lineWidth = 1.2; ctx.stroke();
   ctx.fillStyle = '#eaf5f4'; ctx.font = '700 9.5px system-ui,sans-serif';
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.fillText(String(fazNo), mx, my + .5);
