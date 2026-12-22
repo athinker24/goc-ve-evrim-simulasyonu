@@ -8,12 +8,12 @@ Coğrafya ve iklimde esas `dunyam-atlas-mobil` atlasıdır; bu reponun eski hari
 
 1. 12 fazlık göç tarihi atlasın kapıları ve iklimiyle **baştan kurulacak**.
 2. Kıtalar arasında **kapısı uyan geçer**. Çakışan türlerde kimin kaldığı sahibine çift çift sorulur.
-3. Soğuk orman için **yeni bir büyük otobur** tasarlanacak; tasarım önce sahibine sunulur.
+3. Soğuk orman için **yeni bir büyük otobur** tasarlanacak; tasarım önce sahibine sunulur. **Onaylandı:** yaklaşık 350 kg, soğuğa uyarlanmış *Synthetoceras* (yalnız gezen dal yiyici, uzun bacak, geniş toynak, burunda çatallı tek boynuz).
 4. Eski Bölge 9'un sis çölü türleri (iki gece primatı, *Pelagornis chilensis*, *Prodolichotis*) ve dev nehir timsahı **karşı kıtanın yerlisi** sayılacak.
 
 ## Kapılar
 
-Köprü Kıstağı (yaklaşık 28°B, 31°K) 3 milyon yıldır açık, çöl (yıllık yağış medyanı 126 mm); ölçümde 11 kurak ortam türüne uygun. Güney kapısı (yaklaşık 7°D, 9,5°K) arada bir ada bulunan iki boğaz: 15 ve 21 km, model derinliği yaklaşık 15 ve 40 m. Deniz 120 m düşünce kurur; ölçümde 23 türe uygun. Atlasın derinliği kaba bir levha modelidir ve tarih metni bu geçidi anmaz.
+Köprü Kıstağı (yaklaşık 28°B, 31°K) 3 milyon yıldır açık, çöl (yıllık yağış medyanı 126 mm); ölçümde 11 kurak ortam türüne uygun. Güney kapısı (yaklaşık 7°D, 9,5°K) arada bir ada bulunan iki boğaz: 15 ve 21 km, eşik derinlikleri yaklaşık 27 ve 45 m. Buzul döneminde kurur; ölçümde 23 türe uygun. Derinlik sahibin 16k haritasından gelir; atlasın tarih metni bu geçidi anmaz. Üçüncü kapı ada: 21 m. Ayrıntı `atlas-kapi-takvimi.md`.
 
 ## Varsayımlar
 
