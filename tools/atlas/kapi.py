@@ -1,4 +1,4 @@
-exec(open(S+'ciz.py').read().split("import matplotlib;")[0])
+import os;exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'ciz.py')).read().split('import matplotlib;')[0])
 R=json.load(open(S+'sinif_son.json'));lon,lat=E['lon'],E['lat'];LO,LA=np.meshgrid(lon,lat)
 # guney gecidi: kistak kesilince ana kara ikiye ayriliyor mu
 k=kara.copy();kis=(LO>-31)&(LO<-26)&(LA>29.5)&(LA<33);k[kis]=False
