@@ -56,6 +56,12 @@ Faz 1 ile 3 bu kuralla yenilendi (`tools/atlas/sicaklik.py`, yarım dereceye yuv
 
 Pachycrocuta, Faz 4'ten başlayarak göçebe artiodaktilin yaşadığı çölden 300 km'ye kadar geçebilir. Başka tür ve boşlukta 150 km kuralı geçerli.
 
+## Tür sınırı (sahibin kararı, 23 Aralık, Faz 10)
+
+Kesintisiz 25 bin nesil kopuk kalan topluluk ayrı türdür. Kopukluk hem kapılarda hem kıta içinde ölçülür (`tools/atlas/kopukluk.py`) ve sıçrama mesafesi iki katına çıkınca da sürmesi gerekir.
+
+**VARSAYIM:** kardeş türlerin yerleri birbirine değdiğinde her yer yakındaki sığınağın türüne verilir.
+
 ## Hâlâ varsayım
 
 Türlerin 4 MYÖ'deki başlangıç yerleri; ada kaplumbağasının otobur payı; haliç timsahının okyanusu geçmediği; aynı yerde yaşayan benzer çiftlerin besinle ya da mekânla ayrıştığı; kıstağın deniz hâlindeki biçimi. Son dördü hiçbir sınamaya girmedi.

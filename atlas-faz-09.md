@@ -1,6 +1,6 @@
 # Atlas Faz 9: bozkır parçalanıyor
 
-**1,36 → 1,03 MYÖ. Durum: sahibin kararları işlendi, onay bekliyor.** Eski `faz-09.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**1,36 → 1,03 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-09.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
@@ -73,3 +73,5 @@ Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, ya
 5. Deniz −95 m'ye iniyor: ada ve güney kapısı daha uzun açık kalacak.
 
 Yeniden üretim: iklim `iklim_kos.py` (`--res 0.5 --dT 0 --deniz 5`; `--dT -3 --deniz -59 --egiklik 22.3`), `faz_ortam.py` sonuna `kistak sahanlik`, sonra `FAZ=9 MZ=13 MK=35 DENIZ=<deniz>` ile öbür betikler, görsel `faz_ciz9.py`.
+
+**Düzeltme (Faz 10'da eklendi):** bu belge kopukluğu yalnız kıtalar arasındaki kapılarda ölçtü, kıta içini ölçmedi. Boselaphin ile kara timsahının ikişer topluluğu bu fazda koptu. Sarkastodon, Sivatherium, kolobin, Huracan ve üç parmaklı at da kopuk kaldı. Ayrımlar tür sayısına Faz 10'da işlendi; alanlar değişmedi.

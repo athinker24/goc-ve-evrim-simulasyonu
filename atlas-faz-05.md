@@ -94,3 +94,5 @@ Duyarlılık (sıçrama yarım ve iki kat, tür sınırları ±2 °C, yağış �
 7. Timsahın iki kıtadaki toplulukları kapı kapanınca kopuyor: sayaç işler mi?
 
 Yeniden üretim: iklim `iklim_kos.py` (`--res 0.5 --dT 3 --deniz 10`; `--dT 0 --deniz -51 --egiklik 22.3`), `faz_ortam.py` sonuna `kistak sahanlik`, sonra `FAZ=5 MZ=13 MK=35 DENIZ=<deniz>` ile öbür betikler, görsel `faz_ciz5.py`. Deniz tabanı `esik16.py` çıktısı `d0.45.npy`.
+
+**Düzeltme (Faz 10'da eklendi):** bu belge kopukluğu yalnız kıtalar arasındaki kapılarda ölçtü, kıta içini ölçmedi. 14-F ve 14-G'nin Faz 1'den beri kopuk iki topluluğu bu fazda yeniden buluştu. Üç parmaklı atın kuzeydoğu topluluğu bu fazdan başlayarak kopuk. Ayrımlar tür sayısına Faz 10'da işlendi; alanlar değişmedi.

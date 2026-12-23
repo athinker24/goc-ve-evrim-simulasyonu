@@ -98,3 +98,5 @@ Zayıf noktalar: geçiş eşikleri sıçrama kuralına bağlı. Toxodon sıçram
 6. Chasmaporthetes, Panthera blytheae'nin yerinin yüzde 49 ile 68'inde; Faz 3'te 55'ti.
 
 Yeniden üretim: iklim `iklim_kos.py` (`--res 0.5 --dT 3 --deniz 13`; `--dT 1 --deniz -21 --egiklik 22.3`), `faz_ortam.py` dördüncü değişken `kistak` ile, sonra `FAZ=4 MZ=13 MK=35 DENIZ=<deniz>` ile öbür betikler, görsel `faz_ciz4.py`.
+
+**Düzeltme (Faz 10'da eklendi):** bu belge kopukluğu yalnız kıtalar arasındaki kapılarda ölçtü, kıta içini ölçmedi. 14-F ve 14-G'nin güneybatı ormanındaki iki topluluğu Faz 1'den Faz 4'ün sonuna kadar kopuktu. Ayrımlar tür sayısına Faz 10'da işlendi; alanlar değişmedi.

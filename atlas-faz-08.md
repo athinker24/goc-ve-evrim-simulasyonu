@@ -64,3 +64,5 @@ Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, ya
 5. Buzullar 1 MYÖ'den sonra derinleşiyor: Faz 9 son ılıman faz.
 
 Yeniden üretim: iklim `iklim_kos.py` (`--res 0.5 --dT 1.5 --deniz 5`; `--dT -1.5 --deniz -58 --egiklik 22.3`), `faz_ortam.py` sonuna `kistak sahanlik`, sonra `FAZ=8 MZ=13 MK=35 DENIZ=<deniz>` ile öbür betikler, görsel `faz_ciz8.py`.
+
+**Düzeltme (Faz 10'da eklendi):** bu belge kopukluğu yalnız kıtalar arasındaki kapılarda ölçtü, kıta içini ölçmedi. Sarkastodon'un güneydoğu topluluğu bu fazdan başlayarak kesin kopuk. Sivatherium, kolobin, Huracan ve üç parmaklı at da kopuk kaldı. Ayrımlar tür sayısına Faz 10'da işlendi; alanlar değişmedi.

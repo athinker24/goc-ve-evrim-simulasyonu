@@ -65,3 +65,5 @@ Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, ya
 5. Dev varanidin büyük kıtadaki yeri (369 / 247 bin km²) küçülüyor: soğuma onu kıstaktan çeker mi?
 
 Yeniden üretim: iklim `iklim_kos.py` (`--res 0.5 --dT 2 --deniz 5`; `--dT -1 --deniz -55 --egiklik 22.3`; ara düzey `--dT 0.5 --deniz -25`), `faz_ortam.py` sonuna `kistak sahanlik`, sonra `FAZ=7 MZ=13 MK=35 DENIZ=<deniz>` ile öbür betikler, görsel `faz_ciz7.py`.
+
+**Düzeltme (Faz 10'da eklendi):** bu belge kopukluğu yalnız kıtalar arasındaki kapılarda ölçtü, kıta içini ölçmedi. Sivatherium, kolobin, Huracan ve üç parmaklı atın ikişer topluluğu bu fazda da kopuktu. "Yeni tür yok" cümlesi yalnız kapılar için geçerli. Ayrımlar tür sayısına Faz 10'da işlendi; alanlar değişmedi.

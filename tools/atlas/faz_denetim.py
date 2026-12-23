@@ -47,12 +47,13 @@ for n_,D in(('ilik',I),('serin',C)):
 
 # küçük memeli otobur yoğunluğu: su şevroteni 11 kg'da 7,7 birey/km2 (Dubost 1978), eğim -0,75 (Damuth 1981); küçük etobur 0,26 (fosa); kuş sayısı yazılmaz
 print('KUCUK TOPLULUKLAR: serin/ilik birey < 3000')
-for t in [t for t in O if 'i_'+t in Z.files]:
+for t in [t for t in O if 'i_'+t in Z.files]+['k_'+x[3:] for x in Z.files if x.startswith('ki_')]:
+    kr=t.startswith('k_') and 'k'+'c_'+t[2:] in Z.files;t=t[2:] if kr else t;ek='k' if kr else ''
     b=t.split('@')[0];m=kg(b);n=[]
-    for D,k in((C,'c_'),(I,'i_')):
+    for D,k in((C,ek+'c_'),(I,ek+'i_')):
         q=g(k+t);bb=(D['BM']*A*1e3*q).sum()
         n.append(A[q].sum()*1e3*(.26 if et(b) else 7.7*(m/11)**-.75) if m<21.5 else bb*.6*.009/m*(3 if kd(b)=='surungen' else 1) if et(b) else bb*.1/m)
-    if min(n)<3000 and 'kus' not in kd(b):print('%-22s %5.0f kg'%(t,m),[round(x) for x in n],'alan',round(float(A[g('c_'+t)].sum())),round(float(A[g('i_'+t)].sum())))
+    if min(n)<3000 and 'kus' not in kd(b):print('%-22s %5.0f kg'%(t,m),[round(x) for x in n],'alan',round(float(A[g(ek+'c_'+t)].sum())),round(float(A[g(ek+'i_'+t)].sum())))
 if 'c_stegodon@gb' in Z.files:
     v=g('c_stegodon@gb');h=cKDTree(xy(v));u=C['m_stegodon']&(G==3)&C['kara'];d=np.hypot((LO+18.3)*.9,LA-26.3)*111.2
     print('stegodon gb -> ada: evden gecite %.0f, gecitten adada uygun yere %.0f km, alan %.0f'%(d[v].min(),d[u].min(),A[u].sum()))

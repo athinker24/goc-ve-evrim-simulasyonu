@@ -65,3 +65,5 @@ Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, ya
 6. Koşucu avcı kuş 15-F büyük kıtaya geçer mi?
 
 Yeniden üretim: iklim `iklim_kos.py` (`--res 0.5 --dT 2.5 --deniz 6`; `--dT -0.5 --deniz -53 --egiklik 22.3`), `faz_ortam.py` sonuna `kistak sahanlik`, sonra `FAZ=6 MZ=13 MK=35 DENIZ=<deniz>` ile öbür betikler, görsel `faz_ciz6.py`.
+
+**Düzeltme (Faz 10'da eklendi):** bu belge kopukluğu yalnız kıtalar arasındaki kapılarda ölçtü, kıta içini ölçmedi. Sivatherium, kolobin ve Huracan'ın doğu toplulukları bu fazda koptu. "Türleşme yok" cümlesi yalnız kapılar için geçerli. Ayrımlar tür sayısına Faz 10'da işlendi; alanlar değişmedi.

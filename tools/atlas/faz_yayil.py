@@ -49,6 +49,7 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
             if FAZ>6 and t=='mamut':x_&=LA>=51 # Faz 7 kararı: mamut kuzeyde kalır, güney bozkırı Elasmotherium'un
             if FAZ==6 and t=='plesiogulo':x_[:]=False
             if FAZ==9 and t=='dev-nehir-timsahi':x_[:]=False # Faz 9 kararı
+            if FAZ==10 and t in('euceratherium','13-C','hyaenodon'):x_[:]=False # Faz 10 kararı
             if t=='ada-timsahi': # anakarada çöl ve kurak çalılık dev varanidin
                 b_=np.load(S+F+('ilik' if x_ is i else 'serin')+'/ortam.npz')['biom'];b_=b_[1:b_.shape[0]//3*3:3,1:b_.shape[1]//3*3:3];x_&=~(np.isin(b_,(10,13,14))&(G_!=3))
     kus='kus' in v['kademe']
@@ -83,6 +84,25 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
     out[t]=dict(b=s_(bas),i=s_(oi) if dur else 0,c=s_(oc) if dur else 0,ui=s_(i),uc=s_(c),ort=s_(i&c),iki=f(oi) if dur else [],serp=f(oc) if dur else [],ilk=ilk,ki={str(q):[round(s_(oi&(gi==q))),round(s_(oc&(gc==q))),round(s_(i&(gi==q))),round(s_(c&(gc==q)))] for q in(1,2,3,4,5)} if dur and FAZ>3 else {},yer=yer(s_t),kg=float(np.mean(v['kutle_kg'])))
     if dur and t==s_t and not yrt(t) and 'kus' not in v['kademe'] and 'etobur' not in v['kademe'] and v['kademe']!='surungen':AV[t]=oc
     if dur: pay['i_'+t],pay['c_'+t],pay['b_'+t]=map(np.packbits,(oi,oc,bas))
+# Faz 10 kararı: kopuk topluluklar ayrı tür. Yayılım soyun bütünüyle yürür, yeri kardeş türler sığınağına yakınlığa göre paylaşır;
+# npz'de i_/c_ soyun bütünü, ki_/kc_ kardeşin payı
+KD={'sivatherium@dogu':lambda:LO>22,'kolobin-primat@dogu':lambda:LO>22,'huracan@dogu':lambda:LO>22,'boselaphin-b7@dogu':lambda:LO>22,'sarkastodon@guneydogu':lambda:(LO>2.5)&(LA<43.5),
+    'uc-parmakli-at@kuzeydogu':lambda:LO>30,'palaeocastor@kuzeydogu':lambda:(LO>34)&(LA>45),'proailurus@dogu':lambda:LO>25,'ada-timsahi@dogu':lambda:(LO>13.5)&(LA>8.5)&(gc==1),
+    '15-primat@bk':lambda:gc==1,'15-primat@ara':lambda:gc==5,'14-F@dogu':lambda:LO>-22,'14-G@dogu':lambda:LO>-22}
+u_=lambda q:np.unpackbits(q)[:A.size].reshape(A.shape).astype(bool);kar={}
+if FAZ>9:
+    for a in dict.fromkeys(x.split('@')[0] for x in KD):
+        if 'c_'+a not in pay:continue
+        W_=[x for x in KD if x.split('@')[0]==a];oi,oc=u_(pay['i_'+a]),u_(pay['c_'+a]);T_=np.zeros(A.shape,np.uint8)
+        eski=ON is not None and 'kc_'+W_[0] in ON.files;kok=u_(ON['c_'+a]) if eski else oc
+        T_[kok]=1
+        for n_,x in enumerate(W_):T_[u_(ON['kc_'+x]) if eski else kok&KD[x]()]=n_+2
+        ix=nd.distance_transform_edt(T_==0,return_distances=False,return_indices=True);P_=T_[tuple(ix)]
+        for n_,x in enumerate([a]+W_):
+            y,z=oi&(P_==n_+1),oc&(P_==n_+1);kar[x]=[round(float(A[q].sum())) for q in(y,z)]
+            if n_:pay['ki_'+x],pay['kc_'+x]=np.packbits(y),np.packbits(z)
+        if a in out:out[a]['kardes']={x:kar[x] for x in[a]+W_}
+    print('KARDES TURLER ilik/serin',kar)
 json.dump(out,open(S+F+'yayilim.json','w'),ensure_ascii=False);np.savez_compressed(S+F+'yayilim.npz',sh=np.array(A.shape),**pay)
 if __name__=='__main__':
     print('%-22s yer   kg | baslangic | ilik tuttu/uygun | serin tuttu/uygun | ortak'%'')
