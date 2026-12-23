@@ -86,7 +86,7 @@ Kural 5.5'e göre bu faz gerilim fazıdır; çözüm Faz 5'te bedene ve alana ya
 
 Kıstak çöl olduğu için süzgeci kuraklık: kendiliğinden yalnız çöl hayvanını geçiriyor, onlar da güneyde yaşıyor. Çölün otoburu kuzeye varınca sırtlan için bir av yolu oluştu ve iki kıtanın büyük yırtıcıları ilk kez karşılaştı. Fazın en büyük sonucu olan bu geçiş hesaptan değil sahibin kararından geliyor.
 
-Zayıf noktalar: geçiş eşikleri sıçrama kuralına bağlı. Toxodon sıçraması iki katına çıkarsa geçiyor, tür sınırları 2 °C oynayınca geçmiyor. Duyarlılık koşuları sırtlan istisnasından önce yapıldı. Yağış bu fazda sınanmadı.
+Zayıf noktalar: geçiş eşikleri sıçrama kuralına bağlı. Toxodon sıçraması iki katına çıkarsa geçiyor, tür sınırları 2 °C oynayınca geçmiyor. Duyarlılık koşuları sırtlan istisnasından önce yapıldı. Yağış bu fazda sınanmadı. Düzeltme: sınırların bir yöne kaydığı deneme ilk seferde bir betik hatası yüzünden koşulmamıştı; Faz 6'da koşuldu. Üç tür yine geçiyor, varanidin kuzeydeki yeri 439'dan 193 bin km²'ye, Plesiogulo'nun serin yeri 18'den 5 bin km²'ye iniyor.
 
 ## Faz 5 için izleme listesi
 

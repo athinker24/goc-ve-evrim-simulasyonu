@@ -1,6 +1,6 @@
 # Atlas Faz 5: iki yeni kapı, adanın yalnızlığı bitiyor
 
-**2,68 → 2,35 MYÖ. Durum: sahibin kararları işlendi, onay bekliyor.** Eski `faz-05.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**2,68 → 2,35 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-05.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
@@ -59,7 +59,7 @@ Ters yön: kara timsahı anakaraya çıktı (karar 1 ve 3). Ara adanın kaplumba
 
 Sahibin Faz 4 kararı işlendi. 15-G yalnız sık orman, ağaçlık savan ve kuru ağaçlıkta: 1,2 (ılık) ile 1,6 (serin) milyon km², Faz 4'te 2,9 ile 3,1'di. Avlı payı yüzde 85 ile 89, kabaca 210 ile 320 bin hayvan. Açık savan sırtlanın. Çakışma bitmedi: sırtlan ormana da girdiği için yeni yerinin yüzde 75 ile 84'ü hâlâ ortak.
 
-Önerilen evrim satırları (onayla kesinleşir):
+Evrim satırları (sahibi onayladı):
 
 - **15-G:** ön kol yaklaşık yüzde 10 kalınlaşır, baldır kısalır. Kovalamaz, dalın altında bekler ve avını ağaca çeker; leşini böyle korur.
 - **15-C:** ayak tarak kemikleri yaklaşık yüzde 10 uzar. Kütle değişmez. Faz 4'teki sıkı sürüye uzun kaçış eklenir.
@@ -81,7 +81,7 @@ Serin uçta Faz 4'e göre: Pelagornis'in kuzey türü yüzde 42 (9 bin km²), He
 
 İki kıtanın hayvanları ilk kez iki yönde karıştı: büyük kıtadan altı, güneybatıdan altı tür, adadan da timsah. Fazın en geniş yayılmaları, zamanın yalnız yüzde 10'unda açık olan güney kapısından geliyor.
 
-Duyarlılık (sıçrama yarım ve iki kat, tür sınırları ±2 °C, yağış ±yüzde 15, deniz −42 m): kıstak geçişleri yedi denemenin hepsinde duruyor. Güney geçişleri deniz −42 m'de kalınca düşüyor. Sıçrama yarıya inince Protocyon adaya varamıyor, timsah da büyük kıtaya geçemiyor ve güneybatıda 255 bin km²'de kalıyor; deniz −42 m'deyken timsah anakaraya hiç yerleşemiyor. En zayıf nokta güney kapısı: açılması için derinlik ile deniz düzeyi arasında yalnız 6 m pay var.
+Duyarlılık (sıçrama yarım ve iki kat, tür sınırları ±2 °C, yağış ±yüzde 15, deniz −42 m): kıstak geçişleri yedi denemenin hepsinde duruyor. Düzeltme: sınırların bir yöne 2 °C kaydığı deneme ilk seferde bir betik hatası yüzünden koşulmamıştı, Faz 6'da koşuldu. Geçişler değişmiyor; yalnız Toxodon adaya varamıyor ve Plesiogulo bu denemede sönüyor. Güney geçişleri deniz −42 m'de kalınca düşüyor. Sıçrama yarıya inince Protocyon adaya varamıyor, timsah da büyük kıtaya geçemiyor ve güneybatıda 255 bin km²'de kalıyor; deniz −42 m'deyken timsah anakaraya hiç yerleşemiyor. En zayıf nokta güney kapısı: açılması için derinlik ile deniz düzeyi arasında yalnız 6 m pay var.
 
 ## Faz 6 için izleme listesi
 

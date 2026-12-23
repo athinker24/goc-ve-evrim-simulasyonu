@@ -44,6 +44,9 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
             if t=='15-primat-gece':x_&=G_!=5
             if t=='pachycrocuta':x_&=G_!=3
             if t=='protocyon':x_&=~(z_['m_11-D']&(G_==2))
+            if FAZ>5 and t=='pachycrocuta':x_&=G_!=5 # Faz 6 kararları: ara adada da tutunamaz; yer kuşu Protocyon'un yerinden silinir; Plesiogulo söner
+            if FAZ>5 and t=='16-C':x_&=~z_['m_protocyon']
+            if FAZ==6 and t=='plesiogulo':x_[:]=False
             if t=='ada-timsahi': # anakarada çöl ve kurak çalılık dev varanidin
                 b_=np.load(S+F+('ilik' if x_ is i else 'serin')+'/ortam.npz')['biom'];b_=b_[1:b_.shape[0]//3*3:3,1:b_.shape[1]//3*3:3];x_&=~(np.isin(b_,(10,13,14))&(G_!=3))
     kus='kus' in v['kademe']
@@ -56,6 +59,7 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
     o=base&(L==a.argmax());bas=o.copy()
     if ON is not None:
         if 'c_'+t in ON.files and not(FAZ==2 and t in('mangrov-chevrotain','halic-timsahi')):o=np.logical_or.reduce([np.unpackbits(ON['c_'+x])[:A.size].reshape(A.shape).astype(bool) for x in [t]+(['stegodon@gb','stegodon@ara'] if t=='stegodon' and FAZ==5 else [])]);bas=o.copy()
+        elif FAZ>5 and t not in EK:out[t]=dict(b=0);continue # önceki fazda sönen geri gelmez
         elif t in EK:o=kapi&(c if (kapi&c).any() else i);bas=o.copy()
     son=[];ilk={}
     for s in range(18):
