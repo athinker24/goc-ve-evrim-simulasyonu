@@ -1,6 +1,6 @@
 # Atlas varsayımları: kesinleştirme
 
-**Durum: kilitlendi (23 Aralık), aşağıdaki bir ek onay bekliyor.** Kesin demek "doğru olduğu kanıtlandı" demek değil: değer kilitlenir, dayanağı yazılır, sonraki fazlarda değişmez. Kurgusal bir dünyada bazı değerlerin ölçümü olamaz; onlar sahibin kararıdır.
+**Durum: kilitlendi (23 Aralık), ek kural da onaylandı.** Kesin demek "doğru olduğu kanıtlandı" demek değil: değer kilitlenir, dayanağı yazılır, sonraki fazlarda değişmez. Kurgusal bir dünyada bazı değerlerin ölçümü olamaz; onlar sahibin kararıdır.
 
 ## Sınama
 
@@ -48,7 +48,7 @@ Faz 1 ile 3 bu kuralla yenilendi (`tools/atlas/sicaklik.py`, yarım dereceye yuv
 3. **Tür sınırları:** `tools/atlas/esle.py` içindeki değerler tasarım değeri olarak kilitli. Yalnız evrim ya da sahibin kararı değiştirir.
 4. **Başlangıç:** boğaz hep vardı; Stegodon büyük kıtanın güney kıyısına ancak 4 MYÖ dolayında vardı.
 
-## Yenileme sırasında eklenen, onay bekleyen
+## Yenileme sırasında eklenen (onaylandı, 23 Aralık)
 
 **Büyük yırtıcının başlangıç yeri.** Kural "en büyük uygun parça"ydı. Yeni iklimde bu, Panthera blytheae'yi alanının yalnız yüzde 15'inde av olan bir parçaya koyuyordu. Artık 21,5 kg'dan ağır yırtıcı, avının en çok bulunduğu parçadan başlar. Değişenler: Panthera'nın avlı alanı yüzde 53 ile 71'e çıktı ama yeri 480'den 339 bin km²'ye indi (Faz 2); Plesiogulo 293'ten 63'e, Huracan 730'dan 565'e daraldı.
 

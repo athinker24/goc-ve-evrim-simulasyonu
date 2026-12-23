@@ -1,6 +1,6 @@
 # Atlas Faz 3: kıstak doğmadan önceki son bekleyiş
 
-**3,34 → 3,01 MYÖ. Durum: taslak, sahibin onayını bekliyor (23 Aralık).** Eski `faz-03.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**3,34 → 3,01 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-03.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
