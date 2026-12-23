@@ -28,7 +28,7 @@ kod={'bk':1,'gb':2,'ada':3,'ara':5};sic=lambda d:30 if d<=3 else 75 if d<=6 else
 out={};pay=dict(gi=gi,gc=gc)
 kapi=np.hypot((LO-7)*np.cos(np.radians(9.5)),LA-9.5)*111.2<=150
 for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in SP.items() if v['ilk_faz']==0 and 'm_'+t in I.files]+[(t,*x) for t,x in EK.items()]:
-    v=SP[s_t];i,c=I['m_'+s_t]&(gi==k)&I['kara'],C['m_'+s_t]&(gc==k)&C['kara'];it=max(1,round((150 if s_t=='11-E' and FAZ>2 else 75 if s_t=='mangrov-chevrotain' and FAZ>2 else sic(v['d_skor']))/px)) # kıyı boyunca yüzenler: 11-E 150, mangrov geyiği 75 km
+    v=SP[s_t];i,c=I['m_'+s_t]&(gi==k)&I['kara'],C['m_'+s_t]&(gc==k)&C['kara'];it=max(1,round((150 if s_t=='11-E' and FAZ>2 else 75 if s_t=='mangrov-chevrotain' and FAZ>2 else sic(v['d_skor']))*float(os.environ.get('DUY_SIC','1'))/px)) # kıyı boyunca yüzenler: 11-E 150, mangrov geyiği 75 km
     kus='kus' in v['kademe']
     or_=i&c;base=or_ if A[or_].sum()>1 else (c if A[c].sum()>A[i].sum() else i)
     L,n=nd.label(nd.binary_dilation(base,E8,iterations=2),E8)

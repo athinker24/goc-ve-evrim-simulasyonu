@@ -2,8 +2,9 @@
 Yeni tür: synthetoceras (onaylı soğuk orman otoburu); sınırları VARSAYIM."""
 import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import numpy as np,esle as e
-R=e.kural()
-R['synthetoceras']=e.B(5,6,7,8)&np.isin(e.yapi,[1,2])&(e.Tk>=-24)&(e.Tk<=2)&(e.Py>=450)&(e.egim<25)&e.kara
+DT,YF=float(os.environ.get('DUY_DT','0')),float(os.environ.get('DUY_YAGIS','1')) # duyarlılık: tür sınırlarını kaydırır
+R=e.kural(DT,YF)
+R['synthetoceras']=e.B(5,6,7,8)&np.isin(e.yapi,[1,2])&(e.Tk+DT>=-24)&(e.Tk+DT<=2)&(e.Py*YF>=450)&(e.egim<25)&e.kara
 FAZ=int(os.environ.get('FAZ','1'))
 if FAZ>1:
     # kıyı fazın kendi denizinden; mangrov: sıcak, alçak, düz, denize yakın (eşik bugünkü mangrov alanına oturtuldu)
@@ -12,7 +13,7 @@ if FAZ>1:
     def aday(z,km):return (e.Tk>=15)&(e.Z-tb<=z)&(e.kiyi<=km)&(e.egim<4)&(e.Py>=600)&e.kara
     e.mang=aday(float(os.environ.get('MZ','3')),float(os.environ.get('MK','8')))
     print('mangrov bin km2',float(e.A[e.mang].sum()*1000),'bugunku',float(e.A[np.isin(e.gor,[7,8])&e.kara].sum()*1000))
-    y=R['synthetoceras'];R=e.kural();R['synthetoceras']=y
+    y=R['synthetoceras'];R=e.kural(DT,YF);R['synthetoceras']=y
     # sahibin kararları: iki tek parmaklı at tek tür, iki sis kemirgeni tek tür; üç parmaklı at nehir ve orman kenarında
     R['step-ati-b5']=R['step-ati-b5']|R.pop('soguk-step-ati');R['11-A']=R['11-A']|R.pop('prodolichotis')
     R['uc-parmakli-at']=R['uc-parmakli-at']&((e.nz[50]<=12)|(e.uz(e.yapi==1)<=12))
