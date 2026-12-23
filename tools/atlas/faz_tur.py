@@ -3,6 +3,9 @@ Yeni tür: synthetoceras (onaylı soğuk orman otoburu); sınırları VARSAYIM."
 import os,sys;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import numpy as np,esle as e
 DT,YF=float(os.environ.get('DUY_DT','0')),float(os.environ.get('DUY_YAGIS','1')) # duyarlılık: tür sınırlarını kaydırır
+# sahibin Faz 11 kararı, Faz 10'dan başlayarak; TROPIK = aynı fazın ılık uç ortam.npz dosyası
+if int(os.environ.get('FAZ','1'))>9: # ılık uçta tropik orman (1, 2) olan, soğukta hep yeşil kalan (4) ve en soğuk ayı 15,5 °C'nin altına inmeyen yer tropik orman sayılır
+    q=np.load(os.environ['TROPIK'])['biom'];m=np.isin(q,(1,2))&(e.biom==4)&(e.Tk>=15.5);e.biom[m]=q[m];e.BM[m]=e.bio[e.biom[m]];print('tropik kalan orman bin km2',round(float(e.A[m].sum()*1000)))
 R=e.kural(DT,YF)
 R['synthetoceras']=e.B(5,6,7,8)&np.isin(e.yapi,[1,2])&(e.Tk+DT>=-24)&(e.Tk+DT<=2)&(e.Py*YF>=450)&(e.egim<25)&e.kara
 FAZ=int(os.environ.get('FAZ','1'))

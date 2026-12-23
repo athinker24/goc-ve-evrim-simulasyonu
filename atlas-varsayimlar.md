@@ -62,6 +62,12 @@ Kesintisiz 25 bin nesil kopuk kalan topluluk ayrı türdür. Kopukluk hem kapıl
 
 **VARSAYIM:** kardeş türlerin yerleri birbirine değdiğinde her yer yakındaki sığınağın türüne verilir.
 
+## Soğukta tropik orman (sahibin kararı, 23 Aralık, Faz 11)
+
+Ilık uçta tropik orman (biyom 1, 2) olan yer, serin uçta hep yeşil (biyom 4) kalıyor ve en soğuk ayı 15,5 °C'nin altına inmiyorsa tropik orman sayılır. 15,5 °C, atlasın bitki yönteminin (BIOME1) özgün tropik eşiği; atlas haritada 18 °C kullanıyor. Atlas değişmez, kural yalnız tür alanlarında ve Faz 10'dan başlayarak uygulanır. Faz 7 ile 9'da denendi: orman türlerinin serin yeri yüzde 5 ile 35 büyüyor, sönme ve yerleşme sonuçları değişmiyor; o belgeler yenilenmedi.
+
+Soğumanın büyüklüğü ayrıca denetlendi: alçak enlem karaları son buzulda [5,8 ± 0,6 °C soğudu](https://www.nature.com/articles/s41586-021-03467-6.pdf), modelde ekvator karası 5,8 °C soğuyor.
+
 ## Hâlâ varsayım
 
 Türlerin 4 MYÖ'deki başlangıç yerleri; ada kaplumbağasının otobur payı; haliç timsahının okyanusu geçmediği; aynı yerde yaşayan benzer çiftlerin besinle ya da mekânla ayrıştığı; kıstağın deniz hâlindeki biçimi. Son dördü hiçbir sınamaya girmedi.

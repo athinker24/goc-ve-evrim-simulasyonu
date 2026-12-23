@@ -1,6 +1,6 @@
 # Atlas Faz 10: ilk derin buzul
 
-**1,03 → 0,70 MYÖ. Durum: sahibin kararları işlendi, yeni türlerin beden farkları ve kara timsahının ayrımı onay bekliyor.** Eski `faz-10.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**1,03 → 0,70 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-10.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
@@ -20,6 +20,8 @@ Faz 4 ile 9 belgeleri türleşmeyi yalnız kıtalar arasındaki kapılarda arad�
 
 Ölçüt: iki topluluğun ılık ve serin uçtaki yerlerinin birleşimi, türün sıçrama mesafesinin iki katıyla bile bağlanmıyor.
 
+**Yenileme (Faz 11 kararı):** soğukta hep yeşil kalan ve en soğuk ayı 15,5 °C'nin altına inmeyen eski tropik orman artık tropik sayılıyor. Aşağıdaki orman sayıları bu kuralla yenilendi; sönme ve ayrılma sonuçları aynı.
+
 ## Olay 1: kıta içinde on bir ayrım
 
 **Sahibin kararı: tür sınırı 25 bin nesil.** Kopuk kalan topluluklar ayrı tür.
@@ -35,12 +37,12 @@ Faz 4 ile 9 belgeleri türleşmeyi yalnız kıtalar arasındaki kapılarda arad�
 | Kara timsahı, büyük kıtanın doğusu | Faz 9'dan beri | en az 47 bin | 288 / 289 |
 | Palaeocastor, kuzeydoğu | buzul boyunca, 58 bin yıl | 39 bin | 237 / 27 |
 | Proailurus, doğu | buzul boyunca, 75 bin yıl | 38 bin | 284 / 29 |
-| Boynuzgaga 14-F, doğu | Faz 1 ile 4 arası | 880 bin | 269 / 165 |
-| Orman kartalı 14-G, doğu | Faz 1 ile 4 arası | 660 bin | 266 / 165 |
+| Boynuzgaga 14-F, doğu | Faz 1 ile 4 arası | 880 bin | 282 / 328 |
+| Orman kartalı 14-G, doğu | Faz 1 ile 4 arası | 660 bin | 268 / 324 |
 
 Çok fazlı kopukluklarda nesil sayısı, kopmanın başladığı faz sayılmadan verildi; Faz 9'da başlayanlarda yalnız Faz 10 sayıldı.
 
-Kara timsahı sahibin onayladığı sekizlik listede yoktu; aynı ölçütü geçtiği sonradan görüldü. Faz 5'te adadan gelip büyük kıtaya yerleşen topluluk ikiye kopmuş, arada 110 km var, sıçraması 30 km.
+Kara timsahı sahibin ilk onayladığı sekizlik listede yoktu; aynı ölçütü geçtiği sonradan görüldü, faz onayında kabul edildi. Faz 5'te adadan gelip büyük kıtaya yerleşen topluluk ikiye kopmuş, arada 110 km var, sıçraması 30 km.
 
 Paylaştırma VARSAYIM: iki kardeş türün yerleri birbirine değdiğinde her yer yakındaki sığınağın türüne verildi.
 
@@ -48,7 +50,7 @@ Tür sayılmayanlar: Vishnuonyx'in iki topluluğu sınırın tam üstünde (25 b
 
 ## Olay 2: güney kapısı bir primatı üçe böldü
 
-Hepçil primat 15'in büyük kıta, güneybatı ve ara ada toplulukları −45 m'nin üstünde kopuk. En uzun kopukluk 56 bin yıl, yani 28 bin nesil. Üçü ayrı tür: güneybatı 2734 / 2536, büyük kıta 668 / 620, ara ada 39 / 54 bin km².
+Hepçil primat 15'in büyük kıta, güneybatı ve ara ada toplulukları −45 m'nin üstünde kopuk. En uzun kopukluk 56 bin yıl, yani 28 bin nesil. Üçü ayrı tür: güneybatı 2734 / 2661, büyük kıta 673 / 673, ara ada 39 / 54 bin km².
 
 13-D ve hepçil primat 13 kıstakta en çok 24 bin, 12-A adada en çok 23 bin nesil kopuk kalıyor. Üçü de 25 binin altında, tek tür.
 
@@ -56,7 +58,7 @@ Hepçil primat 15'in büyük kıta, güneybatı ve ara ada toplulukları −45 m
 
 Serin uçta kalan hayvan sayısı kabaca Euceratherium'da 23, pençeli tarayıcı 13-C'de 149, Hyaenodon'da 349. Sahibin kararıyla üçü de söndü. Dünyanın yok oluş sayısı yedi.
 
-## Yeni türlerin beden farkları (öneri)
+## Yeni türlerin beden farkları (onaylandı)
 
 | Yeni tür | Yurdunun farkı | Atasına göre fark |
 |---|---|---|
@@ -97,7 +99,7 @@ Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, ya
 
 1. Üç parmaklı atın kuzeydoğu türü serin uçta kabaca 800 hayvan.
 2. Dorcatherium serin uçta 1 bin km².
-3. Boynuzgaga 281'den 25, Gyps 431'den 89, Leptomeryx 809'dan 289 bin km²'ye indi.
+3. Boynuzgaga 281'den 123, Gyps 431'den 89, Leptomeryx 809'dan 289 bin km²'ye indi.
 4. Doğu Sivatherium'u ve kolobini 40 bin km²'nin altında.
 5. 12-A adada kalıcı mı?
 6. 11-D serin uçta 1800 birey.

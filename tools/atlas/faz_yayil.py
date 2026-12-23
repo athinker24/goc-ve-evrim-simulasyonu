@@ -89,6 +89,7 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
 KD={'sivatherium@dogu':lambda:LO>22,'kolobin-primat@dogu':lambda:LO>22,'huracan@dogu':lambda:LO>22,'boselaphin-b7@dogu':lambda:LO>22,'sarkastodon@guneydogu':lambda:(LO>2.5)&(LA<43.5),
     'uc-parmakli-at@kuzeydogu':lambda:LO>30,'palaeocastor@kuzeydogu':lambda:(LO>34)&(LA>45),'proailurus@dogu':lambda:LO>25,'ada-timsahi@dogu':lambda:(LO>13.5)&(LA>8.5)&(gc==1),
     '15-primat@bk':lambda:gc==1,'15-primat@ara':lambda:gc==5,'14-F@dogu':lambda:LO>-22,'14-G@dogu':lambda:LO>-22}
+if FAZ>10:KD.update({'leptomeryx@dogu':lambda:LO>-7,'16-C@guney':lambda:(LA<28)&(LO>-6.5),'protocyon@guneybati':lambda:(LO<-36)&(gc==2)}) # Faz 11
 u_=lambda q:np.unpackbits(q)[:A.size].reshape(A.shape).astype(bool);kar={}
 if FAZ>9:
     for a in dict.fromkeys(x.split('@')[0] for x in KD):
