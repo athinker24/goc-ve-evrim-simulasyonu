@@ -3,6 +3,7 @@ import os,json,numpy as np
 from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';SP=json.load(open(os.environ['TUR_REPO']+'/data/species.json'))
 SP['synthetoceras']=dict(kademe='buyuk-otobur',kutle_kg=[300,400])
+SP['ada-kaplumbagasi']=dict(kademe='surungen-otobur',kutle_kg=[120,180]);SP['ada-yilani']=dict(kademe='surungen',kutle_kg=[15,25])
 F=f"f{os.environ.get('FAZ','1')}_";Z=np.load(S+F+'yayilim.npz');O=json.load(open(S+F+'yayilim.json'));I,C=np.load(S+F+'ilik/maske3.npz'),np.load(S+F+'serin/maske3.npz')
 sh=tuple(Z['sh']);A=I['A']*1000;g=lambda k:np.unpackbits(Z[k])[:A.size].reshape(sh).astype(bool)
 ts=[t for t in O if 'i_'+t in Z.files and '@' not in t];Mi={t:g('i_'+t) for t in ts};Mc={t:g('c_'+t) for t in ts}
@@ -69,3 +70,14 @@ for l in range(1,n+1):
 for x in('14-B','15-D','14-H','15-C','stegodon@gb'):
     v=g('c_'+x);print(x,'alan %.0f'%A[v].sum(),'ortak:',{y:round(float(A[v&g('c_'+y)].sum()/A[v].sum()),2) for y in('14-B','15-D','14-H','15-C','stegodon@gb') if y!=x})
 v=g('c_15-primat-gece@ara');w=g('i_15-primat-gece@ara');print('ara ada primat birey 40/km2:',[round(float(A[q].sum()*4e4)) for q in(w,v)])
+
+# Köprü Kıstağı'nın iki ucu: sıçrama mesafesi içinde bekleyen türler (alan iki uçtan birinde)
+D_=json.load(open(os.environ['TUR_REPO']+'/data/species.json'))
+for ad,lo0,la0,yk in(('kuzey ucu',-28.4,33.2,'bk'),('guney ucu',-28.4,29.3,'gb')):
+    d=np.hypot((LO-lo0)*np.cos(np.radians(la0)),LA-la0)*111.2;u=[]
+    for t in ts:
+        if O[t]['yer']!=yk:continue
+        x=[(d[g(k+t)].min() if g(k+t).any() else 9e3) for k in('c_','i_')];sk=D_.get(t,{}).get('d_skor',6);si=30 if sk<=3 else 75 if sk<=6 else 150 if sk<=9 else 300
+        hk=2 if yk=='bk' else 1;h=C['m_'+t]&(G==hk)&C['kara']&(d<1500)
+        if min(x)<=si+150:u.append((round(min(x)),si,t,'karsida 1500 km icinde uygun %.0f, en yakin %s km'%(A[h].sum(),round(float(d[h].min())) if h.any() else '-')))
+    print(ad);[print('  ',*q) for q in sorted(u)]

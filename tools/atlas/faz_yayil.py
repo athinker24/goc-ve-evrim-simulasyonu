@@ -9,8 +9,10 @@ ON=np.load(S+f'f{FAZ-1}_yayilim.npz') if FAZ>1 else None
 EK={} if FAZ==1 else {'stegodon@gb':('stegodon',2),'stegodon@ara':('stegodon',5),'15-primat-gece@ara':('15-primat-gece',5)}
 A=I['A']*1000;LO,LA=np.meshgrid(I['lon'],I['lat']);px=(I['lat'][0]-I['lat'][1])*111.2;E8=np.ones((3,3));yan=C['yan']
 SP['synthetoceras']=dict(ad='Soğuk orman Synthetoceras\'ı',kademe='buyuk-otobur',kutle_kg=[300,400],nesil_yil=7,koken_bolge=1,ilk_faz=0,d_skor=6,e_skor=6)
+SP['ada-kaplumbagasi']=dict(ad='Boynuzlu kara kaplumbağası',kademe='surungen-otobur',kutle_kg=[120,180],nesil_yil=25,koken_bolge='ara',ilk_faz=0,d_skor=1,e_skor=4)
+SP['ada-yilani']=dict(ad='Boğucu ada yılanı',kademe='surungen',kutle_kg=[15,25],nesil_yil=6,koken_bolge='ara',ilk_faz=0,d_skor=1,e_skor=4)
 KARSI={'prodolichotis','pelagornis-chilensis','dev-nehir-timsahi'}
-yer=lambda t:'ada' if SP[t]['koken_bolge']==16 else 'gb' if SP[t]['koken_bolge']>=11 or t in KARSI else 'bk'
+yer=lambda t:'ara' if SP[t]['koken_bolge']=='ara' else 'ada' if SP[t]['koken_bolge']==16 else 'gb' if SP[t]['koken_bolge']>=11 or t in KARSI else 'bk'
 # yurt: ince ızgarada gerçekten bağlı kara. 1 büyük kıta, 2 güneybatı, 3 ada, 5 güney boğazındaki ara ada, 0 öbür adacıklar
 def yurt(ad):
     E=np.load(S+F+f'{ad}/ortam.npz');k,lo,la=E['kara']|E['gol'],E['lon'],E['lat'];kis=np.ix_((la>29.5)&(la<33),(lo>-31)&(lo<-26));k[kis]=False
@@ -22,11 +24,11 @@ def yurt(ad):
         if q:g[L==q]=v
     return g[1:g.shape[0]//3*3:3,1:g.shape[1]//3*3:3]
 gi,gc=yurt('ilik'),yurt('serin')
-kod={'bk':1,'gb':2,'ada':3};sic=lambda d:30 if d<=3 else 75 if d<=6 else 150 if d<=9 else 300
+kod={'bk':1,'gb':2,'ada':3,'ara':5};sic=lambda d:30 if d<=3 else 75 if d<=6 else 150 if d<=9 else 300
 out={};pay=dict(gi=gi,gc=gc)
 kapi=np.hypot((LO-7)*np.cos(np.radians(9.5)),LA-9.5)*111.2<=150
 for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in SP.items() if v['ilk_faz']==0 and 'm_'+t in I.files]+[(t,*x) for t,x in EK.items()]:
-    v=SP[s_t];i,c=I['m_'+s_t]&(gi==k)&I['kara'],C['m_'+s_t]&(gc==k)&C['kara'];it=max(1,round(sic(v['d_skor'])/px))
+    v=SP[s_t];i,c=I['m_'+s_t]&(gi==k)&I['kara'],C['m_'+s_t]&(gc==k)&C['kara'];it=max(1,round((150 if s_t=='11-E' and FAZ>2 else 75 if s_t=='mangrov-chevrotain' and FAZ>2 else sic(v['d_skor']))/px)) # kıyı boyunca yüzenler: 11-E 150, mangrov geyiği 75 km
     kus='kus' in v['kademe']
     or_=i&c;base=or_ if A[or_].sum()>1 else (c if A[c].sum()>A[i].sum() else i)
     L,n=nd.label(nd.binary_dilation(base,E8,iterations=2),E8)
@@ -38,7 +40,7 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in SP.items() if v['ilk_faz']==0 and '
     son=[]
     for s in range(18):
         m,g=(i,gi==k) if s%2==0 else (c,gc==k)
-        r=nd.binary_dilation(o&g if (o&g).any() else o,E8,iterations=it,mask=None if kus else g|o)&m
+        r=nd.binary_dilation(o,E8,iterations=it,mask=None if kus else g|o)&m
         q,_=nd.label(m,E8);ok=np.unique(q[r]);ok=ok[ok>0];r=np.isin(q,ok)&m
         if not r.any(): son.append(0);break
         o=r;son.append(float(A[o].sum()))

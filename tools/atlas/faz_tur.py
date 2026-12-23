@@ -16,6 +16,8 @@ if FAZ>1:
     # sahibin kararları: iki tek parmaklı at tek tür, iki sis kemirgeni tek tür; üç parmaklı at nehir ve orman kenarında
     R['step-ati-b5']=R['step-ati-b5']|R.pop('soguk-step-ati');R['11-A']=R['11-A']|R.pop('prodolichotis')
     R['uc-parmakli-at']=R['uc-parmakli-at']&((e.nz[50]<=12)|(e.uz(e.yapi==1)<=12))
+    # ara adanın onaylı iki yerlisi; sınırları VARSAYIM
+    R['ada-kaplumbagasi']=(e.Tk>=15)&(e.Py>=400)&(e.Py<=1800)&(e.egim<25)&e.kara;R['ada-yilani']=(e.Tk>=17)&(e.Py>=400)&e.kara
     if FAZ==2 and 'KALIB' in os.environ:sys.exit()
 h,w=(x//3*3 for x in e.kara.shape);k3=lambda a:a[:h,:w].reshape(h//3,3,w//3,3).astype(np.float32).mean((1,3))
 A=e.A[:h,:w].reshape(h//3,3,w//3,3).sum((1,3))

@@ -1,6 +1,6 @@
 # Atlas Faz 2: ilk fazın hesabı kapanıyor
 
-**3,67 → 3,34 MYÖ. Durum: üç karar verildi; ara adanın yerli türleri ve fazın bütünü onay bekliyor (23 Aralık).** Eski `faz-02.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**3,67 → 3,34 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-02.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
@@ -48,7 +48,7 @@ Açık bozkırı step atına bıraktı. Yeni yerinin yüzde 97'sinde step atı h
 
 Serin uçta 1,06'dan 1,68 milyon km²'ye çıktı; kazandığı yerin çoğu güneydeki bozkır. Ilıkta toplam 0,85'e iner. Nabızlı yayılım (M5): her serin dönemde gider, ılıkta çekilir; güneyde yerleşik sayılmaz ve ayrışamaz. Elasmotherium da öyle: 439'dan 677'ye, ılıkta 348 bin km².
 
-## Ara adanın yerlileri: öneri, onay bekliyor
+## Ara adanın yerlileri (onaylandı)
 
 **Ortam.** 43 bin km², neredeyse tamamı engebeli savan. Yıllık ortalama 25 ile 27 °C, yağış 1000 ile 1170 mm; ekimden nisana yedi ay neredeyse kuru. Dört yanı su. Boğaz memelinin çoğunu eliyor, sürüngeni geçiriyor (kural A.3). Bu yüzden iki öneri de sürüngen.
 
@@ -62,7 +62,7 @@ Serin uçta 1,06'dan 1,68 milyon km²'ye çıktı; kazandığı yerin çoğu gü
 - **Besin zinciri:** erişkin kaplumbağaya ve Stegodon'a dokunamaz. 1 kg'lık gece primatı uygun boyda ve kuru mevsimde uyuşuk; adanın yeni ana avı olur.
 - **Sayı:** taban katmanın av kütlesi tanımsız olduğundan güvenilir hesap yok.
 
-Karar 6 adlandırılmış sürüngenleri dört istisnayla sınırlar; onaylanırsa bunlar beşinci ve altıncı olur.
+Karar 6 adlandırılmış sürüngenleri dört istisnayla sınırlıyordu; sahibin onayıyla bunlar beşinci ve altıncı. Başından beri adada sayılırlar, tür sayısı **101**.
 
 ## Geçemeyenler
 
@@ -70,7 +70,7 @@ Stegodon adaya ulaşmadı. Deniz −11 m'nin altına indiğinde güneybatı ile 
 
 ## Evrim almayanlar
 
-Faz başındaki 98 türün 96'sı; değişen ikisi Perissodaktil megaherbivor ve üç parmaklı at. Ara ada primatıyla faz sonunda **99 tür**. Yok oluş yok.
+Faz başındaki 98 türün 96'sı; değişen ikisi Perissodaktil megaherbivor ve üç parmaklı at. Ara ada primatı ve iki ada yerlisiyle faz sonunda **101 tür**. Yok oluş yok.
 
 ## Genel değerlendirme
 
@@ -82,7 +82,7 @@ Zayıf noktalar: sıcaklıklar ve tür sınırları varsayım. Kuşların ve kü
 
 1. Kıstak 3 MYÖ'de kara oluyor, yani Faz 3'ün sonunda: kim kapıda bekliyor?
 2. Güneybatı ormanının üç katı: ayrım tutuyor mu?
-3. Ara ada: yerli türler (sahibin isteğiyle Faz 3'ten önce tasarlanıyor).
+3. Ara ada: gece primatı yılana ne yanıt verir, Stegodon kaplumbağa yuvalarını çiğniyor mu?
 4. Mamut ve Elasmotherium güney bozkırında kalıcı olur mu?
 5. Üç parmaklı at: 292 bin km²'lik şeritte eriyor mu?
 6. Uçamayan dalgıç kuşun kıyısı ince ızgarada yeniden ölçülmeli.
