@@ -38,6 +38,14 @@ kgt=lambda t:float(np.mean(SP[t]['kutle_kg']));AV={}
 yrt=lambda t:SP[t]['kademe'].endswith('etobur') and kgt(t)>=21.5
 for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(x[0])) if v['ilk_faz']==0 and 'm_'+t in I.files]+[(t,*x) for t,x in EK.items()]:
     v=SP[s_t];alan=(lambda q:q>0) if FAZ>4 else (lambda q:np.isin(q,(1,2,4))) if FAZ>3 and k in(1,2) and '@' not in t else (lambda q,k=k:q==k);Gi,Gc=alan(gi),alan(gc);i,c=I['m_'+s_t]&Gi&I['kara'],C['m_'+s_t]&Gc&C['kara'];it=max(1,round((150 if s_t=='11-E' and FAZ>2 else 75 if s_t=='mangrov-chevrotain' and FAZ>2 else sic(v['d_skor']))*float(os.environ.get('DUY_SIC','1'))/px)) # kıyı boyunca yüzenler: 11-E 150, mangrov geyiği 75 km
+    if FAZ>4: # sahibin Faz 5 kararları: ara ada yerlileri evinde kalır, atası oraya yerleşemez; Pachycrocuta adada tutunamaz; Protocyon 11-D'nin kıyı şeridine girmez
+        for x_,G_,z_ in((i,gi,I),(c,gc,C)):
+            if t in('ada-kaplumbagasi','ada-yilani','15-primat-gece@ara'):x_&=G_==5
+            if t=='15-primat-gece':x_&=G_!=5
+            if t=='pachycrocuta':x_&=G_!=3
+            if t=='protocyon':x_&=~(z_['m_11-D']&(G_==2))
+            if t=='ada-timsahi': # anakarada çöl ve kurak çalılık dev varanidin
+                b_=np.load(S+F+('ilik' if x_ is i else 'serin')+'/ortam.npz')['biom'];b_=b_[1:b_.shape[0]//3*3:3,1:b_.shape[1]//3*3:3];x_&=~(np.isin(b_,(10,13,14))&(G_!=3))
     kus='kus' in v['kademe']
     or_=i&c;base=or_ if A[or_].sum()>1 else (c if A[c].sum()>A[i].sum() else i)
     L,n=nd.label(nd.binary_dilation(base,E8,iterations=2),E8)
