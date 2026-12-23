@@ -1,6 +1,6 @@
 # Atlas kapı takvimi
 
-**Durum: sahibin onayını bekliyor (23 Aralık).** Ritim atlasın kesinleşen aylarından (`dunyam-atlas-mobil`, main, `uretim/gok/aylar.json`). `uc-ay` reposuna ve Dünya'nın LR04 kaydına dayanan önceki takvimler geçersiz.
+**Durum: onaylandı (23 Aralık).** Ritim atlasın kesinleşen aylarından (`dunyam-atlas-mobil`, main, `uretim/gok/aylar.json`). `uc-ay` reposuna ve Dünya'nın LR04 kaydına dayanan önceki takvimler geçersiz.
 
 **Sabit noktalar (atlasın tarihi):** 2,6 MYÖ buzullaşma, 0,9 MYÖ'den sonra yaklaşık 100 bin yıllık döngü, 130 bin yıl önce +6 m, bugün 0.
 
