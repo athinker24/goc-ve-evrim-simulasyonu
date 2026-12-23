@@ -46,6 +46,7 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
             if t=='protocyon':x_&=~(z_['m_11-D']&(G_==2))
             if FAZ>5 and t=='pachycrocuta':x_&=G_!=5 # Faz 6 kararları: ara adada da tutunamaz; yer kuşu Protocyon'un yerinden silinir; Plesiogulo söner
             if FAZ>5 and t=='16-C':x_&=~z_['m_protocyon']
+            if FAZ>6 and t=='mamut':x_&=LA>=51 # Faz 7 kararı: mamut kuzeyde kalır, güney bozkırı Elasmotherium'un
             if FAZ==6 and t=='plesiogulo':x_[:]=False
             if t=='ada-timsahi': # anakarada çöl ve kurak çalılık dev varanidin
                 b_=np.load(S+F+('ilik' if x_ is i else 'serin')+'/ortam.npz')['biom'];b_=b_[1:b_.shape[0]//3*3:3,1:b_.shape[1]//3*3:3];x_&=~(np.isin(b_,(10,13,14))&(G_!=3))

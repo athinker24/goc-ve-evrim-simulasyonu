@@ -1,6 +1,6 @@
 # Atlas Faz 6: temasın sonuçları
 
-**2,35 → 2,02 MYÖ. Durum: sahibin kararları işlendi, onay bekliyor.** Eski `faz-06.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**2,35 → 2,02 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-06.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
@@ -38,7 +38,7 @@ Serin uçta Faz 5'e göre: Toxodon yüzde 34, Hexaprotodon 30, üç parmaklı at
 
 Toxodon'un büyük kıtadaki serin yeri 55 bin km²'ye indi.
 
-## Önerilen evrim satırları (onayla kesinleşir)
+## Evrim satırları (sahibi onayladı)
 
 - **16-A, cüce artiodaktil:** arka bacak yaklaşık yüzde 10 uzar, sıçrama güçlenir. Zayıflamış görmesi değişmez; tehlikeyi kokuyla alır, yamaca kaçar.
 - **Boynuzlu ada kaplumbağası:** kabuk kenarı yaklaşık yüzde 10 kalınlaşır ve boyun açıklığını daraltır.
