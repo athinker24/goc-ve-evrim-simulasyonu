@@ -1,6 +1,6 @@
 # Atlas Faz 4: kıstak doğuyor, çöl kuzeye, sırtlan güneye
 
-**3,01 → 2,68 MYÖ. Durum: taslak, sahibin iki karar daha vermesini ve onayını bekliyor (23 Aralık).** Eski `faz-04.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**3,01 → 2,68 MYÖ. Durum: taslak, dört karar verildi, sahibin onayını bekliyor (23 Aralık).** Eski `faz-04.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
@@ -73,16 +73,14 @@ Büyük kıtada öbür daralanlar: Dorcatherium yüzde 33, Hyaenodon ve Huracan 
 1. **Pachycrocuta geçer** (Olay 2).
 2. **Dev varanid ile Pachycrocuta kuzeyde birlikte kalır.** Varanidin kuzeydeki yerinin yüzde 63'ü (serin) ile 90'ı (ılık) sırtlanın da yeri. Varanid gündüz sıcağında pusu kurar; sırtlan gece avlanır ve leş yer. Alanlar değişmez. Güneydeki ortak yerleri de aynı kurala girer.
 
-**Bekleyen:**
-
-3. **Kılıç dişli metateryan ile Pachycrocuta.** Kütleleri eşit (120 ile 150'ye karşı 110 ile 150 kg), ikisi de gece avlanıyor, avları aynı otlayıcı. Metateryan avını tek darbeyle öldürüp sonra parçalıyor, yani leşini kemik kıran sırtlana kaptırmaya açık. Sırtlansız yeri yalnız 260 ile 300 bin km². Sık ormana ve ağaçlık savana çekilirse 1,2 ile 1,5 milyon km²'si kalır, şimdikinin yarısı.
-4. **Uçamayan koşucu avcı kuş ile Pachycrocuta.** Kuş 60 ile 80 kg, gündüz görerek kovalar; sırtlan geceleri çalışır. Yerleri neredeyse aynı.
+3. **Kılıç dişli metateryan ormana çekilir**, açık savan Pachycrocuta'ya kalır; Faz 5'te işlenir. Kütleleri eşit (120 ile 150'ye karşı 110 ile 150 kg), ikisi de gece avlanıyor, avları aynı otlayıcı. Metateryan avını tek darbeyle öldürüp sonra parçalıyor, yani leşini kemik kıran sırtlana kaptırmaya açık. Sırtlansız yeri yalnız 260 ile 300 bin km². Sık ormana ve ağaçlık savana çekilince 1,2 ile 1,5 milyon km²'si kalır, şimdikinin yaklaşık yarısı.
+4. **Uçamayan koşucu avcı kuş ile Pachycrocuta birlikte kalır.** Kuş 60 ile 80 kg, gündüz görerek kovalar; sırtlan geceleri çalışır. Yerleri neredeyse aynı, zaman ayırır. Kuş yerdeki yuvasını artık nöbetleşe bekler; davranış, bu fazda.
 
 Kural 5.5'e göre bu faz gerilim fazıdır; çözüm Faz 5'te bedene ve alana yansır.
 
 ## Evrim almayanlar
 
-101 türün 97'si. Davranışı değişen dördü: göçebe artiodaktil ile dev varanidin kuzey toplulukları, Pachycrocuta ve savan otlayıcısı. Türleşme ve yok oluş yok.
+101 türün 96'sı. Davranışı değişen beşi: göçebe artiodaktil ile dev varanidin kuzey toplulukları, Pachycrocuta, savan otlayıcısı ve koşucu avcı kuş. Türleşme ve yok oluş yok.
 
 ## Genel değerlendirme
 
@@ -95,7 +93,7 @@ Zayıf noktalar: geçiş eşikleri sıçrama kuralına bağlı. Toxodon sıçram
 1. 2,6 MYÖ'de buzullaşma: deniz −51 m'ye iniyor, ada ve güney kapısı ilk kez açılıyor. Kim geçiyor?
 2. Kıstak soğuyunca varanid oradan çekilir mi? Çekilirse kuzey topluluğu kopar ve tür sayacı başlar.
 3. Plesiogulo söner mi?
-4. Güneybatıda sırtlanla karşılaşan kılıç dişli, avcı kuş ve savan otlayıcısı nasıl yanıt verir (kural 5.5, bir faz gecikme)?
+4. Kılıç dişli metateryan ormana çekiliyor: ne kadar yeri ve avı kalıyor? Savan otlayıcısı sırtlana bedeniyle yanıt verir mi?
 5. Dorcatherium, Huracan ve Hyaenodon daralması, adada 16-B.
 6. Chasmaporthetes, Panthera blytheae'nin yerinin yüzde 49 ile 68'inde; Faz 3'te 55'ti.
 
