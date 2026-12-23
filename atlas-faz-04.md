@@ -1,6 +1,6 @@
 # Atlas Faz 4: kıstak doğuyor, çöl kuzeye, sırtlan güneye
 
-**3,01 → 2,68 MYÖ. Durum: taslak, dört karar verildi, sahibin onayını bekliyor (23 Aralık).** Eski `faz-04.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**3,01 → 2,68 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-04.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
