@@ -1,6 +1,6 @@
-# Atlas Faz 4: kıstak doğuyor, çöl kuzeye yürüyor
+# Atlas Faz 4: kıstak doğuyor, çöl kuzeye, sırtlan güneye
 
-**3,01 → 2,68 MYÖ. Durum: taslak, sahibin iki kararını ve onayını bekliyor (23 Aralık).** Eski `faz-04.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**3,01 → 2,68 MYÖ. Durum: taslak, sahibin iki karar daha vermesini ve onayını bekliyor (23 Aralık).** Eski `faz-04.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
@@ -20,10 +20,10 @@ Kıstak 130 ile 140 bin km²'lik bir çöl: yılda 130 ile 145 mm yağış, en s
 ## Faz 3'ün izleme listesi
 
 1. **Kıstak:** Olay 1.
-2. **Pachycrocuta ve metateryanlar:** kurala göre geçmiyor; sahibin kararı 1.
+2. **Pachycrocuta ve metateryanlar:** geçti, Olay 2.
 3. **Dev varanid:** geçti. Önceki "ektoterm kuralı geçemez diyor" sözüm yanlıştı: o kural yalnız buzulda açılan soğuk köprü içindi, bu kıstak sürekli açık ve sıcak.
 4. **Güney topluluğu:** Elasmotherium'un iki uçta da dolu güney yeri 108'den 140 bin km²'ye çıktı, kabaca 3600 hayvan. Mamutunki 11 bin km², kabaca 50 hayvan; topluluk sayılmaz.
-5. **Daralanlar:** Olay 3.
+5. **Daralanlar:** Olay 4.
 6. **Alt sınırdakiler:** sis kıyısının dominant metateryanı 2700 ile 3300, dev nehir timsahı 1600 ile 2000 birey. İkisi de dayandı.
 
 ## Olay 1: çölün üç türü büyük kıtaya geçiyor
@@ -41,11 +41,22 @@ Tetikleyici T5 (boş yer). Kapı Köprü Kıstağı, süzgeci kuraklık. Üçü 
 - **Evrim:** yalnız davranış. Göçebe artiodaktil hiç görmediği sırtlana karşı daha kalabalık sürü kurar ve geceyi açık düzlükte geçirir. Dev varanid kuzeyin daha serin kışını derin yuvada hareketsiz geçirir. Kemirgende değişim yok.
 - **Tür sayacı:** işlemiyor. Kıstak iki yanı bağlı tutuyor.
 
-## Olay 2: Procapra güneye sıçrıyor
+## Olay 2: Pachycrocuta güneybatıda
+
+Tetikleyici T5: karşıda 5 milyon km²'yi aşan uygun yer, arada av. Kıstaktaki yerinden karşıdaki ilk uygun yere karadan 241 ile 253 km çöl var, kilitli sıçraması 150 km. **Sahibin kararı: avını izleyip geçer.** Bunun için tek istisna yazıldı: Pachycrocuta, göçebe artiodaktilin yaşadığı karadan 300 km'ye kadar geçebilir. Başka hiçbir boşlukta sıçraması değişmez ve başka hiçbir türün alanı bu istisnayla değişmedi.
+
+Bu mesafe yaşayan sırtlanlar için olanaksız değil ama olağan da değil. Namibya'da izlenen bir erkek benekli sırtlan [dokuz ayda toplam 4000 milden çok yol aldı](https://www.worldwildlife.org/news/magazine/spring-2025/tracking-the-movement-of-spotted-hyenas-in-namibia/) (düz uzaklık değil); Kenya'da izlenen dişilerin ise [hiçbiri doğduğu yeri bırakmadı](https://pubs.usgs.gov/publication/70027713). Topluluk kurmak için dişi gerekir.
+
+- **Yer:** ilk serin dönemde geçer; güneybatıda ılıkta 5,4, serinde 5,2 milyon km². Kaba üst sınır 0,9 milyon birey, rekabet sayılmadan.
+- **Evrim:** yalnız davranış. Boğaz değil çöl geçtiği için iki yaka bağlı kalır, ayrışmaz. Çölü gece aşar, gündüz inde bekler.
+- **Besin zinciri:** ana avı savan otlayıcısı (150 ile 250 kg), yerinin tamamı artık sırtlanın içinde. Bu otobur sürüyle kovalayan bir avcıyla hiç karşılaşmadı; bu fazda yalnız davranışı değişir, daha sıkı sürü kurar.
+- **Yerli yırtıcılar:** kılıç dişli metateryanın yerinin yüzde 90 ile 91'i, uçamayan koşucu avcı kuşun yüzde 98 ile 100'ü, dev varanidin güneydeki yerinin yüzde 45 ile 49'u sırtlanla ortak. Yağmur ormanının pusucu metateryanına ve sis kıyısınınkine ulaşmıyor.
+
+## Olay 3: Procapra güneye sıçrıyor
 
 Büyük kıtanın kendi içinde. Kuraklık genişleyince ceylan boyundaki Procapra, güneydeki kurak yerlere 75 km'lik sıçramasıyla ulaşıyor: serin uçta 519'dan 1608 bin km²'ye. Yeni yerinin yüzde 20'sinde karakulak var; büyük bir rakibi yok. Aynı ortamda genişlediği için evrim satırı yok.
 
-## Olay 3: Plesiogulo tükenmenin eşiğinde
+## Olay 4: Plesiogulo tükenmenin eşiğinde
 
 Serin uçta 48'den 18 bin km²'ye indi, kabaca 2700 hayvan; ılıkta 61 bin km²'ye açılıyor. Avı var (yerinin neredeyse tamamında) ama uygun 1,9 milyon km²'nin yüzde 1'ine ulaşabiliyor: kalan parçalar 75 km'lik sıçramasının ötesinde. Küçük kalmasında, büyük yırtıcıları avlarının bulunduğu parçadan başlatan kuralın payı var.
 
@@ -54,32 +65,37 @@ Büyük kıtada öbür daralanlar: Dorcatherium yüzde 33, Hyaenodon ve Huracan 
 ## Kıstakta takılanlar
 
 - **Toxodon:** kıstağın 31 ile 35 bin km²'sine girdi. Karşıdaki ilk uygun yer karadan 142 ile 175 km, sıçraması 75.
-- **Pachycrocuta:** kıstağın 35 ile 63 bin km²'sinde. Karşıdaki ilk uygun yer karadan 241 ile 253 km, sıçraması 150.
 - **Hyaenodon, Bathornis, Pachyrukhos:** kıstağa giremedi.
 - **Stegodon ve ada:** yaşadığı yer geçide 142 km, adadaki ilk uygun yer kıyıdan 487 km uzakta. Yine ulaşmadı.
 
-## Sahibin kararları (bekliyor)
+## Sahibin kararları
 
-**1. Pachycrocuta güneybatıya geçiyor mu?** Kilitli kurala göre hayır. İki şey kararı açık bırakıyor. Çölde artık av var ve bu projenin kuralına göre etobur avını izler. Yaşayan sırtlanların kanıtı iki yönlü: Namibya'da izlenen bir erkek benekli sırtlan [dokuz ayda toplam 4000 milden çok yol aldı](https://www.worldwildlife.org/news/magazine/spring-2025/tracking-the-movement-of-spotted-hyenas-in-namibia/), ama Kenya'da izlenen dişilerin [hiçbiri doğduğu yeri bırakmadı](https://pubs.usgs.gov/publication/70027713). Topluluk kurmak için dişi gerekir. Geçerse sıçraması iki kat sayılan koşuda 5,2 milyon km²'ye yayılıyor ve kılıç dişli metateryanın yerinin yüzde 91'ini kaplıyor.
+1. **Pachycrocuta geçer** (Olay 2).
+2. **Dev varanid ile Pachycrocuta kuzeyde birlikte kalır.** Varanidin kuzeydeki yerinin yüzde 63'ü (serin) ile 90'ı (ılık) sırtlanın da yeri. Varanid gündüz sıcağında pusu kurar; sırtlan gece avlanır ve leş yer. Alanlar değişmez. Güneydeki ortak yerleri de aynı kurala girer.
 
-**2. Dev varanid ile Pachycrocuta kuzeyde nasıl paylaşıyor?** Varanidin kuzeydeki yerinin yüzde 63'ü (serin) ile 90'ı (ılık) sırtlanın da yeri. Kütleleri yakın: 100 ile 200'e karşı 110 ile 150 kg.
+**Bekleyen:**
+
+3. **Kılıç dişli metateryan ile Pachycrocuta.** Kütleleri eşit (120 ile 150'ye karşı 110 ile 150 kg), ikisi de gece avlanıyor, avları aynı otlayıcı. Metateryan avını tek darbeyle öldürüp sonra parçalıyor, yani leşini kemik kıran sırtlana kaptırmaya açık. Sırtlansız yeri yalnız 260 ile 300 bin km². Sık ormana ve ağaçlık savana çekilirse 1,2 ile 1,5 milyon km²'si kalır, şimdikinin yarısı.
+4. **Uçamayan koşucu avcı kuş ile Pachycrocuta.** Kuş 60 ile 80 kg, gündüz görerek kovalar; sırtlan geceleri çalışır. Yerleri neredeyse aynı.
+
+Kural 5.5'e göre bu faz gerilim fazıdır; çözüm Faz 5'te bedene ve alana yansır.
 
 ## Evrim almayanlar
 
-101 türün 99'u. Davranışı değişen ikisi göçebe artiodaktil ile dev varanidin kuzey toplulukları. Türleşme ve yok oluş yok.
+101 türün 97'si. Davranışı değişen dördü: göçebe artiodaktil ile dev varanidin kuzey toplulukları, Pachycrocuta ve savan otlayıcısı. Türleşme ve yok oluş yok.
 
 ## Genel değerlendirme
 
-Kapı açıldı, ama beklenen büyük karşılaşma gelmedi. Sebep kapının fiziği: kıstak çöl, dolayısıyla yalnız çöl hayvanını geçiriyor, onlar da güneyde yaşıyor. Asimetri üstünlükten değil süzgeçten geliyor.
+Kıstak çöl olduğu için süzgeci kuraklık: kendiliğinden yalnız çöl hayvanını geçiriyor, onlar da güneyde yaşıyor. Çölün otoburu kuzeye varınca sırtlan için bir av yolu oluştu ve iki kıtanın büyük yırtıcıları ilk kez karşılaştı. Fazın en büyük sonucu olan bu geçiş hesaptan değil sahibin kararından geliyor.
 
-Zayıf noktalar: geçiş eşikleri sıçrama kuralına bağlı. Pachycrocuta ile Toxodon sıçrama iki katına çıkarsa geçiyor, tür sınırları 2 °C oynayınca geçmiyor. Yağış bu fazda sınanmadı.
+Zayıf noktalar: geçiş eşikleri sıçrama kuralına bağlı. Toxodon sıçraması iki katına çıkarsa geçiyor, tür sınırları 2 °C oynayınca geçmiyor. Duyarlılık koşuları sırtlan istisnasından önce yapıldı. Yağış bu fazda sınanmadı.
 
 ## Faz 5 için izleme listesi
 
 1. 2,6 MYÖ'de buzullaşma: deniz −51 m'ye iniyor, ada ve güney kapısı ilk kez açılıyor. Kim geçiyor?
 2. Kıstak soğuyunca varanid oradan çekilir mi? Çekilirse kuzey topluluğu kopar ve tür sayacı başlar.
 3. Plesiogulo söner mi?
-4. Göçebe artiodaktil ve varanid ile sırtlan arasındaki gerilim nasıl çözülür (kural 5.5, bir faz gecikme)?
+4. Güneybatıda sırtlanla karşılaşan kılıç dişli, avcı kuş ve savan otlayıcısı nasıl yanıt verir (kural 5.5, bir faz gecikme)?
 5. Dorcatherium, Huracan ve Hyaenodon daralması, adada 16-B.
 6. Chasmaporthetes, Panthera blytheae'nin yerinin yüzde 49 ile 68'inde; Faz 3'te 55'ti.
 

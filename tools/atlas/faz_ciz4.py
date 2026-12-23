@@ -17,16 +17,15 @@ km=lambda m:(lambda v:f'{v/1000:.1f} milyon km²'.replace('.',',') if v>=950 els
 M,T,Y,K,H='#257de0','#f47230','#00b796','#dc3c3d','#a9cdf6';ki=C['kara']
 import json
 O,O1=json.load(open(S+'f4_yayilim.json')),json.load(open(S+'f3_yayilim.json'));G=Z['gc']
-AD=os.environ['DUY_SIRTLAN'] # sıçrama iki katına çıkarılmış koşunun yayılım dosyası
-Y=np.load(AD);ge=np.unpackbits(Y['c_pachycrocuta'])[:A.size].reshape(A.shape).astype(bool)&(G==2)
+ge=g('c_pachycrocuta')&(G==2)
 fig,ax=plt.subplots(2,2,figsize=(15,12.8),facecolor='white');ax=ax.ravel()
 a=ax[0];zemin(a,'Kıstaktan kuzeye üç çöl türü geçti','Göçebe otobur, iki ayaklı kemirgen ve dev varanid; serin dönem sonu',ki,(-40,-14,21,40))
 v,o=g('c_dev-varanid'),g('c_12-A')|g('c_12-B');n=np.isin(G,(1,4));koy(a,(v|o)&(G==2),'#f9c9ae');koy(a,o&n&~v,'#00b796');koy(a,v&n,T)
 leg(a,[('#f9c9ae','Eski yurtları'),('#00b796',f'Yalnız iki otobur: {km(o&n&~v)}'),(T,f'Varanid de var: {km(v&n)}')],2)
 a.text(-28.9,30.6,'Kıstak',ha='center',va='center',fontsize=11,fontweight='bold',color='#191919')
-a=ax[1];zemin(a,'Pachycrocuta geçerse nereye yayılır?','Önünde 240 ile 250 km çöl var; kuralı 150 km',ki,(-42,22,-9,40))
-kd=g('c_15-G');p=g('c_pachycrocuta');koy(a,p,M);koy(a,ge&~kd,'#f9c9ae');koy(a,ge&kd,K);koy(a,kd&~ge&(G==2),'#00b796')
-leg(a,[(M,'Şimdiki yeri'),('#f9c9ae','Geçerse alacağı yer'),(K,'Kılıç dişli metateryanla çakışan'),('#00b796','Yalnız kılıç dişli')],2)
+a=ax[1];zemin(a,'Pachycrocuta güneybatıya yayıldı','Çölü avının izinden aştı; serin dönem sonu',ki,(-42,22,-9,40))
+kd=g('c_15-G');p=g('c_pachycrocuta')&(G!=2);koy(a,p,M);koy(a,ge&~kd,'#f9c9ae');koy(a,ge&kd,K);koy(a,kd&~ge&(G==2),'#00b796')
+leg(a,[(M,'Eski yeri'),('#f9c9ae',f'Yeni yeri: {km(ge&~kd)}'),(K,f'Kılıç dişliyle ortak: {km(ge&kd)}'),('#00b796',f'Yalnız kılıç dişli: {km(kd&~ge&(G==2))}')],2)
 a=ax[2];n=dict([('elasmotherium','Elasmotherium'),('mamut','Mamut'),('tossunnoria','Tossunnoria'),('dev-deve','Dev deve'),('chasmaporthetes','Chasmaporthetes'),('hexaprotodon-b7','Hexaprotodon'),('dorcatherium','Dorcatherium'),('proailurus','Proailurus'),('huracan','Huracan'),('hyaenodon','Hyaenodon'),('sivatherium','Sivatherium'),('plesiogulo','Plesiogulo')])
 v=sorted(((O[t]['c']/O1[t]['c']-1)*100,b) for t,b in n.items());a.barh([b for _,b in v],[x for x,_ in v],color=[T if x<0 else M for x,_ in v],height=.66)
 for j,(x,_) in enumerate(v):a.text(x+(1.5 if x>0 else -1.5),j,f'{x:+.0f}%'.replace('-','−'),va='center',ha='left' if x>0 else 'right',fontsize=11,color='#191919')

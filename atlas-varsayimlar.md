@@ -52,6 +52,10 @@ Faz 1 ile 3 bu kuralla yenilendi (`tools/atlas/sicaklik.py`, yarım dereceye yuv
 
 **Büyük yırtıcının başlangıç yeri.** Kural "en büyük uygun parça"ydı. Yeni iklimde bu, Panthera blytheae'yi alanının yalnız yüzde 15'inde av olan bir parçaya koyuyordu. Artık 21,5 kg'dan ağır yırtıcı, avının en çok bulunduğu parçadan başlar. Değişenler: Panthera'nın avlı alanı yüzde 53 ile 71'e çıktı ama yeri 480'den 339 bin km²'ye indi (Faz 2); Plesiogulo 293'ten 63'e, Huracan 730'dan 565'e daraldı.
 
+## İstisna (sahibin kararı, 23 Aralık)
+
+Pachycrocuta, Faz 4'ten başlayarak göçebe artiodaktilin yaşadığı çölden 300 km'ye kadar geçebilir. Başka tür ve boşlukta 150 km kuralı geçerli.
+
 ## Hâlâ varsayım
 
 Türlerin 4 MYÖ'deki başlangıç yerleri; ada kaplumbağasının otobur payı; haliç timsahının okyanusu geçmediği; aynı yerde yaşayan benzer çiftlerin besinle ya da mekânla ayrıştığı; kıstağın deniz hâlindeki biçimi. Son dördü hiçbir sınamaya girmedi.

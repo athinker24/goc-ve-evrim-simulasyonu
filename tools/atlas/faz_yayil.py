@@ -1,7 +1,7 @@
 """Faz 1 yayılımı: iki iklim ucu 9 kez değişir; tür, uygun parçaya karadan en çok sıçrama uzaklığı kadar boşlukla geçer.
 Sıçrama (km, kilitli) D-skorundan: 0-3 30, 4-6 75, 7-9 150, 10+ 300. Faz 1 başlangıcı: türün iki uçta da uygun kalan en büyük parçası; sonraki fazlar önceki fazın sonundan başlar.
 Boğazı geçen topluluklar EK içinde. Ortam değişkeni FAZ (yoksa 1).
-Faz 4'ten başlayarak Köprü Kıstağı kara (yurt kodu 4): iki kıtanın türleri ikisinde de yayılabilir."""
+Faz 4'ten başlayarak Köprü Kıstağı kara (yurt kodu 4): iki kıtanın türleri ikisinde de yayılabilir. Pachycrocuta, avının yaşadığı çölü 300 km'ye kadar aşar."""
 import os,json,sys,numpy as np
 from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';SP=json.load(open(os.environ['TUR_REPO']+'/data/species.json'))
@@ -50,6 +50,8 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
     for s in range(18):
         m,g=(i,Gi) if s%2==0 else (c,Gc)
         r=nd.binary_dilation(o,E8,iterations=it,mask=None if kus else g|o)&m
+        if FAZ>3 and t=='pachycrocuta': # sahibin kararı: avı 12-B'nin yaşadığı karadan 300 km'ye kadar geçer
+            r|=nd.binary_dilation(o,E8,iterations=round(300/px),mask=(AV['12-B']&g)|o)&m
         q,_=nd.label(m,E8);ok=np.unique(q[r]);ok=ok[ok>0];r=np.isin(q,ok)&m
         if not r.any(): son.append(0);break
         o=r;son.append(float(A[o].sum()))
