@@ -1,11 +1,11 @@
-"""Faz 1 denetimi: av, çakışan çiftler, denizi aşabilenlerin karşı kıyıdaki yeri. faz_yayil.py çıktısını okur."""
+"""Faz denetimi (FAZ ortam değişkeni): av, çakışan çiftler, denizi aşabilenlerin karşı kıyıdaki yeri. faz_yayil.py çıktısını okur."""
 import os,json,numpy as np
 from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';SP=json.load(open(os.environ['TUR_REPO']+'/data/species.json'))
 SP['synthetoceras']=dict(kademe='buyuk-otobur',kutle_kg=[300,400])
-Z=np.load(S+'f1_yayilim.npz');O=json.load(open(S+'f1_yayilim.json'));I,C=np.load(S+'f1_ilik/maske3.npz'),np.load(S+'f1_serin/maske3.npz')
+F=f"f{os.environ.get('FAZ','1')}_";Z=np.load(S+F+'yayilim.npz');O=json.load(open(S+F+'yayilim.json'));I,C=np.load(S+F+'ilik/maske3.npz'),np.load(S+F+'serin/maske3.npz')
 sh=tuple(Z['sh']);A=I['A']*1000;g=lambda k:np.unpackbits(Z[k])[:A.size].reshape(sh).astype(bool)
-ts=[t for t in O if 'i_'+t in Z.files];Mi={t:g('i_'+t) for t in ts};Mc={t:g('c_'+t) for t in ts}
+ts=[t for t in O if 'i_'+t in Z.files and '@' not in t];Mi={t:g('i_'+t) for t in ts};Mc={t:g('c_'+t) for t in ts}
 kg=lambda t:float(np.mean(SP[t]['kutle_kg']));kd=lambda t:SP[t]['kademe']
 et=lambda t:'etobur' in kd(t) or kd(t)=='surungen'
 print('AV: erişilen alanın avlı payı ilik/serin, birey sayısı (etobur biyokütlesi = otoburun binde 9u, alanın yüzde 60 otobur payı)')
@@ -43,3 +43,29 @@ s=Mc['synthetoceras'];n=sum(Mc[t]&s for t in ts if lon(t)=='otobur' and kg(t)>=1
 print('synthetoceras alanının baska buyuk otobursuz payi',A[s&(n==0)].sum()/A[s].sum())
 for n_,D in(('ilik',I),('serin',C)):
     b=D['biom'];q=(yan<=2)&(yan>0)&D['kara'];print(n_,'BK milyon km2 tundra %.2f tayga %.2f serin karisik %.2f iliman %.2f bozkir %.2f soguk col %.2f'%tuple(A[q&(b==x)].sum()/1000 for x in(12,7,6,5,11,14)))
+
+# küçük memeli otobur yoğunluğu: su şevroteni 11 kg'da 7,7 birey/km2 (Dubost 1978), eğim -0,75 (Damuth 1981); kuş ve küçük etobur 0,05 VARSAYIM
+print('KUCUK TOPLULUKLAR: serin/ilik birey < 3000')
+for t in [t for t in O if 'i_'+t in Z.files]:
+    b=t.split('@')[0];m=kg(b);n=[]
+    for D,k in((C,'c_'),(I,'i_')):
+        q=g(k+t);bb=(D['BM']*A*1e3*q).sum()
+        n.append(A[q].sum()*1e3*(.05 if 'kus' in kd(b) or et(b) else 7.7*(m/11)**-.75) if m<21.5 or 'kus' in kd(b) else bb*.6*.009/m*(3 if kd(b)=='surungen' else 1) if et(b) else bb*.1/m)
+    if min(n)<3000:print('%-22s %5.0f kg'%(t,m),[round(x) for x in n],'alan',round(float(A[g('c_'+t)].sum())),round(float(A[g('i_'+t)].sum())))
+if 'c_stegodon@gb' in Z.files:
+    v=g('c_stegodon@gb');h=cKDTree(xy(v));u=C['m_stegodon']&(G==3)&C['kara'];d=np.hypot((LO+18.3)*.9,LA-26.3)*111.2
+    print('stegodon gb -> ada: evden gecite %.0f, gecitten adada uygun yere %.0f km, alan %.0f'%(d[v].min(),d[u].min(),A[u].sum()))
+    v=g('c_15-primat-gece@ara');u=C['m_15-primat-gece']&(G==1)&C['kara'];print('primat ara -> buyuk kita uygun yer %.0f km'%cKDTree(xy(v)).query(xy(u))[0].min())
+    for x in('15-G','14-D','15-F'):print(x,'stegodon@gb ortak',round(float(A[g('c_'+x)&g('c_stegodon@gb')].sum()/A[g('c_'+x)].sum()),2))
+# mangrov: ılık ve serin yerler arası uzaklık, büyük kıta
+gi=Z['gi'];w,c=I['m_mangrov-chevrotain']&(gi==1)&I['kara'],C['m_mangrov-chevrotain']&(G==1)&C['kara']
+L,n=nd.label(nd.binary_dilation(c,iterations=3));T=cKDTree(xy(w))
+for l in range(1,n+1):
+    q=c&(L==l)
+    if A[q].sum()>1:
+        dd,j=T.query(xy(q));p=np.argwhere(q)[dd.argmin()];r=np.hypot((LO-LO[tuple(p)])*.98,LA-LA[tuple(p)])*111.2<200
+        print('mangrov parcasi serin %.0f bin km2'%A[q].sum(),'yer %.1f,%.1f'%(LO[tuple(p)],LA[tuple(p)]),'en yakin ilik yer %.0f km'%dd.min(),'200 km icinde ilik %.0f'%A[w&r].sum())
+
+for x in('14-B','15-D','14-H','15-C','stegodon@gb'):
+    v=g('c_'+x);print(x,'alan %.0f'%A[v].sum(),'ortak:',{y:round(float(A[v&g('c_'+y)].sum()/A[v].sum()),2) for y in('14-B','15-D','14-H','15-C','stegodon@gb') if y!=x})
+v=g('c_15-primat-gece@ara');w=g('i_15-primat-gece@ara');print('ara ada primat birey 40/km2:',[round(float(A[q].sum()*4e4)) for q in(w,v)])

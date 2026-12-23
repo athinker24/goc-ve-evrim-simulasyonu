@@ -1,6 +1,6 @@
 # Atlas Faz 1: üç ayrı kara
 
-**4,00 → 3,67 MYÖ. Durum: çift kararları verildi, fazın bütünü sahibin onayını bekliyor (23 Aralık).** Eski `faz-01.md` eski haritaya aittir, bu dosya onun yerine geçer. Kapı takvimi: `atlas-kapi-takvimi.md`. İlk faz olduğu için devralınan izleme listesi yok.
+**4,00 → 3,67 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-01.md` eski haritaya aittir, bu dosya onun yerine geçer. Kapı takvimi: `atlas-kapi-takvimi.md`. İlk faz olduğu için devralınan izleme listesi yok.
 
 ## Durum
 
@@ -59,7 +59,7 @@ Geçiş bu kadar kolaysa neden 4 MYÖ'den önce olmadığını bilmiyorum. "Üç
 
 ## Olay 3: gece primatı ara adada
 
-Güneybatının 1 kg'lık kış uykucusu gece primatı K3'e uyar (5 kg altı ve uyuşukluk). Salla 10 km'yi geçip ara adaya yerleşir: 30 ile 35 bin km², yaklaşık 1500 ile 1750 birey. Büyük kıtaya geçemez: karşı kıyının 150 km içinde ona uygun yer yok.
+Güneybatının 1 kg'lık kış uykucusu gece primatı K3'e uyar (5 kg altı ve uyuşukluk). Salla 10 km'yi geçip ara adaya yerleşir: 30 ile 35 bin km², en az 1,2 milyon birey (ilk yazılan 1500 ile 1750 yanlıştı, bkz. `atlas-faz-02.md`). Büyük kıtaya geçemez: karşı kıyının 150 km içinde ona uygun yer yok.
 
 - **Evrim:** kurucu etkisi, işlevsiz küçük farklar. Şimdilik yerel form.
 - **Tür sayacı:** nesli 1,5 yıl, faz 220 bin nesil; eşik 20 ile 30 bin nesil kesintisiz izolasyon. Sonucu, yeni salların ne sıklıkta geldiği belirler, bunu bilmiyorum. Karar Faz 2'de.
@@ -86,7 +86,7 @@ Alanı en az yarı yarıya örtüşen, kütlesi 1,6 kattan az farklı 14 çift b
 
 Fazın büyük olayı bir kapıdan değil denizden geldi. Kıta içinde yayılım yaygın, değişim yok. Zayıf noktalar: başlangıç yerleri varsayım, tür sınırları varsayım, faz sıcaklığı tek değerle denendi. Boğaz geçişi iklime değil haritaya dayandığından bunlardan az etkilenir.
 
-Mangrov yerleri bugünkü kıyıdan alındı; deniz 18 m yükselince mangrovun nereye kayacağı hesaplanmadı. Bu yüzden Mangrov-chevrotain'in 3 bin km²'ye düşen alanına güvenilmez.
+Mangrov yerleri bugünkü kıyıdan alındı; deniz 18 m yükselince mangrovun nereye kayacağı hesaplanmadı. Bu yüzden Mangrov-chevrotain'in 3 bin km²'ye düşen alanına güvenilmez; Faz 2'de düzeltildi.
 
 ## Faz 2 için izleme listesi
 
