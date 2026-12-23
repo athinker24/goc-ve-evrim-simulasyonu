@@ -1,6 +1,6 @@
 # Atlas Faz 1: üç ayrı kara
 
-**4,00 → 3,67 MYÖ. Durum: taslak, sahibin onayını bekliyor (23 Aralık).** Eski `faz-01.md` eski haritaya aittir, bu dosya onun yerine geçer. Kapı takvimi: `atlas-kapi-takvimi.md`. İlk faz olduğu için devralınan izleme listesi yok.
+**4,00 → 3,67 MYÖ. Durum: çift kararları verildi, fazın bütünü sahibin onayını bekliyor (23 Aralık).** Eski `faz-01.md` eski haritaya aittir, bu dosya onun yerine geçer. Kapı takvimi: `atlas-kapi-takvimi.md`. İlk faz olduğu için devralınan izleme listesi yok.
 
 ## Durum
 
@@ -19,7 +19,7 @@ Büyük kıta, güneybatı kıtası ve ada birbirinden kopuk. Köprü Kıstağı
 
 ## Başlangıç kadrosu
 
-100 tür: katalogdaki 107'den, eski tarihte sonradan türemiş 8'i çıktı, onaylı soğuk orman *Synthetoceras*'ı girdi. Her tür kendi karasında, iki uçta da uygun kalan en büyük parçadan başlar (**VARSAYIM**). Parçalar arasını karadan 30 ile 300 km arası sıçramayla geçer, mesafe D-skorundan (**VARSAYIM**).
+100 tür: katalogdaki 107'den, eski tarihte sonradan türemiş 8'i çıktı, onaylı soğuk orman *Synthetoceras*'ı girdi. Sahibin iki birleştirme kararıyla (aşağıda) faz sonunda **98 tür**. Her tür kendi karasında, iki uçta da uygun kalan en büyük parçadan başlar (**VARSAYIM**). Parçalar arasını karadan 30 ile 300 km arası sıçramayla geçer, mesafe D-skorundan (**VARSAYIM**).
 
 ## Olay 1: kıta içi yayılım
 
@@ -53,7 +53,7 @@ Güney boğazının ortasında 43 bin km²'lik bir ara ada var. Serin uçta büy
 - **Tetikleyici:** T5. Evinde 0,7 milyon km², karşıda 2,6 milyon km² uygun yer var ve orada hortumlu yok.
 - **Sonuç:** yerleşir. Kaba kapasite 160 bin birey (rekabetsiz üst sınır). Ara adada en çok birkaç bin birey.
 - **Evrim:** yalnız davranış. Yapraklı ormanda ağaç devirip açıklık bırakır. Geçiş sürdüğü için ayrışmaz; nesli 15 yıl, faz 22 bin nesil.
-- **Besin zinciri:** yeni alanı, Perissodaktil megaherbivorun yerinin yüzde 93'ünü, uzun bacaklı yüksek tarayıcının yüzde 85'ini örter. İlk çift aynı kütlede ve aynı ormanda yaprak yer: **sahibine sorulacak**. İkincisi 4 ile 6 m yükseklikteki yapraktan ayrışır. Kılıç dişli metateryan yavru Stegodon'a ulaşır, erişkine ulaşamaz.
+- **Besin zinciri:** yeni alanı, Perissodaktil megaherbivorun yerinin yüzde 93'ünü, uzun bacaklı yüksek tarayıcının yüzde 85'ini örter. İlk çift aynı kütlede ve aynı ormanda yaprak yer; sahibin kararı aşağıda. İkincisi 4 ile 6 m yükseklikteki yapraktan ayrışır. Kılıç dişli metateryan yavru Stegodon'a ulaşır, erişkine ulaşamaz.
 
 Geçiş bu kadar kolaysa neden 4 MYÖ'den önce olmadığını bilmiyorum. "Üç kara izole başlar" bir başlangıç koşulu, hesabın sonucu değil.
 
@@ -70,15 +70,17 @@ Orman kuşları (iki boynuzgaga, iki kartal) uçar ama yerleri boğazdan yüzler
 
 ## Karşılaşan çiftler
 
-Alanı en az yarı yarıya örtüşen, kütlesi 1,6 kattan az farklı 14 çift bulundu, hepsi kıta içi. Onu besinle, mekânla ya da av biçimiyle ayrışıyor sayıldı (**VARSAYIM**); kalan dördü aşağıdaki 2. ve 3. sorudur. Sorulacaklar:
+Alanı en az yarı yarıya örtüşen, kütlesi 1,6 kattan az farklı 14 çift bulundu, hepsi kıta içi. Onu besinle, mekânla ya da av biçimiyle ayrışıyor sayıldı (**VARSAYIM**); kalan dördü aşağıdaki 2. ve 3. karardır. Sahibin kararları:
 
-1. **Stegodon ile Perissodaktil megaherbivor** (Olay 2; kıtalar arası olduğundan 14 çiftin dışında).
-2. **Üç at.** Step atı ile soğuk step atı aynı beden ve yüzde 100 aynı yer; eski belgeler de ikisini tek hattın doğu kolu sayıyor. Üç parmaklı atın yerinin yüzde 99'u da onların içinde.
-3. **Prodolichotis ile sis vahası kemirgeni.** Karşı kıtaya taşınınca Prodolichotis kendi kuzeninin yanına düştü. Yerinin yüzde 79'u ortak.
+1. **Stegodon ile Perissodaktil megaherbivor: ikisi de kalır, yerli küçülür.** (Kıtalar arası olduğundan 14 çiftin dışında.) Stegodon yüksek dalları ve açıklıkları alır, yerli sık orman altına çekilir. Bu fazda yerlide yalnız davranış değişir; karakter kayması bir faz gecikir (kural 5.5), küçülme Faz 2'de yüzde 10 ile 25 bütçeyle başlar.
+2. **Atlar: iki at kalır.** Step atı ile soğuk step atı tek türdür (step atı): aynı beden, yüzde 100 aynı yer. Yerinin yüzde 99'u onun içinde kalan üç parmaklı at küçük kalır ve yumuşak zeminli nehir ile orman kenarına çekilir. Bu fazda yalnız davranış.
+3. **Sis kemirgenleri: tek tür.** Prodolichotis, sis vahası kemirgeniyle birleşir; yerinin yüzde 79'u ortaktı ve eski belgeler ikisini aynı soydan sayıyordu. Yok oluş değildir.
+
+`data/species.json` eski simülasyonun kataloğudur ve uygulama onu okur; birleştirmeler oraya henüz işlenmedi.
 
 ## Evrim almayanlar
 
-100 türden 98'i. Kapı kapalı, buzul yok, yeni ortama giren yok.
+98 türden 94'ü. Kapı kapalı, buzul yok, yeni ortama giren yok. Davranışı değişen üç tür: Stegodon, Perissodaktil megaherbivor, üç parmaklı at. Dördüncüsü, kurucu etkisi taşıyan gece primatı.
 
 ## Genel değerlendirme
 
@@ -88,9 +90,9 @@ Mangrov yerleri bugünkü kıyıdan alındı; deniz 18 m yükselince mangrovun n
 
 ## Faz 2 için izleme listesi
 
-1. Stegodon ile Perissodaktil megaherbivor: kararın sonucu.
+1. Perissodaktil megaherbivor ne kadar küçülür, yağmur ormanı metateryanı bundan yararlanır mı?
 2. Ara adadaki gece primatı: ayrı tür mü?
-3. Atlar ve sis kemirgenleri: kararın sonucu.
+3. Üç parmaklı ata nehir ve orman kenarında ne kadar yer kalıyor? Ölçülmedi.
 4. Ara adanın yerli faunası tanımsız; 30 ile 40 bin km²'lik boş savan.
 5. Arctotherium (en çok 1350 ile 2100 birey) ve sis kıyısının dominant metateryanı (1000 ile 2200) alt sınırda.
 6. Mangrov-chevrotain: mangrov kıyısı fazın denizine göre hesaplanmalı.
