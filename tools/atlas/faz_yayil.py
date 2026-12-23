@@ -48,6 +48,7 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
             if FAZ>5 and t=='16-C':x_&=~z_['m_protocyon']
             if FAZ>6 and t=='mamut':x_&=LA>=51 # Faz 7 kararı: mamut kuzeyde kalır, güney bozkırı Elasmotherium'un
             if FAZ==6 and t=='plesiogulo':x_[:]=False
+            if FAZ==9 and t=='dev-nehir-timsahi':x_[:]=False # Faz 9 kararı
             if t=='ada-timsahi': # anakarada çöl ve kurak çalılık dev varanidin
                 b_=np.load(S+F+('ilik' if x_ is i else 'serin')+'/ortam.npz')['biom'];b_=b_[1:b_.shape[0]//3*3:3,1:b_.shape[1]//3*3:3];x_&=~(np.isin(b_,(10,13,14))&(G_!=3))
     kus='kus' in v['kademe']

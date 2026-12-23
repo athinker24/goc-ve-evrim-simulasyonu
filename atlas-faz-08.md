@@ -1,6 +1,6 @@
 # Atlas Faz 8: soğuma daraltıyor
 
-**1,69 → 1,36 MYÖ. Durum: sahibin kararları işlendi, onay bekliyor.** Eski `faz-08.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**1,69 → 1,36 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-08.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 

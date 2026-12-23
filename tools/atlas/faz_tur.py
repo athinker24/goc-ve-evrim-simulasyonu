@@ -21,6 +21,9 @@ if FAZ>1:
     R['uc-parmakli-at']=R['uc-parmakli-at']&((e.nz[50]<=12)|(e.uz(e.yapi==1)<=12))
     if FAZ>4: # sahibin kararı: kılıç dişli açık savanı sırtlana bırakır, orman ve ağaçlık savanda kalır; ada türleri adayla sınırlı değil
         e.ada_=e.kara.copy();y=e.kural(DT,YF);R.update({t:y[t] for t in('16-A','16-B','16-C','ada-timsahi')});R['15-G']&=e.B(2,4,16)
+    if FAZ>8: # sahibin Faz 9 kararı: üç memelinin soğuk sınırı 2 °C genişler, sıcak sınırı aynı kalır
+        y=e.kural(DT+2,YF);y['uc-parmakli-at']=y['uc-parmakli-at']&((e.nz[50]<=12)|(e.uz(e.yapi==1)<=12))
+        for t in('proailurus','uc-parmakli-at','vishnuonyx'):R[t]=R[t]|y[t]
     # ara adanın onaylı iki yerlisi; sınırları VARSAYIM
     R['ada-kaplumbagasi']=(e.Tk>=15)&(e.Py>=400)&(e.Py<=1800)&(e.egim<25)&e.kara;R['ada-yilani']=(e.Tk>=17)&(e.Py>=400)&e.kara
     if FAZ==2 and 'KALIB' in os.environ:sys.exit()
