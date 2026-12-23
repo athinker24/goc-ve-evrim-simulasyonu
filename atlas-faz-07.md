@@ -1,6 +1,6 @@
 # Atlas Faz 7: soğuyan kuzey, kıyıdan gelen timsah
 
-**2,02 → 1,69 MYÖ. Durum: sahibin kararları işlendi, onay bekliyor.** Eski `faz-07.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**2,02 → 1,69 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-07.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
