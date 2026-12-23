@@ -1,5 +1,5 @@
 """Faz 1 yayılımı: iki iklim ucu 9 kez değişir; tür, uygun parçaya karadan en çok sıçrama uzaklığı kadar boşlukla geçer.
-Sıçrama (km, VARSAYIM) D-skorundan: 0-3 30, 4-6 75, 7-9 150, 10+ 300. Faz 1 başlangıcı: türün iki uçta da uygun kalan en büyük parçası; sonraki fazlar önceki fazın sonundan başlar.
+Sıçrama (km, kilitli) D-skorundan: 0-3 30, 4-6 75, 7-9 150, 10+ 300. Faz 1 başlangıcı: türün iki uçta da uygun kalan en büyük parçası; sonraki fazlar önceki fazın sonundan başlar.
 Boğazı geçen topluluklar EK içinde. Ortam değişkeni FAZ (yoksa 1)."""
 import os,json,sys,numpy as np
 from scipy import ndimage as nd
@@ -27,13 +27,18 @@ gi,gc=yurt('ilik'),yurt('serin')
 kod={'bk':1,'gb':2,'ada':3,'ara':5};sic=lambda d:30 if d<=3 else 75 if d<=6 else 150 if d<=9 else 300
 out={};pay=dict(gi=gi,gc=gc)
 kapi=np.hypot((LO-7)*np.cos(np.radians(9.5)),LA-9.5)*111.2<=150
-for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in SP.items() if v['ilk_faz']==0 and 'm_'+t in I.files]+[(t,*x) for t,x in EK.items()]:
+kgt=lambda t:float(np.mean(SP[t]['kutle_kg']));AV={}
+yrt=lambda t:SP[t]['kademe'].endswith('etobur') and kgt(t)>=21.5
+for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(x[0])) if v['ilk_faz']==0 and 'm_'+t in I.files]+[(t,*x) for t,x in EK.items()]:
     v=SP[s_t];i,c=I['m_'+s_t]&(gi==k)&I['kara'],C['m_'+s_t]&(gc==k)&C['kara'];it=max(1,round((150 if s_t=='11-E' and FAZ>2 else 75 if s_t=='mangrov-chevrotain' and FAZ>2 else sic(v['d_skor']))*float(os.environ.get('DUY_SIC','1'))/px)) # kıyı boyunca yüzenler: 11-E 150, mangrov geyiği 75 km
     kus='kus' in v['kademe']
     or_=i&c;base=or_ if A[or_].sum()>1 else (c if A[c].sum()>A[i].sum() else i)
     L,n=nd.label(nd.binary_dilation(base,E8,iterations=2),E8)
     if n==0: out[t]=dict(b=0);continue
-    a=np.bincount(np.where(base,L,0).ravel(),A.ravel(),minlength=n+1);a[0]=0;o=base&(L==a.argmax());bas=o.copy()
+    a=np.bincount(np.where(base,L,0).ravel(),A.ravel(),minlength=n+1);a[0]=0;
+    if yrt(s_t): # büyük yırtıcı, avının (en az 0,45 katı kütle) en çok bulunduğu parçadan başlar
+        q=np.zeros_like(base);[np.logical_or(q,m_,out=q) for x,m_ in AV.items() if yer(x)==yer(s_t) and kgt(x)>=.45*kgt(s_t)];j=np.bincount(np.where(base&q,L,0).ravel(),A.ravel(),minlength=n+1);j[0]=0;a=j if j.any() else a
+    o=base&(L==a.argmax());bas=o.copy()
     if ON is not None:
         if 'c_'+t in ON.files and not(FAZ==2 and t in('mangrov-chevrotain','halic-timsahi')):o=np.unpackbits(ON['c_'+t])[:A.size].reshape(A.shape).astype(bool);bas=o.copy()
         elif t in EK:o=kapi&(c if (kapi&c).any() else i);bas=o.copy()
@@ -50,6 +55,7 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in SP.items() if v['ilk_faz']==0 and '
     s_=lambda x:float(A[x].sum())
     f=lambda x:(lambda l:np.sort(np.bincount(l[0].ravel(),A.ravel())[1:])[::-1][:3].round().tolist() if l[1] else [])(nd.label(nd.binary_dilation(x,E8),E8))
     out[t]=dict(b=s_(bas),i=s_(oi) if dur else 0,c=s_(oc) if dur else 0,ui=s_(i),uc=s_(c),ort=s_(i&c),iki=f(oi) if dur else [],serp=f(oc) if dur else [],yer=yer(s_t),kg=float(np.mean(v['kutle_kg'])))
+    if dur and t==s_t and not yrt(t) and 'kus' not in v['kademe'] and 'etobur' not in v['kademe'] and v['kademe']!='surungen':AV[t]=oc
     if dur: pay['i_'+t],pay['c_'+t],pay['b_'+t]=map(np.packbits,(oi,oc,bas))
 json.dump(out,open(S+F+'yayilim.json','w'),ensure_ascii=False);np.savez_compressed(S+F+'yayilim.npz',sh=np.array(A.shape),**pay)
 if __name__=='__main__':

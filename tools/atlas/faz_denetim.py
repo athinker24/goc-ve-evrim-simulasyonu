@@ -45,14 +45,14 @@ print('synthetoceras alanının baska buyuk otobursuz payi',A[s&(n==0)].sum()/A[
 for n_,D in(('ilik',I),('serin',C)):
     b=D['biom'];q=(yan<=2)&(yan>0)&D['kara'];print(n_,'BK milyon km2 tundra %.2f tayga %.2f serin karisik %.2f iliman %.2f bozkir %.2f soguk col %.2f'%tuple(A[q&(b==x)].sum()/1000 for x in(12,7,6,5,11,14)))
 
-# küçük memeli otobur yoğunluğu: su şevroteni 11 kg'da 7,7 birey/km2 (Dubost 1978), eğim -0,75 (Damuth 1981); kuş ve küçük etobur 0,05 VARSAYIM
+# küçük memeli otobur yoğunluğu: su şevroteni 11 kg'da 7,7 birey/km2 (Dubost 1978), eğim -0,75 (Damuth 1981); küçük etobur 0,26 (fosa); kuş sayısı yazılmaz
 print('KUCUK TOPLULUKLAR: serin/ilik birey < 3000')
 for t in [t for t in O if 'i_'+t in Z.files]:
     b=t.split('@')[0];m=kg(b);n=[]
     for D,k in((C,'c_'),(I,'i_')):
         q=g(k+t);bb=(D['BM']*A*1e3*q).sum()
-        n.append(A[q].sum()*1e3*(.05 if 'kus' in kd(b) or et(b) else 7.7*(m/11)**-.75) if m<21.5 or 'kus' in kd(b) else bb*.6*.009/m*(3 if kd(b)=='surungen' else 1) if et(b) else bb*.1/m)
-    if min(n)<3000:print('%-22s %5.0f kg'%(t,m),[round(x) for x in n],'alan',round(float(A[g('c_'+t)].sum())),round(float(A[g('i_'+t)].sum())))
+        n.append(A[q].sum()*1e3*(.26 if et(b) else 7.7*(m/11)**-.75) if m<21.5 else bb*.6*.009/m*(3 if kd(b)=='surungen' else 1) if et(b) else bb*.1/m)
+    if min(n)<3000 and 'kus' not in kd(b):print('%-22s %5.0f kg'%(t,m),[round(x) for x in n],'alan',round(float(A[g('c_'+t)].sum())),round(float(A[g('i_'+t)].sum())))
 if 'c_stegodon@gb' in Z.files:
     v=g('c_stegodon@gb');h=cKDTree(xy(v));u=C['m_stegodon']&(G==3)&C['kara'];d=np.hypot((LO+18.3)*.9,LA-26.3)*111.2
     print('stegodon gb -> ada: evden gecite %.0f, gecitten adada uygun yere %.0f km, alan %.0f'%(d[v].min(),d[u].min(),A[u].sum()))
@@ -67,9 +67,9 @@ for l in range(1,n+1):
         dd,j=T.query(xy(q));p=np.argwhere(q)[dd.argmin()];r=np.hypot((LO-LO[tuple(p)])*.98,LA-LA[tuple(p)])*111.2<200
         print('mangrov parcasi serin %.0f bin km2'%A[q].sum(),'yer %.1f,%.1f'%(LO[tuple(p)],LA[tuple(p)]),'en yakin ilik yer %.0f km'%dd.min(),'200 km icinde ilik %.0f'%A[w&r].sum())
 
-for x in('14-B','15-D','14-H','15-C','stegodon@gb'):
+for x in() if 'c_stegodon@gb' not in Z.files else('14-B','15-D','14-H','15-C','stegodon@gb'):
     v=g('c_'+x);print(x,'alan %.0f'%A[v].sum(),'ortak:',{y:round(float(A[v&g('c_'+y)].sum()/A[v].sum()),2) for y in('14-B','15-D','14-H','15-C','stegodon@gb') if y!=x})
-v=g('c_15-primat-gece@ara');w=g('i_15-primat-gece@ara');print('ara ada primat birey 40/km2:',[round(float(A[q].sum()*4e4)) for q in(w,v)])
+if 'c_stegodon@gb' in Z.files:v=g('c_15-primat-gece@ara');w=g('i_15-primat-gece@ara');print('ara ada primat birey 40/km2:',[round(float(A[q].sum()*4e4)) for q in(w,v)])
 
 # Köprü Kıstağı'nın iki ucu: sıçrama mesafesi içinde bekleyen türler (alan iki uçtan birinde)
 D_=json.load(open(os.environ['TUR_REPO']+'/data/species.json'))

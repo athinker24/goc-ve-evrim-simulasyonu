@@ -22,7 +22,7 @@ def gecis(t,k,km,N):
     print(t,'karsi kitada ilik %.0f serin %.0f bin km2, ara ada %.0f; birey serin %.0f'%(A[ii].sum(),A[cc].sum(),A[ar].sum(),N(cc)))
     return cc,ar
 SPK=[k[2:] for k in C.files if k[:2]=='m_']
-ste=gecis('stegodon',2,300,lambda m:(C['BM']*A*1e3*m).sum()*.1/2500);pri=gecis('15-primat-gece',1,30,lambda m:A[m].sum()*1e3*.05)
+ste=gecis('stegodon',2,300,lambda m:(C['BM']*A*1e3*m).sum()*.1/2500);pri=gecis('15-primat-gece',1,30,lambda m:A[m].sum()*1e3*40)
 for x in('14-B','15-D','15-C','15-G','14-D','14-E'):print('stegodon yeni alani ile ortak',x,round(float(A[g('c_'+x)&ste[0]].sum()/A[g('c_'+x)].sum()),2))
 for t in('stegodon','15-primat-gece'):print(t,'ara ada ilik/serin',*(round(float(A[D[q]['m_'+t]&(G[q]==5)].sum())) for q in'ic'))
 for x in SPK:

@@ -4,16 +4,16 @@
 
 ## Durum
 
-Üç kara hâlâ kopuk; kıstak 3 MYÖ'de, Faz 4'ün hemen başında kara oluyor. Buzul yok. Deniz bugünden +15 ile −18 m arasında. İki uç koşuldu: ılık +2,4 °C ve +15 m, serin bugünkü sıcaklık ve −16 m (sıcaklıklar **VARSAYIM**). Türler Faz 2'nin sonundaki yerlerinden başlar; 101 tür.
+Üç kara hâlâ kopuk; kıstak 3 MYÖ'de, Faz 4'ün hemen başında kara oluyor. Buzul yok. Deniz bugünden +15 ile −18 m arasında. İki uç koşuldu: ılık +3,5 °C ve +15 m, serin +2,0 °C ve −16 m (kilitli sıcaklık kuralı, `atlas-varsayimlar.md`). Türler Faz 2'nin sonundaki yerlerinden başlar; 101 tür.
 
 | Büyük kıta, serin uç, milyon km² | Faz 2 | Faz 3 |
 |---|---|---|
-| Tundra | 2,7 | 2,8 |
-| Tayga | 3,4 | 3,6 |
-| Serin karışık orman | 3,3 | 3,1 |
-| Ilıman yaprak döken orman | 1,3 | 1,2 |
-| Bozkır | 3,8 | 3,9 |
-| Soğuk çöl | 2,5 | 2,8 |
+| Tundra | 2,2 | 2,3 |
+| Tayga | 2,8 | 2,9 |
+| Serin karışık orman | 4,0 | 3,8 |
+| Ilıman yaprak döken orman | 1,7 | 1,6 |
+| Bozkır | 2,8 | 3,1 |
+| Soğuk çöl | 1,3 | 1,6 |
 
 ## Faz 2'nin izleme listesi
 
@@ -21,20 +21,20 @@
 2. **Güneybatı ormanının üç katı:** alanlar yüzde 1 içinde aynı. Bu yalnız yerin yettiğini gösterir; hesap besin katlarını ölçmüyor, ayrım sahibin kararına dayanır.
 3. **Ara ada:** Olay 2.
 4. **Mamut ve Elasmotherium güneyde:** Olay 1.
-5. **Üç parmaklı at:** 292'den 268 bin km²'ye indi (serin uç). Kaba kapasite yine 240 binin üstünde, tehlikede değil.
-6. **Uçamayan dalgıç kuş:** Faz 2'deki 1 ile 2 bin km² benim hatamdı: yüzen kuşa kara hayvanının sıçraması verilmişti. Kıyı boyunca 150 km ile (**VARSAYIM**) uygun kıyısının tamamına, 21 ile 22 bin km²'ye ulaşıyor.
+5. **Üç parmaklı at:** 460'tan 433 bin km²'ye indi (serin uç). Kaba kapasite yine 250 binin üstünde, tehlikede değil.
+6. **Uçamayan dalgıç kuş:** Faz 2'deki 1 ile 2 bin km² benim hatamdı: yüzen kuşa kara hayvanının sıçraması verilmişti. Kıyı boyunca 150 km ile de yalnız 3 ile 4 bin km²'de; uygun kıyısı 22 bin km², kalan parçalar daha uzakta.
 
 ## Olay 1: Elasmotherium güneyde kalıcı, mamut değil
 
-Tetikleyici T1 (kuşak salınımı). Elasmotherium serin uçta 677'den 827 bin km²'ye çıktı. Asıl fark ılık dönemde: 51. enlemin güneyinde 167 bin km² iki uçta da dolu, kabaca 8600 hayvan taşır. Artık yerleşik sayılır. Kuzeyle her serin dönemde birleştiği için ayrışmaz; evrim satırı yok.
+Tetikleyici T1 (kuşak salınımı). Elasmotherium'un 51. enlemin güneyinde iki uçta da dolu yeri 71'den 108 bin km²'ye çıktı, kabaca 3200 hayvan taşır. Artık yerleşik sayılır, ama topluluk küçük. Kuzeyle her serin dönemde birleştiği için ayrışmaz; evrim satırı yok.
 
-Mamut serin uçta 1,7'den 2,0 milyon km²'ye çıktı, ama güneyde iki uçta da dolu yeri 49 bin km², kabaca 1000 hayvan. Bu, kendi kendine yeten bir topluluk için az. Nabızlı yayılım sürüyor.
+Mamut serin uçta 940 bin km²'de, güneyde iki uçta da dolu yeri 8 bin km², kabaca 40 hayvan. Güneyde topluluk yok.
 
 ## Olay 2: ara adada yılan ile primat
 
-Primat Faz 1'de geldi, kural 5.5'in gecikmesi doldu. Ada gece primatı bu fazda davranışını değiştirir: yedi aylık kuru mevsim uykusunu yerde ya da geniş kovukta değil, yılan gövdesinin sığmadığı dar ağaç kovuklarında geçirir. Kütle aynı kalır. Yılanın alanı 33 ile 44 bin km²; kaba hesapla 1600 ile 2200 birey, yalnız Stegodon gibi otoburların kütlesinden türetildiği için güvenilmez.
+Primat Faz 1'de geldi, kural 5.5'in gecikmesi doldu. Ada gece primatı bu fazda davranışını değiştirir: yedi aylık kuru mevsim uykusunu yerde ya da geniş kovukta değil, yılan gövdesinin sığmadığı dar ağaç kovuklarında geçirir. Kütle aynı kalır. Yılanın alanı 33 ile 44 bin km²; av tabanı tanımsız olduğu için birey sayısı yazılmaz.
 
-Boynuzlu kaplumbağa 25 ile 37 bin km²'de; otobur payının onda birini alsa 34 ile 50 bin birey. Stegodon'un ezmesine karşı yuvasını taşlı yamaca kazar; davranış.
+Boynuzlu kaplumbağa 25 ile 37 bin km²'de; otobur payının onda birini alsa 110 ile 160 bin birey. Stegodon'un ezmesine karşı yuvasını taşlı yamaca kazar; davranış.
 
 ## Olay 3: kıstağın iki ucunda bekleyenler
 
@@ -42,18 +42,18 @@ Kıstak açıldığında soğuk çöl olacak (yılda 111 mm, en soğuk ay 5 °C)
 
 | Uç | Kapıda (30 km içinde) | Karşıda uygun ilk yer |
 |---|---|---|
-| Kuzey, büyük kıta | Toxodon, Pachycrocuta, Bathornis, Hyaenodon | 435 ile 527 km |
+| Kuzey, büyük kıta | Toxodon, Pachycrocuta | 435 km |
 | Güney, güneybatı kıtası | Dev varanid, iki ayaklı çöl kemirgeni, göçebe çöl otoburu | 243 km |
 
 Uzaklıklar kapının o ucundan ölçüldü ve kıstağın kendisi sayılmadı. Hiçbir türün sıçraması (30 ile 150 km) bunlara yetmiyor. Kimin geçeceğini kıstağın kendi ortamı belirleyecek: üstünde yaşayabilen yürür, yaşayamayan takılır.
 
 ## Soğumanın kaybedenleri
 
-Sıcak ve nemli orman türleri serin uçta daralıyor: Hexaprotodon yüzde 14 (kaba kapasite 5600), Dorcatherium 13, Proailurus ve Vishnuonyx 12, dev varanid 10, Sarkastodon 9. Hiçbiri tehlikede değil. Hepsi yerinde daralıyor, yeni ortama girmiyor; evrim satırı yok.
+Büyük kıtada serin uçta en çok daralanlar: Plesiogulo yüzde 25, Huracan 23, Dorcatherium 16, Hexaprotodon ve Leptoptilos 12, Sivatherium ve yaprak yiyen kolobin 11, Hyaenodon 10. Çoğu sıcak ve nemli orman türü. En zayıfı Plesiogulo: 48 bin km². Hiçbiri tehlike eşiğinde değil. Hepsi yerinde daralıyor, yeni ortama girmiyor; evrim satırı yok.
 
 ## Geçemeyenler
 
-Deniz −18 m'deyken güneybatı ile ada arası 9 km'ye iniyor. Stegodon yine ulaşmadı: yaşadığı yer geçide 160 km, adadaki ilk uygun yer kıyıdan 493 km uzakta.
+Deniz −18 m'deyken güneybatı ile ada arası 9 km'ye iniyor. Stegodon yine ulaşmadı: yaşadığı yer geçide 133 km, adadaki ilk uygun yer kıyıdan 483 km uzakta.
 
 ## Evrim almayanlar
 
@@ -61,19 +61,21 @@ Deniz −18 m'deyken güneybatı ile ada arası 9 km'ye iniyor. Stegodon yine ul
 
 ## Genel değerlendirme
 
-Dört fazlık kapalı dönemin en sakin fazı. Türler doygunluğa yaklaştı: çoğunun alanı yüzde 5'ten az oynadı. Değişimi artık yayılım değil soğuma yapıyor.
+Dört fazlık kapalı dönemin en sakin fazı. Türler doygunluğa yaklaştı: yaklaşık onda yedisinin alanı yüzde 5'ten az oynadı. Değişimi artık yayılım değil soğuma yapıyor.
 
-**Bulunan hata:** yayılım betiği, deniz yükselince su altında kalan kıyı parçasındaki topluluğu siliyordu. Düzeltildi. Faz 1 hiç değişmedi; Faz 2'de yalnız haliç timsahı (108'den 113'e) ve dalgıç kuş (1'den 3 bin km²'ye) oynadı. Mangrov-chevrotain 18 ile 19 bin km²'de duruyor; ona da kıyı boyunca 75 km sıçrama verildi (**VARSAYIM**).
+**Bulunan hata:** yayılım betiği, deniz yükselince su altında kalan kıyı parçasındaki topluluğu siliyordu. Düzeltildi; üç fazın sayıları düzeltilmiş betikten. Mangrov-chevrotain 18 ile 20 bin km²'de duruyor; ona da kıyı boyunca 75 km sıçrama verildi.
 
-Zayıf noktalar: sıcaklıklar ve tür sınırları varsayım; birey sayıları kaba üst sınır; kıstağın deniz hâlindeki biçimi şematik (haritada düz kenarlı).
+**Yeni karşılaşma:** Chasmaporthetes (60 kg) artık Panthera blytheae'nin (50 kg) yerinin yüzde 55'inde. Biri açık arazide kovalayan, öbürü sarp yamaçta pusu kuran avcı olduğu için ayrışıyor saydım (**VARSAYIM**).
+
+Zayıf noktalar: birey sayıları kaba üst sınır; kıstağın deniz hâlindeki biçimi şematik (haritada düz kenarlı).
 
 ## Faz 4 için izleme listesi
 
 1. Kıstak kara oluyor: hangi tür üstünde yaşayabiliyor, kim karşıya varıyor?
-2. Kuzeyden sırtlan ve Hyaenodon geçerse güneybatının metateryan yırtıcıları ne yapar?
+2. Kuzeyden Pachycrocuta geçerse güneybatının metateryan yırtıcıları ne yapar?
 3. Güneyden dev varanid soğuk kapıyı geçebilir mi? Ektoterm kuralı geçemez diyor.
-4. Mamutun güney topluluğu soğumayla kalıcı olur mu?
-5. Hexaprotodon ve Dorcatherium daralması sürüyor mu?
-6. Alt sınırdakiler: Arctotherium (2100 ile 2200), sis kıyısının dominant metateryanı (1800 ile 3550), dev nehir timsahı (740 ile 780, kaba).
+4. Elasmotherium'un güney topluluğu soğumayla büyür mü, mamut güneye iner mi?
+5. Plesiogulo, Huracan, Hexaprotodon ve Dorcatherium daralması sürüyor mu?
+6. Alt sınırdakiler: sis kıyısının dominant metateryanı (2400 ile 3400), dev nehir timsahı (1700 ile 2000, kaba).
 
-Yeniden üretim: iklim `iklim_kos.py` (`--res 0.5 --dT 2.4 --deniz 15`; `--dT 0 --deniz -16 --egiklik 22.3`), sonra `FAZ=3 MZ=13 MK=35 DENIZ=<deniz>` ile Faz 2'deki betikler, görsel `faz_ciz3.py`.
+Yeniden üretim: iklim `iklim_kos.py` (`--res 0.5 --dT 3.5 --deniz 15`; `--dT 2 --deniz -16 --egiklik 22.3`), sonra `FAZ=3 MZ=13 MK=35 DENIZ=<deniz>` ile Faz 2'deki betikler, görsel `faz_ciz3.py`.

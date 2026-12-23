@@ -10,7 +10,7 @@
 
 **VARSAYIM:**
 
-- 20 bin yıl önceki **−120 m**. Atlasın tarihi bu sayıyı veriyor, ama sahibinin aktardığına göre atlasın kendi buzu yalnız yaklaşık 8 m'yi açıklıyor. 0,9 MYÖ'den sonraki bütün dipler buna ölçeklidir, onlar da VARSAYIM.
+- 20 bin yıl önceki **−120 m**. Atlasın tarihi bu sayıyı veriyor, ama sahibinin aktardığına göre atlasın kendi buzu yalnız yaklaşık 8 m'yi açıklıyor. 0,9 MYÖ'den sonraki bütün dipler buna ölçeklidir, onlar da VARSAYIM. **Sahibin kararı (23 Aralık):** kalan buz atlasın dışındaki bir kutup karasında; atlasa kara çizilmez, −120 m ve takvim aynen kalır.
 - 2,6 MYÖ'den önceki dipler (−8 ile −22 m arası).
 - Gezegenin yörünge düzlemi Güneş Sistemi'ndeki gibi yılda 18,85 yay saniyesi geriler (komşu gezegenler tanımsız; 15 ile 22 arasında dönem 33 ile 40 bin yıl).
 

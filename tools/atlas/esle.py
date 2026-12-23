@@ -28,7 +28,9 @@ yalz=uz(gor==9);mang=np.isin(gor,[7,8])
 B=lambda *a:np.isin(biom,a)
 npp={1:2200,2:2000,3:900,4:1400,5:1200,6:800,7:600,8:500,9:700,10:500,11:700,12:140,13:60,14:120,15:0,16:800,17:400}
 eri={1:.1,2:.2,3:.8,4:.35,5:.35,6:.35,7:.2,8:.3,9:.5,10:.9,11:1,12:.6,13:.5,14:.5,15:0,16:.7,17:.4}
-bio=np.zeros(20);[bio.__setitem__(k,3*npp[k]*eri[k]) for k in npp]; BM=bio[biom]  # kg/km2 otobur, VARSAYIM k=3
+bio=np.zeros(20);[bio.__setitem__(k,3*npp[k]*eri[k]) for k in npp]; BM=bio[biom]  # kg/km2 otobur, k=3
+# açık arazi: yağıştan, Fritz ve Duncan 1994, besince fakir toprak; yağış en çok 1000 mm (kilitli)
+ac_=np.isin(biom,[3,10,11,13,14,16]);BM=np.where(ac_,10**(1.96*np.log10(np.clip(Py,1,1000))-2.04),BM)
 def kural(dT=0,f=1.):
     Tk_,Ts_,Ty_,P_=Tk+dT,Ts+dT,Ty+dT,Py*f
     k=lambda a=-99,b=99:(Tk_>=a)&(Tk_<=b)
