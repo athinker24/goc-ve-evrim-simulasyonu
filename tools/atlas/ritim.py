@@ -9,14 +9,18 @@ S3=18.85                                      # gezegen yörünge düzleminin ge
 p=1296000/AY['eksen_presesyonu_yil']          # "/yıl
 donem=lambda s3=S3:1296/(p-s3)                # bin yıl
 P=donem();SAL=2.4*(50.4-S3)/(p-S3)            # derece, Dünya'nın 2,4 derecesinden ölçekli
-def egri(P,dip_k=1.):
+def egri(P,dip_k=1.,dalga=0.):
+    """dip_k: erken dipleri çarpar; dalga: erken diplere sonraki buzulların dalgalanmasını ekler (0 yok, 1 tam)."""
     son=[10.,130.]                            # buzul sonları, bin yıl önce
     while son[-1]<4300:son.append(son[-1]+(3*P if son[-1]<850 else P))
     tepe=lambda t:0. if t<100 else 6. if t<900 else np.interp(t,[900,2600,2700,4000],[4,6,12,18])
     def dip(t):
         if t<100:return -120.
-        g=np.interp(t,[0,900,1000,2600,2650,4000],[-120,-112,-90,-55,-22,-8])*(dip_k if t>900 else 1)
-        return max(-120.,g*(1+.14*np.sin(2*np.pi*t/1200+1)+.10*np.sin(2*np.pi*t/405)))
+        d=.14*np.sin(2*np.pi*t/1200+1)+.10*np.sin(2*np.pi*t/405)
+        if t<=900:return max(-120.,np.interp(t,[0,900],[-120,-112])*(1+d))
+        # sahibinin değerleri: 1,0 MYÖ -60 m, 2,6 MYÖ -50 m; 2,6'dan öncesi VARSAYIM
+        g=-60+(t-1000)/160 if t<=2620 else np.interp(t,[2650,4000],[-22,-8])
+        return g*dip_k*(1+dalga*d)
     x,y=[0,8],[0,0]
     for s,e in zip(son,son[1:]):
         d=e-s;er=min(12,.25*d);k=dip(s)
@@ -33,15 +37,15 @@ if __name__=='__main__':
     s=egri(P);np.save(S+'sl_ay.npy',s);print('capa',s[0],s[20],s[130],s.min(),'dongu 900-2600:',round(1700/P))
     for n,h in(('ada',-21),('guney',-45)):
         print(n,ozet(s<=h))
-        for ad,q in(('esik -10',s<=h-10),('esik +10',s<=h+10),('dip x0.8',egri(P,.8)<=h),('dip x1.2',egri(P,1.2)<=h),('P33',egri(33)<=h),('P40',egri(40)<=h)):
+        for ad,q in(('esik -10',s<=h-10),('esik +10',s<=h+10),('dip x0.9',egri(P,.9)<=h),('dip x1.1',egri(P,1.1)<=h),('esik -3',s<=h-3),('esik +3',s<=h+3),('dalgali',egri(P,1,1)<=h),('P33',egri(33)<=h),('P40',egri(40)<=h)):
             z=ozet(q);print('  ',ad,z['faz'],z['ilk'],z['erken_kapali'])
     tr=lambda v:f'{v:.1f}'.replace('.',',')
     f=plt.figure(figsize=(15,7.4),facecolor='white')
     f.text(.03,.95,'Dünyam’ın kapı takvimi',fontsize=22,fontweight='bold',color='#191919')
-    f.text(.03,.905,f'Üç ayın eksen presesyonu 23.920 yıl: eğiklik {tr(P)} bin yılda bir {tr(SAL)}° salınır. Siyah noktalar atlasın tarihinden.',fontsize=12,color='#666')
+    f.text(.03,.905,f'Üç ayın eksen presesyonu 23.920 yıl: eğiklik {tr(P)} bin yılda bir {tr(SAL)}° salınır. Siyah noktalar sabit değerler.',fontsize=12,color='#666')
     x=f.add_axes([.135,.42,.84,.40]);x.plot(T/1000,s,color='#666',lw=1);x.set_ylim(-130,25)
     for h,c,l in((-21,'#f47230','ada −21 m'),(-45,'#257de0','güney −45 m')):x.axhline(h,color=c,lw=1.4);x.text(3.985,h-3,l,va='top',fontsize=10.5,color='#191919')
-    x.plot([0,.02,.13],[0,-120,6],'o',ms=7,color='#191919',clip_on=False);x.set_ylabel('Deniz seviyesi, m',color='#666',fontsize=11)
+    x.plot([0,.02,.13,1,2.6],[0,-120,6,-60,-50],'o',ms=7,color='#191919',clip_on=False);x.set_ylabel('Deniz seviyesi, m',color='#666',fontsize=11)
     z=f.add_axes([.135,.09,.84,.29]);z.set_ylim(3,0)
     for j,(n,q,c) in enumerate((('Köprü Kıstağı',T<=3000,'#00b894'),('Ada',s<=-21,'#f47230'),('Güney kapısı',s<=-45,'#257de0'))):
         z.fill_between(T/1000,j+.06,j+.62,where=q,step='mid',color=c,lw=0);z.text(4.03,j+.35,n,ha='right',va='center',fontsize=12.5,fontweight='bold',color='#191919')
