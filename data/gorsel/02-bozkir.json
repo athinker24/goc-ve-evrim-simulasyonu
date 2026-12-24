@@ -1,6 +1,6 @@
 {
  "baslik": "büyük kıtanın bozkırı",
- "giris": "**Durum: taslak, onay bekliyor. Homotherium ile mızrak boynuzlu otlayıcının resmi tamam, ötekiler sürüyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.",
+ "giris": "**Durum: taslak, onay bekliyor. On bir resmin beşi tamam, ötekiler sürüyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.",
  "turler": [
   {
    "id": "toplu-otlayici",
@@ -41,7 +41,8 @@
    "kunye": "900 ile 1100 kg · kuru soğuk bozkır, dikenli çalı · kışı -7, yazı 18 °C",
    "tr": "Çift hörgüçlü, bugünkü develerden iri ve çok daha uzun bacaklı. Omzu iki metreyi aşar. Boynu yukarı uzanır, yüksek çalıya yetişir. Hörgüçleri alçak ve sivri değil, yuvarlaktır. Ayak tabanları çok geniş, karda ve gevşek toprakta batmaz.",
    "en": "A giant extinct giraffe-like camel of the steppe, 900-1100 kg, about 220 cm at the shoulder, built like the fossil Aepycamelus. STILT-LIKE LEGS: the space under the belly is clearly TALLER than the depth of the body itself. Long slim neck rising almost vertically from the shoulders, head carried far above the back. Short, compact, shallow body. On the back only TWO LOW, SMOOTH, ROUNDED swellings, each no higher than the width of the head, set far apart. Long narrow head with a split upper lip. Very broad flat two-toed feet. Short dusty-brown coat with a darker mane only along the back of the neck. Setting: a cold dry steppe with scattered tall thorny shrubs, low hills far away.",
-   "degil": "NOT a Bactrian or dromedary camel: no tall pointed humps, no low U-shaped neck, no thick throat beard, no short legs. No saddle, no rope. NOT a giraffe (no spots, no horns), NOT a llama."
+   "degil": "NOT a Bactrian or dromedary camel: no tall pointed humps, no low U-shaped neck, no thick throat beard, no short legs. No saddle, no rope. NOT a giraffe (no spots, no horns), NOT a llama.",
+   "resim": "gorseller/dev-deve.webp"
   },
   {
    "id": "elasmotherium",
@@ -49,7 +50,8 @@
    "kunye": "3500 ile 4500 kg · soğuk kuru bozkır · kışı -10, yazı 19 °C",
    "tr": "Bozkırın devi. Uzun bacaklı, at gibi derin gövdeli bir gergedan. Burnunda boynuz yok; alnında, gözlerinin arasında tek ve dev bir boynuz var. Omzunun üstünde kas kamburu bulunur. Başını hep yere yakın taşır, sert ot yer. Postu kaba ve orta uzunlukta, koyu gri kahve.",
    "en": "Elasmotherium, a gigantic extinct rhinoceros, 3.5-4.5 tonnes, about 215 cm at the shoulder. ONE SINGLE ENORMOUS HORN growing from the TOP OF THE FOREHEAD like a unicorn's horn: its base sits ABOVE THE EYES, just in front of the ears, on a broad bony dome, about 1.5 m long, thick at the base and gently curved backwards. The whole long face from the eyes down to the nostrils is flat, smooth and completely bare, with no horn. LONG pillar-like legs with three hooves, deep horse-like body, big muscular hump over the shoulders. Very long head carried low near the grass, broad square lips. Coarse MEDIUM-LENGTH dark grey-brown hair, longest on the hump and neck. Setting: a cold, dry, endless steppe of stiff yellow grass.",
-   "degil": "NOT a living rhinoceros: no nose horn, no second horn, no armour-like skin folds, not squat or short-legged. NOT a woolly rhinoceros."
+   "degil": "NOT a living rhinoceros: no nose horn, no second horn, no armour-like skin folds, not squat or short-legged. NOT a woolly rhinoceros.",
+   "resim": "gorseller/elasmotherium.webp"
   },
   {
    "id": "elasmotherium@kuzey",
@@ -57,7 +59,8 @@
    "kunye": "3150 ile 4050 kg · tundra · kışı -19, yazı 10 °C",
    "tr": "Elasmotherium'un tundradaki kardeşi. Yaklaşık yüzde 10 küçük. Postu çok uzun ve sık, karnından aşağı saçak gibi sarkar. Kulakları ve kuyruğu ısı kaybetmemek için küçük. Rengi kızıl kahve.",
    "en": "A gigantic extinct long-haired rhinoceros of the arctic tundra, a northern relative of Elasmotherium, 3.1-4 tonnes, about 200 cm at the shoulder. VERY LONG, DENSE, reddish-brown hair covers the whole body and hangs from the belly and flanks like a skirt halfway down the legs. ONE SINGLE HUGE HORN growing from the TOP OF THE FOREHEAD like a unicorn's horn: its base sits ABOVE THE EYES, just in front of the ears, on a broad bony dome, thick at the base and gently curved backwards. The whole long face from the eyes down to the nostrils is flat, smooth and completely bare, with no horn. Big hump over the shoulders, long head carried low, small hairy ears, short hairy tail, three-hoofed feet. Setting: a flat, treeless tundra with moss, lichen, sedges, small pools and patches of old snow.",
-   "degil": "NOT a woolly rhinoceros: no horn on the nose, no second horn. NOT a musk ox, NOT a mammoth: no trunk, no tusks."
+   "degil": "NOT a woolly rhinoceros: no horn on the nose, no second horn. NOT a musk ox, NOT a mammoth: no trunk, no tusks.",
+   "resim": "gorseller/elasmotherium-kuzey.webp"
   },
   {
    "id": "homotherium",
