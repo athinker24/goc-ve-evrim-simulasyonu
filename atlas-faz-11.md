@@ -1,6 +1,6 @@
 # Atlas Faz 11: uzun buzullar
 
-**700 → 370 bin yıl önce. Durum: sahibin kararları işlendi, üç yeni türün beden farkı onay bekliyor.** Eski `faz-11.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**700 → 370 bin yıl önce. Durum: onaylandı (23 Aralık).** Eski `faz-11.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
@@ -35,7 +35,7 @@ Doğu Sivatherium'u ve doğu kolobini için serin uçta uygun orman kalmadı. Fa
 
 Buzul boyunca, 25 bin nesilden uzun kopan üç topluluk:
 
-| Yeni tür | Kopukluk | Yeri, ılık / serin (bin km²) | Yurdunun farkı | Atasına göre fark (öneri) |
+| Yeni tür | Kopukluk | Yeri, ılık / serin (bin km²) | Yurdunun farkı | Atasına göre fark (onaylandı) |
 |---|---|---|---|---|
 | Leptomeryx, doğu | 79 bin yıl, 39 bin nesil | 4 / 57 | kışı ılık, hep yeşil orman | yaklaşık yüzde 10 küçük, postu ince |
 | Yer kuşu 16-C, adanın güneyi | 67 bin yıl, 45 bin nesil | 16 / 14 | 5 °C daha sıcak kuru ağaçlık | yaklaşık yüzde 12 küçük, bacakları uzun |

@@ -1,6 +1,7 @@
 """Faz 1 yayılımı: iki iklim ucu 9 kez değişir; tür, uygun parçaya karadan en çok sıçrama uzaklığı kadar boşlukla geçer.
 Sıçrama (km, kilitli) D-skorundan: 0-3 30, 4-6 75, 7-9 150, 10+ 300. Faz 1 başlangıcı: türün iki uçta da uygun kalan en büyük parçası; sonraki fazlar önceki fazın sonundan başlar.
 Boğazı geçen topluluklar EK içinde. Ortam değişkeni FAZ (yoksa 1).
+Faz 12 son buzuldan bugünkü atlasa (f12_bugun) bir adımla biter; npz'de n_/kn_, json'da n.
 Faz 5'ten başlayarak ada ve güney kapısı da serin uçta kara olabilir: bütün türler tek alanda yayılır, Stegodon'un üç topluluğu tek tür sayılır.
 Faz 4'ten başlayarak Köprü Kıstağı kara (yurt kodu 4): iki kıtanın türleri ikisinde de yayılabilir. Pachycrocuta, avının yaşadığı çölü 300 km'ye kadar aşar."""
 import os,json,sys,numpy as np
@@ -30,16 +31,18 @@ def yurt(ad):
     if 'sahan' in E.files: # açılan taban en yakın karanın yurdunu alır
         ix=nd.distance_transform_edt(g==0,return_distances=False,return_indices=True);g=np.where(E['sahan'],g[tuple(ix)],g)
     return g[1:g.shape[0]//3*3:3,1:g.shape[1]//3*3:3]
-gi,gc=yurt('ilik'),yurt('serin')
+gi,gc=yurt('ilik'),yurt('serin');SON=FAZ==12
+if SON:N_,gn=np.load(S+F+'bugun/maske3.npz'),yurt('bugun')
 kod={'bk':1,'gb':2,'ada':3,'ara':5};sic=lambda d:30 if d<=3 else 75 if d<=6 else 150 if d<=9 else 300
-out={};pay=dict(gi=gi,gc=gc)
+out={};pay=dict(gi=gi,gc=gc,**(dict(gn=gn) if SON else {}))
 kapi=np.hypot((LO-7)*np.cos(np.radians(9.5)),LA-9.5)*111.2<=150
-kgt=lambda t:float(np.mean(SP[t]['kutle_kg']));AV={}
+kgt=lambda t:float(np.mean(SP[t]['kutle_kg']));AV={};AVN={}
 yrt=lambda t:SP[t]['kademe'].endswith('etobur') and kgt(t)>=21.5
 for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(x[0])) if v['ilk_faz']==0 and 'm_'+t in I.files]+[(t,*x) for t,x in EK.items()]:
     v=SP[s_t];alan=(lambda q:q>0) if FAZ>4 else (lambda q:np.isin(q,(1,2,4))) if FAZ>3 and k in(1,2) and '@' not in t else (lambda q,k=k:q==k);Gi,Gc=alan(gi),alan(gc);i,c=I['m_'+s_t]&Gi&I['kara'],C['m_'+s_t]&Gc&C['kara'];it=max(1,round((150 if s_t=='11-E' and FAZ>2 else 75 if s_t=='mangrov-chevrotain' and FAZ>2 else sic(v['d_skor']))*float(os.environ.get('DUY_SIC','1'))/px)) # kıyı boyunca yüzenler: 11-E 150, mangrov geyiği 75 km
+    if SON:h=N_['m_'+s_t]&(gn>0)&N_['kara']
     if FAZ>4: # sahibin Faz 5 kararları: ara ada yerlileri evinde kalır, atası oraya yerleşemez; Pachycrocuta adada tutunamaz; Protocyon 11-D'nin kıyı şeridine girmez
-        for x_,G_,z_ in((i,gi,I),(c,gc,C)):
+        for u_a,x_,G_,z_ in(('ilik',i,gi,I),('serin',c,gc,C),*((('bugun',h,gn,N_),) if SON else ())):
             if t in('ada-kaplumbagasi','ada-yilani','15-primat-gece@ara'):x_&=G_==5
             if t=='15-primat-gece':x_&=G_!=5
             if t=='pachycrocuta':x_&=G_!=3
@@ -50,8 +53,9 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
             if FAZ==6 and t=='plesiogulo':x_[:]=False
             if FAZ==9 and t=='dev-nehir-timsahi':x_[:]=False # Faz 9 kararı
             if FAZ==10 and t in('euceratherium','13-C','hyaenodon'):x_[:]=False # Faz 10 kararı
+            if FAZ==12 and t=='elasmotherium':x_&=~((LO<5)&(LA<50)) # Faz 12 kararı: güney cebi söndü
             if t=='ada-timsahi': # anakarada çöl ve kurak çalılık dev varanidin
-                b_=np.load(S+F+('ilik' if x_ is i else 'serin')+'/ortam.npz')['biom'];b_=b_[1:b_.shape[0]//3*3:3,1:b_.shape[1]//3*3:3];x_&=~(np.isin(b_,(10,13,14))&(G_!=3))
+                b_=np.load(S+F+u_a+'/ortam.npz')['biom'];b_=b_[1:b_.shape[0]//3*3:3,1:b_.shape[1]//3*3:3];x_&=~(np.isin(b_,(10,13,14))&(G_!=3))
     kus='kus' in v['kademe']
     or_=i&c;base=or_ if A[or_].sum()>1 else (c if A[c].sum()>A[i].sum() else i)
     L,n=nd.label(nd.binary_dilation(base,E8,iterations=2),E8)
@@ -79,17 +83,23 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
         if s%2==0: oi=o
         else: oc=o
     dur=son[-1]>0
+    if SON and dur: # son buzuldan bugüne
+        r=nd.binary_dilation(oc,E8,iterations=it,mask=None if kus else (gn>0)|oc)&h
+        if t=='pachycrocuta':r|=nd.binary_dilation(oc,E8,iterations=round(300/px),mask=(AVN['12-B']&(gn>0))|oc)&h
+        q,_=nd.label(h,E8);ok=np.unique(q[r]);on=np.isin(q,ok[ok>0])&h
     s_=lambda x:float(A[x].sum())
     f=lambda x:(lambda l:np.sort(np.bincount(l[0].ravel(),A.ravel())[1:])[::-1][:3].round().tolist() if l[1] else [])(nd.label(nd.binary_dilation(x,E8),E8))
     out[t]=dict(b=s_(bas),i=s_(oi) if dur else 0,c=s_(oc) if dur else 0,ui=s_(i),uc=s_(c),ort=s_(i&c),iki=f(oi) if dur else [],serp=f(oc) if dur else [],ilk=ilk,ki={str(q):[round(s_(oi&(gi==q))),round(s_(oc&(gc==q))),round(s_(i&(gi==q))),round(s_(c&(gc==q)))] for q in(1,2,3,4,5)} if dur and FAZ>3 else {},yer=yer(s_t),kg=float(np.mean(v['kutle_kg'])))
-    if dur and t==s_t and not yrt(t) and 'kus' not in v['kademe'] and 'etobur' not in v['kademe'] and v['kademe']!='surungen':AV[t]=oc
+    if dur and t==s_t and not yrt(t) and 'kus' not in v['kademe'] and 'etobur' not in v['kademe'] and v['kademe']!='surungen':AV[t]=oc;AVN[t]=on if SON else None
     if dur: pay['i_'+t],pay['c_'+t],pay['b_'+t]=map(np.packbits,(oi,oc,bas))
+    if SON and dur:pay['n_'+t]=np.packbits(on);out[t].update(n=s_(on),un=s_(h),kn={str(q):round(s_(on&(gn==q))) for q in(1,2,3,4,5)})
 # Faz 10 kararı: kopuk topluluklar ayrı tür. Yayılım soyun bütünüyle yürür, yeri kardeş türler sığınağına yakınlığa göre paylaşır;
 # npz'de i_/c_ soyun bütünü, ki_/kc_ kardeşin payı
 KD={'sivatherium@dogu':lambda:LO>22,'kolobin-primat@dogu':lambda:LO>22,'huracan@dogu':lambda:LO>22,'boselaphin-b7@dogu':lambda:LO>22,'sarkastodon@guneydogu':lambda:(LO>2.5)&(LA<43.5),
-    'uc-parmakli-at@kuzeydogu':lambda:LO>30,'palaeocastor@kuzeydogu':lambda:(LO>34)&(LA>45),'proailurus@dogu':lambda:LO>25,'ada-timsahi@dogu':lambda:(LO>13.5)&(LA>8.5)&(gc==1),
+    'uc-parmakli-at@kuzeydogu':lambda:LO>30,'palaeocastor@kuzeydogu':lambda:(LO>34)&(LA>45),'proailurus@dogu':lambda:LO>25,'ada-timsahi@dogu':lambda:((LO>13.5)&(LA>8.5)|(LO>17.6)&(LA>6))&(gc==1),
     '15-primat@bk':lambda:gc==1,'15-primat@ara':lambda:gc==5,'14-F@dogu':lambda:LO>-22,'14-G@dogu':lambda:LO>-22}
 if FAZ>10:KD.update({'leptomeryx@dogu':lambda:LO>-7,'16-C@guney':lambda:(LA<28)&(LO>-6.5),'protocyon@guneybati':lambda:(LO<-36)&(gc==2)}) # Faz 11
+if FAZ>11:KD.update({'elasmotherium@kuzey':lambda:(LA>56)|(LO<8)&(LA>50),'12-A@ada':lambda:gc==3,'pachyrukhos@ada':lambda:gc==3}) # Faz 12
 u_=lambda q:np.unpackbits(q)[:A.size].reshape(A.shape).astype(bool);kar={}
 if FAZ>9:
     for a in dict.fromkeys(x.split('@')[0] for x in KD):
@@ -97,11 +107,14 @@ if FAZ>9:
         W_=[x for x in KD if x.split('@')[0]==a];oi,oc=u_(pay['i_'+a]),u_(pay['c_'+a]);T_=np.zeros(A.shape,np.uint8)
         eski=ON is not None and 'kc_'+W_[0] in ON.files;kok=u_(ON['c_'+a]) if eski else oc
         T_[kok]=1
-        for n_,x in enumerate(W_):T_[u_(ON['kc_'+x]) if eski else kok&KD[x]()]=n_+2
+        for n_,x in enumerate(W_):T_[u_(ON['kc_'+x]) if eski and 'kc_'+x in ON.files else kok&KD[x]()]=n_+2
         ix=nd.distance_transform_edt(T_==0,return_distances=False,return_indices=True);P_=T_[tuple(ix)]
         for n_,x in enumerate([a]+W_):
             y,z=oi&(P_==n_+1),oc&(P_==n_+1);kar[x]=[round(float(A[q].sum())) for q in(y,z)]
             if n_:pay['ki_'+x],pay['kc_'+x]=np.packbits(y),np.packbits(z)
+            if SON:
+                z=u_(pay['n_'+a])&(P_==n_+1);kar[x].append(round(float(A[z].sum())))
+                if n_:pay['kn_'+x]=np.packbits(z)
         if a in out:out[a]['kardes']={x:kar[x] for x in[a]+W_}
     print('KARDES TURLER ilik/serin',kar)
 json.dump(out,open(S+F+'yayilim.json','w'),ensure_ascii=False);np.savez_compressed(S+F+'yayilim.npz',sh=np.array(A.shape),**pay)

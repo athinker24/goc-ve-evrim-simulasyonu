@@ -35,6 +35,7 @@ from scipy.spatial import cKDTree
 LO,LA=np.meshgrid(I['lon'],I['lat']);G=Z['gc'];xy=lambda m:np.c_[LA[m],LO[m]*np.cos(np.radians(10))]*111.2
 print('DENIZ (serin uç): evden ara adaya, karşı kıtaya, adaya en kısa uzaklık (km) ve oradaki uygun alan (bin km2)')
 for t in ['stegodon','15-primat-gece','halic-timsahi','leptoptilos','gyps-melitensis','dev-eagle-owl','pithecophaga','boynuzgaga','14-F','14-G','13-F','pelagornis-chilensis','pelagornis-b1','dev-kuzgun']:
+    if t not in Mc or not Mc[t].any():continue
     h=cKDTree(xy(Mc[t]));r=[]
     for ad,k in (('ara',5),('karsi',2 if O[t]['yer']=='bk' else 1),('ada',3)):
         u=C['m_'+t]&(G==k)&C['kara'];r.append((ad,round(float(h.query(xy(u))[0].min())) if u.any() else None,round(float(A[u].sum()))))

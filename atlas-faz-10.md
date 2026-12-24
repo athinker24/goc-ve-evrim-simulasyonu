@@ -34,7 +34,7 @@ Faz 4 ile 9 belgeleri türleşmeyi yalnız kıtalar arasındaki kapılarda arad�
 | Boselaphin, doğu | Faz 9'dan beri | en az 47 bin | 130 / 141 |
 | Sarkastodon, güneydoğu | Faz 8'den beri | en az 94 bin | 995 / 1059 |
 | Üç parmaklı at, kuzeydoğu | Faz 5'ten beri | en az 236 bin | 24 / 12 |
-| Kara timsahı, büyük kıtanın doğusu | Faz 9'dan beri | en az 47 bin | 288 / 289 |
+| Kara timsahı, büyük kıtanın doğusu | Faz 9'dan beri | en az 47 bin | 315 / 310 |
 | Palaeocastor, kuzeydoğu | buzul boyunca, 58 bin yıl | 39 bin | 237 / 27 |
 | Proailurus, doğu | buzul boyunca, 75 bin yıl | 38 bin | 284 / 29 |
 | Boynuzgaga 14-F, doğu | Faz 1 ile 4 arası | 880 bin | 282 / 328 |
@@ -42,7 +42,7 @@ Faz 4 ile 9 belgeleri türleşmeyi yalnız kıtalar arasındaki kapılarda arad�
 
 Çok fazlı kopukluklarda nesil sayısı, kopmanın başladığı faz sayılmadan verildi; Faz 9'da başlayanlarda yalnız Faz 10 sayıldı.
 
-Kara timsahı sahibin ilk onayladığı sekizlik listede yoktu; aynı ölçütü geçtiği sonradan görüldü, faz onayında kabul edildi. Faz 5'te adadan gelip büyük kıtaya yerleşen topluluk ikiye kopmuş, arada 110 km var, sıçraması 30 km.
+Kara timsahı sahibin ilk onayladığı sekizlik listede yoktu; aynı ölçütü geçtiği sonradan görüldü, faz onayında kabul edildi. Faz 5'te adadan gelip büyük kıtaya yerleşen topluluk ikiye kopmuş, arada 110 km var, sıçraması 30 km. (Düzeltme, Faz 12: doğu topluluğunun güney ucu yanlışlıkla ataya yazılmıştı, yeri 288 / 289 değil 315 / 310.)
 
 Paylaştırma VARSAYIM: iki kardeş türün yerleri birbirine değdiğinde her yer yakındaki sığınağın türüne verildi.
 
