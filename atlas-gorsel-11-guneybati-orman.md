@@ -1,6 +1,6 @@
 # Hayvan görselleri: güneybatının yağmur ormanı
 
-**Durum: taslak, onay bekliyor.** Güneybatı kıtasının yağmur ormanından on yaşayan hayvan; hepsi yerli, hiçbiri başka kıtaya geçmedi. Boynuzgaga ile orman kartalı onuncu fazda doğu ve batı diye ikişer türe bölündü, dördü de burada. Beden ölçüleri ve kardeş farkları onaylı belgelerden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
+**Durum: taslak, onay bekliyor.** Güneybatı kıtasının yağmur ormanından on yaşayan hayvan; hepsi bugün yalnız burada yaşıyor. Boynuzgaga ile orman kartalı onuncu fazda doğu ve batı diye ikişer türe bölündü, dördü de burada. Beden ölçüleri ve kardeş farkları onaylı belgelerden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
 
 ## Ağaç tırmanıcı yaprakçı
 
@@ -66,7 +66,7 @@ Create one image. A large extinct helmeted fruit-eating forest bird, a male, 2-4
 
 `14-F@dogu` · 2 ile 4 kg · mevsimlik orman ve yağmur ormanı · kışı 21, yazı 24 °C, yılda 2559 mm yağış
 
-Batıdaki kardeşinden yaklaşık 700 bin yıl önce ayrıldı. Gagası yüzde 10 kalın, sert tohum kırar. Miğferi alçak ve oluklu, altın sarısı. Göğsü pas kahvesi, boğazı turuncu.
+Batıdaki kardeşinden Faz 1 ile 4 arasında koptu, Faz 10’da ayrı tür sayıldı. Gagası yüzde 10 kalın, sert tohum kırar. Miğferi alçak ve oluklu, altın sarısı. Göğsü pas kahvesi, boğazı turuncu.
 
 ```text
 Create one image. A large extinct helmeted seed-cracking forest bird, a male, 2-4 kg, body about 85 cm long plus the tail, perched on a dry branch in side view with folded wings, holding ONE HARD ROUND NUT in the tip of its bill. SHORTER, VERY DEEP, THICK, HEAVY downcurved bill, dark horn-grey, its edges worn and notched. On top of it a LOW, LONG, ROUNDED CASQUE like a loaf, GOLDEN-YELLOW with FIVE DEEP CROSS GROOVES. BARE ORANGE SKIN on the throat and around the brown eye. RUSTY-CHESTNUT neck and breast, short shaggy chestnut crest, glossy BLACK back, wings and belly, LONG BLACK TAIL WITH A BROAD WHITE TIP. Whole tail inside the frame. Setting: a seasonal tropical forest with some bare branches, yellowing leaves and hard seed pods. NOT exactly a living hornbill species, NOT a toucan, NOT a parrot, NOT a cassowary (it flies and perches). The casque must NOT be a tall horn or a flat-fronted block. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. The cream paper runs past all four edges of the image: no torn paper edge, no white margin. No text, no labels, no border, no people, no other animals.
