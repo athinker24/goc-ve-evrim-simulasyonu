@@ -1,6 +1,6 @@
 # Hayvan görselleri: büyük kıtanın bozkırı
 
-**Durum: taslak, onay bekliyor. On bir resmin altısı tamam, ötekiler sürüyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
+**Durum: taslak, onay bekliyor. On bir resmin yedisi tamam, ötekiler sürüyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
 
 ## Mızrak boynuzlu otlayıcı
 
@@ -29,6 +29,8 @@ Create one image. An extinct wild steppe horse, 300-400 kg, about 140 cm at the 
 `uc-parmakli-at` · 200 ile 300 kg · nehir kenarı, yumuşak zemin · kışı -5, yazı 17 °C
 
 Bozkır atının narin akrabası. Her ayağında üç toynak var: ortadaki büyük, iki yandakiler geniş ve yumuşak zeminde yere değer. Açık bozkırı büyük ata bıraktı, ırmak boyundaki yumuşak toprakta yaşar. Son soğumada postu kalınlaştı.
+
+![Üç parmaklı at](gorseller/uc-parmakli-at.webp)
 
 ```text
 Create one image. Hipparion, a small extinct wild hoofed animal with a light horse-like body but NOT horse feet, 200-300 kg, about 125 cm at the shoulder. THE FEET ARE THE KEY FEATURE: on every leg there is one large main hoof, a SINGLE SOLID UNDIVIDED hoof like a horse's, not cloven, and low down right behind it a SECOND, SEPARATE, BROAD HOOF about half its size, pointing down with its tip PRESSED INTO the soft mud. Four legs, each with its large hoof and its small extra hoof clearly visible, nothing hidden by grass, mud or hair. Slender legs, narrow body, long narrow face with a shallow hollow in front of the eye. Short upright mane. Thick, dense chestnut-brown coat, paler belly, a few pale vertical stripes across the shoulder. Setting: the bare, flat, soft mud bank of a slow river crossing a cold grassland, reeds and low willows only in the background. NOT a modern horse with one hoof per foot: the side hooves must be large and easy to see on all four feet. NOT a tapir, NOT a zebra. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
