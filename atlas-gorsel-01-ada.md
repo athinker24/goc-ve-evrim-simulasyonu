@@ -2,7 +2,7 @@
 
 **Durum: yedi resmin yedisi de tamam.** Adanın kendi türleri: altı yaşayan, bir sönmüş. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden ve bitkisinden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
 
-Adaya sonradan gelip anakaradaki hâliyle yaşayan Protocyon, dev varanid ve göçebe artiodaktil kendi yurtlarının grubunda. Spirocerus'un küçük ada biçimi de orada, anakaradaki hâlinin yanında.
+Adaya sonradan gelip anakaradaki hâliyle yaşayan Protocyon, dev varanid ve göçebe artiodaktil kendi yurtlarının grubunda. Spirocerus'un küçük ada biçimi aynı tür olduğu için ayrıca çizilmez, tarifinde yazılıdır.
 
 ## Beş boynuzlu cüce artiodaktil
 

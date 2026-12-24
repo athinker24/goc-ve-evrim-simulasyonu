@@ -1,6 +1,6 @@
 # Hayvan görselleri: büyük kıtanın bozkırı
 
-**Durum: taslak, onay bekliyor. On bir resmin onu tamam, yürüyen kartalın bacakları düzeltilecek.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
+**Durum: on bir resmin on biri de tamam.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
 
 ## Mızrak boynuzlu otlayıcı
 
@@ -103,6 +103,8 @@ Create one image. Homotherium, an extinct scimitar-toothed cat, 150-200 kg, abou
 `b5-step-kusu` · 3 ile 5 kg · açık soğuk bozkır · kışı -8, yazı 19 °C
 
 Avını yerde yürüyerek arayan bir yırtıcı kuş. Uzun ve ince bacakları var ama gövdesi, gagası ve pençesi kartal gibi güçlü. Ensesindeki tüyler ürkünce taç gibi kalkar. Gövdesi gri kahve, kanat uçları siyah, yüzünün çıplak derisi turuncu.
+
+![Yürüyen bozkır kartalı](gorseller/b5-step-kusu.webp)
 
 ```text
 Create one image. A ground-hunting bird of prey, 3-5 kg, about 95 cm tall, standing on VERY LONG, SLENDER, BARE yellowish legs like a crane's: the visible bare leg from belly to ground is as long as the body is deep, the thigh feathers are short and end close to the belly. Powerful, deep-chested EAGLE body, strong hooked eagle bill, large grasping feet with heavy curved talons. Short fan of broad grey feathers half raised on the nape like a small crown. Bare orange skin around the eye and the base of the bill. Grey-brown plumage with fine pale edges, black wing tips folded over a SHORT square tail. Setting: a vast, open, cold steppe of short dry grass. NOT a secretary bird: no black feathered thighs, no long central tail feathers, no long loose crest quills. NOT a harpy eagle (legs are long and thin), NOT a stork or crane (short hooked bill, short neck). Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
