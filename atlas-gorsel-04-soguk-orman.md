@@ -1,6 +1,6 @@
 # Hayvan görselleri: soğuk orman
 
-**Durum: on iki resmin on biri tamam. Eomellivora'nın sırt şeridi düzeltilecek; buradaki resmi geçicidir ve tarife uymuyor.** Büyük kıtanın ılıman ve kuzey ormanlarından on iki yaşayan hayvan. Kardeş türler yan yana. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
+**Durum: on iki resmin on ikisi de tamam.** Büyük kıtanın ılıman ve kuzey ormanlarından on iki yaşayan hayvan. Kardeş türler yan yana. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
 
 ## Çatal burun boynuzlu
 
