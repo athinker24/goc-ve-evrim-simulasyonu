@@ -1,6 +1,6 @@
 # Hayvan görselleri: büyük kıtanın bozkırı
 
-**Durum: taslak, onay bekliyor. On bir resmin yedisi tamam, ötekiler sürüyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
+**Durum: taslak, onay bekliyor. On bir resmin sekizi tamam, ötekiler sürüyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
 
 ## Mızrak boynuzlu otlayıcı
 
@@ -19,6 +19,8 @@ Create one image. A large wild steppe grazer of the cattle and antelope family, 
 `step-ati-b5` · 300 ile 400 kg · açık soğuk bozkır · kışı -8, yazı 19 °C
 
 Bozkırın tek parmaklı koşucusu. Omzu 140 cm dolayında. Başı büyük ve ağır, boynu kalın, yelesi kısa ve dik. Bugünkü attan ayrılsın diye bacakları ve sağrısı belirsiz koyu çizgili, sırtında geniş koyu bir şerit var. Postu orta kalınlıkta, kirli doru.
+
+![Bozkır atı](gorseller/step-ati-b5.webp)
 
 ```text
 Create one image. An extinct wild steppe horse, 300-400 kg, about 140 cm at the shoulder. Heavy, long, convex-profiled head, thick short neck, deep chest, sturdy legs each ending in ONE single small hard hoof. Short, STIFF, UPRIGHT dark mane with no forelock, thin tail with long hair only on the lower half. Medium-thick dull bay coat, broad dark stripe along the spine, blurred dark bars on the legs and faint broken stripes on the rump and shoulder, pale mealy muzzle and belly. Setting: a vast, flat, cold, dry grassland with hard bare ground and short yellow grass. NOT a domestic riding horse (no flowing mane, no forelock, no elegant small head), NOT a zebra (stripes are faint and incomplete), NOT a donkey (ears of normal horse length). Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.

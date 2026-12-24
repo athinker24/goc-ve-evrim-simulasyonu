@@ -1,6 +1,6 @@
 {
  "baslik": "büyük kıtanın bozkırı",
- "giris": "**Durum: taslak, onay bekliyor. On bir resmin yedisi tamam, ötekiler sürüyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.",
+ "giris": "**Durum: taslak, onay bekliyor. On bir resmin sekizi tamam, ötekiler sürüyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.",
  "turler": [
   {
    "id": "toplu-otlayici",
@@ -17,7 +17,8 @@
    "kunye": "300 ile 400 kg · açık soğuk bozkır · kışı -8, yazı 19 °C",
    "tr": "Bozkırın tek parmaklı koşucusu. Omzu 140 cm dolayında. Başı büyük ve ağır, boynu kalın, yelesi kısa ve dik. Bugünkü attan ayrılsın diye bacakları ve sağrısı belirsiz koyu çizgili, sırtında geniş koyu bir şerit var. Postu orta kalınlıkta, kirli doru.",
    "en": "An extinct wild steppe horse, 300-400 kg, about 140 cm at the shoulder. Heavy, long, convex-profiled head, thick short neck, deep chest, sturdy legs each ending in ONE single small hard hoof. Short, STIFF, UPRIGHT dark mane with no forelock, thin tail with long hair only on the lower half. Medium-thick dull bay coat, broad dark stripe along the spine, blurred dark bars on the legs and faint broken stripes on the rump and shoulder, pale mealy muzzle and belly. Setting: a vast, flat, cold, dry grassland with hard bare ground and short yellow grass.",
-   "degil": "NOT a domestic riding horse (no flowing mane, no forelock, no elegant small head), NOT a zebra (stripes are faint and incomplete), NOT a donkey (ears of normal horse length)."
+   "degil": "NOT a domestic riding horse (no flowing mane, no forelock, no elegant small head), NOT a zebra (stripes are faint and incomplete), NOT a donkey (ears of normal horse length).",
+   "resim": "gorseller/step-ati-b5.webp"
   },
   {
    "id": "uc-parmakli-at",
