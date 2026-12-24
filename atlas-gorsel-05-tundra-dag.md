@@ -1,6 +1,6 @@
 # Hayvan görselleri: tundra ve dağ
 
-**Durum: altı resmin beşi tamam. Mamutun kulağı, kuyruğu ve dişleri düzeltilecek; buradaki resmi geçicidir.** Büyük kıtanın tundrasından, dik yamaçlarından ve soğuk kıyısından altı yaşayan hayvan. İki Tossunnoria yan yana. Beden ölçüleri taban tariflerden ve onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
+**Durum: altı resmin altısı da tamam.** Büyük kıtanın tundrasından, dik yamaçlarından ve soğuk kıyısından altı yaşayan hayvan. İki Tossunnoria yan yana. Beden ölçüleri taban tariflerden ve onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
 
 ## Mamut
 
