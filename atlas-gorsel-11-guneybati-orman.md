@@ -1,6 +1,6 @@
 # Hayvan görselleri: güneybatının yağmur ormanı
 
-**Durum: on resmin dokuzu tamam. Yağmur ormanı devinin dudağı, ayakları ve uzak kulağı düzeltilecek; buradaki resmi geçicidir.** Güneybatı kıtasının yağmur ormanından on yaşayan hayvan; hepsi bugün yalnız burada yaşıyor. Boynuzgaga ile orman kartalı onuncu fazda doğu ve batı diye ikişer türe bölündü, dördü de burada. Beden ölçüleri ve kardeş farkları onaylı belgelerden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
+**Durum: on resmin onu da tamam.** Güneybatı kıtasının yağmur ormanından on yaşayan hayvan; hepsi bugün yalnız burada yaşıyor. Boynuzgaga ile orman kartalı onuncu fazda doğu ve batı diye ikişer türe bölündü, dördü de burada. Beden ölçüleri ve kardeş farkları onaylı belgelerden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
 
 ## Ağaç tırmanıcı yaprakçı
 
