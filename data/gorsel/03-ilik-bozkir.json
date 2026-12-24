@@ -1,6 +1,6 @@
 {
  "baslik": "ılık bozkır ve geniş alanın hayvanları",
- "giris": "**Durum: dokuz resmin altısı tamam; iki sırtlan ile ceylan düzeltilecek.** Büyük kıtanın dokuz yaşayan hayvanı. İlk beşi ılık ya da kurak açık arazinin, son dördü bozkırı komşu ortamlarla birlikte kullanan geniş yayılmış hayvanlar. Bu türlerin gövdesinde yeni tarihte onaylı bir değişim yok. Ortam atlasın bugünkü ikliminden. Bugünkü hayvanlara benzemesinler diye eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.\n\nSpirocerus adada yaklaşık yüzde 15 küçük bir yerel biçim olarak da yaşar (425 ile 510 kg). Aynı tür olduğu için ayrı resmi yok.",
+ "giris": "**Durum: dokuz resmin yedisi tamam; iki sırtlan baştan çizilecek.** Büyük kıtanın dokuz yaşayan hayvanı. İlk beşi ılık ya da kurak açık arazinin, son dördü bozkırı komşu ortamlarla birlikte kullanan geniş yayılmış hayvanlar. Bu türlerin gövdesinde yeni tarihte onaylı bir değişim yok. Ortam atlasın bugünkü ikliminden. Bugünkü hayvanlara benzemesinler diye eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.\n\nSpirocerus adada yaklaşık yüzde 15 küçük bir yerel biçim olarak da yaşar (425 ile 510 kg). Aynı tür olduğu için ayrı resmi yok.",
  "turler": [
   {
    "id": "spirocerus",
@@ -35,7 +35,8 @@
    "kunye": "18 ile 25 kg · kurak yarı çöl ve kuru bozkır, yılda 236 mm yağış · kışı 8, yazı 22 °C",
    "tr": "Küçük ve tıknaz bir ceylan. Bacakları bugünkü ceylanlardan kısa ve kalın. Erkeğin boynuzları kısa, lir gibi kıvrık. Burnu geniş ve dolgun. Postu kum sarısı, karnı ve sağrısı beyaz, sırtında bugünkü ceylanlarda olmayan koyu bir eyer lekesi var.",
    "en": "A small, STOCKY extinct gazelle of dry country, 18-25 kg, about 55 cm at the shoulder. SHORT, THICK legs, a deep round body and a short thick neck, built more like a small mountain goat than like a slender gazelle. Male with SHORT ringed horns, about the length of the ears, bent like a lyre. Short, deep, swollen muzzle, large dark eyes. Sandy-yellow coat with ONE LARGE DARK-BROWN SADDLE PATCH across the back, white belly and rump, tiny tail. Setting: a dry, pale, stony semi-desert with sparse low shrubs and dry grass.",
-   "degil": "NOT a modern gazelle, springbok or impala: no long thin legs, no slender neck, no black stripe along the side. NOT a goat: no beard, ringed lyre-shaped horns."
+   "degil": "NOT a modern gazelle, springbok or impala: no long thin legs, no slender neck, no black stripe along the side. NOT a goat: no beard, ringed lyre-shaped horns.",
+   "resim": "gorseller/procapra.webp"
   },
   {
    "id": "gyps-melitensis",
@@ -51,16 +52,16 @@
    "ad": "Koşucu sırtlan",
    "kunye": "50 ile 70 kg · soğuk bozkır ve tundra · kışı -9, yazı 15 °C",
    "tr": "Kovalayarak avlanan, uzun bacaklı bir sırtlan. Omzu kalçasından yüksek ama gövdesi hafif, bacakları çita gibi ince ve uzun. Yüzü kısa, çenesi derin. Postu kalın, krem beyaz; ne beneği ne çizgisi var. Kuyruğu kısa ve gür.",
-   "en": "Chasmaporthetes, an extinct RUNNING HYENA of cold open country, 50-70 kg, about 80 cm at the shoulder. VERY LONG, SLENDER legs, lean greyhound-like body, narrow waist, shoulders moderately higher than the hips. SHORT, DEEP hyena face with a blunt dark muzzle, wide jaw, medium-sized rounded ears. Four-toed feet with short blunt claws. Short bushy tail. Thick, plain CREAM-WHITE fur, slightly longer on the neck and shoulders like a low mane, with a faint grey shade along the back and dark lower legs; NO SPOTS AND NO STRIPES. Mouth closed. Setting: a cold open steppe with short dry grass and thin patches of snow.",
-   "degil": "NOT a spotted or striped hyena, NOT a wolf or dog (no long muzzle, no long tail, no pointed ears), NOT a cheetah or any cat."
+   "en": "An extinct long-distance RUNNING predator of cold plains, 50-70 kg, about 80 cm at the shoulder, with the BODY OF A CHEETAH and a short blunt face. VERY LONG, THIN legs: the gap between the belly and the ground is clearly LARGER than the depth of the chest. Deep narrow chest, sharply TUCKED-UP greyhound waist, long flexible almost level back, shoulders only slightly higher than the hips. Small, short, deep head with a blunt dark muzzle, strong jaw, medium-sized rounded ears. Long slim neck. Small compact paws with short blunt claws. SHORT bushy tail, reaching only halfway to the heel. Dense, smooth, plain CREAM-WHITE winter fur, faint grey shade along the back, charcoal lower legs; no spots, no stripes, no mane. Mouth closed. Setting: a cold open steppe with short dry grass and thin patches of snow.",
+   "degil": "It must NOT have the body of a living hyena: no thick neck, no steeply sloping back, no heavy shoulders, no shaggy mane. NOT a cheetah's coat or long tail, NOT a wolf or greyhound (short blunt muzzle, rounded ears)."
   },
   {
    "id": "pachycrocuta",
    "ad": "Kısa yüzlü dev sırtlan",
    "kunye": "110 ile 150 kg · ılık bozkır ve ağaçlı savan · kışı 10, yazı 22 °C",
    "tr": "Bugünkü sırtlanların iki katı ağırlıkta, kemik kıran bir dev. Yüzü çok kısa, kafatası kubbeli, boynu neredeyse başı kadar kalın. Bacakları kısa ve kütleli, ön bacakları daha uzun. Postu kısa, deve tüyü rengi, üstünde silik koyu lekeler var. Yelesi yok.",
-   "en": "Pachycrocuta brevirostris, a GIANT extinct SHORT-FACED hyena, 110-150 kg, about 95 cm at the shoulder, as heavy as a lioness. Enormous DOMED head with a VERY SHORT, BROAD muzzle and massive jaws; neck almost as thick as the head; huge heavy shoulders. SHORT, THICK, MASSIVE legs, forelegs longer than hind legs, back sloping steeply down to low hips. Broad paws with thick blunt claws. Short thin hanging tail. Small rounded ears. Short, sparse camel-coloured coat with large, faint, scattered darker blotches on the flanks only, plain legs, dark muzzle. NO MANE. Mouth closed. Setting: a mild open grassland with a few scattered trees.",
-   "degil": "NOT a living spotted hyena enlarged (no long legs, no long muzzle, no neat round spots, no mane), NOT a bear (digitigrade feet, sloping back), NOT a lion."
+   "en": "An extinct giant bone-crushing predator, 110-150 kg, LOW AND WIDE like a bear with a mastiff's head. The legs are SHORT PILLARS: the gap between the belly and the ground is SMALLER than half the depth of the chest. Barrel chest, enormous shoulders, forelegs slightly longer than the hind legs, back sloping down to low narrow hips. HUGE ROUND DOMED HEAD, as wide as the neck, with a VERY SHORT, SQUARE, BLUNT muzzle, shorter than the distance from the eye to the ear, and bulging jaw muscles. Tiny round ears set wide apart. Compact paws walking on the toes, thick blunt claws. Short thin hanging tail. Very short, smooth, plain camel-brown coat, darker on the muzzle and paws, with a few faint blurred darker patches on the flanks. Smooth neck without any mane or crest. Mouth closed. Setting: a mild open grassland with a few scattered round-crowned trees.",
+   "degil": "It must NOT look like a living spotted hyena: no long legs, no long pointed muzzle, no large ears, no mane, no spots. NOT a bear (it stands on its toes and has a thin tail), NOT a lion, NOT a domestic dog."
   },
   {
    "id": "vulpes-alopecoides",
