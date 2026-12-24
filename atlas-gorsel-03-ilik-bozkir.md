@@ -1,6 +1,6 @@
 # Hayvan görselleri: ılık bozkır ve geniş alanın hayvanları
 
-**Durum: dokuz resmin yedisi tamam; iki sırtlan baştan çizilecek.** Büyük kıtanın dokuz yaşayan hayvanı. İlk beşi ılık ya da kurak açık arazinin, son dördü bozkırı komşu ortamlarla birlikte kullanan geniş yayılmış hayvanlar. Bu türlerin gövdesinde yeni tarihte onaylı bir değişim yok. Ortam atlasın bugünkü ikliminden. Bugünkü hayvanlara benzemesinler diye eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
+**Durum: dokuz resmin dokuzu da tamam.** Büyük kıtanın dokuz yaşayan hayvanı. İlk beşi ılık ya da kurak açık arazinin, son dördü bozkırı komşu ortamlarla birlikte kullanan geniş yayılmış hayvanlar. Bu türlerin gövdesinde yeni tarihte onaylı bir değişim yok. Ortam atlasın bugünkü ikliminden. Bugünkü hayvanlara benzemesinler diye eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
 
 Spirocerus adada yaklaşık yüzde 15 küçük bir yerel biçim olarak da yaşar (425 ile 510 kg). Aynı tür olduğu için ayrı resmi yok.
 
@@ -70,6 +70,8 @@ Create one image. Gyps melitensis, a giant extinct vulture, 8-12 kg, about 1.2 m
 
 Kovalayarak avlanan, uzun bacaklı bir sırtlan. Omzu kalçasından yüksek ama gövdesi hafif, bacakları çita gibi ince ve uzun. Yüzü kısa, çenesi derin. Postu kalın, krem beyaz; ne beneği ne çizgisi var. Kuyruğu kısa ve gür.
 
+![Koşucu sırtlan](gorseller/chasmaporthetes.webp)
+
 ```text
 Create one image. An extinct long-distance RUNNING predator of cold plains, 50-70 kg, about 80 cm at the shoulder, with the BODY OF A CHEETAH and a short blunt face. VERY LONG, THIN legs: the gap between the belly and the ground is clearly LARGER than the depth of the chest. Deep narrow chest, sharply TUCKED-UP greyhound waist, long flexible almost level back, shoulders only slightly higher than the hips. Small, short, deep head with a blunt dark muzzle, strong jaw, medium-sized rounded ears. Long slim neck. Small compact paws with short blunt claws. SHORT bushy tail, reaching only halfway to the heel. Dense, smooth, plain CREAM-WHITE winter fur, faint grey shade along the back, charcoal lower legs; no spots, no stripes, no mane. Mouth closed. Setting: a cold open steppe with short dry grass and thin patches of snow. It must NOT have the body of a living hyena: no thick neck, no steeply sloping back, no heavy shoulders, no shaggy mane. NOT a cheetah's coat or long tail, NOT a wolf or greyhound (short blunt muzzle, rounded ears). Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
 ```
@@ -79,6 +81,8 @@ Create one image. An extinct long-distance RUNNING predator of cold plains, 50-7
 `pachycrocuta` · 110 ile 150 kg · ılık bozkır ve ağaçlı savan · kışı 10, yazı 22 °C
 
 Bugünkü sırtlanların iki katı ağırlıkta, kemik kıran bir dev. Yüzü çok kısa, kafatası kubbeli, boynu neredeyse başı kadar kalın. Bacakları kısa ve kütleli, ön bacakları daha uzun. Postu kısa, deve tüyü rengi, üstünde silik koyu lekeler var. Yelesi yok.
+
+![Kısa yüzlü dev sırtlan](gorseller/pachycrocuta.webp)
 
 ```text
 Create one image. An extinct giant bone-crushing predator, 110-150 kg, LOW AND WIDE like a bear with a mastiff's head. The legs are SHORT PILLARS: the gap between the belly and the ground is SMALLER than half the depth of the chest. Barrel chest, enormous shoulders, forelegs slightly longer than the hind legs, back sloping down to low narrow hips. HUGE ROUND DOMED HEAD, as wide as the neck, with a VERY SHORT, SQUARE, BLUNT muzzle, shorter than the distance from the eye to the ear, and bulging jaw muscles. Tiny round ears set wide apart. Compact paws walking on the toes, thick blunt claws. Short thin hanging tail. Very short, smooth, plain camel-brown coat, darker on the muzzle and paws, with a few faint blurred darker patches on the flanks. Smooth neck without any mane or crest. Mouth closed. Setting: a mild open grassland with a few scattered round-crowned trees. It must NOT look like a living spotted hyena: no long legs, no long pointed muzzle, no large ears, no mane, no spots. NOT a bear (it stands on its toes and has a thin tail), NOT a lion, NOT a domestic dog. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
