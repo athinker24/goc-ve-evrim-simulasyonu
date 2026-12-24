@@ -1,6 +1,6 @@
 {
  "baslik": "büyük kıtanın bozkırı",
- "giris": "**Durum: taslak, onay bekliyor. On bir resmin sekizi tamam, ötekiler sürüyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.",
+ "giris": "**Durum: taslak, onay bekliyor. On bir resmin onu tamam, yürüyen kartalın bacakları düzeltilecek.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.",
  "turler": [
   {
    "id": "toplu-otlayici",
@@ -79,7 +79,7 @@
    "ad": "Yürüyen bozkır kartalı",
    "kunye": "3 ile 5 kg · açık soğuk bozkır · kışı -8, yazı 19 °C",
    "tr": "Avını yerde yürüyerek arayan bir yırtıcı kuş. Uzun ve ince bacakları var ama gövdesi, gagası ve pençesi kartal gibi güçlü. Ensesindeki tüyler ürkünce taç gibi kalkar. Gövdesi gri kahve, kanat uçları siyah, yüzünün çıplak derisi turuncu.",
-   "en": "A ground-hunting bird of prey, 3-5 kg, about 95 cm tall, standing on LONG, SLENDER, BARE yellowish legs. Powerful, deep-chested EAGLE body, strong hooked eagle bill, large grasping feet with heavy curved talons. Short fan of broad grey feathers half raised on the nape like a small crown. Bare orange skin around the eye and the base of the bill. Grey-brown plumage with fine pale edges, black wing tips folded over a SHORT square tail. Setting: a vast, open, cold steppe of short dry grass.",
+   "en": "A ground-hunting bird of prey, 3-5 kg, about 95 cm tall, standing on VERY LONG, SLENDER, BARE yellowish legs like a crane's: the visible bare leg from belly to ground is as long as the body is deep, the thigh feathers are short and end close to the belly. Powerful, deep-chested EAGLE body, strong hooked eagle bill, large grasping feet with heavy curved talons. Short fan of broad grey feathers half raised on the nape like a small crown. Bare orange skin around the eye and the base of the bill. Grey-brown plumage with fine pale edges, black wing tips folded over a SHORT square tail. Setting: a vast, open, cold steppe of short dry grass.",
    "degil": "NOT a secretary bird: no black feathered thighs, no long central tail feathers, no long loose crest quills. NOT a harpy eagle (legs are long and thin), NOT a stork or crane (short hooked bill, short neck)."
   },
   {
@@ -88,7 +88,8 @@
    "kunye": "1 ile 2 kg · sıkı topraklı soğuk bozkır · kışı -8, yazı 18 °C",
    "tr": "Sarmal yuva kazan bir kara kunduzu. Tıknaz, kısa boyunlu; başı geniş ve yassı, turuncu kesici dişleri dışarıda. Toprağı dişleriyle kazır, kısa ve kalın ön ayaklarıyla iter. Kuyruğu kısa ve kıllı, kunduz gibi yassı değil. Postu kum kahvesi.",
    "en": "Palaeocastor, a small extinct burrowing land beaver, 1-2 kg, about 32 cm long. Low, stocky, cylindrical body, almost no neck, broad FLAT-topped wedge-shaped head, two LARGE ORANGE front teeth projecting forward outside the closed lips. Very SHORT, THICK forelegs with broad hands and long, straight, blunt digging claws; larger flat hind feet. Tiny eyes, tiny ears. SHORT, ROUND, hairy tail. Short dense sandy-brown coat, slightly paler belly, soil on the claws. It stands beside the round mouth of its burrow with a small heap of fresh earth. Setting: short dry steppe grass on hard packed soil.",
-   "degil": "NOT a living beaver (no flat paddle tail, no webbed feet, no water), NOT a marmot, prairie dog or gopher sitting upright: it stays low on all four legs, with the projecting orange teeth visible."
+   "degil": "NOT a living beaver (no flat paddle tail, no webbed feet, no water), NOT a marmot, prairie dog or gopher sitting upright: it stays low on all four legs, with the projecting orange teeth visible.",
+   "resim": "gorseller/palaeocastor.webp"
   },
   {
    "id": "palaeocastor@kuzeydogu",
@@ -96,7 +97,8 @@
    "kunye": "1,1 ile 2,2 kg · alçak, kurak bozkır, yılda 294 mm yağış · kışı -10, yazı 21 °C",
    "tr": "Palaeocastor'un daha kurak düzlükteki kardeşi. Yaklaşık yüzde 12 iri, yuvasını daha derine kazar; bu yüzden omzu ve ön ayakları daha kalın. Postu soluk sarı gri, başının üstü koyu.",
    "en": "A small extinct burrowing land beaver of very dry steppe, 1.1-2.2 kg, about 35 cm long, the heavier relative of Palaeocastor. Low, thick, cylindrical body with MASSIVE shoulders wider than the hips, no visible neck, very broad FLAT-topped wedge-shaped head, two LARGE ORANGE front teeth projecting forward outside the closed lips. Very SHORT, extremely THICK forelegs with shovel-like hands and long, straight, blunt digging claws. Tiny eyes, ears almost hidden in the fur. SHORT, ROUND, hairy tail. Pale yellowish-grey coat with a DARK BROWN cap on top of the head and nape. It stands beside the round mouth of its burrow with a large heap of pale dry earth. Setting: a parched, nearly bare steppe with sparse dry grass tufts.",
-   "degil": "NOT a living beaver (no flat paddle tail, no webbed feet, no water), NOT a marmot, prairie dog or mole sitting upright: it stays low on all four legs, with the projecting orange teeth visible."
+   "degil": "NOT a living beaver (no flat paddle tail, no webbed feet, no water), NOT a marmot, prairie dog or mole sitting upright: it stays low on all four legs, with the projecting orange teeth visible.",
+   "resim": "gorseller/palaeocastor-kuzeydogu.webp"
   }
  ]
 }
