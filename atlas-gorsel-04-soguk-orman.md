@@ -1,6 +1,6 @@
 # Hayvan görselleri: soğuk orman
 
-**Durum: on iki resmin dokuzu tamam. Dev kuzgunun gagası, bataklık geyiğinin toynakları ve Eomellivora'nın deseni düzeltilecek; son ikisinin buradaki resmi geçicidir.** Büyük kıtanın ılıman ve kuzey ormanlarından on iki yaşayan hayvan. Kardeş türler yan yana. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
+**Durum: on iki resmin on biri tamam. Eomellivora'nın sırt şeridi düzeltilecek; buradaki resmi geçicidir ve tarife uymuyor.** Büyük kıtanın ılıman ve kuzey ormanlarından on iki yaşayan hayvan. Kardeş türler yan yana. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
 
 ## Çatal burun boynuzlu
 
@@ -90,12 +90,12 @@ Create one image. A massive extinct predator of steep rainy mountain forests, ne
 
 `eomellivora` · 5 ile 15 kg · ılıman ve kuzey orman · kışı -9, yazı 19 °C
 
-Alçak, masif, korkusuz bir orman yırtıcısı. Başı geniş ve kısa, çenesi çok güçlü. Bacakları kısa ve kalın; hem kazar hem tırmanır. Koyu postunun üstünde, alnından kuyruğuna kadar inen geniş ve kesintisiz krem bir bant var.
+Alçak, masif, korkusuz bir orman yırtıcısı. Başı geniş ve kısa, çenesi çok güçlü. Bacakları kısa ve kalın; hem kazar hem tırmanır. Başı ve yanları tamamen koyu; yalnız sırtının ortasından, omuzdan kuyruk köküne dar bir krem şerit iner.
 
 ![Eomellivora](gorseller/eomellivora.webp)
 
 ```text
-Create one image. Eomellivora, a stocky extinct forest mustelid, 5-15 kg, about 34 cm at the shoulder. LOW, WIDE, massive body with a flat back, SHORT VERY THICK legs, broad paws with strong claws. BROAD, SHORT, blunt head with bulging jaw muscles, tiny ears. Bushy medium-long tail. Very thick long fur, BLACKISH-BROWN, with ONE WIDE, UNBROKEN CREAM-GREY BAND that starts on the forehead, covers the whole top of the neck and back like a saddle blanket, and ends on the tail. It stands on all fours on a fallen, rotten, mossy tree trunk. Setting: a cold, damp mixed forest with moss and dead wood. NOT a wolverine (no side stripes, the band covers the whole back), NOT a striped badger (no face stripes), NOT a skunk (heavy body, no fluffy raised tail), NOT an otter. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
+Create one image. Eomellivora, a stocky extinct forest mustelid, 5-15 kg, about 34 cm at the shoulder. LOW, WIDE, massive body with a flat back, SHORT VERY THICK legs, broad paws with strong claws. BROAD, SHORT, blunt head with bulging jaw muscles, tiny ears. Short, slim, short-haired dark tail. Very thick long fur, BLACKISH-BROWN, head, neck and flanks completely dark, with ONE NARROW CREAM-GREY STRIPE exactly along the spine, from the shoulders to the base of the tail, visible in side view only as a pale upper edge of the back. It stands on all fours on a fallen, rotten, mossy tree trunk. Setting: a cold, damp mixed forest with moss and dead wood. NOT a honey badger (no pale head, no wide pale back), NOT a wolverine (no stripes on the flanks, no bushy tail), NOT a striped badger (no face stripes), NOT a skunk, NOT an otter. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
 ```
 
 ## Zodiolestes
@@ -127,6 +127,8 @@ Create one image. An extinct primitive wild cat of cold woodland, 30-40 kg, abou
 `dev-kuzgun` · 4 ile 6 kg, kanat açıklığı 175 ile 205 cm · kuzey ormanı ve tundra · kışı -19, yazı 12 °C
 
 Kartal ağırlığında bir kuzgun. Gagası çok derin ve kancalı, deriyi kendi yırtar. Bacakları kalın, tırnakları küt; donmuş toprağı eşeleyip gömülü eti çıkarır. Boğazında uzun, sivri tüylerden bir sakal var. Siyahı ışıkta mor ve çelik mavisi parlar.
+
+![Dev kuzgun](gorseller/dev-kuzgun.webp)
 
 ```text
 Create one image. A GIANT extinct corvid as heavy as an eagle, 4-6 kg, about 85 cm long, standing on the ground. HEAVY deep-chested body on THICK, STURDY, STILT-LIKE black legs with large blunt digging claws. ENORMOUS, VERY DEEP black bill, as long as the head and almost as deep, with a strongly HOOKED tip and stiff bristles over its base. LONG POINTED throat feathers hanging like a shaggy beard. Long wedge-shaped tail. Entirely black plumage with deep purple and steel-blue gloss. Beside its feet, a small patch of scratched-up frozen earth. Setting: a snowy clearing in a sparse northern conifer forest. NOT an ordinary raven or crow (much deeper hooked bill, thicker legs), NOT a vulture (fully feathered head and neck), NOT an eagle (no grasping talons, black bill). Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
