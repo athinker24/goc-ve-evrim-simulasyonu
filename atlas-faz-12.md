@@ -1,6 +1,6 @@
 # Atlas Faz 12: bugüne
 
-**370 bin yıl önce → bugün. Durum: sahibin kararları işlendi, üç yeni türün beden farkı onay bekliyor.** Eski `faz-12.md` eski haritaya aittir, bu dosya onun yerine geçer.
+**370 bin yıl önce → bugün. Durum: onaylandı (24 Aralık).** Eski `faz-12.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
 ## Durum
 
@@ -33,7 +33,7 @@ Güneydeki küçük cep de aynı süre kopuktu, ama her buzulda kabaca 100 hayva
 
 ## Yeni türler
 
-| Yeni tür | Kopukluk | Yeri, ılık / serin / bugün (bin km²) | Yurdunun farkı | Atasına göre fark (öneri) |
+| Yeni tür | Kopukluk | Yeri, ılık / serin / bugün (bin km²) | Yurdunun farkı | Atasına göre fark (onaylandı) |
 |---|---|---|---|---|
 | Elasmotherium, kuzey | 700 bin yıl, 32 bin nesil | 303 / 310 / 325 | bozkır yerine tundra, yazı 8 °C serin | yaklaşık yüzde 10 küçük, postu uzun ve sık |
 | Pachyrukhos, ada | 55 bin yıl, 27 bin nesil | 275 / 467 / 286 | düz bozkır yerine yamaçlı çalılık, kışı 3 °C ılık | yaklaşık yüzde 15 iri, ayakları kısa |
