@@ -14,6 +14,10 @@ A=I['A']*1000;LO,LA=np.meshgrid(I['lon'],I['lat']);px=(I['lat'][0]-I['lat'][1])*
 SP['synthetoceras']=dict(ad='Soğuk orman Synthetoceras\'ı',kademe='buyuk-otobur',kutle_kg=[300,400],nesil_yil=7,koken_bolge=1,ilk_faz=0,d_skor=6,e_skor=6)
 SP['ada-kaplumbagasi']=dict(ad='Boynuzlu kara kaplumbağası',kademe='surungen-otobur',kutle_kg=[120,180],nesil_yil=25,koken_bolge='ara',ilk_faz=0,d_skor=1,e_skor=4)
 SP['ada-yilani']=dict(ad='Boğucu ada yılanı',kademe='surungen',kutle_kg=[15,25],nesil_yil=6,koken_bolge='ara',ilk_faz=0,d_skor=1,e_skor=4)
+# VARSAYIM, sahibin kararı (24 Aralık): sekiz tür soğuk dönemleri buzul sığınağında atlatır. Sığınak, hesabın yetersiz kaldığı fazdan
+# bir önceki fazın serin yeridir; o fazdan başlayarak serin uca eklenir. json'da c sığınakla, cd sığınaksız.
+SIG={'hexaprotodon-b7':(9,'c_',''),'dev-nehir-timsahi':(9,'c_',''),'euceratherium':(10,'c_',''),'13-C':(10,'c_',''),'hyaenodon':(10,'c_',''),
+    'dorcatherium':(11,'c_',''),'sivatherium':(11,'kc_','@dogu'),'kolobin-primat':(11,'kc_','@dogu')}
 KARSI={'prodolichotis','pelagornis-chilensis','dev-nehir-timsahi'}
 yer=lambda t:'ara' if SP[t]['koken_bolge']=='ara' else 'ada' if SP[t]['koken_bolge']==16 else 'gb' if SP[t]['koken_bolge']>=11 or t in KARSI else 'bk'
 # yurt: ince ızgarada gerçekten bağlı kara. 1 büyük kıta, 2 güneybatı, 3 ada, 5 güney boğazındaki ara ada, 0 öbür adacıklar
@@ -51,11 +55,12 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
             if FAZ>5 and t=='16-C':x_&=~z_['m_protocyon']
             if FAZ>6 and t=='mamut':x_&=LA>=51 # Faz 7 kararı: mamut kuzeyde kalır, güney bozkırı Elasmotherium'un
             if FAZ==6 and t=='plesiogulo':x_[:]=False
-            if FAZ==9 and t=='dev-nehir-timsahi':x_[:]=False # Faz 9 kararı
-            if FAZ==10 and t in('euceratherium','13-C','hyaenodon'):x_[:]=False # Faz 10 kararı
             if FAZ==12 and t=='elasmotherium':x_&=~((LO<5)&(LA<50)) # Faz 12 kararı: güney cebi söndü
             if t=='ada-timsahi': # anakarada çöl ve kurak çalılık dev varanidin
                 b_=np.load(S+F+u_a+'/ortam.npz')['biom'];b_=b_[1:b_.shape[0]//3*3:3,1:b_.shape[1]//3*3:3];x_&=~(np.isin(b_,(10,13,14))&(G_!=3))
+    cd=c.copy() # sığınaksız serin yer
+    if t in SIG and FAZ>=SIG[t][0]:
+        z_=np.load(S+f'f{SIG[t][0]-1}_yayilim.npz');c=c|np.unpackbits(z_[SIG[t][1]+t+SIG[t][2]])[:A.size].reshape(A.shape).astype(bool)&(gc>0)&C['kara']
     kus='kus' in v['kademe']
     or_=i&c;base=or_ if A[or_].sum()>1 else (c if A[c].sum()>A[i].sum() else i)
     L,n=nd.label(nd.binary_dilation(base,E8,iterations=2),E8)
@@ -89,7 +94,7 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
         q,_=nd.label(h,E8);ok=np.unique(q[r]);on=np.isin(q,ok[ok>0])&h
     s_=lambda x:float(A[x].sum())
     f=lambda x:(lambda l:np.sort(np.bincount(l[0].ravel(),A.ravel())[1:])[::-1][:3].round().tolist() if l[1] else [])(nd.label(nd.binary_dilation(x,E8),E8))
-    out[t]=dict(b=s_(bas),i=s_(oi) if dur else 0,c=s_(oc) if dur else 0,ui=s_(i),uc=s_(c),ort=s_(i&c),iki=f(oi) if dur else [],serp=f(oc) if dur else [],ilk=ilk,ki={str(q):[round(s_(oi&(gi==q))),round(s_(oc&(gc==q))),round(s_(i&(gi==q))),round(s_(c&(gc==q)))] for q in(1,2,3,4,5)} if dur and FAZ>3 else {},yer=yer(s_t),kg=float(np.mean(v['kutle_kg'])))
+    out[t]=dict(b=s_(bas),i=s_(oi) if dur else 0,c=s_(oc) if dur else 0,cd=s_(oc&cd) if dur else 0,ui=s_(i),uc=s_(c),ort=s_(i&c),iki=f(oi) if dur else [],serp=f(oc) if dur else [],ilk=ilk,ki={str(q):[round(s_(oi&(gi==q))),round(s_(oc&(gc==q))),round(s_(i&(gi==q))),round(s_(c&(gc==q)))] for q in(1,2,3,4,5)} if dur and FAZ>3 else {},yer=yer(s_t),kg=float(np.mean(v['kutle_kg'])))
     if dur and t==s_t and not yrt(t) and 'kus' not in v['kademe'] and 'etobur' not in v['kademe'] and v['kademe']!='surungen':AV[t]=oc;AVN[t]=on if SON else None
     if dur: pay['i_'+t],pay['c_'+t],pay['b_'+t]=map(np.packbits,(oi,oc,bas))
     if SON and dur:pay['n_'+t]=np.packbits(on);out[t].update(n=s_(on),un=s_(h),kn={str(q):round(s_(on&(gn==q))) for q in(1,2,3,4,5)})

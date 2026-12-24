@@ -2,6 +2,8 @@
 
 **700 → 370 bin yıl önce. Durum: onaylandı (23 Aralık).** Eski `faz-11.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
+**Değişiklik (24 Aralık, sahibin kararı):** Dorcatherium ile doğunun Sivatherium ve kolobini sönmüyor, soğuğu buzul sığınağında atlatıyor (`atlas-varsayimlar.md`, VARSAYIM). Belge buna göre düzeltildi; başka türün yeri değişmedi.
+
 ## Durum
 
 İki uç koşuldu: ılık 0 °C ve +6 m, serin −6 °C ve −119 m (kilitli kural). Serin uçta kara yağışı yüzde 33 az. Buzullar artık bütün çevrime yayılıyor: ada fazın yüzde 74'ünde, güney kapısı yüzde 59'unda açık. Ada kapısı bir seferde 82 bin yıl açık kalabiliyor. En uzun kopukluk kıstakta 33, adada 30, güneyde 48 bin yıl.
@@ -9,9 +11,9 @@
 ## Faz 10'un izleme listesi
 
 1. **Kuzeydoğu üç parmaklı atı:** serin uçta kabaca 490 hayvan. Sahibin kararıyla yaşıyor.
-2. **Dorcatherium:** söndü, Olay 3.
+2. **Dorcatherium:** sığınağa çekildi, Olay 3.
 3. **Boynuzgaga** 123'ten 68, **Gyps** 89'dan 52, **Leptomeryx** 289'dan 126 bin km²'ye indi.
-4. **Doğu Sivatherium'u ve kolobini:** söndüler, Olay 3.
+4. **Doğu Sivatherium'u ve kolobini:** sığınağa çekildiler, Olay 3.
 5. **12-A:** adada kalıcı, 42 / 145 bin km².
 6. **11-D:** serin uçta kabaca 1750 birey, dayanıyor.
 
@@ -27,9 +29,9 @@ Spirocerus (500 ile 600 kg) adada 270 / 416, Pachyrukhos (8 ile 12 kg) 275 / 467
 
 **Sahibin kararı: ikisi de yerleşir.** Boyları birbirinden çok farklı. Bu gerilim fazı; Spirocerus'un küçülmesi Faz 12'de beklenir.
 
-## Olay 3: üç tür söndü
+## Olay 3: üç tür sığınağa çekildi
 
-Doğu Sivatherium'u ve doğu kolobini için serin uçta uygun orman kalmadı. Faz 10'da ayrılmış iki tür bir faz yaşadı. Dorcatherium da büyük kıtada yerini tümüyle yitirdi. Üçünü de hesap söndürdü. Dünyanın yok oluş sayısı on.
+Hesaba göre üçünün de serin uçta uygun yeri kalmıyor. Faz 10'daki son serin yerlerinin çevresinde, küçük sığınaklarda yaşıyorlar (VARSAYIM). Üçü de hesabın sonucuna karşı yaşatıldı. Ilık uçta doğu Sivatherium'u 172, doğu kolobini 204, Dorcatherium 8 bin km² tutuyor. Yok oluş sayısı iki.
 
 ## Olay 4: üç yeni tür
 
@@ -58,12 +60,13 @@ Eomellivora ve Pachycrocuta'nın kopukluğu iki uçla bakınca ölçütü geçiy
 1. Tropik orman eşiği soğuk dönemde 15,5 °C.
 2. Kuzeydoğu üç parmaklı atı kalır. Sayıya bağlı genel bir sönme kuralı yok; her tür ayrı sorulur.
 3. Spirocerus ve Pachyrukhos adaya yerleşir.
+4. Dorcatherium, doğu Sivatherium'u ve doğu kolobini sığınakta yaşar (24 Aralık).
 
 ## Genel değerlendirme
 
-Tür sayısı 107'de kaldı: üç sönme, üç yeni tür. Buzul böldüğü kadar siliyor.
+Tür sayısı 112'den 115'e çıktı: üç yeni tür, sönen yok. Sekiz tür derin buzulları yalnız sığınak varsayımıyla atlatıyor.
 
-Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, yağış ±yüzde 15): Pachyrukhos'un adaya yerleşmesi beş denemede sürüyor. Spirocerus sıçrama yarıya inince ya da yağış azalınca geçemiyor. Ortam 2 °C ılık sayılınca ikisi de yalnız 11 bin km² tutuyor. Doğu Leptomeryx'i sıçrama yarıya inince ya da ortam ılıklaşınca yok; üç yeni türün en belirsizi. Yağış yüzde 15 artınca doğu Sivatherium'u yaşıyor. Ortam 2 °C soğuk sayılınca 14-E ve doğu kara timsahı da sönüyor.
+Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, yağış ±yüzde 15): Pachyrukhos'un adaya yerleşmesi beş denemede sürüyor. Spirocerus sıçrama yarıya inince ya da yağış azalınca geçemiyor. Ortam 2 °C ılık sayılınca ikisi de yalnız 11 bin km² tutuyor. Doğu Leptomeryx'i sıçrama yarıya inince ya da ortam ılıklaşınca yok; üç yeni türün en belirsizi. Yağış yüzde 15 artınca doğu Sivatherium'u sığınaksız da yaşıyor. Ortam 2 °C soğuk sayılınca 14-E ve doğu kara timsahı da sönüyor.
 
 ## Faz 12 için izleme listesi
 

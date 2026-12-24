@@ -2,13 +2,15 @@
 
 **1,03 → 0,70 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-10.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
+**Değişiklik (24 Aralık, sahibin kararı):** Euceratherium, 13-C ve Hyaenodon sönmüyor, soğuğu buzul sığınağında atlatıyor (`atlas-varsayimlar.md`, VARSAYIM). Belge buna göre düzeltildi; başka türün yeri değişmedi.
+
 ## Durum
 
 İki uç koşuldu: ılık 0 °C ve +6 m, serin −5 °C ve −95 m (kilitli kural). Serin uçta kara yağışı yüzde 28 az. Ada fazın yüzde 65'inde, güney kapısı yüzde 42'sinde açık. Kapılar artık seyrek ama uzun kapanıyor: kıstak bağlantısı 36, ada 34, güney kapısı 56 bin yıla kadar kopuk. Türleşme için −25 m ve −45 m ara düzeyleri de koşuldu. Faz 5'in iki VARSAYIM'ı geçerli.
 
 ## Faz 9'un izleme listesi
 
-1. **Euceratherium ve Hyaenodon:** söndüler, Olay 3.
+1. **Euceratherium ve Hyaenodon:** sığınağa çekildiler, Olay 3.
 2. **Bozkır sürüleri:** daralma sürüyor (bozkır atı 804'ten 460'a, toplu otlayıcı 544'ten 156 bin km²'ye). Beklenen ayrışma Palaeocastor'da geldi, Olay 1.
 3. **Dev varanid:** serin uçta kıstakta yeri kalmadı, ılık uçta 65 bin km² tutuyor. İki yaka her çevrimde yeniden bağlanıyor.
 4. **Stegodon:** ara adadan silindi. Güneybatıda ve büyük kıtada yaşıyor.
@@ -20,7 +22,7 @@ Faz 4 ile 9 belgeleri türleşmeyi yalnız kıtalar arasındaki kapılarda arad�
 
 Ölçüt: iki topluluğun ılık ve serin uçtaki yerlerinin birleşimi, türün sıçrama mesafesinin iki katıyla bile bağlanmıyor.
 
-**Yenileme (Faz 11 kararı):** soğukta hep yeşil kalan ve en soğuk ayı 15,5 °C'nin altına inmeyen eski tropik orman artık tropik sayılıyor. Aşağıdaki orman sayıları bu kuralla yenilendi; sönme ve ayrılma sonuçları aynı.
+**Yenileme (Faz 11 kararı):** soğukta hep yeşil kalan ve en soğuk ayı 15,5 °C'nin altına inmeyen eski tropik orman artık tropik sayılıyor. Aşağıdaki orman sayıları bu kuralla yenilendi; sığınak ve ayrılma sonuçları aynı.
 
 ## Olay 1: kıta içinde on bir ayrım
 
@@ -54,9 +56,9 @@ Hepçil primat 15'in büyük kıta, güneybatı ve ara ada toplulukları −45 m
 
 13-D ve hepçil primat 13 kıstakta en çok 24 bin, 12-A adada en çok 23 bin nesil kopuk kalıyor. Üçü de 25 binin altında, tek tür.
 
-## Olay 3: üç tür söndü
+## Olay 3: üç tür sığınağa çekildi
 
-Serin uçta kalan hayvan sayısı kabaca Euceratherium'da 23, pençeli tarayıcı 13-C'de 149, Hyaenodon'da 349. Sahibin kararıyla üçü de söndü. Dünyanın yok oluş sayısı yedi.
+Hesabın serin uçta bıraktığı hayvan sayısı kabaca Euceratherium'da 23, pençeli tarayıcı 13-C'de 149, Hyaenodon'da 349. Üçü de Faz 9'daki serin yerlerinin çevresinde, küçük sığınaklarda yaşıyor (VARSAYIM). Ilık uçta 743, 61 ve 577 bin km²'ye yayılıyorlar. Bu fazda sönen yok; yok oluş sayısı iki.
 
 ## Yeni türlerin beden farkları (onaylandı)
 
@@ -87,13 +89,13 @@ Dev çöl kemirgeni 12-A (1 ile 3 kg) adaya yerleşti: 42 / 132 bin km², iki u�
 1. Sekiz tür kıta içinde bölünür.
 2. Tür sınırı 25 bin nesil.
 3. 14-F ve 14-G ikişer tür.
-4. Euceratherium, 13-C ve Hyaenodon söner.
+4. Euceratherium, 13-C ve Hyaenodon sığınakta yaşar (24 Aralık; önceki karar sönmeleriydi).
 
 ## Genel değerlendirme
 
-Tür sayısı 97'den 107'ye çıktı: üç sönme, on üç yeni tür. Artış büyük ölçüde geç görülmüş eski kopukluklardan geliyor; bu fazın kendi ürettiği yalnız dört tür (Palaeocastor, Proailurus, iki primat).
+Tür sayısı 99'dan 112'ye çıktı: on üç yeni tür, sönen yok. Artış büyük ölçüde geç görülmüş eski kopukluklardan geliyor; bu fazın kendi ürettiği yalnız dört tür (Palaeocastor, Proailurus, iki primat).
 
-Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, yağış ±yüzde 15): ortam 2 °C soğuk sayılınca doğu kara timsahı, Dorcatherium ve 14-E sönüyor. Yağış yüzde 15 azalınca Sivatherium ile kolobinin doğu türleri ve kuzeydoğu Palaeocastor'u tutunamıyor. Bu dört yeni tür en belirsizleri. Sıçrama iki kat olunca Hyaenodon 2231 bin km² tutuyordu, sönmesi de belirsiz.
+Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, yağış ±yüzde 15): ortam 2 °C soğuk sayılınca doğu kara timsahı, Dorcatherium ve 14-E sönüyor. Yağış yüzde 15 azalınca Sivatherium ile kolobinin doğu türleri ve kuzeydoğu Palaeocastor'u tutunamıyor. Bu dört yeni tür en belirsizleri. Sıçrama iki kat olunca Hyaenodon sığınaksız da 2231 bin km² tutuyor.
 
 ## Faz 11 için izleme listesi
 

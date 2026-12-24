@@ -2,14 +2,16 @@
 
 **1,36 → 1,03 MYÖ. Durum: onaylandı (23 Aralık).** Eski `faz-09.md` eski haritaya aittir, bu dosya onun yerine geçer.
 
+**Değişiklik (24 Aralık, sahibin kararı):** Hexaprotodon ile dev nehir timsahı sönmüyor, soğuğu buzul sığınağında atlatıyor (`atlas-varsayimlar.md`, VARSAYIM). Belge buna göre düzeltildi; başka türün yeri değişmedi.
+
 ## Durum
 
 İki uç koşuldu: ılık 0 °C ve +5 m, serin −3 °C ve −59 m (kilitli kural). Kıstak sürekli açık, ada fazın yüzde 56'sında, güney kapısı yüzde 25'inde açık. En uzun kopukluk kıstakta 18, güneyde 28 bin yıl; yeni türe yetmiyor. Faz 5'in iki VARSAYIM'ı geçerli.
 
 ## Faz 8'in izleme listesi
 
-1. **Hexaprotodon:** söndü, Olay 2.
-2. **Dev nehir timsahı:** söndü, Olay 2.
+1. **Hexaprotodon:** sığınağa çekildi, Olay 2.
+2. **Dev nehir timsahı:** sığınağa çekildi, Olay 2.
 3. **Daralan memeliler:** üçü soğuğa uyum sağladı, Olay 3. Hyaenodon'un serin yeri 264'ten 93 bin km²'ye indi.
 4. **Dev varanid:** kıstaktaki serin yeri 42'den 3 bin km²'ye indi. İki yaka bu fazda henüz bitişik, ama bağ bir iplik kadar.
 5. **Buzullar:** derinleşme Faz 10'a kalıyor.
@@ -29,13 +31,13 @@
 
 Ilık uçta bu türlerin çoğu yerini koruyor ya da genişletiyor; Euceratherium orada da 927'den 740'a iniyor. Yani sürüler her çevrimde toplanıp yeniden açılıyor. Bu ilk gerilim fazı, evrim satırı yok.
 
-## Olay 2: iki ırmak devi söndü
+## Olay 2: iki ırmak devi sığınağa çekildi
 
-**Hexaprotodon:** Faz 8 kararı gereği hesaba bırakılmıştı. Serin uçta uygun yeri kalmadı, bu fazda söndü. Büyük kıtanın ırmakları yarı sucul dev otoburunu yitirdi.
+**Hexaprotodon:** hesaba göre serin uçta uygun yeri kalmıyor. Tür, Faz 8'deki 7 bin km²'lik serin yerinin çevresinde, haritanın göstermediği küçük bir sığınakta yaşıyor (VARSAYIM). Ilık uçta 23 bin km²'ye yayılıyor.
 
-**Dev nehir timsahı:** serin uçta ona 7 bin km², kabaca 120 hayvanlık yer kaldı (Faz 8'de 1000). Sahibin kararıyla söndü. Güneybatı ırmaklarının tepe avcısı kalmadı.
+**Dev nehir timsahı:** hesap serin uçta ona 7 bin km², kabaca 120 hayvanlık yer bırakıyor (Faz 8'de 1000). Sığınak bunu tamamlıyor (VARSAYIM). Ilık uçta 31 bin km² tutuyor.
 
-Dünyanın yok oluş sayısı dört oldu: 16-B, Plesiogulo, Hexaprotodon, dev nehir timsahı.
+Bu fazda sönen yok. Dünyanın yok oluş sayısı iki: 16-B ve Plesiogulo.
 
 ## Olay 3: üç memeli soğuğa uyum sağladı
 
@@ -55,14 +57,14 @@ Toxodon serin dönemde adaya geçiyor (23 bin km²), ılık dönemde orada uygun
 
 ## Sahibin kararları
 
-1. Dev nehir timsahı bu fazda söner.
+1. Dev nehir timsahı ve Hexaprotodon sığınakta yaşar (24 Aralık; önceki karar timsahın sönmesiydi).
 2. Proailurus, üç parmaklı at ve Vishnuonyx soğuğa uyum sağlar.
 
 ## Genel değerlendirme
 
-Dünya ilk kez ırmaklarının iki devini birden yitirdi. Tür sayısı 97. Soğuk artık yalnız sıcak iklim hayvanlarını değil, bozkır sürülerini de sıkıştırıyor.
+Irmakların iki devi de her soğuk dönemi kıl payı atlatıyor. Tür sayısı 99. Soğuk artık yalnız sıcak iklim hayvanlarını değil, bozkır sürülerini de sıkıştırıyor.
 
-Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, yağış ±yüzde 15): Hexaprotodon sıçrama iki kat olunca (130 bin km²) ya da ortam 2 °C ılık sayılınca (13 bin km²) yaşıyor. Toxodon'un ada yeri sıçrama yarıya inince ya da yağış artınca yok oluyor. Hyaenodon sıçrama iki kat olunca 1555 bin km² tutuyor. Bunlar belirsiz sonuçlar. Bozkır sürülerinin yarıya inmesi sınırların iki yönünde de değişmiyor.
+Duyarlılık (sıçrama yarım ve iki kat, tür sınırları iki yöne 2 °C, yağış ±yüzde 15): Hexaprotodon sıçrama iki kat olunca (130 bin km²) ya da ortam 2 °C ılık sayılınca (13 bin km²) sığınaksız da yaşıyor. Toxodon'un ada yeri sıçrama yarıya inince ya da yağış artınca yok oluyor. Hyaenodon sıçrama iki kat olunca 1555 bin km² tutuyor. Bunlar belirsiz sonuçlar. Bozkır sürülerinin yarıya inmesi sınırların iki yönünde de değişmiyor.
 
 ## Faz 10 için izleme listesi
 

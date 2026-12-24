@@ -68,6 +68,12 @@ Ilık uçta tropik orman (biyom 1, 2) olan yer, serin uçta hep yeşil (biyom 4)
 
 Soğumanın büyüklüğü ayrıca denetlendi: alçak enlem karaları son buzulda [5,8 ± 0,6 °C soğudu](https://www.nature.com/articles/s41586-021-03467-6.pdf), modelde ekvator karası 5,8 °C soğuyor.
 
+## Buzul sığınağı (sahibin kararı, 24 Aralık)
+
+**VARSAYIM:** sekiz tür (Hexaprotodon, dev nehir timsahı, Euceratherium, 13-C, Hyaenodon, Dorcatherium, doğu Sivatherium'u, doğu kolobini) her soğuk dönemi haritanın göstermediği küçük bir sığınakta atlatır. Sığınak, hesabın yetersiz kaldığı fazdan bir önceki fazın serin yerinde sayılır (`faz_yayil.py`, `SIG`); hayvanlar orada seyrektir, sayıları bilinmiyor.
+
+Hesap bunu desteklemiyor: serin uçta timsaha 2 ile 7, Hyaenodon'a 6 ile 7, Euceratherium ile 13-C'ye 1 bin km²'den az, öbür dördüne hiç yer bırakmıyor. Genel kural değildir; dev ada kemirgeni ile Plesiogulo sönmüş kalır.
+
 ## Hâlâ varsayım
 
 Türlerin 4 MYÖ'deki başlangıç yerleri; ada kaplumbağasının otobur payı; haliç timsahının okyanusu geçmediği; aynı yerde yaşayan benzer çiftlerin besinle ya da mekânla ayrıştığı; kıstağın deniz hâlindeki biçimi. Son dördü hiçbir sınamaya girmedi.
