@@ -1,12 +1,14 @@
 # Hayvan görselleri: büyük kıtanın bozkırı
 
-**Durum: taslak, onay bekliyor. Homotherium'un resmi geldi, ötekiler düzeltiliyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
+**Durum: taslak, onay bekliyor. Homotherium ile mızrak boynuzlu otlayıcının resmi tamam, ötekiler sürüyor.** On bir yaşayan hayvan. Dokuzu soğuk ve kuru bozkırın kendisinde yaşar. Kardeş türler yan yana: Elasmotherium'un kuzey kardeşi tundrada yaşasa da burada, çünkü iki resmin birbirinden ayrılması gerekiyor. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
 
 ## Mızrak boynuzlu otlayıcı
 
 `toplu-otlayici` · 600 ile 800 kg · açık soğuk bozkır · kışı -8, yazı 18 °C
 
 Sığırla antilop arası, büyük sürüler kuran bir ot yiyen. Sırtı dümdüz, hörgücü yok. Boynuzları uzun ve mızrak gibi düz, öne ve yana açılır. Bacakları sığırınkinden ince ve uzun, gövdesi dar. Boynunda ve omzunda kalın kış postu var. Rengi koyu gri kahve.
+
+![Mızrak boynuzlu otlayıcı](gorseller/toplu-otlayici.webp)
 
 ```text
 Create one image. A large wild steppe grazer of the cattle and antelope family, 600-800 kg, about 150 cm at the shoulder, with a body halfway between an ox and an antelope. Perfectly LEVEL back with no hump, narrow deep body, long slender legs. TWO VERY LONG horns, STRAIGHT AS SPEARS from base to tip like the horns of a gemsbok, but tilted FORWARD over the face and slightly apart: two straight lines, no bend at the base, no curve, no twist. Long narrow face with a broad grazing muzzle. Dark grey-brown coat, thick and shaggy only on the neck and shoulders, short on the rump; thin tail with a dark tuft. Setting: a vast, flat, cold, dry grassland with short yellow grass to the horizon. NOT a bison (no hump, no massive front), NOT a domestic cow or longhorn (no curved horns, no udder, no patches), NOT an oryx (horns point forward and outward, not back; no black and white face). Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
