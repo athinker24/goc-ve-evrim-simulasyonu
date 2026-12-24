@@ -1,6 +1,6 @@
 # Hayvan görselleri: ada
 
-**Durum: beş resim tamam, kara timsahı ile Pachyrukhos yeni promptla yeniden çizilecek.** Adanın kendi türleri: altı yaşayan, bir sönmüş. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden ve bitkisinden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
+**Durum: yedi resmin yedisi de tamam.** Adanın kendi türleri: altı yaşayan, bir sönmüş. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden ve bitkisinden. Renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
 
 Adaya sonradan gelip anakaradaki hâliyle yaşayan Protocyon, dev varanid ve göçebe artiodaktil kendi yurtlarının grubunda. Spirocerus'un küçük ada biçimi de orada, anakaradaki hâlinin yanında.
 
@@ -46,6 +46,8 @@ Create one image. A flightless ground bird of the rail family, 1.8-4.4 kg, about
 
 Suda değil karada yaşayan bir timsah. Bacakları uzun, gövdenin altına dik basar; karnını yerden yüksekte taşıyarak yürür. Burnu kısa, dar ve derin, dişleri yassı ve keskin. Kuyruğu yüzgeç gibi yassı değil, yuvarlak ve sırtı alçak pullu. Rengi koyu gri kahve, kaya gölgesine uyar.
 
+![Karasal ada timsahı](gorseller/ada-timsahi.webp)
+
 ```text
 Create one image. An extinct-type LAND crocodile of the kind of Sebecus and Quinkana, 3-4 m long, 150-300 kg. MOUTH CLOSED. The head is the key feature: TALL and NARROW like a wedge, seen from the side its snout is as deep as that of a meat-eating dinosaur, short, with a straight vertical front, nostrils at the very front, and only a few blade-shaped upper teeth showing over the lip. Eyes on the sides of the skull, not raised on top. The legs are LONG, slim and straight, held vertically under the body like a large dog's, belly high above the ground, small compact feet with short blunt claws, toes unwebbed. The tail is ROUND and tapering like a monitor lizard's, held off the ground, smooth on top. The back carries low, flat, closely fitted armour plates. Dark grey-brown skin, paler flanks. Setting: dry stony ground among maquis shrubs and thorn bushes, no water visible. It must NOT have the head of a living crocodile or alligator: no low flat snout, no bumps for the eyes and nostrils, no open grinning mouth, no row of interlocking teeth. No raised saw-tooth crest on the tail, no thick sprawling legs. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
 ```
@@ -55,6 +57,8 @@ Create one image. An extinct-type LAND crocodile of the kind of Sebecus and Quin
 `pachyrukhos@ada` · 9 ile 14 kg · yamaçlı maki · kışı 9, yazı 20 °C
 
 Tavşanla küçük geyik arası, boynuzsuz bir ot yiyen. Anakaradaki atasından yaklaşık yüzde 15 iri ve daha tıknaz; ayakları kısa, çünkü düz bozkırda sıçramak yerine yamaçta tutunur. Başı küçük ve küt, kulakları kısa ve yuvarlak, gözleri iri. Postu sık, zeytin kahvesi; karnı ve göz çevresi açık renk.
+
+![Ada Pachyrukhos'u](gorseller/pachyrukhos-ada.webp)
 
 ```text
 Create one image. A small extinct South American plant-eater, Pachyrukhos (hegetotheriid notoungulate), 9-14 kg, about 35 cm at the shoulder: a body halfway between a hare and a tiny hornless deer. It CROUCHES ready to leap: hind legs strongly folded, with bulging thighs, clearly ONE AND A HALF TIMES longer than the slim forelegs, rump much higher than the shoulders, back strongly arched, narrow waist, thin neck. Hind feet short and sturdy, small blunt hoof-like claws gripping stone. Small, short, deep head, less than a quarter of the body length, with a narrow muzzle, very large dark eyes and SHORT ROUNDED upright ears. Tiny stub of a tail. Dense olive-brown coat, pale belly, pale ring around the eye. Setting: a stony slope covered with low evergreen maquis shrubs and dry grass. It must NOT look like a capybara, guinea pig or any barrel-shaped rodent: no heavy square head, no thick neck, no level back, no equal-length legs. NOT a rabbit or hare: no long ears, no fluffy tail. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
