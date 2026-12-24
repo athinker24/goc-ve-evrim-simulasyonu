@@ -1,6 +1,6 @@
 # Hayvan görselleri: ılık orman ve ağaçlık savan
 
-**Durum: on resmin dokuzu tamam. Savan Boselaphin'i dört boynuzlu çıktı, iki boynuza inecek; buradaki resmi geçicidir.** Büyük kıtanın ılık ormanlarından, ağaçlık savanından ve nehirlerinden on yaşayan hayvan. Kardeş türler yan yana. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
+**Durum: on resmin onu da tamam.** Büyük kıtanın ılık ormanlarından, ağaçlık savanından ve nehirlerinden on yaşayan hayvan. Kardeş türler yan yana. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
 
 ## Sivatherium
 
