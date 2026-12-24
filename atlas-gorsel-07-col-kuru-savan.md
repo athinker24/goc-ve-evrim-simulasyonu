@@ -1,6 +1,6 @@
 # Hayvan görselleri: çöl ve kuru savan
 
-**Durum: dokuz resmin yedisi tamam. Güneybatı Protocyon'unun başı ile dev kaya baykuşunun göğüs kuşağı düzeltilecek; ikisinin buradaki resmi geçicidir.** Büyük kıtanın sıcak ve kurak yerlerinden dokuz yaşayan hayvan. Protocyon'un güneybatıdaki kardeşi yanına kondu. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
+**Durum: dokuz resmin sekizi tamam. Güneybatı Protocyon'unun başı düzeltilecek; buradaki resmi geçicidir.** Büyük kıtanın sıcak ve kurak yerlerinden dokuz yaşayan hayvan. Protocyon'un güneybatıdaki kardeşi yanına kondu. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
 
 ## Toxodon
 
