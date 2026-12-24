@@ -1,6 +1,6 @@
 # Hayvan görselleri: maki ve kayalık kıyı
 
-**Durum: altı resmin beşi tamam. Maki hâkiminin postu yeşil çıktı, rengi düzeltilecek; buradaki resmi geçicidir.** Yazı kurak, kışı yağışlı makilikten altı yaşayan hayvan. Hepsi güneybatının yerlisi; üçü kıstaktan geçip büyük kıtaya da yerleşti. Beden ölçüleri onaylı tür kataloğundan, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
+**Durum: altı resmin altısı da tamam.** Yazı kurak, kışı yağışlı makilikten altı yaşayan hayvan. Hepsi güneybatının yerlisi; üçü kıstaktan geçip büyük kıtaya da yerleşti. Beden ölçüleri onaylı tür kataloğundan, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
 
 ## Kaya kemirgeni
 
