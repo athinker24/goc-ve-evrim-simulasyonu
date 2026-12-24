@@ -1,6 +1,6 @@
 # Hayvan görselleri: tropik orman ve ılık kıyı
 
-**Durum: on bir resmin dokuzu tamam. Stegodon ile doğu kara timsahının tarifi yeniden yazıldı, baştan çizilecek; ikisinin buradaki resmi geçicidir.** Tropik ormanlardan ve sıcak ırmak ağızlarından on bir yaşayan hayvan. Çoğu hem büyük kıtada hem güneybatıda yaşar. Üç kardeş hepçil primat yan yana; kara timsahının doğulu kardeşi de burada. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
+**Durum: on bir resmin onu tamam. Doğu kara timsahı baştan çizilecek, buradaki resmi geçicidir. Stegodon sahibin kararıyla bu hâliyle kabul edildi: resimde hortum dişlerin arasından iniyor, tarifte yandan sarkar.** Tropik ormanlardan ve sıcak ırmak ağızlarından on bir yaşayan hayvan. Çoğu hem büyük kıtada hem güneybatıda yaşar. Üç kardeş hepçil primat yan yana; kara timsahının doğulu kardeşi de burada. Beden ölçüleri ve değişimler onaylı faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
 
 ## Stegodon
 
