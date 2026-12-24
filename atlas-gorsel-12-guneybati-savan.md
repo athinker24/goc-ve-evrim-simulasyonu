@@ -1,6 +1,6 @@
 # Hayvan görselleri: güneybatının savanı ve ara ada
 
-**Durum: on bir resmin dokuzu tamam. Sırık bacaklının kubbesi düzeltilecek; kılıç dişli kesici jaguara döndüğü için tarifi yeniden yazıldı, baştan çizilecek. İkisinin buradaki resmi geçicidir.** Yaşayan türlerin son grubu: güneybatının savan ve nemli ormanından sekiz, boğazın ortasındaki ara adadan üç hayvan. Beden ölçüleri ve onaylı değişimler faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
+**Durum: on bir resmin onu tamam. Sırık bacaklının kubbesi düzeltilecek; buradaki resmi geçicidir.** Yaşayan türlerin son grubu: güneybatının savan ve nemli ormanından sekiz, boğazın ortasındaki ara adadan üç hayvan. Beden ölçüleri ve onaylı değişimler faz belgelerinden, ortam atlasın bugünkü ikliminden. Kardeşleri ve bugünkü hayvanları ayırmak için eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye, her hayvan için yeni bir sohbete yapıştırılır.
 
 ## Benekli orman kemirgeni
 
