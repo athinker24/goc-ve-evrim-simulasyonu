@@ -1,6 +1,6 @@
 # Hayvan görselleri: ılık bozkır ve geniş alanın hayvanları
 
-**Durum: taslak, onay bekliyor.** Büyük kıtanın dokuz yaşayan hayvanı. İlk beşi ılık ya da kurak açık arazinin, son dördü bozkırı komşu ortamlarla birlikte kullanan geniş yayılmış hayvanlar. Bu türlerin gövdesinde yeni tarihte onaylı bir değişim yok. Ortam atlasın bugünkü ikliminden. Bugünkü hayvanlara benzemesinler diye eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
+**Durum: dokuz resmin altısı tamam; iki sırtlan ile ceylan düzeltilecek.** Büyük kıtanın dokuz yaşayan hayvanı. İlk beşi ılık ya da kurak açık arazinin, son dördü bozkırı komşu ortamlarla birlikte kullanan geniş yayılmış hayvanlar. Bu türlerin gövdesinde yeni tarihte onaylı bir değişim yok. Ortam atlasın bugünkü ikliminden. Bugünkü hayvanlara benzemesinler diye eklenen renk ve desenler öneridir. Her kutu olduğu gibi kopyalanıp Gemini'ye yapıştırılır.
 
 Spirocerus adada yaklaşık yüzde 15 küçük bir yerel biçim olarak da yaşar (425 ile 510 kg). Aynı tür olduğu için ayrı resmi yok.
 
@@ -9,6 +9,8 @@ Spirocerus adada yaklaşık yüzde 15 küçük bir yerel biçim olarak da yaşar
 `spirocerus` · 500 ile 600 kg · ılık bozkır ve maki · kışı 5, yazı 21 °C
 
 Öküz boyunda, antilop oranlarında bir ot yiyen. Boynuzları ince ve uzun, kendi ekseninde burgu gibi dönerek yukarı çıkar. Omuzları dik, hörgücü yok. Rengi koyu gri kahve, boynuzları açık sarı. Kışın boynunda kısa bir yele kalınlaşır.
+
+![Spirocerus](gorseller/spirocerus.webp)
 
 ```text
 Create one image. Spirocerus, an extinct ox-sized antelope, 500-600 kg, about 145 cm at the shoulder. TWO LONG, SLENDER HORNS, each STRAIGHT along its axis but TIGHTLY TWISTED like a corkscrew or a drill bit with many turns, pale yellow, rising upward and slightly backward in a narrow V. Upright shoulders, level back with no hump, deep narrow body, medium-long sturdy legs. Long plain face, medium ears. Dark brown-grey coat with a short thick mane along the neck and throat, paler lips and belly. Setting: a mild, rolling grassland with scattered low evergreen shrubs. NOT a kudu (no open wide spirals, no white body stripes, no huge round ears), NOT an eland (no dewlap, no hump), NOT a bison or domestic cow. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
@@ -20,6 +22,8 @@ Create one image. Spirocerus, an extinct ox-sized antelope, 500-600 kg, about 14
 
 Adadaki kardeşinin anakaradaki atası. Boynuzsuz, tavşanla küçük geyik arası. Ondan küçük ve daha narin; arka ayakları uzun, çünkü düz bozkırda uzun sıçrayışlarla kaçar. Postu kum grisi, karnı beyaz.
 
+![Pachyrukhos](gorseller/pachyrukhos.webp)
+
 ```text
 Create one image. Pachyrukhos, a small extinct South American plant-eater (hegetotheriid notoungulate), 8-12 kg, about 32 cm at the shoulder: a slim body halfway between a hare and a tiny hornless deer. It CROUCHES ready to leap: hind legs strongly folded, with bulging thighs and LONG NARROW HIND FEET flat on the ground, clearly one and a half times longer than the slim forelegs, rump much higher than the shoulders, back arched, narrow waist, thin neck. Small blunt hoof-like claws. Small, short, deep head with a narrow muzzle, very large dark eyes and SHORT ROUNDED upright ears. Tiny stub of a tail. Smooth SANDY-GREY coat, sharply separated WHITE belly, throat and inner legs. Setting: a flat, open, mild grassland with short green-yellow grass. It must NOT look like a capybara, guinea pig or any barrel-shaped rodent: no heavy square head, no thick neck, no level back. NOT a rabbit or hare: no long ears, no fluffy tail. NOT a kangaroo: it stands on all four feet. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
 ```
@@ -29,6 +33,8 @@ Create one image. Pachyrukhos, a small extinct South American plant-eater (heget
 `bathornis` · 25 ile 40 kg, boyu 1,2 ile 1,5 m · ılık bozkır ve ağaçlı savan · kışı 8, yazı 23 °C
 
 Uçamayan, koşarak avlanan bir yırtıcı kuş. Dik durur; bacakları uzun ve güçlüdür. Gagası derin, yandan basık, ucu kancalı. Kanatları küçülmüş. Tüyleri toprak kahvesi, göğsü krem.
+
+![Bathornis](gorseller/bathornis.webp)
 
 ```text
 Create one image. Bathornis, an extinct FLIGHTLESS PREDATORY GROUND BIRD, 25-40 kg, 1.4 m tall. LARGE HEAD with a VERY DEEP, NARROW, axe-like beak, as long as the rest of the head, ending in a hooked tip. Muscular, medium-long feathered neck held in an S. Compact body, very small folded wings, short tail. LONG, STRONG running legs with bare grey scaly shanks and three forward toes with blunt claws. Earth-brown hair-like plumage with fine dark streaks, pale cream breast, dark stripe through the eye, short loose crest on the back of the head. Setting: a mild open grassland with a few scattered trees. NOT an ostrich, emu or rhea (no small flat beak, no thin naked neck), NOT a cassowary (no helmet, no blue skin), NOT an eagle (tiny wings, no grasping talons). Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
@@ -49,6 +55,8 @@ Create one image. A small, STOCKY extinct gazelle of dry country, 18-25 kg, abou
 `gyps-melitensis` · 8 ile 12 kg, kanat açıklığı 2,6 ile 3 m · soğuk bozkır ve yarı çöl · kışı -8, yazı 21 °C
 
 Bozkır sürülerinin leşini temizleyen büyük akbaba. Başı ve boynu çıplağa yakın, pembe gri. Omzunda kalın, soluk bir tüy yakası var. Gövdesi koyu kahve, gagası derin ve güçlü. Yerde durur, kanatları kapalıdır.
+
+![Dev akbaba](gorseller/gyps-melitensis.webp)
 
 ```text
 Create one image. Gyps melitensis, a giant extinct vulture, 8-12 kg, about 1.2 m tall, standing on the ground with wings folded. Long, S-curved, nearly BARE PINKISH-GREY neck and head with sparse white down. Very DEEP, heavy, dark hooked beak. A thick, shaggy, PALE CREAM RUFF at the base of the neck covers the shoulders like a fur collar. Huge folded wings whose black tips reach beyond the tail. Dark chocolate-brown body with a paler belly, feathered thighs, strong grey feet with blunt claws. Setting: a cold, open, dry steppe with a few bleached old bones on the ground. NOT a condor (no comb, no wattles, no white wing patches), NOT an eagle (bare neck, blunt claws), NOT a marabou stork (short hooked beak, short legs). Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
@@ -80,6 +88,8 @@ Create one image. Pachycrocuta brevirostris, a GIANT extinct SHORT-FACED hyena, 
 
 Kızıl tilkiyle kutup tilkisi arasında, ağır kemikli ve kalın postlu bir tilki. Kulakları kısa, burnu kalınca. Kuyruğu çok gür. Sırtı kızıl kahve, karnı beyaz; bugünkü tilkilerden ayrılsın diye yüzünde ve omzunda koyu gri bir örtü var. Kuyruk ucu beyaz.
 
+![Bozkır tilkisi](gorseller/vulpes-alopecoides.webp)
+
 ```text
 Create one image. Vulpes alopecoides, an extinct cold-steppe fox, 5-8 kg, about 41 cm at the shoulder. HEAVY-BONED and stocky for a fox, broad head, rather short thick muzzle, SHORT, WIDE triangular ears, sturdy legs with furry soles. Extremely THICK double coat and an enormous bushy tail almost as long as the body. Reddish-brown back and flanks, a CHARCOAL-GREY MANTLE covering the shoulders and neck, a DARK GREY MASK around the eyes and along the muzzle, white chin, throat and belly, white tail tip, reddish legs. Setting: the open edge of a cold plain with short dry grass, scattered low scrub and thin patches of snow. NOT an ordinary red fox (no thin legs, no black stockings, no tall ears), NOT a white arctic fox, NOT a wolf, jackal or raccoon dog. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
 ```
@@ -89,6 +99,8 @@ Create one image. Vulpes alopecoides, an extinct cold-steppe fox, 5-8 kg, about 
 `dev-leporid` · 5 ile 8 kg · soğuk bozkır ve ılıman orman kenarı · kışı -7, yazı 20 °C
 
 Bugünkü yaban tavşanlarından iri ve kalın gövdeli bir tavşan. Kulakları gövdesine göre kısa ve geniş, gözleri çok iri. Arka bacakları güçlü, ayak tabanları geniş ve kıllı. Postu gri kum kahvesi, sağrısı kızıl, boğazı krem. Ensesinde koyu bir bant var.
+
+![Dev tavşan](gorseller/dev-leporid.webp)
 
 ```text
 Create one image. A giant extinct wild lagomorph, 5-8 kg, about 65 cm long. MASSIVE, deep-chested, muscular body with a heavy rounded rump, strong thick neck and a large blunt head. Ears upright but SHORT AND BROAD, clearly shorter than the head. VERY LARGE dark side-facing eyes, split upper lip. Long powerful folded hind legs with BROAD HAIRY feet, short sturdy forelegs with thick straight claws. Dense coarse coat, grey sandy-brown, with a RUSTY-RED rump, a DARK BAND across the nape, cream throat and belly, small tail white underneath. It stands alert on all four feet. Setting: a cold open plain of short grass at the edge of a leafless temperate wood. NOT a pet rabbit (no lop ears, no soft round baby face), NOT a jackrabbit or hare (no long ears, no thin body), NOT a capybara or any rodent. Style: natural-history plate in fine ink line and watercolour on cream paper, museum quality, realistic anatomy, fine fur, feather or scale detail. Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. No text, no labels, no border, no people, no other animals.
