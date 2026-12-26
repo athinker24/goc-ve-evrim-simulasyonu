@@ -6,6 +6,8 @@ USLUP=("Style: natural-history plate in fine ink line and watercolour on cream p
 "strict side view, facing left, filling about two thirds of the frame. Soft overcast daylight. The habitat is painted behind it, paler and less detailed, and fills the whole sheet up to slightly ragged watercolour edges. Landscape format, 4:3. The cream paper runs past all four edges of the image: no torn paper edge, no white margin. No text, no labels, no border, no people, no other animals.")
 o=[f"# Hayvan görselleri: {J['baslik']}",'',J['giris'],'']
 for t in J['turler']:
+    U=USLUP                                                   # 'uslup': bu türe uymayan sözlerin karşılığı (ör. koloni)
+    for a,b in t.get('uslup',[]):assert a in U,a;U=U.replace(a,b)
     assert all(t.get(k) for k in('id','ad','kunye','tr','en','degil')),t['id']
-    o+=[f"## {t['ad']}",'',f"`{t['id']}` · {t['kunye']}",'',t['tr'],'',*([f"![{t['ad']}]({t['resim']})",''] if t.get('resim') else []),'```text',f"Create one image. {t['en']} {t['degil']} {USLUP}",'```','']
+    o+=[f"## {t['ad']}",'',f"`{t['id']}` · {t['kunye']}",'',t['tr'],'',*([f"![{t['ad']}]({t['resim']})",''] if t.get('resim') else []),'```text',f"Create one image. {t['en']} {t['degil']} {U}",'```','']
 open(f'{K}/atlas-gorsel-{g}.md','w').write('\n'.join(o));print(g,len(J['turler']),'tarif')

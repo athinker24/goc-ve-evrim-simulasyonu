@@ -1,6 +1,6 @@
 # Atlas deniz tarihi eki: dokuz yeni hayvan
 
-**4,00 MYÖ → bugün, on iki faz. Durum: TASLAK, sahibin onayını bekliyor.** Kadro onaylı (26 Aralık): sekiz öneri ve sahibin eklediği deniz akrebi. İklim, deniz düzeyi ve kapılar onaylı deniz fazlarıyla aynı; ilk on dört hayvanın tarihi değişmedi.
+**4,00 MYÖ → bugün, on iki faz. Durum: onaylandı (26 Aralık).** Kadro onaylı (26 Aralık): sekiz öneri ve sahibin eklediği deniz akrebi. İklim, deniz düzeyi ve kapılar onaylı deniz fazlarıyla aynı; ilk on dört hayvanın tarihi değişmedi.
 
 ## Dolu yer
 
@@ -39,7 +39,7 @@ Kıyı ahtapotu ile düz kabuklu ilk hesapta iç denizde başlatılmıştı; iki
 - **Deniz soğuması çarpanı** 0,7 yerine 1,0 (süzgeçli zırhlı dışında hepsi): sönen yok. Son buzulda kaplumbağa 8055'ten 311'e, sarmal kabuklu 465'ten 52'ye iner.
 - **Düzeltme:** süzgeçli zırhlı Faz 6-8'de yarıya iniyor görünüyordu; eski kayıtlardaki deniz suyu donma noktasının altındaydı. −1,9 °C sınırıyla daralma kalktı.
 
-## Önerilen değişimler (hesap değil, TASARIM; onay bekliyor)
+## Değişimler (hesap değil, TASARIM; onaylandı)
 
 | Faz | Tür | Değişim | Dayanağı |
 |---|---|---|---|

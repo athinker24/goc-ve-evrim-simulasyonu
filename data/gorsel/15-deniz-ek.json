@@ -1,0 +1,122 @@
+{
+ "baslik": "denizin öbür hayvanları",
+ "giris": "**Durum: TASLAK, dokuz tarif resim bekliyor.** Tarihleri `atlas-deniz-ek-tarih.md` (onaylı). Gövde biçimi gerçek ya da fosil örneklerden; renk ve desen **TASARIM**. Düz kabuklunun ağırlığı, [4,73 m'lik ve 89 litrelik fosilden](https://pmc.ncbi.nlm.nih.gov/articles/PMC12371081/) küçültülerek hesaplandı. Süzgeçli zırhlının boyu [fosilinden](https://en.wikipedia.org/wiki/Aegirocassis). Öbür kütleler **TAHMİN**.",
+ "turler": [
+  {
+   "id": "kiyi-ahtapotu",
+   "ad": "Kıyı ahtapotu",
+   "kunye": "3 ile 6 kg, kollarıyla 1,2 m · batının kayalık kıyısı · bugünkü yeri 563 bin km²",
+   "tr": "Sular çekilince denizden çıkıp kaya havuzları arasında yürüyen ahtapot. Buzullarda daralan kıyıda karada kalmayı öğrendi: derisi kalın ve sümüksü, nemi tutar. Dört kalın ön koluyla yürür, ince arka kollarını toplar. Rengi ıslak kaya gibi, vantuzları turuncu.",
+   "en": "The shore octopus, 3-6 kg, about 1.2 m long with the arms, WALKING ACROSS WET ROCKS OUT OF THE WATER at low tide. EGG-SHAPED, FIRM body held UP off the rock, LARGE RAISED EYES with a horizontal slit pupil. EXACTLY EIGHT ARMS: the FOUR FRONT ARMS are THICK, MUSCULAR AND BENT LIKE LEGS, carrying the body on their curled tips; the FOUR BACK ARMS are thin and trail behind. A low skin web joins the bases of the arms. THICK, GLOSSY, SLIMY, PEBBLED SKIN with small fleshy bumps, MOTTLED SLATE-GREY AND MOSS-GREEN, with BRIGHT ORANGE SUCKERS in two rows and a pale blue ring around each eye. Setting: a cool rocky tidal shore with rock pools, mussels and seaweed.",
+   "degil": "NOT a cartoon octopus, NOT a squid (no fins, no pointed body), NOT a crab or spider (soft boneless arms), no more and no fewer than eight arms.",
+   "uslup": [
+    [
+     "whole body visible from nose to tail tip",
+     "whole animal visible with every arm and the whole body inside the frame"
+    ]
+   ]
+  },
+  {
+   "id": "dev-ahtapot",
+   "ad": "Dev avcı ahtapot",
+   "kunye": "250 ile 400 kg, kollarıyla 7 m · batının derin ve serin yamaçları · bugünkü yeri 973 bin km²",
+   "tr": "Omurgasızların en irisi. Gövdesinin iki yanında yüzgeç var, kolları perdeyle birleşik; avının üstüne şemsiye gibi iner. Gagası kabuğu ve kemiği kırar. Rengi koyu bordo, kollarının içi soluk.",
+   "en": "The giant hunting octopus, 250-400 kg, about 7 m long with the arms, gliding above a dark deep-sea slope, underwater. MASSIVE, LONG, BARREL-SHAPED body with ONE PAIR OF BROAD ROUNDED FINS on its sides. HUGE GOLD EYES. EXACTLY EIGHT VERY LONG, THICK ARMS joined for half their length by a DEEP SKIN WEB, spread like a HALF-OPEN UMBRELLA and trailing to the right, large suckers in one row on each arm. A HEAVY BLACK PARROT-LIKE BEAK is just visible at the centre of the web. SMOOTH SKIN, DEEP WINE-RED, with PALE ROSE inner arms, old round scars and dark bars on the web. Setting: a steep rocky underwater slope in dim blue-green light.",
+   "degil": "NOT a giant squid (eight arms only, no two long tentacles, no arrow-shaped tail), NOT a small round dumbo octopus, NOT a monster attacking a ship, no ship.",
+   "uslup": [
+    [
+     "whole body visible from nose to tail tip",
+     "whole animal visible with every arm and the whole body inside the frame"
+    ]
+   ]
+  },
+  {
+   "id": "yelkenli-ahtapot",
+   "ad": "Yelkenli ahtapot",
+   "kunye": "1 ile 2 kg, kabuğu 30 cm · ılık açık okyanus · bugünkü yeri 30.104 bin km²",
+   "tr": "Dişisi kâğıt inceliğinde beyaz bir kabuk örer, yumurtalarını içinde taşır. İki kolunun ucu geniş birer zardır, onları yelken gibi yukarı açar. Erkeği avuç içi kadardır ve kabuğu yoktur. Kabuk sedef beyazı, gövde mercan pembesi.",
+   "en": "The sail octopus, a female, 1-2 kg, floating just below the surface of the open ocean. She sits inside a PAPER-THIN, TRANSLUCENT, WHITE, SINGLE-COILED SHELL 30 cm across, FLAT FROM SIDE TO SIDE, with FINE CURVED RIBS and a DOUBLE ROW OF SMALL DARK KNOBS along its keel. Head, large silver eyes and arms come out of the wide opening on the left. EXACTLY EIGHT ARMS: TWO of them end in BROAD, ROUND, THIN MEMBRANES RAISED UPWARD LIKE TWO SAILS, coral-pink with silver veins; the other six are slender and curl forward. BODY CORAL-PINK with tiny red and silver dots. Clusters of tiny pale eggs show faintly through the shell. Setting: clear, warm, sunlit blue ocean seen from just below the surface.",
+   "degil": "NOT a chambered nautilus (thin ribbed white shell without brown stripes, eight arms with suckers), NOT a snail, NOT a jellyfish, no boat.",
+   "uslup": [
+    [
+     "whole body visible from nose to tail tip",
+     "whole animal visible with every arm and the whole body inside the frame"
+    ]
+   ]
+  },
+  {
+   "id": "duz-kabuklu",
+   "ad": "Düz kabuklu",
+   "kunye": "15 ile 25 kg, kabuğu 2,5 m · batının serin sahanlığı · bugünkü yeri 319 bin km²",
+   "tr": "Mızrak gibi düz kabuklu bir avcı. Kabuğunun içi gaz odacıklarıyla dolu, suda yatay durur. Geri geri hızlı kaçar, öne doğru sinsice süzülür. Buzullarda yeri daraldıkça kabuğu 3 m'den 2,5 m'ye kısaldı. Kabuğu krem üstüne pas rengi zikzaklı.",
+   "en": "The straight-shelled hunter, a relative of squid and nautilus, 15-25 kg, floating LEVEL above the sea floor, underwater. ONE PERFECTLY STRAIGHT, LONG, SLENDER, CONE-SHAPED SHELL, 2.5 m long, LIKE A LANCE, wide at the left end and tapering evenly to a CLOSED POINT at the right end. SMOOTH shell, CREAM, with RUST-RED ZIGZAG BANDS on the upper side and a plain pale lower side. From the wide left end comes a SOFT HEAD with TWO LARGE EYES, a leathery hood above, a short funnel below and TEN SHORT, TAPERING ARMS reaching forward. HEAD AND ARMS OLIVE-BROWN with cream spots. Setting: a cool green shelf sea over gravel and scattered boulders.",
+   "degil": "NOT a squid (hard outer shell, no fins), NOT a coiled nautilus or ammonite (the shell is completely straight), NOT a narwhal tusk, NOT a snail.",
+   "uslup": [
+    [
+     "whole body visible from nose to tail tip",
+     "whole animal visible from the arm tips to the point of the shell"
+    ]
+   ]
+  },
+  {
+   "id": "sarmal-kabuklu",
+   "ad": "Sarmal kabuklu",
+   "kunye": "200 ile 300 kg, kabuğu 1 m · ılık güney ve doğu kıyıları · bugünkü yeri 2087 bin km²",
+   "tr": "Tekerlek gibi sarılı kabuğuyla ağır ağır süzülen hayvan. Kabuğunda kalın kaburgalar ve dış kenarında küt dikenler var; dikenler kaplumbağa ısırığına karşı. Yavaş büyür, dibe yakın leş ve küçük kabuklu toplar. Kabuğu bal rengi, içi sedefli.",
+   "en": "The great coiled-shell swimmer, a relative of squid, 200-300 kg, hovering upright above a warm sea floor, underwater. ONE HUGE, FLAT-SIDED, WHEEL-LIKE COILED SHELL, ONE METRE ACROSS, with FOUR VISIBLE WHORLS all in one plane, STRONG RADIAL RIBS and a ROW OF SHORT BLUNT SPINES along the outer rim. HONEY-GOLD shell with DARK BROWN BANDS between the ribs and a RAINBOW PEARL SHEEN where the surface is worn. From the opening at the lower left comes a SMALL SOFT HEAD with TWO ROUND EYES and TEN SHORT, THIN ARMS, terracotta red. A few barnacles on the oldest whorl. Setting: a warm turquoise shelf sea over sand and low corals.",
+   "degil": "NOT a snail (flat symmetrical coil, arms and large eyes, no crawling foot), NOT a living nautilus (ribs, spines, many open whorls), NOT a fossil or stone, a living animal.",
+   "uslup": [
+    [
+     "whole body visible from nose to tail tip",
+     "whole animal visible with every arm and the whole body inside the frame"
+    ]
+   ]
+  },
+  {
+   "id": "dev-kaplumbaga",
+   "ad": "Dev deniz kaplumbağası",
+   "kunye": "1500 ile 2000 kg, 3,5 m · ılık açık denizler, iç deniz · bugünkü yeri 16.598 bin km²",
+   "tr": "Dünyam'ın en ağır sürüngeni. Sırtında sert kabuk yok; kaburgalarının üstünü kalın, sırtlı bir deri örter. Kanca gagasıyla denizanası toplar, sarmal kabukluyu kırar. Ön yüzgeçlerinin açıklığı dört metre. Sırtı koyu petrol mavisi, beneksiz; boğazı şeftali rengi.",
+   "en": "The giant sea turtle, extinct, 1500-2000 kg, about 3.5 m long, swimming in warm open sea, underwater. BROAD, FLATTENED, TEARDROP-SHAPED body covered in THICK, LEATHERY SKIN instead of a hard shell, with ONE HIGH SAW-TOOTHED RIDGE down the middle of the back and the CURVED LINES OF THE RIBS showing under the skin. VERY LARGE, LONG, NARROW HEAD with a MASSIVE, SHARPLY HOOKED BEAK. ENORMOUS WING-LIKE FRONT FLIPPERS, longer than half the body; short broad back flippers; short pointed tail. DARK PETROL-BLUE back WITHOUT SPOTS, PEACH-ORANGE THROAT AND FLIPPER UNDERSIDES, pale cream belly. Setting: sunlit, clear, warm blue ocean.",
+   "degil": "NOT a living leatherback (huge hooked beak, one ridge, no white spots), NOT a green turtle (no hard plates on the back), NOT a tortoise, NOT a plesiosaur, no jellyfish."
+  },
+  {
+   "id": "kutuk-zambagi",
+   "ad": "Kütük zambağı",
+   "kunye": "sapları 4 ile 8 m, kolonide 30 ile 200 hayvan · kuzey dışında bütün denizler · bugünkü yeri 16.324 bin km²",
+   "tr": "Çiçeğe benzer, ama hayvandır; denizyıldızının akrabası. Irmakların denize taşıdığı kütüklere yavruyken tutunur, sapıyla aşağı sarkar ve tüylü kollarıyla sudan yem süzer. Kütük batınca bütün koloni ölür. Sapları mor, kolları kehribar sarısı.",
+   "en": "The driftwood sea lily: a COLONY of animals, relatives of starfish, HANGING UPSIDE DOWN under ONE LARGE FLOATING TREE TRUNK, seen from the side underwater. The waterlogged trunk floats at the surface across the top of the picture. From its underside hang ABOUT THIRTY LONG, SLENDER, ROPE-LIKE STALKS, 4 to 8 m long, made of TINY STACKED RINGS, all bending gently to the right in the current. Each stalk ends at the bottom in ONE FEATHERY CROWN, a small cup with MANY FINE BRANCHING ARMS, OPEN LIKE AN UPSIDE-DOWN FLOWER. Young ones with short stalks sit between the old ones. STALKS DUSKY PURPLE, CROWNS AMBER-YELLOW with rust-red tips. Setting: open blue ocean with soft light from above.",
+   "degil": "NOT plants or flowers (animal arms, no leaves), NOT jellyfish, NOT seaweed, NOT growing up from the sea floor, no fish.",
+   "uslup": [
+    [
+     "fine fur, feather or scale detail",
+     "fine detail in every stalk and arm"
+    ],
+    [
+     "Exactly one adult animal, whole body visible from nose to tail tip, strict side view, facing left, filling about two thirds of the frame.",
+     "Exactly one floating trunk with its whole colony, from the trunk down to the lowest crown, strict side view, filling about four fifths of the frame."
+    ],
+    [
+     "no other animals",
+     "no other animals than the colony"
+    ]
+   ]
+  },
+  {
+   "id": "suzgecli-zirhli",
+   "ad": "Süzgeçli zırhlı",
+   "kunye": "60 ile 100 kg, 2 m · soğuk kuzey denizleri · bugünkü yeri 11.103 bin km²",
+   "tr": "Balinanın işini yapan eklem bacaklı. Ağzının önündeki iki uzantı tarak gibidir, sudaki küçük canlıları süzer. Gövdesinin iki yanında üst üste iki sıra yaprak yüzgeç dalgalanır. Başını uzun, sivri bir kalkan örter. Rengi mavi gri, kalkanı kızıl.",
+   "en": "The filter-feeding armoured swimmer, an extinct giant relative of the arthropods, 60-100 kg, 2 m long, swimming in cold open sea, underwater. LONG, FLATTENED, SEGMENTED body tapering to a short blunt tail. The head is the key feature: a VERY LONG, NARROW, POINTED HEAD SHIELD, ONE THIRD of the whole length, WITH A SMALL STALKED EYE at each side behind it. Under the head hang TWO JOINTED FRONT APPENDAGES carrying LONG COMBS OF FINE BRISTLES, spread like two rakes to strain the water. ELEVEN BODY SEGMENTS, each with TWO ROWS OF SOFT, OVERLAPPING, LEAF-LIKE SWIMMING FLAPS, one row above and one below, moving in a wave. NO LEGS AND NO CLAWS. COPPER-RED head shield with cream lines, BLUE-GREY body, translucent pale flaps with dark edges. Setting: cold grey-green sea with drifting plankton as faint dots and a pale ice edge far above.",
+   "degil": "NOT a shrimp or lobster (no legs, no claws, no fan tail), NOT a whale, NOT a trilobite, NOT a grasping hunter like Anomalocaris (comb-like bristles, long pointed shield)."
+  },
+  {
+   "id": "deniz-akrebi",
+   "ad": "Deniz akrebi",
+   "kunye": "15 ile 25 kg, 1,5 m · yalnız iç denizin kuzeyindeki ırmak ağızları · bugünkü yeri 53 bin km²",
+   "tr": "Kıskaçlı bir pusucu. İç deniz defalarca tatlı suya döndü, o buna dayandı; bütün yaşamını tatlı suda da geçirebilir. Uzun, dişli kıskaçlarıyla balık kapar, arka ayakları kürektir. Kuyruğu iğneli değil, yassı bir levhadır. Zırhı çamur kahvesi, kenarları sarı.",
+   "en": "The river-mouth sea scorpion, an extinct giant water arthropod, 15-25 kg, 1.5 m long, creeping over a muddy river-mouth bottom, underwater. LONG, LOW, FLAT, ARMOURED body: a ROUNDED-SQUARE HEAD SHIELD with TWO LARGE BEAN-SHAPED COMPOUND EYES at its front corners, then TWELVE OVERLAPPING BODY PLATES that narrow toward the back, ending in ONE FLAT, OVAL, PADDLE-LIKE TAIL PLATE with a low keel. TWO VERY LONG, SLENDER FRONT LIMBS reach forward, each ending in a LARGE PINCER WITH LONG, UNEVEN, SPIKE-LIKE TEETH. Behind them THREE PAIRS OF SHORT WALKING LEGS and ONE PAIR OF BROAD, FLAT, OAR-LIKE SWIMMING LEGS. MUD-BROWN armour with OCHRE-YELLOW edges on every plate and small dark scale marks. Setting: murky, tea-green brackish water with silt, sunken roots and reeds.",
+   "degil": "NOT a land scorpion (no curled stinging tail, flat tail plate held level), NOT a lobster or crayfish (no long antennae, no tail fan), NOT a horseshoe crab, NOT a crab."
+  }
+ ]
+}
