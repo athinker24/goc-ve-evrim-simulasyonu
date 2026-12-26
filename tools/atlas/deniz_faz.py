@@ -6,7 +6,7 @@ import os,sys,json,numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';A0=os.environ['ATLAS_REPO']+'/'
-UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)}}
+UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)}}
 OKY=float(os.environ.get('OKY','.7'));KIS_D=30.;E8=np.ones((3,3))
 H=.08;lon=np.arange(-52,54,H);lat=np.arange(74,-9,-H);LO,LA=np.meshgrid(lon,lat);sh=LO.shape
 kx=H*111.19*np.cos(np.radians(LA));ky=H*111.19;A=kx*ky/1e3   # bin km2

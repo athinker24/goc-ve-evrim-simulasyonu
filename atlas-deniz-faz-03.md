@@ -1,6 +1,6 @@
 # Atlas Deniz Fazı 3: kıstağın son suyu
 
-**3,34 → 3,01 MYÖ. Durum: TASLAK, sahibin onayını bekliyor.** Türler Deniz Fazı 2'nin sonundaki yerlerinden başlar.
+**3,34 → 3,01 MYÖ. Durum: onaylandı (26 Aralık).** Türler Deniz Fazı 2'nin sonundaki yerlerinden başlar.
 
 ## Durum
 
@@ -21,7 +21,7 @@ Kıstak kara sayıldı, bir yakadaki hayvanlar silindi, kalanlar 9 iklim çevrim
 
 Süzgeçli balinanın iç denizdeki topluluğu yazın 454 ile 548 bin km² tutuyor. Güney ağzı kışın bile kışlak sınırının (24 °C) üstünde. Yunusun güney ağzı yolu Faz 2'de açıldı.
 
-**İleriye bakış.** İç deniz okyanustan ilk kez 2,60 MYÖ'de kopar ve onaylı varsayıma göre tatlılaşır. Balina o âna kadar yaklaşık 400 bin yıl yalnız kalır. Tür sınırı 25 bin nesil: nesli 16 yıldan kısaysa ayrı tür olur, uzunsa olmaz. Küçük süzgeçli balinanın nesil süresini bilmiyorum; Faz 5'te karar ister.
+**İleriye bakış.** İç deniz okyanustan ilk kez 2,60 MYÖ'de kopar ve onaylı varsayıma göre tatlılaşır. Balina o âna kadar yaklaşık 400 bin yıl yalnız kalır. Tür sınırı 25 bin nesil: nesli 16 yıldan kısaysa ayrı tür olur, uzunsa olmaz. Nesil süresi Faz 4 belgesinde.
 
 ## Olay 2: deniz tembel hayvanı ağırlaşıyor
 
