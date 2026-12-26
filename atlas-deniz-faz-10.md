@@ -69,7 +69,7 @@ Balık grupları, uygun su: hamsi ve sardalya 257 / 1331, ringa ve morina 491 / 
 ## Sahibin kararları (bekliyor)
 
 1. Acı su balinası tam tatlı suya da dayansın mı? Öneri: dayansın. Lehte: 1,7 milyon yılda 47 kopuş yaşadı, her biri bir öncekinden biraz daha tatlıydı. Aleyhte: gerçek süzgeçli balinalar tatlı suya alışık değil; 2007'de bir ırmağa giren kambur balina ile yavrusunun sağlığı [birkaç haftada bozuldu](https://cascadiaresearch.org/wp-content/uploads/2015/12/Gulland-2008.pdf). Tatlı suda yaşayan süzgeçli balina kaynağı bulunamadı. Besini tatlı su kabukluları ve ırmağa giren balıklar olur (**VARSAYIM**). Dayanmazsa 0,85 MYÖ'de söner.
-2. İç denizin yunusu ayrı alt tür olsun mu? Öneri: olsun, küçülsün ve bulanık suda yankıyla avlansın. Irmak yunusları da [sığ iç denizler çekilirken](https://pmc.ncbi.nlm.nih.gov/articles/PMC17202) içeride kalan deniz yunuslarından türemiş sayılıyor.
+2. İç denizin yunusu ayrı alt tür olsun mu? Öneri: olsun, küçülsün ve bulanık suda yankıyla avlansın. Irmak yunusları da [sığ iç denizler çekilirken](https://pmc.ncbi.nlm.nih.gov/articles/PMC1088639) içeride kalan deniz yunuslarından türemiş sayılıyor.
 
 ## Deniz Fazı 11 için izleme listesi
 
