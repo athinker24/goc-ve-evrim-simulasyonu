@@ -1,18 +1,18 @@
 # Atlas Deniz Fazı 11: en alçak deniz
 
-**0,70 → 0,37 MYÖ. Durum: TASLAK, bir karar sahibin onayını bekliyor.** Türler Deniz Fazı 10'un sonundaki yerlerinden başlar.
+**0,70 → 0,37 MYÖ. Durum: onaylandı (26 Aralık).** Türler Deniz Fazı 10'un sonundaki yerlerinden başlar.
 
 ## Durum
 
 Ilık uç 0 °C ve +6 m, serin uç −6,0 °C ve −119 m. 200 m'den sığ deniz ılıkta 7,6, serinde 2,0; 20 m'den sığ olan 1,0 ve 0,4 milyon km². İç deniz dört kez kopuyor: 14, 64, 67 ve 49 bin yıl, sonunda tatlı su. Yeni tür yok.
 
-## Olay 1: kıyı ayısı tükenme sınırında
+## Olay 1: kıyı ayısı dalmayı öğreniyor
 
-Serin uçta 35'ten 20 bin km²'ye indi, kabaca 690 hayvan. Bu düzey fazda üç kez (−109, −119, −101 m) yaklaşılıyor. Uygun kıyı var ama ince bir şerit: deniz tabanı hızla derinleşiyor. Daha derine dalabilseydi (`deniz_dalis.py`):
+Eski dalışıyla serin uçta 35'ten 20 bin km²'ye inerdi, kabaca 690 hayvan. Bu düzey fazda üç kez (−109, −119, −101 m) yaklaşılıyor. Uygun kıyı var ama ince bir şerit: deniz tabanı hızla derinleşiyor. Daha derine dalabilseydi (`deniz_dalis.py`):
 
 | Dalış sınırı | Buzulda bin km² | Hayvan | Sıcakta bin km² |
 |---|---|---|---|
-| 20 m (şimdi) | 20 | 690 | 67 |
+| 20 m (eski) | 20 | 690 | 67 |
 | 30 m | 29 | 990 | 250 |
 | 40 m | 37 | 1260 | 389 |
 
@@ -48,7 +48,7 @@ Dolu yer, bin km².
 | Batı balinası | 161 | 764 |
 | Doğu balinası | 47 | 97 |
 | Acı su balinası | 456 | 735 |
-| Kıyı ayısı (20 m dalışla) | 20 | 67 |
+| Kıyı ayısı (40 m dalışla) | 37 | 389 |
 | Desmostylus | 23 | 368 |
 | Uzun boyunlu fok | 74 | 325 |
 | Deniz tembel hayvanı | 15 | 124 |
@@ -61,9 +61,9 @@ Dolu yer, bin km².
 
 Balık grupları, uygun su: hamsi ve sardalya 238 / 1331, ringa ve morina 456 / 1617, orkinos 20.223 / 31.418, ırmağa giren balıklar 284 / 361.
 
-## Sahibin kararı (bekliyor)
+## Sahibin kararı (26 Aralık)
 
-1. Kıyı ayısı: öneri, 40 m'ye dalmayı öğrensin ve yaşasın. Midyeyle beslenen başka bir memeli, su samuru, [en derin avlanışlarında ortalama 61, en çok 100 m'ye](https://pubs.usgs.gov/publication/1013530) iniyor. Yönü hesaptan çıkmaz, tasarım kararıdır. Yan etkisi: sıcak dönemde yeri altı kata yakın büyür. Dalmazsa bu fazda söner.
+1. Kıyı ayısı: 40 m'ye dalmayı öğrenir ve yaşar. Midyeyle beslenen başka bir memeli, su samuru, [en derin avlanışlarında ortalama 61, en çok 100 m'ye](https://pubs.usgs.gov/publication/1013530) iniyor. Yönü hesaptan çıkmaz, tasarım kararıdır. Yan etkisi: sıcak dönemde yeri altı kata yakın büyür.
 
 ## Deniz Fazı 12 için izleme listesi
 

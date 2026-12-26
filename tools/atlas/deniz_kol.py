@@ -3,7 +3,7 @@ Bir kol silinir, öbürü 9 çevrim yayılır; silinen yakada tuttuğu alan yaz�
 import sys
 faz=sys.argv[1];sys.argv=['x'];exec(open(__file__.replace('kol.py','faz.py')).read().split('if __name__')[0])
 z=np.load(S+f'deniz_f{faz}.npz');KAT=float(os.environ.get('KAT','1'));DO=LO>18;BA=(LO<-20)&(LA<56)&~z['ici']&~z['ic']
-fz=int(faz);O={u:{x:z[f'{u}_{x}'] for x in('deniz','d','k','s','yuk','agiz','tat')}|{'kiyi':nd.distance_transform_edt(z[u+'_deniz'])*8} for u in('ilik','serin')}
+fz=int(faz);fz>=11 and (DAR.update(kolponomos=40),DPAY.update(kolponomos=.2));O={u:{x:z[f'{u}_{x}'] for x in('deniz','d','k','s','yuk','agiz','tat')}|{'kiyi':nd.distance_transform_edt(z[u+'_deniz'])*8} for u in('ilik','serin')}
 AR=[x for x in(-20,-44,-70,-95) if x>UC[fz]['serin'][1]+5] if fz>=5 else []      # kıyı adım adım çekilir (deniz_faz.ara)
 M_={u:{q[8 if u=='serin' else 7:]:z[q] for q in z.files if q.startswith(u+'|u|')} for u in('ilik','serin')}
 for x in AR:O[x]=ara(fz,O,z['ici'],x);M_[x]=turler(O[x],fz)

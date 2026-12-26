@@ -6,7 +6,7 @@ import os,sys,json,numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';A0=os.environ['ATLAS_REPO']+'/'
-UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)},6:{'ilik':(2.5,6),'serin':(-0.5,-53)},7:{'ilik':(2.0,5),'serin':(-1.0,-55)},8:{'ilik':(1.5,5),'serin':(-1.5,-58)},9:{'ilik':(0.0,5),'serin':(-3.0,-59)},10:{'ilik':(0.0,6),'serin':(-5.0,-95)},11:{'ilik':(0.0,6),'serin':(-6.0,-119)}}
+UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)},6:{'ilik':(2.5,6),'serin':(-0.5,-53)},7:{'ilik':(2.0,5),'serin':(-1.0,-55)},8:{'ilik':(1.5,5),'serin':(-1.5,-58)},9:{'ilik':(0.0,5),'serin':(-3.0,-59)},10:{'ilik':(0.0,6),'serin':(-5.0,-95)},11:{'ilik':(0.0,6),'serin':(-6.0,-119)},12:{'ilik':(0.0,0),'serin':(-6.0,-119)}}   # Faz 12: ilik = bugün, atlasın kendisi; serin uç Faz 11'inki
 GOC={'suzgecli-balina':'suzgecli-kis','ic-balina':'ic-kis'}      # kışlağına göçenler; ic-balina Faz 5'te ayrılan acı su türü
 TATLI={'dev-mersin','uzun-burunlu-yunus','deniz-inegi','B-gocer','ic-balina','ic-kis'}|set(os.environ.get('TUZ','').split())      # TUZ: sınama için ek tür; tatlılaşan iç denizde kalabilenler (tasarım değeri)
 OKY=float(os.environ.get('OKY','.7'));KIS_D=30.;E8=np.ones((3,3))
@@ -44,7 +44,7 @@ def agiz_kaydir(deniz):
     """ağzı en yakın denize taşır (deniz çekilince ırmak açılan tabanda uzar); 500 km'den uzaksa atar"""
     u,ix=nd.distance_transform_edt(~deniz,return_indices=True);q=agizlar()&(u*ky<500);m=np.zeros(sh,bool);m[ix[0][q],ix[1][q]]=1;return m
 def ortam(faz,uc,kistak):
-    dT,sl=UC[faz][uc];z=np.load(S+f'f{faz}_{uc}/ortam.npz');kn=(z['lat'],z['lon'])
+    dT,sl=UC[faz][uc];z=np.load(S+{(12,'ilik'):'f12_bugun',(12,'serin'):'f11_serin'}.get((faz,uc),f'f{faz}_{uc}')+'/ortam.npz');kn=(z['lat'],z['lon'])
     d0=taban();icr=(np.abs(LO)<43.3)&(LA<64.8)&(LA>-2.1);kara=np.where(icr,cek(z['kara'],kn,0)>.5,d0<=0);gol=icr&(cek(z['gol'],kn,0)>.5);Z=np.where(icr,cek(z['Z'],kn),0)
     deniz=~kara&~gol&((d0<=0)|(d0+sl>0));d=np.where(d0>0,d0+sl,np.maximum(sl-Z,1));d=np.where(deniz,np.maximum(d,1),0)
     if not kistak:deniz&=~(KIS&(d0<=0))
@@ -59,7 +59,7 @@ def ortam(faz,uc,kistak):
         print('iç deniz -45 m:',round(A[y].sum()),'okyanusla alçalsa',round(A[tat].sum()));tat=y;deniz=deniz|y;d=np.where(y,np.where(d0>0,d0-45,np.maximum(-45-cek(q['Z'],kq),1)),d)
     k,s=cek(sst.min(0),dg)+OKY*dT,cek(sst.max(0),dg)+OKY*dT
     k,s=np.maximum(k,-1.9),np.maximum(s,-1.9)   # deniz suyu donma noktasının altına inmez
-    i=np.load(S+f'ik_c{faz}_{uc}.npz');kn=(i['lat'],i['lon'])              # kıyıdan açığa Ekman taşınımı, m2/s
+    i=np.load(S+f'ik_c{min(faz,11)}_{uc}.npz');kn=(i['lat'],i['lon'])              # kıyıdan açığa Ekman taşınımı, m2/s
     uz=nd.gaussian_filter((~deniz).astype(np.float32),5);gy,gx=np.gradient(uz);n=np.hypot(gx,gy)+1e-9;f=1.4584e-4*np.sin(np.radians(LA));ac=np.abs(LA)>5
     U=np.zeros(sh,np.float32)
     for m in range(12):
@@ -67,16 +67,16 @@ def ortam(faz,uc,kistak):
         U+=np.where(ac,(t*v*(-gx/n)+-t*u*(gy/n))/(1025*np.where(ac,f,1)),0)/12
     ky_=nd.distance_transform_edt(deniz)*8
     return dict(deniz=deniz,d=d,k=k,s=s,kiyi=ky_,U=np.where(deniz&(ky_<150),U,0),yuk=deniz&(ky_<150)&(U>.6),tat=tat,agiz=yakin(agiz_kaydir(deniz),150,deniz))
-DAR={'kolponomos':20,'desmostylus':30,'deniz-inegi':20,'deniz-tembeli':35};DARP=float(os.environ.get('DARP','.1'))
+DAR={'kolponomos':20,'desmostylus':30,'deniz-inegi':20,'deniz-tembeli':35};DARP=float(os.environ.get('DARP','.1'));DPAY={}   # DPAY: şerit payı farklı olan tür
 def alan(t,u,m):
     """bin km2; dik kıyıda kareden dar sığ şerit, karenin DARP payı sayılır"""
-    return float((A*np.where((t in DAR)&(O[u]['d']>DAR.get(t,0)),DARP,1))[m].sum())
+    return float((A*np.where((t in DAR)&(O[u]['d']>DAR.get(t,0)),DPAY.get(t,DARP),1))[m].sum())
 def turler(o,faz=1):
     dn,d,k,s,c=(o[x] for x in('deniz','d','k','s','kiyi'));p=lambda a,x,y:(a>=x)&(a<=y)
     sig=lambda l:(d<=l)|(c<=9)                                    # sığ şerit her kıyıda var, kareden dar olsa da
     yk=yakin(o['yuk'],150,dn);ag=o['agiz']
     M={
-     'avci-mors':dn&(d<=200)&p(k,-3,10)&(s<=16),'kolponomos':dn&sig(20)&p(k,1,14),
+     'avci-mors':dn&(d<=200)&p(k,-3,10)&(s<=16),'kolponomos':dn&sig(DAR['kolponomos'])&p(k,1,14),
      'desmostylus':dn&sig(30)&p(k,4,17),'suzgecli-balina':dn&(d<=200)&p(k,0,15)&(s<=20),
      'uzun-boyunlu-fok':yk&(d<=200)&p(k,12,28),'deniz-tembeli':yk&sig(20 if faz<3 else 35)&(k>=17),
      'deniz-inegi':dn&sig(20)&(k>=18)&(s<=36),'mors-disli-yunus':dn&(d<=60)&(k>=16)&(s<=33),
@@ -105,7 +105,8 @@ def bol(o,kistak):
     dn[(LA>8.2)&(LA<10.6)&(LO>3.5)&(LO<10.5)]=0;L,_=nd.label(dn);ic=L==L[nokta(-1.2,31.4)]
     return ic
 if __name__=='__main__':
-    faz=int(sys.argv[1]);kis=faz<=3 and 'kapali' not in sys.argv;O={u:ortam(faz,u,kis) for u in('ilik','serin')};T={u:turler(O[u],faz) for u in O};ic=O['serin']['tat'] if O['serin']['tat'].any() else bol(O['serin'],kis);ici=bol(O['ilik'],kis);R={}
+    faz=int(sys.argv[1]);faz>=11 and (DAR.update(kolponomos=40),DPAY.update(kolponomos=.2))   # kıyı ayısı 40 m'ye dalar (sahibin kararı)
+    kis=faz<=3 and 'kapali' not in sys.argv;O={u:ortam(faz,u,kis) for u in('ilik','serin')};T={u:turler(O[u],faz) for u in O};ic=O['serin']['tat'] if O['serin']['tat'].any() else bol(O['serin'],kis);ici=bol(O['ilik'],kis);R={}
     for u,o in O.items():
         q=o['deniz'];print(u,'deniz',round(A[q].sum()),'sığ (<200 m)',round(A[q&(o['d']<=200)].sum()),'<=20 m',round(A[q&(o['d']<=20)].sum()),'yükselen',round(A[o['yuk']].sum()),'ic deniz',round(A[{'serin':ic,'ilik':ici}[u]].sum()),'kıstak bağlı',nd.label(q)[0][nokta(-28.5,31)]>0,'ağız',nd.label(o['agiz'],E8)[1])
         for ad,m in(('batı koyu',(LO>-37)&(LO<-31)&(LA>30)&(LA<33)),('kıstak',KIS),('kıstağın doğusu',(LO>-26)&(LO<-20)&(LA>25)&(LA<31)),('güney ağzı',(LA>9)&(LA<14)&(LO>0)&(LO<7)),('iç kuzey',(LO>-15)&(LO<0)&(LA>38)&(LA<42)),('güneybatı kıyısı',(LO>-43)&(LO<-36)&(LA>5)&(LA<20)),('batı 50K',(LO<-38)&(LA>49)&(LA<51))):
