@@ -6,7 +6,7 @@ import os,sys,json,numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';A0=os.environ['ATLAS_REPO']+'/'
-UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)},6:{'ilik':(2.5,6),'serin':(-0.5,-53)},7:{'ilik':(2.0,5),'serin':(-1.0,-55)},8:{'ilik':(1.5,5),'serin':(-1.5,-58)}}
+UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)},6:{'ilik':(2.5,6),'serin':(-0.5,-53)},7:{'ilik':(2.0,5),'serin':(-1.0,-55)},8:{'ilik':(1.5,5),'serin':(-1.5,-58)},9:{'ilik':(0.0,5),'serin':(-3.0,-59)}}
 GOC={'suzgecli-balina':'suzgecli-kis','ic-balina':'ic-kis'}      # kışlağına göçenler; ic-balina Faz 5'te ayrılan acı su türü
 TATLI={'dev-mersin','uzun-burunlu-yunus','deniz-inegi','B-gocer','ic-balina','ic-kis'}|set(os.environ.get('TUZ','').split())      # TUZ: sınama için ek tür; tatlılaşan iç denizde kalabilenler (tasarım değeri)
 OKY=float(os.environ.get('OKY','.7'));KIS_D=30.;E8=np.ones((3,3))
@@ -53,6 +53,7 @@ def ortam(faz,uc,kistak):
     if sl<-45:tat=L==L[nokta(-1.2,31.4)];assert not tat[nokta(33,8)]   # okyanustan kopan iç deniz
     deniz=(L==L[nokta(33,8)])|tat
     k,s=cek(sst.min(0),dg)+OKY*dT,cek(sst.max(0),dg)+OKY*dT
+    k,s=np.maximum(k,-1.9),np.maximum(s,-1.9)   # deniz suyu donma noktasının altına inmez
     i=np.load(S+f'ik_c{faz}_{uc}.npz');kn=(i['lat'],i['lon'])              # kıyıdan açığa Ekman taşınımı, m2/s
     uz=nd.gaussian_filter((~deniz).astype(np.float32),5);gy,gx=np.gradient(uz);n=np.hypot(gx,gy)+1e-9;f=1.4584e-4*np.sin(np.radians(LA));ac=np.abs(LA)>5
     U=np.zeros(sh,np.float32)

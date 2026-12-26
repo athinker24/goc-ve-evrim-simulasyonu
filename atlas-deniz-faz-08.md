@@ -1,6 +1,6 @@
 # Atlas Deniz Fazı 8: sessiz dönem
 
-**1,69 → 1,36 MYÖ. Durum: TASLAK, onay bekliyor; ayrı karar yok.** Türler Deniz Fazı 7'nin sonundaki yerlerinden başlar.
+**1,69 → 1,36 MYÖ. Durum: onaylandı (26 Aralık).** Türler Deniz Fazı 7'nin sonundaki yerlerinden başlar.
 
 ## Durum
 
