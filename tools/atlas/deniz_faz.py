@@ -6,7 +6,7 @@ import os,sys,json,numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';A0=os.environ['ATLAS_REPO']+'/'
-UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)},6:{'ilik':(2.5,6),'serin':(-0.5,-53)},7:{'ilik':(2.0,5),'serin':(-1.0,-55)}}
+UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)},6:{'ilik':(2.5,6),'serin':(-0.5,-53)},7:{'ilik':(2.0,5),'serin':(-1.0,-55)},8:{'ilik':(1.5,5),'serin':(-1.5,-58)}}
 GOC={'suzgecli-balina':'suzgecli-kis','ic-balina':'ic-kis'}      # kışlağına göçenler; ic-balina Faz 5'te ayrılan acı su türü
 TATLI={'dev-mersin','uzun-burunlu-yunus','deniz-inegi','B-gocer','ic-balina','ic-kis'}|set(os.environ.get('TUZ','').split())      # TUZ: sınama için ek tür; tatlılaşan iç denizde kalabilenler (tasarım değeri)
 OKY=float(os.environ.get('OKY','.7'));KIS_D=30.;E8=np.ones((3,3))

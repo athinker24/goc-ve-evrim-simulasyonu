@@ -1,6 +1,6 @@
 # Atlas Deniz Fazı 7: tek balinadan üç tür
 
-**2,02 → 1,69 MYÖ. Durum: TASLAK, bir karar sahibin onayını bekliyor.** Türler Deniz Fazı 6'nın sonundaki yerlerinden başlar.
+**2,02 → 1,69 MYÖ. Durum: onaylandı (26 Aralık).** Türler Deniz Fazı 6'nın sonundaki yerlerinden başlar.
 
 ## Durum
 
@@ -52,9 +52,9 @@ Dolu yer, bin km².
 
 Balık grupları, uygun su: hamsi ve sardalya 304 / 1244, ringa ve morina 604 / 1276, orkinos 29.000 / 32.216, ırmağa giren balıklar 229 / 323. Yok oluş yok; dev köpekbalığının yavru sahası 5,9 / 0,7 milyon km².
 
-## Sahibin kararı (bekliyor)
+## Sahibin kararı (26 Aralık)
 
-1. Doğu balinası: öneri, yaşasın ve ayrı tür olsun. Ringa sürüsü avlamaya uzmanlaşsın; batıdaki kabukluyla beslenmeyi sürdürsün. Uzmanlaşma yönü tasarım kararıdır.
+1. Doğu balinası: yaşar ve ayrı tür olur. Ringa sürüsü avlamaya uzmanlaşır; batıdaki kabukluyla beslenmeyi sürdürür. Uzmanlaşma yönü tasarım kararıdır.
 
 ## Deniz Fazı 8 için izleme listesi
 
