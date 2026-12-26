@@ -6,7 +6,7 @@ import os,sys,json,numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';A0=os.environ['ATLAS_REPO']+'/'
-UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)},6:{'ilik':(2.5,6),'serin':(-0.5,-53)},7:{'ilik':(2.0,5),'serin':(-1.0,-55)},8:{'ilik':(1.5,5),'serin':(-1.5,-58)},9:{'ilik':(0.0,5),'serin':(-3.0,-59)},10:{'ilik':(0.0,6),'serin':(-5.0,-95)}}
+UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)},6:{'ilik':(2.5,6),'serin':(-0.5,-53)},7:{'ilik':(2.0,5),'serin':(-1.0,-55)},8:{'ilik':(1.5,5),'serin':(-1.5,-58)},9:{'ilik':(0.0,5),'serin':(-3.0,-59)},10:{'ilik':(0.0,6),'serin':(-5.0,-95)},11:{'ilik':(0.0,6),'serin':(-6.0,-119)}}
 GOC={'suzgecli-balina':'suzgecli-kis','ic-balina':'ic-kis'}      # kışlağına göçenler; ic-balina Faz 5'te ayrılan acı su türü
 TATLI={'dev-mersin','uzun-burunlu-yunus','deniz-inegi','B-gocer','ic-balina','ic-kis'}|set(os.environ.get('TUZ','').split())      # TUZ: sınama için ek tür; tatlılaşan iç denizde kalabilenler (tasarım değeri)
 OKY=float(os.environ.get('OKY','.7'));KIS_D=30.;E8=np.ones((3,3))
@@ -92,6 +92,13 @@ BT,GB,IC,OK=(-52,-30,40,66),(-46,-28,-3,28),(-24,16,14,44),(-52,54,-9,40)
 BAS={'avci-mors':(BT,300),'kolponomos':(BT,100),'desmostylus':(BT,150),'suzgecli-balina':(BT,600),'uzun-boyunlu-fok':(GB,300),
  'deniz-tembeli':(GB,75),'deniz-inegi':((14,40,-3,40),300),'mors-disli-yunus':(GB,150),'uzun-burunlu-yunus':(IC,300),'dev-mersin':(IC,300),
  'disli-avci-balina':(OK,2000),'dev-kopekbaligi':(OK,2000),'B-hamsi':(GB,600),'B-ringa':(BT,600),'B-orkinos':(OK,2000),'B-gocer':(IC,300),'ic-balina':(IC,600)}
+def ara(faz,O,ici,sl):
+    """İki uç arasında bir düzey: kıyı bir anda değil adım adım çekilir, kıyı hayvanı onunla kayar"""
+    a,b=O['ilik'],O['serin'];s0,s1=UC[faz]['ilik'][1],UC[faz]['serin'][1];w=(s0-sl)/(s0-s1);d=a['d']+sl-s0;dn=a['deniz']&(d>0);tat=np.zeros(sh,bool)
+    if sl<-45:tat=b['tat'];dn=dn&~ici|tat;d=np.where(tat,b['d'],d)
+    dn=dn|(b['deniz']&~b['tat']);L,_=nd.label(dn);dn=(L==L[nokta(33,8)])|tat|(L==L[nokta(-1.2,31.4)])   # çekilirken geride kalan su birikintileri deniz değil
+    d=np.where(dn,np.maximum(d,1),0);ky_=nd.distance_transform_edt(dn)*8
+    return dict(deniz=dn,d=d,k=a['k']+w*(b['k']-a['k']),s=a['s']+w*(b['s']-a['s']),kiyi=ky_,yuk=dn&(ky_<150)&(a['yuk']|b['yuk']),tat=tat,agiz=yakin(agiz_kaydir(dn),150,dn))
 def bol(o,kistak):
     """yöre: 1 batı/dış okyanus, 2 iç deniz (güney ağzının kuzeyi, kıstağın doğusu), 3 kuzey ve doğu"""
     dn=o['deniz'].copy();dn[KIS]=0
@@ -106,10 +113,14 @@ if __name__=='__main__':
     ON=None if faz==1 else np.load(S+f'deniz_f{faz-1}.npz')
     if faz==6:ON=dict(ON);ON['ilik|ic-balina']=(q:=np.load(S+'deniz_f5.7.npz'))['ilik|suzgecli-balina']&q['ici']   # Faz 5'in balina sınamasından
     if faz<6:BAS.pop('ic-balina',None)
+    AR=[x for x in(-20,-44,-70,-95) if x>UC[faz]['serin'][1]+5] if faz>=5 and not os.environ.get('ARASIZ') else []
+    for x in AR:O[x]=ara(faz,O,ici,x);T[x]=turler(O[x],faz)
+    TUM=[*AR,'serin',*AR[::-1],'ilik']
     for t,(kt,km) in ((t,v) for t,v in BAS.items() if t in os.environ.get('TUR',' '.join(BAS)).split()):   # TUR: yalnız bu türler (sınama)
         g=None if ON is None else ON['ilik|'+t];bas=None if g is None else alan(t,'ilik',g)
-        for i in range(18):                                       # 9 iklim çevrimi, serin ve ılık uç sırayla
-            u=('serin','ilik')[i%2];m=T[u][t];L,n=nd.label(m,E8)
+        son=None
+        for i in range(9*len(TUM)):                               # 9 iklim çevrimi: ara düzeylerden serin uca iniş ve dönüş; yer değişmez olunca durur
+            u=TUM[i%len(TUM)];m=T[u][t];L,n=nd.label(m,E8)
             if g is None:
                 if not n:break
                 kp=nd.sum(A*((LO>kt[0])&(LO<kt[1])&(LA>kt[2])&(LA<kt[3])),L,range(1,n+1));g=L==1+int(np.argmax(kp));bas=alan(t,u,g)
@@ -121,8 +132,13 @@ if __name__=='__main__':
                     k=np.unique(L[yakin(w,600,dz)&m]);g|=np.isin(L,k[k>0])
             if t=='kolponomos' and faz>=5:g=g&(LO<18)                # doğu kolu Faz 5'te söndü (sahibin kararı)
             R[t,u]=g
+            if u=='ilik':
+                if son is not None and (son==g).all():break
+                son=g
         if g is None:print(t,'YER YOK');continue
         f=lambda u,x:round(alan(t,u,R[t,u]&x));print('%-20s bas %6d | uygun serin %6d ılık %6d | dolu serin %6d (iç deniz %5d) ılık %6d (iç %5d)'%(t,bas,alan(t,'serin',T['serin'][t]),alan(t,'ilik',T['ilik'][t]),f('serin',True),f('serin',ic),f('ilik',True),f('ilik',ici)))
+    for x in AR:del O[x],T[x]
+    R={k:v for k,v in R.items() if k[1] in O}
     if faz>1:
         for ks,u in((ks,u) for ks in GOC.values() for u in O if (ks,u) in R and ('dev-kopekbaligi',u) in R):
             w=R[ks,u];x=O[u];i={'serin':ic,'ilik':ici}[u];print(u,ks,'kışlak',round(A[w].sum()),'iç denizde',round(A[w&i].sum()),*(f'{t} ile ortak {A[w&R[t,u]].sum():.0f}' for t in('disli-avci-balina','dev-kopekbaligi','uzun-burunlu-yunus')))
@@ -132,5 +148,5 @@ if __name__=='__main__':
     for u in O:
         m=O[u]['deniz']&~O[u]['tat']&(O[u]['d']<=200)&(O[u]['k']>=12);print(u,'köpekbalığının ılık sığ yavru sahası',round(A[m].sum()),'iç denizde',round(A[m&(ic if u=='serin' else ici)].sum()))
     for t in('deniz-tembeli','kolponomos'):
-        a,b=R[t,'serin'],R[t,'ilik'];q=nd.distance_transform_edt(~a)*ky;print(t,'ılık uçtaki yerin serin uçtakine uzaklığı km: ortanca %.0f en çok %.0f'%(np.median(q[b]),q[b].max()))
+        a,b=R[t,'serin'],R[t,'ilik'];q=nd.distance_transform_edt(~a)*ky;b.any() and print(t,'ılık uçtaki yerin serin uçtakine uzaklığı km: ortanca %.0f en çok %.0f'%(np.median(q[b]) if b.any() else 0,q[b].max() if b.any() else 0))
     np.savez_compressed(S+f'deniz_f{faz}{"" if kis or faz>3 else "_kapali"}{os.environ.get("OKY","")}.npz',**{f'{u}|{t}':g for (t,u),g in R.items()},**{f'{u}|u|{t}':m for u in T for t,m in T[u].items()},**{f'{u}_{x}':O[u][x] for u in O for x in('deniz','d','k','s','yuk','agiz','tat')},ic=ic,ici=ici)
