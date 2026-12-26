@@ -1,6 +1,6 @@
 # Atlas Deniz Fazı 2: balina kıstaktan içeri
 
-**3,67 → 3,34 MYÖ. Durum: TASLAK, iki karar sahibin onayını bekliyor.** Türler Deniz Fazı 1'in sonundaki yerlerinden başlar.
+**3,67 → 3,34 MYÖ. Durum: onaylandı (26 Aralık).** Türler Deniz Fazı 1'in sonundaki yerlerinden başlar.
 
 ## Durum
 
@@ -9,7 +9,7 @@ Kıstak hâlâ su, güney ağzı açık. Ilık uç +4,0 °C ve +16 m, serin uç 
 ## Faz 1'in izleme listesi
 
 1. **Kıyıyla birlikte kayma:** deniz tembel hayvanının iki uçtaki yerleri arasında ortanca 13, en çok 119 km var; kıyı ayısında 139 ve 606 km. Bir uçtan öbürüne binlerce yılda geçildiği için ikisi de kayabilir.
-2. **Güney ağzı:** yunusa hâlâ fazla sıcak.
+2. **Güney ağzı:** serin uçta yunusa açıldı. İlk yazımda "hâlâ fazla sıcak" deniyordu, sınanmamıştı; Faz 3'te `deniz_kopma.py 2` ile düzeltildi.
 3. **İki dev avcının avı:** Olay 3.
 
 ## Olay 1: küçük süzgeçli balina iç denize yerleşir
@@ -54,15 +54,15 @@ Balık grupları, uygun su: hamsi ve sardalya 1095 / 995, ringa ve morina 1137 /
 
 Yok oluş ve yeni tür yok.
 
-## Sahibin kararları (bekliyor)
+## Sahibin kararları (26 Aralık)
 
-1. Deniz ineği ile deniz tembel hayvanı: öneri, ikisi de kalsın. İnek sığda yaprak otlar; tembel hayvan pençesiyle kök söker, daha derine ve dalgalı kayalığa çekilir. Dayanak: Thalassocnus'un ön ayağı [kök sökmeye uygun](https://hal.sorbonne-universite.fr/hal-01331193/document), birlikte yaşayan deniz inekleri de çayırı [kök boyuna göre paylaşmış](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3272043/) görünüyor. İkisinin birbiriyle paylaşımına dair kaynak bulunamadı. Bu fazda yalnız davranış, beden değişimi Faz 3'te.
-2. Dişli avcı balina: öneri, temel besini orkinos ve kalamar olsun, balina ile yunus yan av kalsın.
+1. Deniz ineği ile deniz tembel hayvanı: ikisi de kalır. İnek sığda yaprak otlar; tembel hayvan pençesiyle kök söker, daha derine ve dalgalı kayalığa çekilir. Dayanak: Thalassocnus'un ön ayağı [kök sökmeye uygun](https://hal.sorbonne-universite.fr/hal-01331193/document), birlikte yaşayan deniz inekleri de çayırı [kök boyuna göre paylaşmış](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3272043/) görünüyor. İkisinin birbiriyle paylaşımına dair kaynak bulunamadı. Bu fazda yalnız davranış, beden değişimi Faz 3'te.
+2. Dişli avcı balina: temel besini orkinos ve kalamar, balina ile yunus yan av.
 
 ## Deniz Fazı 3 için izleme listesi
 
 1. Kıstak kapanmadan önce iç denizdeki süzgeçli balina kalıcı mı?
 2. Tembel hayvana ineğin olmadığı ne kadar derinlik kalıyor?
-3. Güney ağzı yunus için ne zaman serinliyor?
+3. Kıstak kapanınca hangi hayvanlar ikiye bölünür?
 
 Yeniden üretim: `tools/atlas/deniz_faz.py 2` (önce `1`; sınama: `kapali`, `OKY`, `TUR`), sonra `deniz_ciz2.py`.
