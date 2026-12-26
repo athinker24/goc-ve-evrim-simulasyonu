@@ -1,6 +1,6 @@
 {
  "baslik": "denizin öbür hayvanları",
- "giris": "**Durum: TASLAK, dokuz tarif resim bekliyor.** Tarihleri `atlas-deniz-ek-tarih.md` (onaylı). Gövde biçimi gerçek ya da fosil örneklerden; renk ve desen **TASARIM**. Düz kabuklunun ağırlığı, [4,73 m'lik ve 89 litrelik fosilden](https://pmc.ncbi.nlm.nih.gov/articles/PMC12371081/) küçültülerek hesaplandı. Süzgeçli zırhlının boyu [fosilinden](https://en.wikipedia.org/wiki/Aegirocassis). Öbür kütleler **TAHMİN**.",
+ "giris": "**Durum: dokuz resmin sekizi tamam. Dev deniz kaplumbağası geçici:** sert kabuklu çıktı, tarifi baştan yazıldı. Yelkenli ahtapotun resminden fazla olan dokuzuncu kol silindi. Tarihleri `atlas-deniz-ek-tarih.md` (onaylı). Gövde biçimi gerçek ya da fosil örneklerden; renk ve desen **TASARIM**. Düz kabuklunun ağırlığı, [4,73 m'lik ve 89 litrelik fosilden](https://pmc.ncbi.nlm.nih.gov/articles/PMC12371081/) küçültülerek hesaplandı. Süzgeçli zırhlının boyu [fosilinden](https://en.wikipedia.org/wiki/Aegirocassis). Öbür kütleler **TAHMİN**.",
  "turler": [
   {
    "id": "kiyi-ahtapotu",
@@ -14,7 +14,8 @@
      "whole body visible from nose to tail tip",
      "whole animal visible with every arm and the whole body inside the frame"
     ]
-   ]
+   ],
+   "resim": "gorseller/kiyi-ahtapotu.webp"
   },
   {
    "id": "dev-ahtapot",
@@ -28,7 +29,8 @@
      "whole body visible from nose to tail tip",
      "whole animal visible with every arm and the whole body inside the frame"
     ]
-   ]
+   ],
+   "resim": "gorseller/dev-ahtapot.webp"
   },
   {
    "id": "yelkenli-ahtapot",
@@ -42,7 +44,8 @@
      "whole body visible from nose to tail tip",
      "whole animal visible with every arm and the whole body inside the frame"
     ]
-   ]
+   ],
+   "resim": "gorseller/yelkenli-ahtapot.webp"
   },
   {
    "id": "duz-kabuklu",
@@ -56,7 +59,8 @@
      "whole body visible from nose to tail tip",
      "whole animal visible from the arm tips to the point of the shell"
     ]
-   ]
+   ],
+   "resim": "gorseller/duz-kabuklu.webp"
   },
   {
    "id": "sarmal-kabuklu",
@@ -70,15 +74,17 @@
      "whole body visible from nose to tail tip",
      "whole animal visible with every arm and the whole body inside the frame"
     ]
-   ]
+   ],
+   "resim": "gorseller/sarmal-kabuklu.webp"
   },
   {
    "id": "dev-kaplumbaga",
    "ad": "Dev deniz kaplumbağası",
    "kunye": "1500 ile 2000 kg, 3,5 m · ılık açık denizler, iç deniz · bugünkü yeri 16.598 bin km²",
    "tr": "Dünyam'ın en ağır sürüngeni. Sırtında sert kabuk yok; kaburgalarının üstünü kalın, sırtlı bir deri örter. Kanca gagasıyla denizanası toplar, sarmal kabukluyu kırar. Ön yüzgeçlerinin açıklığı dört metre. Sırtı koyu petrol mavisi, beneksiz; boğazı şeftali rengi.",
-   "en": "The giant sea turtle, extinct, 1500-2000 kg, about 3.5 m long, swimming in warm open sea, underwater. BROAD, FLATTENED, TEARDROP-SHAPED body covered in THICK, LEATHERY SKIN instead of a hard shell, with ONE HIGH SAW-TOOTHED RIDGE down the middle of the back and the CURVED LINES OF THE RIBS showing under the skin. VERY LARGE, LONG, NARROW HEAD with a MASSIVE, SHARPLY HOOKED BEAK. ENORMOUS WING-LIKE FRONT FLIPPERS, longer than half the body; short broad back flippers; short pointed tail. DARK PETROL-BLUE back WITHOUT SPOTS, PEACH-ORANGE THROAT AND FLIPPER UNDERSIDES, pale cream belly. Setting: sunlit, clear, warm blue ocean.",
-   "degil": "NOT a living leatherback (huge hooked beak, one ridge, no white spots), NOT a green turtle (no hard plates on the back), NOT a tortoise, NOT a plesiosaur, no jellyfish."
+   "en": "An extinct giant leather-backed sea reptile, 1500-2000 kg, about 3.5 m long, swimming in warm open sea, underwater. THE BACK IS SOFT, SMOOTH, RUBBERY SKIN like the skin of a whale, stretched over the ribs: NO SHELL PLATES, NO SCALES, NO RIM, NO EDGE LINE between back and belly; the body flows smoothly into neck and flippers. ONE SINGLE LOW RIDGE of blunt knobs down the middle of the back; EIGHT CURVED RIBS show faintly as soft bulges under the skin. HUGE HEAD, ONE QUARTER OF THE BODY LENGTH, with a MASSIVE, NARROW, EAGLE-LIKE HOOKED BEAK, its tip curving down past the lower jaw. ENORMOUS, NARROW, WING-SHAPED FRONT FLIPPERS, each AS LONG AS THE BODY IS WIDE, SMOOTH SKIN, NO CLAWS; short broad hind flippers; short pointed tail. DARK PETROL-BLUE, unspotted, with a PEACH-ORANGE THROAT and flipper undersides and a pale cream belly. Setting: sunlit, clear, warm blue ocean.",
+   "degil": "NOT a green turtle, loggerhead or hawksbill: no hard shell, no plates, no scaly skin. NOT a living leatherback (huge eagle beak, one ridge, no white spots), NOT a tortoise, NOT a plesiosaur, no jellyfish.",
+   "resim": "gorseller/dev-kaplumbaga.webp"
   },
   {
    "id": "kutuk-zambagi",
@@ -100,7 +106,8 @@
      "no other animals",
      "no other animals than the colony"
     ]
-   ]
+   ],
+   "resim": "gorseller/kutuk-zambagi.webp"
   },
   {
    "id": "suzgecli-zirhli",
@@ -108,7 +115,8 @@
    "kunye": "60 ile 100 kg, 2 m · soğuk kuzey denizleri · bugünkü yeri 11.103 bin km²",
    "tr": "Balinanın işini yapan eklem bacaklı. Ağzının önündeki iki uzantı tarak gibidir, sudaki küçük canlıları süzer. Gövdesinin iki yanında üst üste iki sıra yaprak yüzgeç dalgalanır. Başını uzun, sivri bir kalkan örter. Rengi mavi gri, kalkanı kızıl.",
    "en": "The filter-feeding armoured swimmer, an extinct giant relative of the arthropods, 60-100 kg, 2 m long, swimming in cold open sea, underwater. LONG, FLATTENED, SEGMENTED body tapering to a short blunt tail. The head is the key feature: a VERY LONG, NARROW, POINTED HEAD SHIELD, ONE THIRD of the whole length, WITH A SMALL STALKED EYE at each side behind it. Under the head hang TWO JOINTED FRONT APPENDAGES carrying LONG COMBS OF FINE BRISTLES, spread like two rakes to strain the water. ELEVEN BODY SEGMENTS, each with TWO ROWS OF SOFT, OVERLAPPING, LEAF-LIKE SWIMMING FLAPS, one row above and one below, moving in a wave. NO LEGS AND NO CLAWS. COPPER-RED head shield with cream lines, BLUE-GREY body, translucent pale flaps with dark edges. Setting: cold grey-green sea with drifting plankton as faint dots and a pale ice edge far above.",
-   "degil": "NOT a shrimp or lobster (no legs, no claws, no fan tail), NOT a whale, NOT a trilobite, NOT a grasping hunter like Anomalocaris (comb-like bristles, long pointed shield)."
+   "degil": "NOT a shrimp or lobster (no legs, no claws, no fan tail), NOT a whale, NOT a trilobite, NOT a grasping hunter like Anomalocaris (comb-like bristles, long pointed shield).",
+   "resim": "gorseller/suzgecli-zirhli.webp"
   },
   {
    "id": "deniz-akrebi",
@@ -116,7 +124,8 @@
    "kunye": "15 ile 25 kg, 1,5 m · yalnız iç denizin kuzeyindeki ırmak ağızları · bugünkü yeri 53 bin km²",
    "tr": "Kıskaçlı bir pusucu. İç deniz defalarca tatlı suya döndü, o buna dayandı; bütün yaşamını tatlı suda da geçirebilir. Uzun, dişli kıskaçlarıyla balık kapar, arka ayakları kürektir. Kuyruğu iğneli değil, yassı bir levhadır. Zırhı çamur kahvesi, kenarları sarı.",
    "en": "The river-mouth sea scorpion, an extinct giant water arthropod, 15-25 kg, 1.5 m long, creeping over a muddy river-mouth bottom, underwater. LONG, LOW, FLAT, ARMOURED body: a ROUNDED-SQUARE HEAD SHIELD with TWO LARGE BEAN-SHAPED COMPOUND EYES at its front corners, then TWELVE OVERLAPPING BODY PLATES that narrow toward the back, ending in ONE FLAT, OVAL, PADDLE-LIKE TAIL PLATE with a low keel. TWO VERY LONG, SLENDER FRONT LIMBS reach forward, each ending in a LARGE PINCER WITH LONG, UNEVEN, SPIKE-LIKE TEETH. Behind them THREE PAIRS OF SHORT WALKING LEGS and ONE PAIR OF BROAD, FLAT, OAR-LIKE SWIMMING LEGS. MUD-BROWN armour with OCHRE-YELLOW edges on every plate and small dark scale marks. Setting: murky, tea-green brackish water with silt, sunken roots and reeds.",
-   "degil": "NOT a land scorpion (no curled stinging tail, flat tail plate held level), NOT a lobster or crayfish (no long antennae, no tail fan), NOT a horseshoe crab, NOT a crab."
+   "degil": "NOT a land scorpion (no curled stinging tail, flat tail plate held level), NOT a lobster or crayfish (no long antennae, no tail fan), NOT a horseshoe crab, NOT a crab.",
+   "resim": "gorseller/deniz-akrebi.webp"
   }
  ]
 }
