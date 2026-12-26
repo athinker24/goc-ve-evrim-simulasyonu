@@ -46,7 +46,7 @@ Son iki sayı yalnız hesap penceresinin (52B-54D, 74K-9G) içidir.
 
 Balık grupları tür değildir, uygun her suda sayılır (serin / ılık, bin km²): hamsi ve sardalya 971 / 951, ringa ve morina 1021 / 1112, orkinos 32.489 / 33.162, ırmağa giren balıklar 280 / 381.
 
-En dar yerler dev mersin balığının ile deniz tembel hayvanının. Kıyı ayısı ile tembel hayvanın sığlığı deniz her alçalıp yükseldiğinde yer değiştirir; kıyıyla birlikte kaymak zorundalar. Kıyı ayısı ılık uçta kuzeyi dolaşıp doğuya da ulaşır (kuzeyde 124, doğuda 82 bin km²).
+En dar yerler dev mersin balığı ile deniz tembel hayvanının. Kıyı ayısı ile tembel hayvanın sığlığı deniz her alçalıp yükseldiğinde yer değiştirir; kıyıyla birlikte kaymak zorundalar. Kıyı ayısı ılık uçta kuzeyi dolaşıp doğuya da ulaşır (kuzeyde 124, doğuda 82 bin km²).
 
 ## Aynı yeri paylaşanlar
 
