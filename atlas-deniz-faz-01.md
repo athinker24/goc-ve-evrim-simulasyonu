@@ -1,6 +1,6 @@
 # Atlas Deniz Fazı 1: kıstak daha su
 
-**4,00 → 3,67 MYÖ. Durum: TASLAK, iki karar sahibin onayını bekliyor.** Kara tarihinin (`atlas-faz-01.md`) deniz karşılığı; kapı takvimi ve sıcaklıklar aynı (`atlas-kapi-takvimi.md`, `atlas-varsayimlar.md`). Onaylı çerçeve (26 Aralık): 12 deniz hayvanı, dört balık grubu, buzulda kopan iç deniz tatlılaşır (**VARSAYIM**).
+**4,00 → 3,67 MYÖ. Durum: onaylandı (26 Aralık).** Kara tarihinin (`atlas-faz-01.md`) deniz karşılığı; kapı takvimi ve sıcaklıklar aynı (`atlas-kapi-takvimi.md`, `atlas-varsayimlar.md`). Onaylı çerçeve (26 Aralık): 12 deniz hayvanı, dört balık grubu, buzulda kopan iç deniz tatlılaşır (**VARSAYIM**).
 
 ## Durum
 
@@ -59,10 +59,10 @@ En dar yer deniz tembel hayvanının. Kıyı ayısı ile onun sığlığı deniz
 
 Dişli avcı balina derin ve ılık suda; bu kadroda orada iri av yok. Küçük süzgeçli balina soğuk sahanlıkta, yerleri neredeyse hiç örtüşmüyor. Karar 2.
 
-## Sahibin kararları (bekliyor)
+## Sahibin kararları (26 Aralık)
 
-1. İki dev avcı: öneri, ikisi de kalsın. Balina açıkta ve derinde, köpekbalığı sahanlıkta avlanır ve yavrular. İki gövde Peru'nun [Pisco Oluşumu](https://en.wikipedia.org/wiki/Pisco_Formation)'nda birlikte bulunuyor.
-2. Küçük süzgeçli balina: öneri, kışın yavrulamak için ılık sulara göçsün. Balina midyelerinin kabuğu bu göçü [Pleyistosen'de](https://pmc.ncbi.nlm.nih.gov/articles/PMC6462050) gösteriyor; 4 MYÖ için kanıt bulunamadı.
+1. İki dev avcı: ikisi de kalır. Balina açıkta ve derinde, köpekbalığı sahanlıkta avlanır ve yavrular. İki gövde Peru'nun [Pisco Oluşumu](https://en.wikipedia.org/wiki/Pisco_Formation)'nda birlikte bulunuyor.
+2. Küçük süzgeçli balina: Faz 2'den başlayarak kışın yavrulamak için ılık sulara göçer. Balina midyelerinin kabuğu bu göçü [Pleyistosen'de](https://pmc.ncbi.nlm.nih.gov/articles/PMC6462050) gösteriyor; 4 MYÖ için kanıt bulunamadı.
 
 ## Varsayımlar
 
