@@ -1,6 +1,6 @@
 # Deniz hayvanlarının künyesi
 
-**Durum: TASLAK, sahibin onayını bekliyor.** Kara hayvanlarının künyesiyle aynı alanlar. Besin ve av, bugünkü yerlerin örtüşmesiyle denetlendi; gerisinin çoğu **TAHMİN** (yaşayan benzer hayvanlardan), sesler tasarım.
+**Durum: onaylandı (26 Aralık).** Kara hayvanlarının künyesiyle aynı alanlar. Besin ve av, bugünkü yerlerin örtüşmesiyle denetlendi; gerisinin çoğu **TAHMİN** (yaşayan benzer hayvanlardan), sesler tasarım.
 
 ## Avcı mors
 
