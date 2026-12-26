@@ -1,6 +1,6 @@
 # Atlas Deniz Fazı 6: acı su balinası
 
-**2,35 → 2,02 MYÖ. Durum: TASLAK, iki karar sahibin onayını bekliyor.** Türler Deniz Fazı 5'in sonundaki yerlerinden başlar.
+**2,35 → 2,02 MYÖ. Durum: onaylandı (26 Aralık).** Türler Deniz Fazı 5'in sonundaki yerlerinden başlar.
 
 ## Durum
 
@@ -41,7 +41,7 @@ Dolu yer, bin km².
 | Avcı mors | 462 | 1065 |
 | Küçük süzgeçli balina | 315 | 830 |
 | Acı su balinası | 237 | 550 |
-| Kıyı ayısı (iki kol) | 68 | 83 |
+| Kıyı ayısı (yalnız batı) | 61 | 61 |
 | Desmostylus | 92 | 297 |
 | Uzun boyunlu fok | 119 | 325 |
 | Deniz tembel hayvanı | 41 | 124 |
@@ -54,10 +54,10 @@ Dolu yer, bin km².
 
 Balık grupları, uygun su: hamsi ve sardalya 307 / 1193, ringa ve morina 613 / 1216, orkinos 29.188 / 32.396, ırmağa giren balıklar 223 / 331.
 
-## Sahibin kararları (bekliyor)
+## Sahibin kararları (26 Aralık)
 
-1. Dev köpekbalığı: öneri, sönmesin, yüzde 25 hafiflesin. Kuralın tek fazdaki üst sınırı bu. Küçük gövde daha az av ve daha küçük yavru sahası ister. Gerçek türde böyle bir küçülme için kaynak bulunamadı; tasarım kararıdır.
-2. Kıyı ayısının doğu kolu: öneri, Faz 5'in ilk uzun buzulunda sönsün, tür batıda sürsün. 250 hayvan 5 bin yıllık buzula dayanmaz sayılır. Dayansaydı ayrı tür olmuştu.
+1. Dev köpekbalığı: sönmez, yüzde 25 hafifler. Kuralın tek fazdaki üst sınırı bu. Küçük gövde daha az av ve daha küçük yavru sahası ister. Gerçek türde böyle bir küçülme için kaynak bulunamadı; tasarım kararıdır.
+2. Kıyı ayısının doğu kolu: Faz 5'in ilk buzulunda söner, tür batıda sürer. 250 hayvan 5 bin yıllık buzula dayanmaz sayılır. Dayansaydı ayrı tür olmuştu.
 
 ## Deniz Fazı 7 için izleme listesi
 

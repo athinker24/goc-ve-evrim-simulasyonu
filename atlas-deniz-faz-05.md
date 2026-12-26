@@ -32,7 +32,7 @@ Kaba su dengesi (yağış ve ırmak, buharlaşmadan yılda 0,4 m fazla) tuzun ü
 | Desmostylus | 303 | 93 |
 | Deniz ineği | 1136 | 298 |
 
-Hepsi dayanır ve ılık dönemde yeniden yayılır. Kaba sayı, serin uçta: kıyı ayısı yaklaşık 2,4 bin, Desmostylus yaklaşık 24 bin (Faz 4'teki kural ve kütleler, **VARSAYIM**). Deniz ısınması çarpanı 0,5 ve 1,0 iken serin sayılar aynı kaldı.
+Hepsi dayanır ve ılık dönemde yeniden yayılır; yalnız kıyı ayısının doğudaki küçük kolu (serin uçta 7 bin km², kabaca 250 hayvan) söner (Deniz Fazı 6, Karar 2). Kaba sayı, serin uçta: kıyı ayısı yaklaşık 2,4 bin, Desmostylus yaklaşık 24 bin (Faz 4'teki kural ve kütleler, **VARSAYIM**). Deniz ısınması çarpanı 0,5 ve 1,0 iken serin sayılar aynı kaldı.
 
 Dev köpekbalığı açık denizde yerini koruyor, ama yavru büyüttüğü ılık sığ kıyı 6,2'den 0,8 milyon km²'ye iniyor (yüzde 87). Bu fazda sönmez sayıldı, **VARSAYIM**; Faz 6'nın ilk sorusu.
 

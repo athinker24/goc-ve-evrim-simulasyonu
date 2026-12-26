@@ -6,7 +6,7 @@ import os,sys,json,numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';A0=os.environ['ATLAS_REPO']+'/'
-UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)},6:{'ilik':(2.5,6),'serin':(-0.5,-53)}}
+UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)},6:{'ilik':(2.5,6),'serin':(-0.5,-53)},7:{'ilik':(2.0,5),'serin':(-1.0,-55)}}
 GOC={'suzgecli-balina':'suzgecli-kis','ic-balina':'ic-kis'}      # kışlağına göçenler; ic-balina Faz 5'te ayrılan acı su türü
 TATLI={'dev-mersin','uzun-burunlu-yunus','deniz-inegi','B-gocer','ic-balina','ic-kis'}|set(os.environ.get('TUZ','').split())      # TUZ: sınama için ek tür; tatlılaşan iç denizde kalabilenler (tasarım değeri)
 OKY=float(os.environ.get('OKY','.7'));KIS_D=30.;E8=np.ones((3,3))
@@ -113,6 +113,7 @@ if __name__=='__main__':
                 if t in GOC and faz>1:                # kışın 3500 km'ye kadar göçer; baharda kışlağın 600 km yakınındaki yazlığa da döner
                     dz=O[u]['deniz'];w=T[u][GOC[t]]&yakin(g,3500,dz&(O[u]['k']<=24)&(O[u]['k']>=-1));R[GOC[t],u]=w
                     k=np.unique(L[yakin(w,600,dz)&m]);g|=np.isin(L,k[k>0])
+            if t=='kolponomos' and faz>=5:g=g&(LO<18)                # doğu kolu Faz 5'te söndü (sahibin kararı)
             R[t,u]=g
         if g is None:print(t,'YER YOK');continue
         f=lambda u,x:round(alan(t,u,R[t,u]&x));print('%-20s bas %6d | uygun serin %6d ılık %6d | dolu serin %6d (iç deniz %5d) ılık %6d (iç %5d)'%(t,bas,alan(t,'serin',T['serin'][t]),alan(t,'ilik',T['ilik'][t]),f('serin',True),f('serin',ic),f('ilik',True),f('ilik',ici)))
