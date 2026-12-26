@@ -1,6 +1,6 @@
 # Atlas Deniz Fazı 9: tembel hayvan güneybatıya sıkışıyor
 
-**1,36 → 1,03 MYÖ. Durum: TASLAK, onay bekliyor; ayrı karar yok.** Türler Deniz Fazı 8'in sonundaki yerlerinden başlar.
+**1,36 → 1,03 MYÖ. Durum: onaylandı (26 Aralık).** Türler Deniz Fazı 8'in sonundaki yerlerinden başlar.
 
 ## Durum
 
