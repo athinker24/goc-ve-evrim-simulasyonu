@@ -4,11 +4,11 @@
 
 ## Durum
 
-Kıstak hâlâ su, güney ağzı açık. Ilık uç +4,0 °C ve +16 m, serin uç +2,5 °C ve −13 m. 20 m'den sığ deniz ılıkta 1355, serinde 3234 bin km² (Faz 1'de 1261 ve 2541). Kıstak kışın 19 ile 20 °C, güney ağzı yazın 34 ile 35 °C.
+Kıstak hâlâ su, güney ağzı açık. Ilık uç +4,0 °C ve +16 m, serin uç +2,5 °C ve −13 m. 20 m'den sığ deniz ılıkta 1355, serinde 2705 bin km² (Faz 1'de 1261 ve 2178). Kıstak kışın 19 ile 20 °C, güney ağzı yazın 34 ile 35 °C.
 
 ## Faz 1'in izleme listesi
 
-1. **Kıyıyla birlikte kayma:** deniz tembel hayvanının iki uçtaki yerleri arasında ortanca 13, en çok 119 km var; kıyı ayısında 139 ve 606 km. Bir uçtan öbürüne binlerce yılda geçildiği için ikisi de kayabilir.
+1. **Kıyıyla birlikte kayma:** deniz tembel hayvanının iki uçtaki yerleri arasında ortanca 9, en çok 56 km var; kıyı ayısında 125 ve 1228 km. Bir uçtan öbürüne binlerce yılda geçildiği için ikisi de kayabilir.
 2. **Güney ağzı:** serin uçta yunusa açıldı. İlk yazımda "hâlâ fazla sıcak" deniyordu, sınanmamıştı; Faz 3'te `deniz_kopma.py 2` ile düzeltildi.
 3. **İki dev avcının avı:** Olay 3.
 
@@ -16,14 +16,14 @@ Kıstak hâlâ su, güney ağzı açık. Ilık uç +4,0 °C ve +16 m, serin uç 
 
 Kışlak göçü bu fazda başlar: kışın 17 ile 24 °C'lik, 1000 m'den sığ suya, en çok 3500 km (**VARSAYIM**). Batıdaki topluluk kışın kıstaktan geçer, baharda bir bölümü iç denizin serin kuzeyinde kalır.
 
-- **Yeri:** iç denizde yazın 411 ile 513 bin km², toplam 1378 ile 1843. Kışlağı 2,3 ile 2,6 milyon km².
+- **Yeri:** iç denizde yazın 411 ile 497 bin km², toplam 1328 ile 1843. Kışlağı 2,3 ile 2,5 milyon km².
 - **Sınama:** kıstak kara sayılınca iç denize giremiyor. Deniz ısınması çarpanı 0,5 ve 1,0 iken de giriyor (254 ile 561 bin km²).
 - **Evrim:** davranış, mevsimlik göç. Kapı açık, ayrışma yok.
 - **Sonrası:** kıstak 3,0 MYÖ'de kapanınca iç denizdekiler içeride kalabilir. Güney ağzı kışın 27 °C, kışlak sınırının üstünde.
 
-## Olay 2: deniz ineği tembel hayvanın kıyısına varır
+## Olay 2: deniz ineği ile tembel hayvan aynı kıyıda
 
-Deniz ineği uygun olan her yeri doldurur: 1951 bin km² serinde, 843 ılıkta (Faz 1'de 749 ve 294). Güneybatının batı kıyısına da ulaşır ve deniz tembel hayvanının yerinin tamamını (71 ile 102 bin km²) paylaşır. Kıstak kapalı sayılınca da ulaşır, yani güneyden gelir. İkisi de deniz çayırı yer. Karar 1.
+Deniz ineği serinde 1572, ılıkta 854 bin km²'de (Faz 1'de 1228 ve 788). Güneybatının batı kıyısına da ulaşmıştır ve deniz tembel hayvanının yerinin tamamını (73 ile 102 bin km²) paylaşır. İlk hesap varışı bu faza koyuyordu; düzeltilen hesapta Faz 1'de varıyor, sonucu bu fazda işleniyor. Kıstak kapalı sayılınca da ulaşır, yani güneyden gelir. İkisi de deniz çayırı yer. Karar 1.
 
 ## Olay 3: iki dev avcının avı
 
@@ -37,20 +37,20 @@ Dolu yer, bin km².
 
 | Tür | Serin | Ilık |
 |---|---|---|
-| Avcı mors | 988 | 1082 |
-| Küçük süzgeçli balina, yazın | 1378 | 1843 |
-| Kıyı ayısı | 255 | 149 |
-| Desmostylus | 425 | 163 |
-| Uzun boyunlu fok | 295 | 343 |
-| Deniz tembel hayvanı | 102 | 71 |
-| Deniz ineği | 1951 | 843 |
-| Mors dişli yunus | 2064 | 1953 |
-| Uzun burunlu yunus | 5965 | 6203 |
-| Dev mersin balığı | 114 | 147 |
-| Dişli avcı balina (hesap penceresinde) | 34.584 | 35.083 |
-| Dev köpekbalığı (hesap penceresinde) | 35.099 | 37.076 |
+| Avcı mors | 931 | 1082 |
+| Küçük süzgeçli balina, yazın | 1328 | 1843 |
+| Kıyı ayısı | 273 | 218 |
+| Desmostylus | 411 | 164 |
+| Uzun boyunlu fok | 282 | 343 |
+| Deniz tembel hayvanı | 102 | 73 |
+| Deniz ineği | 1572 | 854 |
+| Mors dişli yunus | 1689 | 1902 |
+| Uzun burunlu yunus | 5364 | 6120 |
+| Dev mersin balığı | 62 | 87 |
+| Dişli avcı balina (hesap penceresinde) | 34.514 | 35.083 |
+| Dev köpekbalığı (hesap penceresinde) | 34.953 | 37.076 |
 
-Balık grupları, uygun su: hamsi ve sardalya 1095 / 995, ringa ve morina 1137 / 1194, orkinos 32.286 / 32.975, ırmağa giren balıklar 528 / 662.
+Balık grupları, uygun su: hamsi ve sardalya 856 / 995, ringa ve morina 1078 / 1194, orkinos 32.216 / 32.975, ırmağa giren balıklar 281 / 381.
 
 Yok oluş ve yeni tür yok.
 
@@ -66,3 +66,5 @@ Yok oluş ve yeni tür yok.
 3. Kıstak kapanınca hangi hayvanlar ikiye bölünür?
 
 Yeniden üretim: `tools/atlas/deniz_faz.py 2` (önce `1`; sınama: `kapali`, `OKY`, `TUR`), sonra `deniz_ciz2.py`.
+
+**Yeniden hesap (26 Aralık):** Faz 5'te üç hata düzeltildi ve sayılar yenilendi: deniz alçalınca açılan taban sığ deniz sayılmıyor; dik kıyıda kareden dar sığ şerit yüzde 10 payla sayılıyor (ince ızgarada ölçüldü: yüzde 9 ile 14); ırmak ağzı çekilen denizle birlikte taşınıyor. Olaylar aynı kaldı. 0,5 ve 1,0 ısınma çarpanlı sınamalar yinelenmedi, sayıları eski hesaptandır.

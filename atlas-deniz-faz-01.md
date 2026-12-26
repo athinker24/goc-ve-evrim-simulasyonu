@@ -11,13 +11,13 @@ Köprü Kıstağı deniz, güney ağzı açık (en düşük deniz −8 m, eşik 
 | Kıstağın suyu, kış / yaz | 20 / 28 °C | 19 / 27 °C |
 | Güney ağzı, kış / yaz | 28 / 35 °C | 27 / 34 °C |
 | İç denizin kuzeyi, kış / yaz | 13 / 20 °C | 12 / 19 °C |
-| 20 m'den sığ deniz, bin km² | 1261 | 2541 |
+| 20 m'den sığ deniz, bin km² | 1261 | 2178 |
 
 **Kapıları derinlik kadar sıcaklık da yönetiyor.** İki kapı da sıcak: soğuk su hayvanı iç denize hiçbirinden giremez.
 
 ## Olay: uzun burunlu yunus kıstaktan çıkar
 
-Evi iç deniz (2,2 milyon km²). Kıstaktan batı koyuna, oradan güneybatının çevresini dolaşıp güney ve doğu kıyılarına yayılır: serinde 5,8, ılıkta 6,0 milyon km². Güney ağzı yazın ona fazla sıcak (sınırı 34 °C).
+Evi iç deniz (2,2 milyon km²). Kıstaktan batı koyuna, oradan güneybatının çevresini dolaşıp güney ve doğu kıyılarına yayılır: serinde 5,5, ılıkta 6,0 milyon km². Güney ağzı yazın ona fazla sıcak (sınırı 34 °C).
 
 - **Tetikleyici:** T6, yoğunluk taşması. Kapı açık kaldığı için ayrışma ve evrim satırı yok.
 - **Sınama:** kıstak kara sayılınca iç denizden çıkamıyor (2,2 milyon km²). Deniz ısınması çarpanı 1,0 alınınca da kıstaktan çıkıyor, ağız kapalı. 0,5 alınınca güney ağzı yazın 34 °C'nin altına iniyor ve oradan da çıkıyor. Yani yayılması sağlam, "yalnız kıstaktan" kısmı değil.
@@ -29,31 +29,31 @@ Dolu yer, bin km².
 
 | Tür | Serin | Ilık | Yer |
 |---|---|---|---|
-| Avcı mors | 944 | 999 | batı, kuzeyi dolaşıp doğuya |
-| Küçük süzgeçli balina | 1287 | 1463 | aynı yol |
-| Kıyı ayısı (Kolponomos) | 192 | 146 | batı kıyısı |
-| Desmostylus | 390 | 161 | batı kıyısı |
-| Uzun boyunlu fok (Acrophoca) | 293 | 342 | güneybatının batı kıyısı |
-| Deniz tembel hayvanı (Thalassocnus) | 83 | 69 | aynı kıyı |
-| Deniz ineği | 749 | 294 | güney ve doğu, az da iç deniz |
-| Mors dişli yunus (Odobenocetops) | 2006 | 1922 | güneybatı, güney, doğu |
-| Uzun burunlu yunus | 5766 | 6004 | iç denizden batı, güney, doğu |
-| Dev mersin balığı | 113 | 146 | iç denizin kuzeyindeki ırmak ağızları |
+| Avcı mors | 896 | 999 | batı, kuzeyi dolaşıp doğuya |
+| Küçük süzgeçli balina | 1229 | 1463 | aynı yol |
+| Kıyı ayısı (Kolponomos) | 224 | 312 | batı kıyısı |
+| Desmostylus | 379 | 162 | batı kıyısı |
+| Uzun boyunlu fok (Acrophoca) | 282 | 342 | güneybatının batı kıyısı |
+| Deniz tembel hayvanı (Thalassocnus) | 87 | 72 | aynı kıyı |
+| Deniz ineği | 1228 | 788 | güney ve doğu, az da iç deniz |
+| Mors dişli yunus (Odobenocetops) | 1798 | 1922 | güneybatı, güney, doğu |
+| Uzun burunlu yunus | 5465 | 6004 | iç denizden batı, güney, doğu |
+| Dev mersin balığı | 62 | 87 | iç denizin kuzeyindeki ırmak ağızları |
 | Dişli avcı balina | 34.719 | 35.201 | açık okyanus |
 | Dev köpekbalığı | 35.443 | 37.410 | açık okyanus ve sahanlık |
 
 Son iki sayı yalnız hesap penceresinin (52B-54D, 74K-9G) içidir.
 
-Balık grupları tür değildir, uygun her suda sayılır (serin / ılık, bin km²): hamsi ve sardalya 1025 / 951, ringa ve morina 1071 / 1112, orkinos 32.489 / 33.162, ırmağa giren balıklar 527 / 660.
+Balık grupları tür değildir, uygun her suda sayılır (serin / ılık, bin km²): hamsi ve sardalya 971 / 951, ringa ve morina 1021 / 1112, orkinos 32.489 / 33.162, ırmağa giren balıklar 280 / 381.
 
-En dar yer deniz tembel hayvanının. Kıyı ayısı ile onun sığlığı deniz her alçalıp yükseldiğinde yer değiştirir: iki uçta ortak kalan 7 ve 10 bin km². Kıyıyla birlikte kaymak zorundalar.
+En dar yerler dev mersin balığının ile deniz tembel hayvanının. Kıyı ayısı ile tembel hayvanın sığlığı deniz her alçalıp yükseldiğinde yer değiştirir; kıyıyla birlikte kaymak zorundalar. Kıyı ayısı ılık uçta kuzeyi dolaşıp doğuya da ulaşır (kuzeyde 124, doğuda 82 bin km²).
 
 ## Aynı yeri paylaşanlar
 
-- **Dişli avcı balina ile dev köpekbalığı:** yüzde 97. Karar 1.
-- **Kıyı ayısı ile Desmostylus:** yüzde 95 ile 99. Biri midye, öbürü yosun ve deniz çayırı yer.
+- **Dişli avcı balina ile dev köpekbalığı:** köpekbalığının yerinin yüzde 91 ile 95'i. Karar 1.
+- **Kıyı ayısı ile Desmostylus:** dar olanın yerinin yüzde 86'sı. Biri midye, öbürü yosun ve deniz çayırı yer.
 - **Uzun boyunlu fok ile uzun burunlu yunus:** yüzde 100. Fok dipte tek başına, yunus yüzeye yakın sürüyle avlanır (**VARSAYIM**).
-- **Deniz ineği ile deniz tembel hayvanı:** ikisi de deniz çayırı yer, yerleri ortak değil.
+- **Deniz ineği ile deniz tembel hayvanı:** ikisi de deniz çayırı yer. İnek, tembel hayvanın yerinin tamamına bu fazda varır; ayrım Faz 2'de karara bağlandı.
 
 ## Besin zincirindeki açık
 
@@ -83,3 +83,5 @@ Dişli avcı balina derin ve ılık suda; bu kadroda orada iri av yok. Küçük 
 3. İki dev avcının avı yetiyor mu?
 
 Yeniden üretim: `tools/atlas/deniz_faz.py 1` (sınama: `kapali`, `OKY=0.5`, `OKY=1.0`), sonra `deniz_ciz.py 1`.
+
+**Yeniden hesap (26 Aralık):** Faz 5'te üç hata düzeltildi ve sayılar yenilendi: deniz alçalınca açılan taban sığ deniz sayılmıyor; dik kıyıda kareden dar sığ şerit yüzde 10 payla sayılıyor (ince ızgarada ölçüldü: yüzde 9 ile 14); ırmak ağzı çekilen denizle birlikte taşınıyor. Olaylar aynı kaldı. 0,5 ve 1,0 ısınma çarpanlı sınamalar yinelenmedi, sayıları eski hesaptandır.

@@ -6,7 +6,8 @@ import os,sys,json,numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';A0=os.environ['ATLAS_REPO']+'/'
-UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)}}
+UC={1:{'ilik':(4.5,18),'serin':(3.0,-8)},2:{'ilik':(4.0,16),'serin':(2.5,-13)},3:{'ilik':(3.5,15),'serin':(2.0,-16)},4:{'ilik':(3.0,13),'serin':(1.0,-21)},5:{'ilik':(3.0,10),'serin':(0.0,-51)}}
+TATLI={'dev-mersin','uzun-burunlu-yunus','deniz-inegi','B-gocer'}|set(os.environ.get('TUZ','').split())      # TUZ: sınama için ek tür; tatlılaşan iç denizde kalabilenler (tasarım değeri)
 OKY=float(os.environ.get('OKY','.7'));KIS_D=30.;E8=np.ones((3,3))
 H=.08;lon=np.arange(-52,54,H);lat=np.arange(74,-9,-H);LO,LA=np.meshgrid(lon,lat);sh=LO.shape
 kx=H*111.19*np.cos(np.radians(LA));ky=H*111.19;A=kx*ky/1e3   # bin km2
@@ -38,13 +39,18 @@ def agizlar():
     for n,p in zip(N,P):
         if n['Q']>=1000 and tuple(p[-1].tolist()) not in tum:m[nokta(*p[-1]/100)]=1
     return m
+def agiz_kaydir(deniz):
+    """ağzı en yakın denize taşır (deniz çekilince ırmak açılan tabanda uzar); 500 km'den uzaksa atar"""
+    u,ix=nd.distance_transform_edt(~deniz,return_indices=True);q=agizlar()&(u*ky<500);m=np.zeros(sh,bool);m[ix[0][q],ix[1][q]]=1;return m
 def ortam(faz,uc,kistak):
     dT,sl=UC[faz][uc];z=np.load(S+f'f{faz}_{uc}/ortam.npz');kn=(z['lat'],z['lon'])
     d0=taban();icr=(np.abs(LO)<43.3)&(LA<64.8)&(LA>-2.1);kara=np.where(icr,cek(z['kara'],kn,0)>.5,d0<=0);gol=icr&(cek(z['gol'],kn,0)>.5);Z=np.where(icr,cek(z['Z'],kn),0)
-    deniz=~kara&~gol;d=np.where(d0>0,d0+sl,np.maximum(sl-Z,1));d=np.where(deniz,np.maximum(d,1),0)
+    deniz=~kara&~gol&((d0<=0)|(d0+sl>0));d=np.where(d0>0,d0+sl,np.maximum(sl-Z,1));d=np.where(deniz,np.maximum(d,1),0)
     if not kistak:deniz&=~(KIS&(d0<=0))
     if kistak:d=np.where(KIS&deniz&(d0<=0),KIS_D+sl,d)
-    deniz&=d>0;L,_=nd.label(deniz);deniz=L==L[nokta(33,8)]
+    deniz&=d>0;L,_=nd.label(deniz);tat=np.zeros(sh,bool)
+    if sl<-45:tat=L==L[nokta(-1.2,31.4)];assert not tat[nokta(33,8)]   # okyanustan kopan iç deniz
+    deniz=(L==L[nokta(33,8)])|tat
     k,s=cek(sst.min(0),dg)+OKY*dT,cek(sst.max(0),dg)+OKY*dT
     i=np.load(S+f'ik_c{faz}_{uc}.npz');kn=(i['lat'],i['lon'])              # kıyıdan açığa Ekman taşınımı, m2/s
     uz=nd.gaussian_filter((~deniz).astype(np.float32),5);gy,gx=np.gradient(uz);n=np.hypot(gx,gy)+1e-9;f=1.4584e-4*np.sin(np.radians(LA));ac=np.abs(LA)>5
@@ -53,20 +59,26 @@ def ortam(faz,uc,kistak):
         u,v=cek(i['U'][m],kn),cek(i['V'][m],kn);t=1.2*1.3e-3*np.hypot(u,v)
         U+=np.where(ac,(t*v*(-gx/n)+-t*u*(gy/n))/(1025*np.where(ac,f,1)),0)/12
     ky_=nd.distance_transform_edt(deniz)*8
-    return dict(deniz=deniz,d=d,k=k,s=s,kiyi=ky_,U=np.where(deniz&(ky_<150),U,0),yuk=deniz&(ky_<150)&(U>.6),agiz=yakin(nd.binary_dilation(agizlar(),E8,iterations=6)&deniz,150,deniz))
+    return dict(deniz=deniz,d=d,k=k,s=s,kiyi=ky_,U=np.where(deniz&(ky_<150),U,0),yuk=deniz&(ky_<150)&(U>.6),tat=tat,agiz=yakin(agiz_kaydir(deniz),150,deniz))
+DAR={'kolponomos':20,'desmostylus':30,'deniz-inegi':20,'deniz-tembeli':35};DARP=float(os.environ.get('DARP','.1'))
+def alan(t,u,m):
+    """bin km2; dik kıyıda kareden dar sığ şerit, karenin DARP payı sayılır"""
+    return float((A*np.where((t in DAR)&(O[u]['d']>DAR.get(t,0)),DARP,1))[m].sum())
 def turler(o,faz=1):
     dn,d,k,s,c=(o[x] for x in('deniz','d','k','s','kiyi'));p=lambda a,x,y:(a>=x)&(a<=y)
+    sig=lambda l:(d<=l)|(c<=9)                                    # sığ şerit her kıyıda var, kareden dar olsa da
     yk=yakin(o['yuk'],150,dn);ag=o['agiz']
-    return {
-     'avci-mors':dn&(d<=200)&p(k,-3,10)&(s<=16),'kolponomos':dn&(d<=20)&p(k,1,14),
-     'desmostylus':dn&(d<=30)&p(k,4,17),'suzgecli-balina':dn&(d<=200)&p(k,0,15)&(s<=20),
-     'uzun-boyunlu-fok':yk&(d<=200)&p(k,12,28),'deniz-tembeli':yk&(d<=(20 if faz<3 else 35))&(k>=17),
-     'deniz-inegi':dn&(d<=20)&(k>=18)&(s<=36),'mors-disli-yunus':dn&(d<=60)&(k>=16)&(s<=33),
+    M={
+     'avci-mors':dn&(d<=200)&p(k,-3,10)&(s<=16),'kolponomos':dn&sig(20)&p(k,1,14),
+     'desmostylus':dn&sig(30)&p(k,4,17),'suzgecli-balina':dn&(d<=200)&p(k,0,15)&(s<=20),
+     'uzun-boyunlu-fok':yk&(d<=200)&p(k,12,28),'deniz-tembeli':yk&sig(20 if faz<3 else 35)&(k>=17),
+     'deniz-inegi':dn&sig(20)&(k>=18)&(s<=36),'mors-disli-yunus':dn&(d<=60)&(k>=16)&(s<=33),
      'uzun-burunlu-yunus':dn&(d<=200)&p(k,9,27)&(s<=34),'dev-mersin':ag&(d<=100)&p(k,-3,17),
      'disli-avci-balina':dn&(d>200)&(k>=8),'dev-kopekbaligi':dn&(d>50)&(k>=12),
      'suzgecli-kis':dn&(d<=1000)&p(k,17,24),      # süzgeçli balinanın kışlağı, Faz 2'den başlayarak (sahibin kararı)
      'B-hamsi':(yk&(d<=500)&p(k,10,27)),'B-ringa':dn&(d<=300)&p(k,-3,10)&(s<=16),
      'B-orkinos':dn&(d>200)&(s>=20),'B-gocer':ag&p(k,-3,16)}
+    return {t:m if t in TATLI else m&~o['tat'] for t,m in M.items()}
 # başlangıç yöresi (batı, doğu, güney, kuzey; içindeki en büyük uygun parça), aşabildiği elverişsiz su (km). İkisi de VARSAYIM
 BT,GB,IC,OK=(-52,-30,40,66),(-46,-28,-3,28),(-24,16,14,44),(-52,54,-9,40)
 BAS={'avci-mors':(BT,300),'kolponomos':(BT,100),'desmostylus':(BT,150),'suzgecli-balina':(BT,600),'uzun-boyunlu-fok':(GB,300),
@@ -78,19 +90,19 @@ def bol(o,kistak):
     dn[(LA>8.2)&(LA<10.6)&(LO>3.5)&(LO<10.5)]=0;L,_=nd.label(dn);ic=L==L[nokta(-1.2,31.4)]
     return ic
 if __name__=='__main__':
-    faz=int(sys.argv[1]);kis=faz<=3 and 'kapali' not in sys.argv;O={u:ortam(faz,u,kis) for u in('ilik','serin')};T={u:turler(O[u],faz) for u in O};ic=bol(O['serin'],kis);ici=bol(O['ilik'],kis);R={}
+    faz=int(sys.argv[1]);kis=faz<=3 and 'kapali' not in sys.argv;O={u:ortam(faz,u,kis) for u in('ilik','serin')};T={u:turler(O[u],faz) for u in O};ic=O['serin']['tat'] if O['serin']['tat'].any() else bol(O['serin'],kis);ici=bol(O['ilik'],kis);R={}
     for u,o in O.items():
         q=o['deniz'];print(u,'deniz',round(A[q].sum()),'sığ (<200 m)',round(A[q&(o['d']<=200)].sum()),'<=20 m',round(A[q&(o['d']<=20)].sum()),'yükselen',round(A[o['yuk']].sum()),'ic deniz',round(A[{'serin':ic,'ilik':ici}[u]].sum()),'kıstak bağlı',nd.label(q)[0][nokta(-28.5,31)]>0,'ağız',nd.label(o['agiz'],E8)[1])
         for ad,m in(('batı koyu',(LO>-37)&(LO<-31)&(LA>30)&(LA<33)),('kıstak',KIS),('kıstağın doğusu',(LO>-26)&(LO<-20)&(LA>25)&(LA<31)),('güney ağzı',(LA>9)&(LA<14)&(LO>0)&(LO<7)),('iç kuzey',(LO>-15)&(LO<0)&(LA>38)&(LA<42)),('güneybatı kıyısı',(LO>-43)&(LO<-36)&(LA>5)&(LA<20)),('batı 50K',(LO<-38)&(LA>49)&(LA<51))):
             m=m&q;print('  ',ad,'kış %.0f yaz %.0f derinlik %.0f'%(o['k'][m].mean(),o['s'][m].mean(),np.median(o['d'][m])) if m.any() else 'su yok')
     ON=None if faz==1 else np.load(S+f'deniz_f{faz-1}.npz')
     for t,(kt,km) in ((t,v) for t,v in BAS.items() if t in os.environ.get('TUR',' '.join(BAS)).split()):   # TUR: yalnız bu türler (sınama)
-        g=None if ON is None else ON['ilik|'+t];bas=None if g is None else A[g].sum()
+        g=None if ON is None else ON['ilik|'+t];bas=None if g is None else alan(t,'ilik',g)
         for i in range(18):                                       # 9 iklim çevrimi, serin ve ılık uç sırayla
             u=('serin','ilik')[i%2];m=T[u][t];L,n=nd.label(m,E8)
             if g is None:
                 if not n:break
-                kp=nd.sum(A*((LO>kt[0])&(LO<kt[1])&(LA>kt[2])&(LA<kt[3])),L,range(1,n+1));g=L==1+int(np.argmax(kp));bas=A[g].sum()
+                kp=nd.sum(A*((LO>kt[0])&(LO<kt[1])&(LA>kt[2])&(LA<kt[3])),L,range(1,n+1));g=L==1+int(np.argmax(kp));bas=alan(t,u,g)
                 if kp.max()<=0:g=None;break
             else:
                 k=np.unique(L[yakin(yakin(g,30,O[u]['deniz']|g),km,O[u]['deniz'])&m]);g=np.isin(L,k[k>0])
@@ -99,13 +111,13 @@ if __name__=='__main__':
                     k=np.unique(L[yakin(w,600,dz)&m]);g|=np.isin(L,k[k>0])
             R[t,u]=g
         if g is None:print(t,'YER YOK');continue
-        f=lambda u,x:round(float(A[R[t,u]&x].sum()));print('%-20s bas %6d | uygun serin %6d ılık %6d | dolu serin %6d (iç deniz %5d) ılık %6d (iç %5d)'%(t,bas,A[T['serin'][t]].sum(),A[T['ilik'][t]].sum(),f('serin',True),f('serin',ic),f('ilik',True),f('ilik',ici)))
+        f=lambda u,x:round(alan(t,u,R[t,u]&x));print('%-20s bas %6d | uygun serin %6d ılık %6d | dolu serin %6d (iç deniz %5d) ılık %6d (iç %5d)'%(t,bas,alan(t,'serin',T['serin'][t]),alan(t,'ilik',T['ilik'][t]),f('serin',True),f('serin',ic),f('ilik',True),f('ilik',ici)))
     if faz>1:
         for u in O:
             w=R['suzgecli-kis',u];x=O[u];i={'serin':ic,'ilik':ici}[u];print(u,'kışlak',round(A[w].sum()),'iç denizde',round(A[w&i].sum()),*(f'{t} ile ortak {A[w&R[t,u]].sum():.0f}' for t in('disli-avci-balina','dev-kopekbaligi','uzun-burunlu-yunus')))
     if faz>1:
         for u in O:
-            a,b=R['deniz-tembeli',u],R['deniz-inegi',u];print(u,'tembel',round(A[a].sum()),'ineksiz',round(A[a&~b].sum()))
+            a,b=R['deniz-tembeli',u],R['deniz-inegi',u];print(u,'tembel',round(alan('deniz-tembeli',u,a)),'ineksiz',round(alan('deniz-tembeli',u,a&~b)))
     for t in('deniz-tembeli','kolponomos'):
         a,b=R[t,'serin'],R[t,'ilik'];q=nd.distance_transform_edt(~a)*ky;print(t,'ılık uçtaki yerin serin uçtakine uzaklığı km: ortanca %.0f en çok %.0f'%(np.median(q[b]),q[b].max()))
-    np.savez_compressed(S+f'deniz_f{faz}{"" if kis or faz>3 else "_kapali"}{os.environ.get("OKY","")}.npz',**{f'{u}|{t}':g for (t,u),g in R.items()},**{f'{u}|u|{t}':m for u in T for t,m in T[u].items()},**{f'{u}_{x}':O[u][x] for u in O for x in('deniz','d','k','s','yuk','agiz')},ic=ic,ici=ici)
+    np.savez_compressed(S+f'deniz_f{faz}{"" if kis or faz>3 else "_kapali"}{os.environ.get("OKY","")}.npz',**{f'{u}|{t}':g for (t,u),g in R.items()},**{f'{u}|u|{t}':m for u in T for t,m in T[u].items()},**{f'{u}_{x}':O[u][x] for u in O for x in('deniz','d','k','s','yuk','agiz','tat')},ic=ic,ici=ici)
