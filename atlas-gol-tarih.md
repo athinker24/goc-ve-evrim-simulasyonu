@@ -1,6 +1,6 @@
 # Atlas göl hayvanları: yer ve tarih
 
-**4,00 MYÖ → bugün, on iki faz. Durum: ONAY BEKLİYOR (26 Aralık).** Kadro onaylı: yüzen flamingo, keseli su avcısı, uçamayan dalgıç kuş, boynuz kabuklu kaplumbağa, dev solungaçlı semender, dev kuğu. Göller atlasın kendi su hesabıyla (`uretim/su`), her fazın ılık ve serin ucunun iklimiyle yeniden çözüldü. Arazi 4 milyon yıl boyunca bugünkü alındı (**VARSAYIM**).
+**4,00 MYÖ → bugün, on iki faz. Durum: onaylandı (26 Aralık).** Kadro onaylı: yüzen flamingo, keseli su avcısı, uçamayan dalgıç kuş, boynuz kabuklu kaplumbağa, dev solungaçlı semender, dev kuğu. Göller atlasın kendi su hesabıyla (`uretim/su`), her fazın ılık ve serin ucunun iklimiyle yeniden çözüldü. Arazi 4 milyon yıl boyunca bugünkü alındı (**VARSAYIM**).
 
 ## Göller
 
@@ -30,7 +30,7 @@ Ilık uç / serin uç. 12. fazın ılık ucu bugün, serin ucu son buzul. Sıcak
 
 **Sönen yok, bölünen yok.** Semenderin gölü yaklaşık 15 ile 20 bin yıllık (**VARSAYIM**); 10 yıllık nesille en çok 2 bin nesil eder, tür sınırı 25 bin. Bu yüzden semender göle özgü sayılmaz, ırmağın hayvanıdır.
 
-## Değişimler (hesap değil, TASARIM; onay bekliyor)
+## Değişimler (hesap değil, TASARIM; onaylandı)
 
 | Faz | Tür | Değişim | Dayanağı |
 |---|---|---|---|
