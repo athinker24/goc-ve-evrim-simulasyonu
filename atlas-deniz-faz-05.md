@@ -1,6 +1,6 @@
 # Atlas Deniz Fazı 5: iç denizin ilk kopuşları
 
-**2,68 → 2,35 MYÖ. Durum: TASLAK, bir karar sahibin onayını bekliyor.** Türler Deniz Fazı 4'ün sonundaki yerlerinden başlar.
+**2,68 → 2,35 MYÖ. Durum: onaylandı (26 Aralık).** Türler Deniz Fazı 4'ün sonundaki yerlerinden başlar.
 
 ## Durum
 
@@ -18,7 +18,7 @@ Kaba su dengesi (yağış ve ırmak, buharlaşmadan yılda 0,4 m fazla) tuzun ü
 
 - **Kalanlar:** uzun burunlu yunus (995 bin km²), deniz ineği (129), dev mersin balığı (36), ırmağa giren balıklar.
 - **Boşaltanlar:** mors dişli yunus, dişli avcı balina, dev köpekbalığı, orkinos. Kapı açılınca güneyden dönerler.
-- **Küçük süzgeçli balinanın alt türü:** Karar 1.
+- **Küçük süzgeçli balinanın alt türü:** kalır ve ayrı tür olur, Karar 1.
 - **Evrim:** iç denizin yunusu acı suya dayanıklı olur. Her kopuş 5 bin yılda bittiği için ayrı tür olmaz.
 
 ## Olay 2: sığ deniz üçte iki daralıyor
@@ -58,9 +58,9 @@ Dolu yer, bin km².
 
 Balık grupları, uygun su: hamsi ve sardalya 313 / 1107, ringa ve morina 618 / 1180, orkinos 29.372 / 32.594, ırmağa giren balıklar 216 / 348.
 
-## Sahibin kararı (bekliyor)
+## Sahibin kararı (26 Aralık)
 
-1. İç denizin küçük balinası: öneri, acı suya dayansın. Onaylı kural "yalnız tatlı suya dayananlar kalır"; bu kopuşlarda su acı. Baltık'ta liman yunusu yaşıyor ve genlerinde [tuzluluğa uyum](https://munin.uit.no/handle/10037/31540) izi var. Karşı kanıt: şişe burunlu yunuslar uzun süren düşük tuzlulukta [ölüyor](https://www.frontiersin.org/articles/10.3389/fvets.2020.00235/full); süzgeçli balina için kaynak bulunamadı. Dayanırsa 25 bin neslini 2,45 MYÖ'de doldurur ve ayrı tür olur; geri dönüş yolu olmadığı için sönerse iç denizde bir daha süzgeçli balina olmaz.
+1. İç denizin küçük balinası: acı suya dayanır ve 2,45 MYÖ'de ayrı tür olur (acı su balinası). Onaylı kural "yalnız tatlı suya dayananlar kalır"; bu kopuşlarda su acı. Baltık'ta liman yunusu yaşıyor ve genlerinde [tuzluluğa uyum](https://munin.uit.no/handle/10037/31540) izi var. Karşı kanıt: şişe burunlu yunuslar uzun süren düşük tuzlulukta [ölüyor](https://www.frontiersin.org/articles/10.3389/fvets.2020.00235/full); süzgeçli balina için kaynak bulunamadı. 25 bin nesil, nesli 22 yıl alınarak 2,45 MYÖ'de dolar.
 
 ## Deniz Fazı 6 için izleme listesi
 
