@@ -1,6 +1,6 @@
 # Atlas Deniz Fazı 12: bugün
 
-**0,37 MYÖ → bugün. Durum: TASLAK, onay bekliyor; ayrı karar yok.** Türler Deniz Fazı 11'in sonundaki yerlerinden başlar.
+**0,37 MYÖ → bugün. Durum: onaylandı (26 Aralık).** Türler Deniz Fazı 11'in sonundaki yerlerinden başlar.
 
 ## Durum
 
