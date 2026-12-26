@@ -1,6 +1,6 @@
 # Göl hayvanlarının künyesi
 
-**Durum: TASLAK, onay bekliyor (26 Aralık).** Kara ve deniz künyeleriyle aynı alanlar. Kara düşmanları, bugünkü yerlerin örtüşmesiyle denetlendi; gerisinin çoğu **TAHMİN** (yaşayan benzer hayvanlardan), sesler tasarım.
+**Durum: onaylandı (26 Aralık).** Kara ve deniz künyeleriyle aynı alanlar. Kara düşmanları, bugünkü yerlerin örtüşmesiyle denetlendi; gerisinin çoğu **TAHMİN** (yaşayan benzer hayvanlardan), sesler tasarım.
 
 ## Yüzen flamingo
 
@@ -87,7 +87,7 @@
 | | |
 |---|---|
 | Boyu | 35 ile 50 kg, 1,7 m |
-| Yeri | Doğu gölü ve denize inen 1.222 km'lik ırmağı |
+| Yeri | Doğu gölü ve denize inen 1.420 km'lik ırmağı |
 | Ne yer | Balık, tatlı su yengeci, kurbağa |
 | Kimi avlar | Dev kuğunun yavrusu |
 | Düşmanı | Yetişkinin düşmanı yok; irisi küçüğünü yer |

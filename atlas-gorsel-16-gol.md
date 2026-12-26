@@ -54,7 +54,7 @@ Create one image. The horn-shelled turtle, a giant freshwater side-necked turtle
 
 ## Dev solungaçlı semender
 
-`dev-semender` · 35 ile 50 kg, 1,7 m · Doğu gölü ve denize inen 1.222 km'lik ırmağı
+`dev-semender` · 35 ile 50 kg, 1,7 m · Doğu gölü ve denize inen 1.420 km'lik ırmağı
 
 Hiç büyümeyi bitirmeyen bir semender: insan boyunda, ama yavru gibi dış solungaçlı. Sudan çıkmaz, kışın buzun altında da avlanır. Başı kürek gibi yassı, ağzı geniş; avını emerek yutar. Derisi yanlarda kıvrım kıvrım. Sırtı zeytin siyahı, üstünde toprak sarısı lekeler; solungaçları kan kırmızısı.
 

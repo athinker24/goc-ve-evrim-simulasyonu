@@ -25,7 +25,7 @@ Ilık uç / serin uç. 12. fazın ılık ucu bugün, serin ucu son buzul. Sıcak
 | Keseli su avcısı | tatlı göl | On iki fazda da evinde |
 | Uçamayan dalgıç kuş | yalnız tatlı göl | On iki fazda da evinde; göl hiç kurumadığı için uçmadan yaşayabildi |
 | Boynuz kabuklu kaplumbağa | yalnız tatlı göl | 10. fazdan sonra buzulda yumurtası için hava fazla serin; göl kapalı havzada, gidecek yeri yok |
-| Dev solungaçlı semender | Doğu gölü ve 1.222 km'lik ırmağı | Irmakta yaşardı. Göle buz çekilince girdi. Irmağın aşağısı hiç buz altında kalmadı |
+| Dev solungaçlı semender | Doğu gölü ve 1.420 km'lik ırmağı | Irmakta yaşardı. Göle buz çekilince girdi. Irmağın aşağısı hiç buz altında kalmadı |
 | Dev kuğu | yazın 53 göl, kışın ada gölü | 5. fazdan sonra buzulda kuzey gölleri azalır; 9. fazdan sonra buzulda hepsi yıl boyu ada gölünde kalır |
 
 **Sönen yok, bölünen yok.** Semenderin gölü yaklaşık 15 ile 20 bin yıllık (**VARSAYIM**); 10 yıllık nesille en çok 2 bin nesil eder, tür sınırı 25 bin. Bu yüzden semender göle özgü sayılmaz, ırmağın hayvanıdır.
@@ -58,3 +58,4 @@ Faz 1, 5, 9 ve 11, iki uç, yağış yüzde 15 az ve çok (16 koşu):
 - 9. ile 11. fazların ılık ucunda buzulun oyduğu göller hesapta yok, kuğunun göl sayısı orada en azdır.
 
 Yeniden üretim: `tools/atlas/gol_tarih.py`, `gol_izle.py`, `gol_yol.py`, `gol_ciz.py`.
+- Doğu gölünün ırmağı atlasın yayımladığı çizgiden ölçüldü: 1.420 km, ağzı 45,7K 42,9D. Önceki 1.222 km, yolun ayrı bir hesabından geliyordu; coğrafyada atlas esas alındı. Bu yatak da son buzulda, gölden çıktığı nokta dışında buzsuz.
