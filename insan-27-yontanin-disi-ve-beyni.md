@@ -1,6 +1,6 @@
 # İnsan 27: yontan doğunun dişi ve beyni
 
-**Dönem 8, 1,69 → 1,36 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, yontan doğunun diş ve beynini hesapla". Ata bir milyon yılı aşkın süredir yontuyor (düzenli yontma dönem 4'te başladı).
+**Dönem 8, 1,69 → 1,36 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, yontan doğunun diş ve beynini hesapla". Ata bir milyon yılı aşkın süredir yontuyor (düzenli yontma dönem 4'te başladı).
 
 ## Diş: hesap küçülmeyi destekliyor
 
