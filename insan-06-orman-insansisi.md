@@ -1,6 +1,6 @@
 # İnsan 6: orman insansısı
 
-**4,00 MYÖ, bugün de yaşıyor. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Kalsın, orman insansısına geç". Şablon *Danuvius*. Atanın kardeşi; ortak köke en yakın kalan kol (`insan-04-ayrilma.md`).
+**4,00 MYÖ, bugün de yaşıyor. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Kalsın, orman insansısına geç". Şablon *Danuvius*. Atanın kardeşi; ortak köke en yakın kalan kol (`insan-04-ayrilma.md`).
 
 ## Yeri ne istiyor
 

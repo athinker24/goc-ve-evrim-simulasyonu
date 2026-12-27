@@ -31,7 +31,7 @@ Buradan çıkan: ağaçlar aralıklı olduğundan yerde yürümek, gece ağaca �
 | Diş | kalın mine, büyük azı; köpek dişi küçülmüş |
 | Etkin | sabah ve ikindi; öğlen gölgede |
 | Topluluk | 25 ile 40 birey, gündüz küçük kümelere ayrılır, gece birleşir |
-| Yurt | 60 ile 100 km², her gün suya iner |
+| Yurt | 40 ile 100 km² (besine göre, `insan-07`), her gün suya iner |
 | Ne yer, yağışlı dönem | meyve, filiz, böcek |
 | Ne yer, kurak dönem | kök, yumru, sert tohum ve yemiş |
 | Et | az: küçük hayvan, leşten kalan yumuşak parça. Deri kesemez, kemik kıramaz |

@@ -26,7 +26,7 @@ Tarif baştan kullanılacaksa keseye kiremit rengi yazma. **Kalan kusur:** göğ
 
 ## Orman insansısı
 
-`orman-insansisi` · erkek 28 kg, dik dururken 110 cm · kuzeydoğunun yağmur ormanı · resim geldi (27 Aralık, ilk deneme), onay bekliyor
+`orman-insansisi` · erkek 28 kg, dik dururken 110 cm · kuzeydoğunun yağmur ormanı · resim geldi (27 Aralık, ilk deneme), onaylandı
 
 Dalda elle tutunarak dik yürüyen, yere seyrek inen bir insansı. Kolu bacağından uzun, ayağı dalı el gibi kavrar. Postu siyaha yakın kızıl kahve, omuzları atasının kardeşi gibi kül grisi. Boğazındaki kese dışarıdan belli olmaz.
 
