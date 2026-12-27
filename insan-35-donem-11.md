@@ -1,6 +1,6 @@
 # İnsan 35: dönem 11, karşı kıtada en ağır buzul
 
-**0,70 → 0,37 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, on birinci dönemin kalanını hesapla". Bedenin değişmemesi (`insan-34`) onaylı.
+**0,70 → 0,37 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, on birinci dönemin kalanını hesapla". Bedenin değişmemesi (`insan-34`) onaylı.
 
 ## Sonuç (dönem sonu, ılık / buzul)
 
