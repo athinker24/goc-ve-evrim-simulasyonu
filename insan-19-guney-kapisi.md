@@ -1,6 +1,6 @@
 # İnsan 19: ata güney kapısından geçer mi
 
-**Dönem 5, 2,68 → 2,35 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, güney kapısına geç".
+**Dönem 5, 2,68 → 2,35 MYÖ. Durum: onaylandı, ata bu dönemde geçmiyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, güney kapısına geç".
 
 ## Sonuç
 
