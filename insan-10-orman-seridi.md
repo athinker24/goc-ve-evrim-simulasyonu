@@ -1,6 +1,6 @@
 # İnsan 10: orman şeridi
 
-**Dönem 1 ve ayrılma çağı. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Onaylıyorum, orman şeridine geç".
+**Dönem 1 ve ayrılma çağı. Durum: onaylandı (27 Aralık), ayrılma için tür kuralına tek istisnayla.** Sahibinin isteği: "Onaylıyorum, orman şeridine geç".
 
 ## 1. Orman atayı durdurmuyor
 

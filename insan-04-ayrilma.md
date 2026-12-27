@@ -1,6 +1,6 @@
 # İnsan 4: iki soyun ayrılması
 
-**Düzeltme (27 Aralık):** küçük dereler hesaba girince kuru şerit kapanıyor; ayrılmanın sebebi için yeni öneri `insan-10-orman-seridi.md`, onay bekliyor. Yer ve tarih aynı.
+**Düzeltme (27 Aralık):** küçük dereler hesaba girince kuru şerit kapanıyor; ayrılmanın sebebi için geçerli sebep yaşayış farkı (`insan-10-orman-seridi.md`, onaylandı). Yer ve tarih aynı.
 
 **Yaklaşık 7 → 5,4 MYÖ. Durum: onaylandı (27 Aralık); ayrılma VARSAYIM olarak.** Sahibinin isteği: "Yavaş yavaş gideceğiz acele yok", "Teker teker bakalım". `insan-03-donem-01.md`'nin sayıları bu ve sonraki maddeler bitene kadar geçicidir.
 
