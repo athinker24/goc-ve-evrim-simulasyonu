@@ -10,3 +10,9 @@ def acik(U,ser,G,ad,m):
 def ilk(f,x):return next((k for k in x if f(k)),'>%g'%x[-1])
 G,ser=q['gec']['A'];U=q['uy']['A'];m=Z['c_A'][np.ix_(i,j)]&ok;print('deniz -%g'%v('TABAN_EN',51),DK or 'olağan dere','| ata: adım eşiği km',ilk(lambda a:acik(U,ser,G,a,m),range(20,101,1)),'| sudan uzaklık eşiği km',ilk(lambda w:acik(np.isin(bi,(2,3,16))&(Tk>=10)&(Py>=700)&((d<=w)|(ku<=4))&G,ser,G,25,m),range(8,31)),end=' ')
 G,ser=q['gec']['C'];m=Z['c_C'][np.ix_(i,j)]&ok;print('| orman insansısı adım eşiği km',ilk(lambda a:acik(q['uy']['C'],ser,G,a,m),list(range(3,61,2))+[80,120,200]))
+# beden değişiminin yüzde kaçı yetiyor: BEDEN="adım,su çarpanı" tam değişimin değerleri (ör. 29.1,1.165); yolun her onda biri sınanır
+if os.environ.get('BEDEN'):
+    A1,S1=map(float,os.environ['BEDEN'].split(','));yas=(e['P'][(slice(None),)+s]>=50).sum(0);kara=q['kara'];irm=dq>=300;m=Z['c_A'][np.ix_(i,j)]&ok;r=[]
+    for f in range(0,11):
+        ad,su=25+(A1-25)*f/10,1+(S1-1)*f/10;G=((d<=12.5*su)|(ku<=4)|(yas>=2))&kara&~irm&(Tk>=4)&q['bk'];U=np.isin(bi,(2,3,16))&(Tk>=10)&(Py>=700)&((d<=10*su)|(ku<=4))&G;r.append((f*10,round(ad,1),round(10*su,1),acik(U,np.isin(bi,(1,2,4))&G,G,ad,m)))
+    print('beden',os.environ['BEDEN'],r)

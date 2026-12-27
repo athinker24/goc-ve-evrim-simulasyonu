@@ -1,6 +1,6 @@
 # İnsan 20: dönem 5, denizle büyüyüp küçülen ata
 
-**2,68 → 2,35 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, beşinci dönemin kalanını hesapla". Deniz genişlemesi `insan-18`, güney kapısı `insan-19`; ikisi de onaylı.
+**2,68 → 2,35 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, beşinci dönemin kalanını hesapla". Deniz genişlemesi `insan-18`, güney kapısı `insan-19`; ikisi de onaylı.
 
 ## Sonuç
 

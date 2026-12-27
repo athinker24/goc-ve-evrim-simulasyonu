@@ -9,7 +9,7 @@
 | Kural | Onaylı değer | Kapının açıldığı değer |
 |---|---|---|
 | Yaşam alanları arasında geçilen açık arazi | en çok 25 km (TAHMİN) | 31 km |
-| Yaşam yerinin kalıcı suya uzaklığı | en çok 10 km | 11 km |
+| Yaşam yerinin kalıcı suya uzaklığı | en çok 10 km | 11 km (ince ölçümle 10,4; `insan-21`) |
 | Kurak ayda "su" sayılan dere | 50 l/s | 25 l/s (30'da kapalı) |
 
 Tek satırın değişmesi yetiyor. Deniz −46, −48 ya da −51 m olunca eşikler aynı kalıyor.

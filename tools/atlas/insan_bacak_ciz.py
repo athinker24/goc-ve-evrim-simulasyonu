@@ -1,0 +1,8 @@
+"""Dönem 6: beden değişirken kapının açılışları: python3 insan_bacak_ciz.py <çıktı.png>. Önce ritim.py (sl_ay.npy). Eşik yüzde 30, insan_kapi_esik.py BEDEN=29.1,1.165."""
+import os,sys,numpy as np,matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt;from matplotlib.patches import Patch
+s=np.load(os.environ['ATLAS_GECICI']+'/sl_ay.npy');t=np.arange(2020,2351);m=np.r_[0,(s[t]<=-45).astype(int),0];e=np.diff(m);b=(2020+np.where(e==1)[0])/1000;c=(2020+np.where(e==-1)[0])/1000
+plt.rcParams['font.family']='DejaVu Sans';f,x=plt.subplots(figsize=(7,4),dpi=200);su=lambda y:10*(1+.165*(2.35-y)/.33);y=np.array([2.35,2.02]);es=10.5
+for p,q in zip(b,c):g=su(p)>=es;x.axvspan(p,q,color='#c4511d' if g else '#d9d4c8',lw=0)
+x.plot(y,su(y),color='#191919',lw=2);x.axhline(es,color='#555',lw=1,ls=(0,(4,3)));x.text(2.03,es-.06,'geçiş için gereken',ha='right',va='top',fontsize=10,color='#333',bbox=dict(fc='white',ec='none',alpha=.85,pad=1.5));x.legend(handles=[Patch(color='#d9d4c8',label='kapı kara, ata geçemiyor'),Patch(color='#c4511d',label='kapı kara, ata geçiyor')],loc='upper center',bbox_to_anchor=(.5,-.1),ncol=2,fontsize=10,frameon=False)
+x.set_xlim(2.35,2.02);x.set_ylim(9.8,12);x.set_yticks([10,10.5,11,11.5]);x.set_yticklabels(['10 km','10,5','11','11,5']);x.set_xticks([2.3,2.2,2.1]);x.set_xticklabels(['2,3 MYÖ','2,2','2,1']);x.tick_params(length=0,colors='#444');[c_.set_visible(False) for c_ in x.spines.values()];x.set_title('Atanın sudan uzaklaşabildiği yol ve kapının açılışları',loc='left',fontsize=12,weight='bold');f.savefig(sys.argv[1],bbox_inches='tight',pad_inches=.12)
+print([(round(p,3),su(p)>=es) for p in b[::-1]],[(round(q,3)) for q in c[::-1]])
