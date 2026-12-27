@@ -33,7 +33,7 @@ for u,p in(('ilik','i_'),('serin','c_')):
         for _ in range(7):
             md=(lo_+hi)/2;lo_,hi=(md,hi) if nuf(B,pay,md)[0]>t0[0] else (lo_,md)
         print('   leş payı %',round(100*pay),'yediğinde et %',round(100*n0[2]),'risksiz nüfus',round(n0[0],1),'kazancı silen ek ölüm, yılda binde',round(1000*lo_,1))
-    if u=='serin':np.savez_compressed(S+f'insan/yontma{F}.npz',B=B,A=A,lat=np.linspace(ly.max(),ly.min(),A.shape[0]),lon=np.linspace(lx.min(),lx.max(),A.shape[1]))
+    np.savez_compressed(S+f'insan/yontma{F}{"" if u=="serin" else "_ilik"}.npz',f=f,B=B,A=A,lat=np.linspace(ly.max(),ly.min(),A.shape[0]),lon=np.linspace(lx.min(),lx.max(),A.shape[1]))
     if u=='serin' and os.environ.get('CIZ'):
         import matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt;from matplotlib.colors import to_rgb;from matplotlib.patches import Patch
         R=dict(a='#ecd3ae',b='#c4511d',s='#1f5fa8');g=np.full(A.shape+(3,),to_rgb('#dbe7ee'));g[kara]=to_rgb('#efece5');g[A]=to_rgb(R['a']);g[A&vk&~B]=to_rgb(R['s']);g[B]=to_rgb(R['b'])

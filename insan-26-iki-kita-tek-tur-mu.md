@@ -1,6 +1,6 @@
 # İnsan 26: iki kıtanın atası ayrı tür mü
 
-**Dönem 8, 1,69 → 1,36 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, sekizinci döneme geç". Dönem 7'nin izleme listesindeki ilk soru.
+**Dönem 8, 1,69 → 1,36 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, sekizinci döneme geç". Dönem 7'nin izleme listesindeki ilk soru.
 
 ## Ölçüm
 
