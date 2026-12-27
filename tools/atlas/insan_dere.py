@@ -1,4 +1,4 @@
-"""Küçük dereler: python3 insan_dere.py <ilik|serin> [faz]. Atlas yalnız 50 m3/s üstü ırmağı tutar; atanın içtiği su çoğunlukla daha küçüktür.
+"""Küçük dereler: python3 insan_dere.py <ilik|serin|ort_eNN.npz> [faz]. Atlas yalnız 50 m3/s üstü ırmağı tutar; atanın içtiği su çoğunlukla daha küçüktür.
 Arazi (ince ızgara, 3,3 km) öncelikli su basmayla yönlendirilir; aylık su kovasının fazlası akar. Yarısı yüzeyden, yarısı yeraltından (boşalma süresi TAU ay).
 qk: en kurak ayın debisi, qo: yıl ortalaması (m3/s). VARSAYIM: TAU 2 ay, kova 150 mm, yeraltı payı yarı."""
 import os,sys,heapq,numpy as np
@@ -30,7 +30,7 @@ def topla(al,sira,X):
         if a>=0:Q[a]+=Q[i]
     return Q.T
 if __name__=='__main__':
-    S=os.environ['ATLAS_GECICI']+'/';u=sys.argv[1];F=sys.argv[2] if len(sys.argv)>2 else '1';e=np.load(S+f'f{F}_{u}/ortam.npz');la,lo=e['lat'],e['lon'];a,b=(la<30)&(la>-2),(lo>-2)&(lo<32);s=np.ix_(a,b);kara=e['kara'][s];P=e['P'][(slice(None),)+s].astype(np.float32);T=e['T'][(slice(None),)+s].astype(np.float32)
+    S=os.environ['ATLAS_GECICI']+'/';u=sys.argv[1];F=sys.argv[2] if len(sys.argv)>2 else '1';yol_=u if u.endswith('.npz') else f'f{F}_{u}/ortam.npz';ad=u[:-4] if u.endswith('.npz') else f'f{F}_{u}';e=np.load(S+yol_);la,lo=e['lat'],e['lon'];a,b=(la<30)&(la>-2),(lo>-2)&(lo<32);s=np.ix_(a,b);kara=e['kara'][s];P=e['P'][(slice(None),)+s].astype(np.float32);T=e['T'][(slice(None),)+s].astype(np.float32)
     R=fazla(P,T)*kara*e['A'][s]*1e9/(30.44*86400) # mm/ay -> m3/s; A milyon km2
     print(u,'yıllık akış mm, ortanca',round(float(np.median((fazla(P,T)).sum(0)[kara]))),'hücre km2',round(1e6*float(np.median(e['A'][s])),1),kara.shape)
-    al,sira=yon(e['Z'][s],kara);Q=topla(al,sira,R.reshape(12,-1)).reshape(R.shape);np.savez_compressed(S+f'insan/dere_f{F}_{u}'+os.environ.get('EK','')+'.npz',qk=Q.min(0).astype(np.float32),qo=Q.mean(0).astype(np.float32),la=la[a],lo=lo[b])
+    al,sira=yon(e['Z'][s],kara);Q=topla(al,sira,R.reshape(12,-1)).reshape(R.shape);np.savez_compressed(S+f'insan/dere_{ad}'+os.environ.get('EK','')+'.npz',qk=Q.min(0).astype(np.float32),qo=Q.mean(0).astype(np.float32),la=la[a],lo=lo[b])

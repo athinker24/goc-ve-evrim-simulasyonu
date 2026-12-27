@@ -1,6 +1,6 @@
 # İnsan 9: arazi
 
-**Dönem 1. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Onaylıyorum, araziye geç".
+**Dönem 1. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, araziye geç".
 
 ## Önce bir düzeltme: dereler eksikti
 
