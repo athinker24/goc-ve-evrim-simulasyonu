@@ -1,6 +1,6 @@
 # İnsan 30: dönem 9, soğuma ormanı kapatıyor, savanı kurutuyor
 
-**1,36 → 1,03 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, dokuzuncu dönemin kalanını hesapla". Taş taşımanın 20 km'ye, leş payının yüzde 5'e çıkması `insan-29`, onaylı ve burada hesapta.
+**1,36 → 1,03 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, dokuzuncu dönemin kalanını hesapla". Taş taşımanın 20 km'ye, leş payının yüzde 5'e çıkması `insan-29`, onaylı ve burada hesapta.
 
 ## Sonuç (dönem sonu, ılık / serin)
 

@@ -4,7 +4,7 @@ Denge: nA+a*nC=1, nC+c*nA=1 (her biri kendi besin tavanına oranla). Sonra yırt
 import os,sys,json,numpy as np;os.environ.setdefault('EK_AD','_rk')
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));S=os.environ['ATLAS_GECICI']+'/';F=int(os.environ.get('FAZ','2'))
 import insan_besin as be;from scipy import ndimage as nd
-YO={'güneydoğu':(17,20,2.5,7.7),'orta':(12,19.5,7.7,12.8),'kuzeydoğu':(19.5,25,8.4,16.6),'batı':(5,12,7,12.8),'kuzey kıyısı':(19.5,24.5,16.6,23)};Z=np.load(S+f'insan/d{F}.npz');la,lo=Z['lat'],Z['lon'];LO,LA=np.meshgrid(lo,la)
+YO={'güneydoğu':(17,20,2.5,7.7),'orta':(12,19.5,7.7,12.8),'kuzeydoğu':(19.5,25,8.4,16.6),'batı':(5,12,7,12.8),'kuzey kıyısı':(19.5,24.5,16.6,23)};Z=np.load(S+f"insan/d{F}{os.environ.get('GIR','')}.npz");la,lo=Z['lat'],Z['lon'];LO,LA=np.meshgrid(lo,la)
 X=np.load(S+'insan_sabit.npz');ay=be.ayarla();print('sabit',X.files)
 for u,p in(('ilik','i_'),('serin','c_')):
     e=np.load(S+f'f{F}_{u}/ortam.npz');s=np.ix_((e['lat']<45)&(e['lat']>-2),(e['lon']>-20)&(e['lon']<48));w=(slice((la>24).sum(),(la>0).sum()),slice((lo<4).sum(),(lo<26).sum()));k=lambda x:x[s][w];t=lambda x:np.stack([k(q) for q in x]).astype(float)

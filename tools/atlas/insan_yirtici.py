@@ -5,7 +5,7 @@ import os,sys,json,numpy as np;sys.path.insert(0,os.path.dirname(os.path.abspath
 # yılda ölen pay, yırtıcı oradayken. A: ata, C: orman insansısı. Ölçek: Tai şempanzesi 0,055 (leopar), 24 maymun topluluğu ortanca 0,03
 PAY={'A':{'megantereon':.03,'pachycrocuta':.015,'homotherium':.02,'huracan':.015,'protocyon':.007,'hyaenodon':.01,'pithecophaga':.006,'dev-asya-civeti':.003,'ada-timsahi':.005,'halic-timsahi':.005},'C':{'megantereon':.006,'huracan':.004,'pithecophaga':.012,'dev-asya-civeti':.004}}
 # ölümün gece payı, VARSAYIM: pusucu kediler ve keseliler çoğu gece/alacakaranlık
-GECE={'megantereon':.7,'15-G':.7,'14-D':.7,'pachycrocuta':.5,'homotherium':.3,'huracan':.7,'protocyon':.2,'pithecophaga':0,'dev-asya-civeti':.5,'15-F':0,'ada-timsahi':.2,'halic-timsahi':.2,'hyaenodon':.5,'15-E':.5}
+GECE={'megantereon':.7,'15-G':.7,'14-D':.7,'pachycrocuta':.5,'homotherium':.3,'huracan':.7,'protocyon':.2,'pithecophaga':0,'14-G':0,'dev-asya-civeti':.5,'15-F':0,'ada-timsahi':.2,'halic-timsahi':.2,'hyaenodon':.5,'15-E':.5}
 TABAN=.02                                        # ayar yerlerindeki şempanzelerin yırtıcı kaybı, VARSAYIM (0,01 ile 0,03 sınanır)
 def artis(ilk=13,ara=4.5,yav=.7,er=.025,omur=40):
     """Euler-Lotka: yılda en çok artış. yav: ilk doğuma sağ kalan pay (yırtıcısız), er: erişkinin yıllık ölümü (yırtıcısız)"""

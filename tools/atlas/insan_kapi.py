@@ -1,10 +1,10 @@
 """Güney kapısından geçiş: FAZ=5 python3 insan_kapi.py. Önce KITA=gb insan_dere.py, insan_donem.py. Kurallar insan_donem.py'ninki (aynı kod), pencere 45 B ile 16 D.
-Her çevrim: deniz -44 m (kapı kapalı) KAP bin yıl, -51 m (açık) ACIK bin yıl, -44 KAP, ılık kalan süre. NABIZ kez. Güneybatının yırtıcıları benzerlerine göre eklenir (VARSAYIM): 15-G ve 14-D = Megantereon, 15-E = .002, koşucu avcı kuş 15-F .01. YK: karşıdaki yırtıcı kaybının çarpanı.
+Her çevrim: deniz -44 m (kapı kapalı) KAP bin yıl, -51 m (açık) ACIK bin yıl, -44 KAP, ılık kalan süre. NABIZ kez. Güneybatının yırtıcıları benzerlerine göre eklenir (VARSAYIM): 15-G ve 14-D = Megantereon, 15-E = .002, koşucu avcı kuş 15-F .01, orman kartalı 14-G = Pithecophaga. YK: karşıdaki yırtıcı kaybının çarpanı.
 BATI: karşıda önceki dönemden kalan yer (ör. kapi6_son). DAV=1: karşıdaki onaylı davranış, besin -%3 (yalnız karşının sayısı geçerli). BASLA: büyük kıtadaki başlangıç dosyasının eki. Çıktı insan/kapi<FAZ><EK_AD>.npz: b_ (karşıdaki yer), aşama aşama sayılar ekrana."""
 import os,sys,numpy as np;Y0=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,Y0);os.environ.setdefault('FAZ','5');GB=True
 src=open(os.path.join(Y0,'insan_donem.py')).read().split("R={};P={}")[0].split('YO={')[0]+"def oku"+open(os.path.join(Y0,'insan_donem.py')).read().split("def oku")[1].split("O={u:oku")[0]
-exec(compile(src.replace('__file__','Y0+"/x"'),'donem','exec'));yi.PAY['A'].update({'15-G':.03,'14-D':.03,'15-E':.002,'15-F':.01})
-for k_ in('15-G','14-D','15-E','15-F'):yi.PAY['A'][k_]*=v('YK',1)
+exec(compile(src.replace('__file__','Y0+"/x"'),'donem','exec'));yi.PAY['A'].update({'15-G':.03,'14-D':.03,'15-E':.002,'15-F':.01,'14-G':.006})
+for k_ in('15-G','14-D','15-E','15-F','14-G'):yi.PAY['A'][k_]*=v('YK',1)
 if v('DAV',0): # onaylı davranış (insan-24): yüksek yuva, kalabalık topluluk
     for k_ in yi.PAY['A']:yi.PAY['A'][k_]*=yi.GECE[k_]*.75+(1-yi.GECE[k_])*.8
 AC_,KAP,NAB=v('ACIK',4.5),v('KAP',4),int(v('NABIZ',7));O={}
