@@ -1,6 +1,6 @@
 # İnsan 3: dönem 1, ağaçtan inenler yayılıyor
 
-**4,00 → 3,67 MYÖ. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Onaylıyorum, ilk dönemin yayılmasını hesapla". İklim, deniz ve hayvanlar `atlas-faz-01.md`'dekiyle aynı. Adaylar ve çekirdekler `insan-02-ata-sinamasi.md`'de onaylandı.
+**4,00 → 3,67 MYÖ. Durum: sayılar GEÇİCİ. Ayrılma, beden, besine göre nüfus, yırtıcı, arazi, orman şeridi ve volkan ele alındıktan sonra yeniden hesaplanacak (`insan-04-ayrilma.md` ile başladı).** Sahibinin isteği: "Onaylıyorum, ilk dönemin yayılmasını hesapla". İklim, deniz ve hayvanlar `atlas-faz-01.md`'dekiyle aynı. Adaylar ve çekirdekler `insan-02-ata-sinamasi.md`'de onaylandı.
 
 ## Sonuç
 

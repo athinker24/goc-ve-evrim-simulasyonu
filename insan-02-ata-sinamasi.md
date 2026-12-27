@@ -1,6 +1,6 @@
 # İnsan 2: ata adaylarının etkenlerle sınanması
 
-**Durum: öneri, onay bekliyor.** Sahibinin isteği: "Onaylıyorum, ata adaylarını bu etkenlerle yeniden sına". `insan-01-ata-adaylari.md`'deki alanların yerine buradakiler geçer: su kuralı değişti.
+**Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, ata adaylarını bu etkenlerle yeniden sına". `insan-01-ata-adaylari.md`'deki alanların yerine buradakiler geçer: su kuralı değişti.
 
 ## Ne değişti
 
