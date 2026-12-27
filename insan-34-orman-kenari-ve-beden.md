@@ -1,6 +1,6 @@
 # İnsan 34: orman kenarı atanın bedenini değiştiriyor mu
 
-**Dönem 11, 0,70 → 0,37 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, on birinci döneme geç". Ata dönem 10'da orman kenarına yerleşti (`insan-31`); bedendeki sonucu kural 5.5'e göre bu dönemde aranır.
+**Dönem 11, 0,70 → 0,37 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, on birinci döneme geç". Ata dönem 10'da orman kenarına yerleşti (`insan-31`); bedendeki sonucu kural 5.5'e göre bu dönemde aranır.
 
 ## Orman kenarındakiler ayrı bir topluluk değil
 

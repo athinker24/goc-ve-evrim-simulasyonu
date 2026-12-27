@@ -1,0 +1,10 @@
+"""Karşı kıtada nüfus iki dönem arasında neden değişti: FAZ yok; ADIM_A, SU, DAV=1, ORMAN_* ortamıyla python3 insan_karsi_neden.py <F1> <ek1> <F2> <ek2>. Buzul ucu. Besin tavanı, yırtıcı ölümü, ikisi ayrı ayrı."""
+import os,sys,re,numpy as np;Y0=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,Y0);S=os.environ['ATLAS_GECICI']+'/';import insan_yirtici as yi,insan_besin as be;from scipy import ndimage as nd
+yi.PAY['A'].update({'15-G':.03,'14-D':.03,'15-E':.002,'15-F':.01,'14-G':.006});ay=be.ayarla();X=np.load(S+'insan_sabit.npz')
+for F,ek in((sys.argv[1],sys.argv[2]),(sys.argv[3],sys.argv[4])):
+    K=np.load(S+f'insan/kapi{F}{ek}.npz');la,lo=K['la'],K['lo'];km=(la[0]-la[1])*111.195
+    for u,b,n,p in(('ilik','b_','N','i_'),('serin','b_ac','N_ac','c_')):
+        g=np.load(S+f'f{F}_{u}/ortam.npz');s=np.ix_(np.abs(g['lat'][:,None]-la).argmin(0),np.abs(g['lon'][:,None]-lo).argmin(0));t=lambda k:np.stack([q[s] for q in g[k]]).astype(float);bi=g['biom'][s];D=np.load(S+f'insan/gb/dere_f{F}_{u}.npz');dy=nd.distance_transform_edt(~((X['dq'][s]>=.5)|(D['qk']>=.05)))*km;r=be.yog(t('P'),t('T'),bi,g['kurak'][s],dy<2,ay,rakip=be.rakipler(S,F,p,la,lo));A=K[b]&K['kar'];al=g['A'][s]*1000;z=np.nan_to_num(r['A'])*np.where(np.isin(bi,(1,4)),.5,1)*.97;T=(z*al)
+        M=np.load(S+f'f{F}_{u}/maske3.npz');Y=np.load(S+f'f{F}_yayilim.npz');ix=np.ix_(np.abs(M['lat'][:,None]-la).argmin(0),np.abs(M['lon'][:,None]-lo).argmin(0));tur=lambda q:np.unpackbits(Y[p+q])[:M['A'].size].reshape(M['A'].shape)[ix].astype(float) if p+q in Y.files else np.zeros(A.shape)
+        w=lambda q:float((q*T)[A].sum()/T[A].sum());ol={q:v*(yi.GECE.get(q,.5)*.75+(1-yi.GECE.get(q,.5))*.8) for q,v in yi.PAY['A'].items()};m=sum(v*tur(q) for q,v in ol.items())
+        print(F,u,'yer bin km2',round(float(al[A].sum())),'besinin yettiği bin',round(float(T[A].sum())),'yaşayan',round(float(K[n][A].sum())),'dolu %',round(100*float(K[n][A].sum()/T[A].sum())),'yıllık yırtıcı kaybı %',round(100*w(m),2),'yağış',round(w(g['Py'][s])),{q:round(100*w(tur(q))) for q in ol if w(tur(q))>.03})
