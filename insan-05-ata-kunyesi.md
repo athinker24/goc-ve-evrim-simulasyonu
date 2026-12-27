@@ -1,6 +1,6 @@
 # İnsan 5: ata, 4 milyon yıl önceki hali
 
-**4,00 MYÖ. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Onaylıyorum, atanın kendisine geç". Şablon *Australopithecus*. Dönem 1'in başındaki bedendir; sonraki değişimler bunun üstüne eklenir. Ad henüz yok.
+**4,00 MYÖ. Durum: onaylandı (27 Aralık), kese kalıyor.** Sahibinin isteği: "Onaylıyorum, atanın kendisine geç". Şablon *Australopithecus*. Dönem 1'in başındaki bedendir; sonraki değişimler bunun üstüne eklenir. Ad henüz yok.
 
 ## Yeri ne istiyor
 
