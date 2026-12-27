@@ -1,6 +1,6 @@
 # İnsan 7: besine göre nüfus
 
-**Dönem 1 iklimi. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Onaylıyorum, besine göre nüfusa geç". Yayılma alanı henüz geçici (`insan-03`); burada onaya sunulan, yerin kaç birey beslediğini bulan yöntem ve yoğunluklardır.
+**Dönem 1 iklimi. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, besine göre nüfusa geç". Yayılma alanı henüz geçici (`insan-03`); burada onaya sunulan, yerin kaç birey beslediğini bulan yöntem ve yoğunluklardır.
 
 ## Sonuç
 
