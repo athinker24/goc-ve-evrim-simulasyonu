@@ -1,6 +1,6 @@
 # İnsan 31: ata daralmaya nasıl uyuyor
 
-**Dönem 10, 1,03 → 0,70 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, onuncu döneme geç".
+**Dönem 10, 1,03 → 0,70 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, onuncu döneme geç".
 
 ## Dönemin baskısı
 

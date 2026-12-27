@@ -1,5 +1,5 @@
 """İki kıtanın toplulukları kapı açılışlarında ne kadar karışıyor: python3 insan_karisma.py <kapi eki> <bir eşin yurt değiştirme uzaklığı km> [birlikte geçen kuşak payı]. Önce insan_kapi.py (DAV=1).
-Kuşakta (25 yıl) bireylerin yarısı komşu topluluğa geçer (dişiler; VARSAYIM, şempanzede olduğu gibi). Ata izi f: dönem başında evindeki 1, karşıdaki 0. ACILIS: açılış sayısı. 11 km ızgara, 100 yıllık adım; kapı kapalıyken iki yaka ayrı."""
+Kuşakta (25 yıl) bireylerin yarısı komşu topluluğa geçer (dişiler; VARSAYIM, şempanzede olduğu gibi). Ata izi f: dönem başında evindeki 1, karşıdaki 0. ACILIS: açılış sayısı. TAKVIM: eşit çevrim yerine gerçek takvim, kapalı:açık bin yıl, virgülle. 11 km ızgara, 100 yıllık adım; kapı kapalıyken iki yaka ayrı."""
 import os,sys,numpy as np;from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';Z=np.load(S+f'insan/kapi{os.environ.get("FAZ","7")}{sys.argv[1]}.npz');uz=float(sys.argv[2]);kar=Z['kar'];n=3;h=(kar.shape[0]//n*n,kar.shape[1]//n*n);T=lambda x:x[:h[0],:h[1]].reshape(h[0]//n,n,h[1]//n,n).sum((1,3))
 lo=Z['lo'][:h[1]].reshape(-1,n).mean(1);la=Z['la'][:h[0]].reshape(-1,n).mean(1);LO,LA=np.meshgrid(lo,la);W=7;pas=100;hc=3*abs(Z['la'][0]-Z['la'][1])*111.2
@@ -19,12 +19,16 @@ def tasi(f,eski,yeni):
     if r.any():
         d,i=nd.distance_transform_edt(eski<=0,return_indices=True);f=f.copy();f[r]=f[i[0][r],i[1][r]]
     return f
-ACS=int(os.environ.get('ACILIS','9'))
+TK=[tuple(float(q) for q in x.split(':')) for x in os.environ['TAKVIM'].split(',')] if os.environ.get('TAKVIM') else None # kapalı:açık bin yıl
+ACS=len(TK) if TK else int(os.environ.get('ACILIS','9'))
 for c in range(ACS):
+    if TK: # açılıştan önceki kapanış
+        for _ in range(int(TK[c][0]*1000/pas)):
+            a,b=adim(f,A['ilik'][0]),adim(f,A['ilik'][1]);f=np.where(A['ilik'][0]>0,a,np.where(A['ilik'][1]>0,b,f))
     e=A['ilik'];y=A['acik'];f2=[tasi(f,e[0],y[0]),tasi(f,e[1],y[1])];f=np.where(y[0]>0,f2[0],np.where(y[1]>0,f2[1],f));B=y[0]+y[1];gec=0.
-    for _ in range(int(7000/pas)):f=adim(f,B)
+    for _ in range(int((TK[c][1]*1000 if TK else 7000)/pas)):f=adim(f,B)
     g=[tasi(f,y[i],e[i]) for i in(0,1)];f=np.where(e[0]>0,g[0],np.where(e[1]>0,g[1],f))
-    for _ in range(int(29700/pas)):
+    for _ in range(0 if TK else int(29700/pas)):
         a,b=adim(f,e[0]),adim(f,e[1]);f=np.where(e[0]>0,a,np.where(e[1]>0,b,f))
     if c in(0,ACS//2,ACS-1):yaz(f'{c+1}. açılıştan sonra')
 if os.environ.get('CIZ'): # son ılık çağda evden gelen soy haritası; doğu, pencere dışı (16 D) çizilmez
