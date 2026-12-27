@@ -1,6 +1,6 @@
 # İnsan 15: dönem 3, ilk keskin taş
 
-**3,34 → 3,01 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, üçüncü dönemin kalanını hesapla". İklim, deniz ve hayvanlar `atlas-faz-03.md`'deki gibi; başlangıç yeri dönem 2'nin sonu.
+**3,34 → 3,01 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, üçüncü dönemin kalanını hesapla". İklim, deniz ve hayvanlar `atlas-faz-03.md`'deki gibi; başlangıç yeri dönem 2'nin sonu.
 
 ## Sonuç
 
