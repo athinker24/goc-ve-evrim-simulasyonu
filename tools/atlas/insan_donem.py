@@ -27,7 +27,7 @@ R={};P={};bas={'A':'güneydoğu','C':'kuzeydoğu'}
 for t in'AC':
     ag={u:aga(u,t) for u in ADK};ad=AA if t=='A' else AC
     if F==1:m=O['ilik']['uy'][t]&O['serin']['uy'][t]&kut(bas[t])
-    else:m=np.load(S+f'insan/d{F-1}{EK}.npz')['c_'+t]
+    else:m=np.load(S+f'insan/d{F-1}{os.environ.get("ONCE",EK)}.npz')['c_'+t]
     P['b_'+t]=m.copy();ilk=np.full(m.shape,999.,np.float32);iz=[];sonan=[];once={}
     for s in range(18):
         u=ADK[s%2];q=O[u];G,Rm=ag[u];ka=nd.distance_transform_edt(~m)*q['km']<=ad+.1;kay=np.flatnonzero(ka&q['uy'][t]&Rm) # iklim dönünce çekilme

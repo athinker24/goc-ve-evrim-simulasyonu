@@ -1,6 +1,6 @@
 # İnsan 12: kuzeydoğudaki kopuk orman topluluğu
 
-**Dönem 2, 3,67 → 3,34 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, ikinci döneme geç". Dönemin kalanı bu karardan sonra sunulacak.
+**Dönem 2, 3,67 → 3,34 MYÖ. Durum: karar verildi, ayrı tür değil, yerel topluluk (27 Aralık, "Kalsın").** Sahibinin isteği: "Onaylıyorum, ikinci döneme geç".
 
 ## Soru
 
