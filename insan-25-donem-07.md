@@ -1,6 +1,6 @@
 # İnsan 25: dönem 7, kapı açık ama kıtalar karışmıyor
 
-**2,02 → 1,69 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, yedinci dönemin kalanını hesapla". Karşı kıtadaki davranış değişikliği `insan-24`, onaylı ve burada hesaba işlendi.
+**2,02 → 1,69 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, yedinci dönemin kalanını hesapla". Karşı kıtadaki davranış değişikliği `insan-24`, onaylı ve burada hesaba işlendi.
 
 ## Sonuç (dönem sonu, ılık / serin)
 
