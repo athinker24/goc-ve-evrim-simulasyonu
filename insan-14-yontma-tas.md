@@ -1,6 +1,6 @@
 # İnsan 14: yontulmuş taş nerede ve ne zaman başlar
 
-**Dönem 3, 3,34 → 3,01 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, üçüncü döneme geç". Dönemin kalanı bu karardan sonra sunulacak.
+**Dönem 3, 3,34 → 3,01 MYÖ. Durum: onaylandı, kuzeydoğu (27 Aralık).** Sahibinin isteği: "Onaylıyorum, üçüncü döneme geç".
 
 ## Nerede: iki aday başa baş
 
