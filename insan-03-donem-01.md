@@ -1,6 +1,6 @@
 # İnsan 3: dönem 1, iki soy yerleşiyor
 
-**4,00 → 3,67 MYÖ. Durum: yeniden hesaplandı, öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, ilk dönemi yeniden hesapla". Yedi eksik (ayrılma, beden, besin, yırtıcı, arazi, orman şeridi, volkan ve iklim oynaklığı; `insan-04` ile `insan-11`) hesaba girdi. İlk hesabın sayıları geçersiz.
+**4,00 → 3,67 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, ilk dönemi yeniden hesapla". Yedi eksik (ayrılma, beden, besin, yırtıcı, arazi, orman şeridi, volkan ve iklim oynaklığı; `insan-04` ile `insan-11`) hesaba girdi. İlk hesabın sayıları geçersiz.
 
 ## Sonuç
 
