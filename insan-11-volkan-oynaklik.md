@@ -31,9 +31,11 @@ Sıklık: büyüklük 6 için 110, 7 için 1200 yılda bir (yayımlanan aralık 
 
 ## 2. İklim oynaklığı
 
-Dönem 1'de iklim ılık ile serin arasında 36,7 bin yılda bir gidip gelir; 9 çevrim. Atlasta Dünyam'ın yörüngesine dışmerkezlik verilmemiş, yani yörünge daire. **Yeryüzü'nde Afrika yağmurlarını büyüten ve küçülten asıl döngü, dışmerkezlikle birleşen eksen devinimi; Dünyam'da bu yok.** Dünyam'ın yağışı Yeryüzü'nünkünden sakin.
+Dönem 1'de iklim ılık ile serin arasında 36,7 bin yılda bir gidip gelir; 9 çevrim. 
 
-Yine de ne olacağını görmek için yağış yüzde 20 azaltılıp artırıldı:
+**Düzeltme (27 Aralık).** Burada önce "Dünyam'ın yörüngesi daire" yazıyordu; yanlıştı. Geçerli gök verisi (`uretim/gok/aylar.json`) yörüngeye 0,0167 dışmerkezlik veriyor, Yeryüzü'nün bugünkü değeri. Daire olan yalnız iklim motorunun sadeleştirmesi. Yani eksen devinimiyle gelen yağış döngüsü Dünyam'da **var**, ama hesapta yok. Büyüklüğü henüz hesaplanmadı. Dışmerkezliğin milyonlarca yıldaki değişimi de tanımlı değil (komşu gezegenler tanımsız).
+
+Ne kadar duyarlı olduğunu görmek için yağış yüzde 20 azaltılıp artırıldı:
 
 | | Ilık | Serin | Yağış −%20 | Yağış +%20 |
 |---|---|---|---|---|
@@ -46,7 +48,7 @@ Yine de ne olacağını görmek için yağış yüzde 20 azaltılıp artırıld�
 - **Kuraklık ikisini ters etkiler:** kuzeydoğu ormanı yarıya iner, yerine açılan ağaçlık atanın olur.
 - **Kalıcı yer:** serin uçtaki yerinin yüzde 59'unda ata dört denemede de yaşar. Orta ve batı düzlükleri, güneydoğu ve kuzeydoğunun güneyi. Kopukluk olmadığından bu dönemde iklim yüzünden yeni tür beklenmez.
 
-**Öneri:** yörünge daire kalsın. Kuru ve yağışlı uçlar yalnız sınama olarak durur, dönemlere girmez. Sonraki dönemlerde büyüyen buzul çevrimleri oynaklığı zaten artıracak.
+**Açık:** devinim döngüsünün gerçek büyüklüğü iklim motorunda dışmerkezlikle hesaplanacak mı, sahibine soruldu. Yağış −%20 ve +%20 yalnız sınamadır.
 
 ## Ne kadar güvenilir
 
