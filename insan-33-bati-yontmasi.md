@@ -1,6 +1,6 @@
 # İnsan 33: batının yontması kapıdan geçiyor ama kapının dibinde kalıyor
 
-**Dönem 10, 1,03 → 0,70 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, yontmanın batıdan yayılmasını hesapla". Yontmanın batıda ikinci kez bulunması (`insan-32`) onaylı.
+**Dönem 10, 1,03 → 0,70 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, yontmanın batıdan yayılmasını hesapla". Yontmanın batıda ikinci kez bulunması (`insan-32`) onaylı.
 
 ## Kural
 

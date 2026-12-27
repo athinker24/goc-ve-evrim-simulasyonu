@@ -1,7 +1,7 @@
 """İnsansıların dönem yayılması, 3,3 km ızgara: FAZ=1 python3 insan_donem.py. Eski insan_yayil.py'nin yerine geçer; kurallar insan-07 ile insan-11.
 Önce KITA=1 insan_dere.py. Dönem iki uç arasında 9 kez gidip gelir. Her yarım çevrimde: yer değişince ADIM km içindeki uygun yere çekilir, sonra HIZ km/yıl (eğim ve ormanla yavaşlar) yayılır.
 Ata: sulu savan ve açık ağaçlıkta yaşar; ormandan geçer; başka yerde bir seferde en çok ADIM_A km. Orman insansısı: ormanda yaşar; dere boyu ormanından (GAL m3/s) geçer; açıkta en çok ADIM_C km.
-Nüfus: besin tavanı (insan_besin) - yırtıcı (insan_yirtici); ENAZ bireyin altındaki kopuk topluluk söner. BAS: başka bir başlangıç dosyası (ör. d2). TABAN_EN: açılan deniz tabanının en çok derinliği, m (0: taban yok). SU: sudan uzaklık sınırlarının çarpanı (daha uzun bacak, az su kaybı). SOGUK_A, YAGIS_A: atanın dayandığı en soğuk ay (10 C) ve yıllık yağış (700 mm); ORMAN_A: savandan ormanın kaç km içinde yaşar (0); ORMAN_DISI: orman insansısının yerini veren dönem dosyası (ör. d10_deg), ata oraya yerleşmez; ORMAN_RAK: atanın yeni girdiği ormanda (biyom 1, 4) başka hayvanların aldığı besin payı (0). Çıktı insan/d<FAZ><EK_AD>.npz/.json"""
+Nüfus: besin tavanı (insan_besin) - yırtıcı (insan_yirtici); ENAZ bireyin altındaki kopuk topluluk söner. BAS: başka bir başlangıç dosyası (ör. d2). TABAN_EN: açılan deniz tabanının en çok derinliği, m (0: taban yok). SU: sudan uzaklık sınırlarının çarpanı (daha uzun bacak, az su kaybı). SOGUK_A, YAGIS_A: atanın dayandığı en soğuk ay (10 C) ve yıllık yağış (700 mm); ORMAN_A: savandan ormanın kaç km içinde yaşar (0); ORMAN_DISI: orman insansısının yerini veren dönem dosyası (ör. d10_deg), ata oraya yerleşmez; ACIK_BESIN: savanda besinin çarpanı (1); ORMAN_RAK: atanın yeni girdiği ormanda (biyom 1, 4) başka hayvanların aldığı besin payı (0). Çıktı insan/d<FAZ><EK_AD>.npz/.json"""
 import os,sys,json,numpy as np;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from scipy import ndimage as nd
 from scipy.sparse.csgraph import dijkstra,connected_components
@@ -18,6 +18,7 @@ def oku(u):
     if os.environ.get('ORMAN_DISI'): # orman insansısının yaşadığı ormana ata yerleşmez
         o_=np.load(S+f"insan/{os.environ['ORMAN_DISI']}.npz");i_=np.abs(o_['lat'][:,None]-la[a]).argmin(0);j_=np.abs(o_['lon'][:,None]-lo[b]).argmin(0);ic=(np.abs(o_['lat'][i_]-la[a])<.02)[:,None]&(np.abs(o_['lon'][j_]-lo[b])<.02)[None];A&=acik|~(o_['i_C' if u=='ilik' else 'c_C'][np.ix_(i_,j_)]&ic)
     z['A']=np.where(orman&~np.isin(bi,(2,)),z['A']*(1-v('ORMAN_RAK',0)),z['A'])
+    z['A']=np.where(acik,z['A']*v('ACIK_BESIN',1),z['A']) # savanda besin çarpanı
     c=np.exp(3.5*q('egim')/100)*np.where(orman,1.3,1.);on='i_' if u=='ilik' else 'c_';av={t:sum(p*np.unpackbits(Y[on+n])[:sh[0]*sh[1]].reshape(sh).astype(np.float32) for n,p in yi.PAY[t].items() if on+n in Y.files) for t in'AC'}
     return dict(la=la[a],lo=lo[b],km=km,c=c,al=q('A')*1000,kara=kara,bk=bk,uy=dict(A=A,C=C),gec=dict(A=(ge,orman&ge),C=(kara&bk&~irm&(Tk>=4),(D['qk']>=GAL)&(Py>=700)&kara)),yo=z,av=av,ia=ia,ib=ib,sh=sh)
 O={u:oku(u) for u in ADK};o=O['serin'];LO,LA=np.meshgrid(o['lo'],o['la']);kut=lambda n:(LO>YO[n][0])&(LO<YO[n][1])&(LA>YO[n][2])&(LA<YO[n][3])

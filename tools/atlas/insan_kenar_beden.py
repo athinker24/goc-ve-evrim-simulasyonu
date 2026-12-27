@@ -1,0 +1,8 @@
+"""Orman kenarında yaşayanlar nüfusun ne kadarı, ne yiyor, savana ne kadar uzak: python3 insan_kenar_beden.py <dönem> <kapi eki>. Karşı kıta. Önce insan_kapi.py ORMAN_A=10."""
+import os,sys,numpy as np;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));import insan_besin as be;from scipy import ndimage as nd
+S=os.environ['ATLAS_GECICI']+'/';F,ek=sys.argv[1:3];ay=be.ayarla();K=np.load(S+f'insan/kapi{F}{ek}.npz');la,lo=K['la'],K['lo'];km=(la[0]-la[1])*111.195;X=np.load(S+'insan_sabit.npz')
+for u,b,n,p in(('ilik','b_','N','i_'),('serin','b_ac','N_ac','c_')):
+    g=np.load(S+f'f{F}_{u}/ortam.npz');s=np.ix_(np.abs(g['lat'][:,None]-la).argmin(0),np.abs(g['lon'][:,None]-lo).argmin(0));t=lambda k:np.stack([q[s] for q in g[k]]).astype(float);bi=g['biom'][s];D=np.load(S+f'insan/gb/dere_f{F}_{u}.npz');dy=nd.distance_transform_edt(~((X['dq'][s]>=.5)|(D['qk']>=.05)))*km
+    r=be.yog(t('P'),t('T'),bi,g['kurak'][s],dy<2,ay);kok=r['u']/np.maximum(r['ya'],1e-6);A=K[b]&K['kar'];N=K[n];o=A&np.isin(bi,(1,4));m2=A&(bi==2);sv=A&~o&~m2;al=g['A'][s]*1000;w=lambda z,m:round(float(np.average(z[m],weights=N[m])),2)
+    print(F,ek,u,'karşı bin',round(float(N[A].sum())),'| orman kenarı %',round(100*float(N[o].sum()/N[A].sum())),'alan %',round(100*float(al[o].sum()/al[A].sum())),'| kök payı savan, mevsimsel orman, kenar, bütün',w(kok,sv),w(kok,m2) if m2.any() else None,w(kok,o) if o.any() else None,w(kok,A))
+    if o.any():d=nd.distance_transform_edt(~sv&~m2)*km;print('   kenardakinin en yakın savana uzaklığı km ort',w(d,o),'savandakinin 10 km içinde orman kenarı olan payı %',round(100*float(N[sv&(nd.distance_transform_edt(~o)*km<=10)].sum()/N[sv].sum())))
