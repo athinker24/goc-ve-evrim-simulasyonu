@@ -1,6 +1,6 @@
 # İnsan 1: ata kolu adayları
 
-**Durum: öneri, onay bekliyor.** Eski `resources/insan_oncesi_ve_fiziksel_tipler.md` 16 bölgeli haritaya dayanır; buradaki yerler atlastan hesaplandı.
+**Durum: `insan-02-ata-sinamasi.md` ile yenilendi; alanlar için oraya bakın.** Eski `resources/insan_oncesi_ve_fiziksel_tipler.md` 16 bölgeli haritaya dayanır; buradaki yerler atlastan hesaplandı.
 
 Bugünkü 10 primatın hepsi maymun. İnsanın kolu kuyruksuz iri maymunlardır (insansı) ve bu dünyada yoktu. Kol büyük kıtanın yerlisi olur: Karar 9'a göre dar burunlu, Eski Dünya tipi primatlar oradadır.
 

@@ -10,6 +10,8 @@
 | `sabit.npz` | boylam, enlem, hücre alanı (`A`, milyon km²), yükseklik, eğim, debi kodu (`Q`, 10 x log10 m³/s, hücredeki en büyük ırmak), görünüm, yer şekli, toprak |
 | `yer/f<dönem>_yayilim.npz, .json` | her türün yeri: `i_` ılık, `c_` serin, `n_` bugün; `gi`, `gc`, `gn` kara kodu (1 büyük kıta, 2 güneybatı, 3 ada, 4 kıstak, 5 ara ada) |
 | `aday/<ad>.npz, .json` | insansı ata adaylarının yeri (`insan-01-ata-adaylari.md`) |
+| `sinama/<ad>.json, .npz` | adayların etken sınaması (`insan-02-ata-sinamasi.md`): `m_` aday yeri, `k_` koşul, `BM` av kg/km², `yr` iri yırtıcı sayısı |
+| `insan_sabit.npz` | volkanik ve kuvarslı kayaya uzaklık (km), kaya türü, volkan ve yangın sınıfı, en kurak ayın debisi, ırmak çakılının yolu (km) |
 
 Her dönem dosyasında `su` ve `kiyi`: 10 m³/s üstü ırmağa ya da göle, ve denize uzaklık (km, en çok 255), ince ızgaradan ölçülü. Irmak yakınlığı için `Q` değil `su` kullanılır: küçültme ince ırmakları kaybeder.
 
