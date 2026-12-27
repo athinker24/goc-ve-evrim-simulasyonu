@@ -38,7 +38,7 @@
 
 ## Ne kadar sağlam
 
-21 deneme yapıldı.
+Ana koşunun yanında 20 deneme yapıldı.
 
 | Değişen | Sonuç |
 |---|---|
