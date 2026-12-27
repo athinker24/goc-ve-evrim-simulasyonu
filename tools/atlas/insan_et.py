@@ -12,7 +12,7 @@ for u,p in(('ilik','i_'),('serin','c_')):
     if mm:q_=np.load(S+f'insan/cakil_f{F}_{u}.npz');yk=lambda x:nd.distance_transform_edt(~(q_[x]>=mm))[w]*km<=13;kv=kv|yk('kuv');vk=vk|yk('vol')
     if os.environ.get('TABAN_TAS') and 'sahan' in e.files:kv=kv|(nd.distance_transform_edt(~k(e['sahan']))*km<=13)
     M=np.load(S+f'f{F}_{u}/maske3.npz');i=np.minimum(np.searchsorted(-M['lat'],-la[w[0]]),len(M['lat'])-1);j=np.minimum(np.searchsorted(M['lon'],lo[w[1]]),len(M['lon'])-1);sh=M['A'].shape;ij=np.ix_(i,j);BM=M['BM'];Y=np.load(S+f'f{F}_yayilim.npz');tur=lambda n:np.unpackbits(Y[p+n])[:M['A'].size].reshape(sh).astype(np.float32) if p+n in Y.files else np.zeros(sh,np.float32)
-    G=kara&(nd.distance_transform_edt(~(A|C))*km<=12)
+    G=kara&(nd.distance_transform_edt(~(A|C))*km<=float(os.environ.get('GEC',12)))
     for ad,ta in(('volkanik',vk),('volkanik + kuvars',vk|kv)):
         d=nd.distance_transform_edt(~(ta&A))*km
         for x,y in(('kuzeydoğu','orta'),('kuzeydoğu','güneydoğu'),('kuzeydoğu','batı')):

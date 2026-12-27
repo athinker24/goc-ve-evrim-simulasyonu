@@ -39,7 +39,7 @@ Kapı dibinden ötesi karışmıyor. Bütün döneme yayılınca kuşak başına
 
 ## Yontma
 
-Taşsız aralık batıya 142 / 162, kuzeye 84 km (dönem 6'da 104). Ata en çok 26 km'yi aşabiliyor; yayılmıyor.
+Taşsız aralık batıya 142 / 162, kuzeye 84 km (dönem 6'da 104). Ata en çok 26 km'yi aşabiliyor; yayılmıyor. **Düzeltme (`insan-29`):** kuzeye yazılan aralık yalnız ilk küçük taşlı yere (dönem 8'de serin çağda 3 bin ata) kadardır; kuzeyin asıl taşlı yöresine 180 ile 240 km var. Yayılmama sonucu değişmiyor.
 
 | Ilık uç | İyi taşa ve leşe ulaşan, bin | Bu dönemde bulunma olasılığı |
 |---|---|---|

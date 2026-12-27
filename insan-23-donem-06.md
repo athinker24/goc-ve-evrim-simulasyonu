@@ -24,7 +24,7 @@ Atanın toplamı ılıkta yaklaşık 580, serinde 705 bin; ılıkta ilk kez orma
 
 ## Yontma
 
-Batıyı kesen taşsız kuşak ılıkta 142, serinde 154 km. Kuzeydoğu ile kuzey kıyısı arasında, atanın yaşayabildiği yerde 104 km. İkisi de topluluğun taş taşıyarak kapatabildiği 26 km'nin çok üstünde. Irmakların taşıdığı çakıl hesapta.
+Batıyı kesen taşsız kuşak ılıkta 142, serinde 154 km. Kuzeydoğu ile kuzey kıyısı arasında, atanın yaşayabildiği yerde 104 km. **Düzeltme (`insan-29`):** kuzeye yazılan aralık yalnız ilk küçük taşlı yere (dönem 8'de serin çağda 3 bin ata) kadardır; kuzeyin asıl taşlı yöresine 180 ile 240 km var. Yayılmama sonucu değişmiyor. İkisi de topluluğun taş taşıyarak kapatabildiği 26 km'nin çok üstünde. Irmakların taşıdığı çakıl hesapta.
 
 **Kuzeyde ya da batıda yeniden bulunur mu?** Elde tek bir buluş var: kuzeydoğu. Taşa ve leşe ulaşan ata sayısı yıllarla çarpılınca, ilk buluşa kadar ve sonrasında bulunmadan geçen sürelerle birlikte, kabaca 33 milyar kişi yılına bir buluş düşüyor. Bu hızla dönem 6'da:
 

@@ -1,6 +1,6 @@
 # İnsan 28: dönem 8, tek tür, üç biçim
 
-**1,69 → 1,36 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, sekizinci dönemin kalanını hesapla". Tür kararı `insan-26`, diş ve beyin `insan-27`; ikisi de onaylı.
+**1,69 → 1,36 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, sekizinci dönemin kalanını hesapla". Tür kararı `insan-26`, diş ve beyin `insan-27`; ikisi de onaylı.
 
 ## Sonuç (dönem sonu, ılık / serin)
 
@@ -24,7 +24,7 @@ Yeni tür yok, sönen yok, yeni bir yere ulaşan yok. Diş ve beyin değişikli�
 
 ## Yontma
 
-Yayılmıyor. Taşsız aralık batıya 142 / 162, kuzeye 84 km; ata en çok 26 km'yi aşabiliyor.
+Yayılmıyor. Taşsız aralık batıya 142 / 162, kuzeye 84 km; ata en çok 26 km'yi aşabiliyor. **Düzeltme (`insan-29`):** kuzeye yazılan aralık yalnız ilk küçük taşlı yere (dönem 8'de serin çağda 3 bin ata) kadardır; kuzeyin asıl taşlı yöresine 180 ile 240 km var. Yayılmama sonucu değişmiyor.
 
 | Ilık uç | İyi taşa ve leşe ulaşan, bin | Bu dönemde bulunma olasılığı |
 |---|---|---|
@@ -73,7 +73,7 @@ Yayılma durdu, beden ayrıştı. Aletli doğu en küçük topluluk: atanın yü
 ## Dönem 9 için izleme
 
 1. Daralma sürüyor mu, en çok kimi vuruyor?
-2. Büyüyen beyin yontan doğuda ne işe yarıyor: leşten daha büyük pay mı, taşı daha uzağa taşımak mı? Taşıma uzaklığı 13 km'den 42 km'ye çıkarsa (kuzey) ya da 71 ile 81 km'ye çıkarsa (batı) yontma yayılır.
+2. Büyüyen beyin yontan doğuda ne işe yarıyor: leşten daha büyük pay mı, taşı daha uzağa taşımak mı? Taşıma uzaklığı 13 km'den 71 ile 81 km'ye çıkarsa yontma batıya yayılır (kuzey için `insan-29`).
 3. Yontmanın ikinci kez bulunması.
 4. Karşının sıcak doğu yarısı.
 5. Atanın hayvanlara etkisi: sahibin kararı bekleniyor.
