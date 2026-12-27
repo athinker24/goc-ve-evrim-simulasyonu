@@ -1,6 +1,6 @@
 # İnsan 32: dönem 10, ata buzulda daralıyor ama tutunuyor
 
-**1,03 → 0,70 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, onuncu dönemin kalanını hesapla". Orman kenarına yerleşme (`insan-31`) onaylı ve burada hesapta.
+**1,03 → 0,70 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, onuncu dönemin kalanını hesapla". Orman kenarına yerleşme (`insan-31`) onaylı ve burada hesapta.
 
 ## Sonuç (dönem sonu, ılık / buzul)
 
