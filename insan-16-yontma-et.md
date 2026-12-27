@@ -45,7 +45,7 @@ El için kaynaklar ayrışıyor: bir çalışma *A. afarensis*'te [ince kavramay
 ## Ne kadar sağlam
 
 - **Bilginin batıya ulaşmaması:** taş taşıma uzaklığı 5, 13, 26 ve 50 km denendi, hepsinde ulaşmıyor. 70 km'de ulaşıyor ve yontan ata 96 bine çıkıyor.
-- **Zayıf:** taş yeri bugünkü kaya haritasından. Düzlükteki ırmakların taşıdığı kuvars çakılı hesapta yok; varsa kuşak daralır.
+- **Zayıf:** taş yeri bugünkü kaya haritasından. Düzlükteki ırmakların taşıdığı çakıl sonradan hesaplandı, kuşağı daraltmıyor (`insan-20`).
 - **Zayıf:** leş payı. Kaynağı yok, yalnız sonucu hesaplandı.
 
 Yeniden üretim: `insan_donem.py` (`FAZ=4`), `insan_et.py 4` (ortam: `TASI`, `CIZ`).
