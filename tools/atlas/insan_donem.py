@@ -26,7 +26,7 @@ def aga(u,t):
     """geçilir ağ: uygun yer + serbest geçit (orman ya da dere boyu) + bunlardan ADIM/2 km içi"""
     q=O[u];G,ser=q['gec'][t];ad=AA if t=='A' else AC;H=q['uy'][t];b=(H|ser)&G;R=G&(nd.distance_transform_edt(~b)*q['km']<=max(ad/2,1));return ar.ag(dict(km=q['km'],c=q['c']),R),R
 def nufus(u,t,m,ol=OLUM):
-    q=O[u];K=np.zeros(q['sh']);np.add.at(K,np.ix_(q['ia'],q['ib']),q['al']*q['yo'][t]*m);r=yi.artis() if t=='A' else yi.artis(ilk=11,omur=35);N=yi.denge(K,np.maximum(ol*q['av'][t]-yi.TABAN,0),r,yil=2000);pay=np.where(K>0,N/np.maximum(K,1e-9),0)[np.ix_(q['ia'],q['ib'])];return q['al']*q['yo'][t]*m*pay,K.sum() # bin birey, ince
+    q=O[u];K=np.zeros(q['sh']);np.add.at(K,np.ix_(q['ia'],q['ib']),q['al']*q['yo'][t]*m);r=yi.artis(ilk=v('ILK',13),ara=v('ARA',4.5)) if t=='A' else yi.artis(ilk=11,omur=35);N=yi.denge(K,np.maximum(ol*q['av'][t]-yi.TABAN,0),r,yil=2000);pay=np.where(K>0,N/np.maximum(K,1e-9),0)[np.ix_(q['ia'],q['ib'])];return q['al']*q['yo'][t]*m*pay,K.sum() # bin birey, ince
 R={};P={};bas={'A':'güneydoğu','C':'kuzeydoğu'}
 for t in'AC':
     ag={u:aga(u,t) for u in ADK};ad=AA if t=='A' else AC

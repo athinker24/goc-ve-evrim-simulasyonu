@@ -1,6 +1,6 @@
 # İnsan 36: ata buzula nasıl uyuyor
 
-**Dönem 12, 0,37 MYÖ → bugün. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Devam" (dönem 11'in onayı). Dönem 12'nin iki iklim ucu dönem 11'le aynı; dört buzul doruğu var, sonuncusu 21 bin yıl önce.
+**Dönem 12, 0,37 MYÖ → bugün. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Devam" (dönem 11'in onayı). Dönem 12'nin iki iklim ucu dönem 11'le aynı; dört buzul doruğu var, sonuncusu 21 bin yıl önce.
 
 ## Baskı
 
