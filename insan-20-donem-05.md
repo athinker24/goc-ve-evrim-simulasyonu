@@ -64,11 +64,11 @@ Aynı hesap batıyı kesen düzlükte de yapıldı, çünkü `insan-16` oradaki 
 
 | Deneme | Batıya kuşak, km (ılık / serin) | Yontma batıya | Kuzeye |
 |---|---|---|---|
-| Taş en az 40, 60 ya da 100 mm | 142 / 146 | hayır | hayır |
+| Taş en az 20, 30, 40, 60 ya da 100 mm | 142 / 146 | hayır | hayır |
 | Taşkın on kat, menzil 500 km, 60 mm | 142 / 146 | hayır | hayır |
 | Taşkın on kat, menzil 500 km, **20 mm** | 2 / 2 | **evet** | hayır |
 
-Batıya geçiş için üç koşulun birden aşırı olması gerekiyor; 20 mm'lik taş elde tutulup yontulamayacak kadar küçük. Dönem 4'ün sonucu da aynı kalıyor.
+Tek başına küçük taş da, tek başına güçlü taşkınla uzun menzil de yetmiyor; ikisi bir arada gerekiyor. 20 mm'lik taş, elde tutup yontmak için çok küçük (TAHMİN). Dönem 4'ün sonucu da aynı kalıyor.
 
 Hesabın görmediği: eski kıyı çizgilerinde dalganın yığdığı çakıl ve tabanda yüzeye çıkan kaya. Atlasta bunların verisi yok.
 
