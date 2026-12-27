@@ -12,6 +12,7 @@
 | `aday/<ad>.npz, .json` | insansı ata adaylarının yeri (`insan-01-ata-adaylari.md`) |
 | `sinama/<ad>.json, .npz` | adayların etken sınaması (`insan-02-ata-sinamasi.md`): `m_` aday yeri, `k_` koşul, `BM` av kg/km², `yr` iri yırtıcı sayısı |
 | `insan_sabit.npz` | volkanik ve kuvarslı kayaya uzaklık (km), kaya türü, volkan ve yangın sınıfı, en kurak ayın debisi, ırmak çakılının yolu (km) |
+| `insan/f<dönem>.npz, .json` | ata (`A`) ve orman insansısının (`C`) yeri: `b_` başlangıç, `i_` ılık, `c_` serin, `ilk_` varış (bin yıl) |
 
 Her dönem dosyasında `su` ve `kiyi`: 10 m³/s üstü ırmağa ya da göle, ve denize uzaklık (km, en çok 255), ince ızgaradan ölçülü. Irmak yakınlığı için `Q` değil `su` kullanılır: küçültme ince ırmakları kaybeder.
 
