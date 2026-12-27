@@ -1,0 +1,9 @@
+"""Güney kapısı haritası: python3 insan_kapi_ciz.py <çıktı.png>. Önce ADIM_A=35 EK_AD=_a35 insan_kapi.py ve FAZ=5 insan_donem.py."""
+import os,sys,numpy as np,matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt;from matplotlib.colors import to_rgb;from matplotlib.patches import Patch
+S=os.environ['ATLAS_GECICI']+'/';Z=np.load(S+'insan/kapi5_a35.npz');la,lo=Z['la'],Z['lo'];D=np.load(S+'insan/d5.npz');LO,LA=np.meshgrid(lo,la)
+i=np.abs(D['lat'][:,None]-la).argmin(0);j=np.abs(D['lon'][:,None]-lo).argmin(0);ok=(np.abs(D['lat'][i]-la)<.02)[:,None]&(np.abs(D['lon'][j]-lo)<.02)[None];ev=D['c_A'][np.ix_(i,j)]&ok
+ks=Z['kara_s'];kar=Z['kar'];q=np.full(ks.shape+(3,),to_rgb('#dbe7ee'));q[ks]=to_rgb('#d8cfa8');q[Z['kara']]=to_rgb('#efece5');q[ev]=to_rgb('#e79a4c');q[Z['b_']&kar]=to_rgb('#8fae9b')
+plt.rcParams['font.family']='DejaVu Sans';f,x=plt.subplots(figsize=(7,5.9),dpi=200);x.imshow(q,extent=(lo[0],lo[-1],la[-1],la[0]),aspect=1.02,interpolation='nearest');x.set_xlim(-40,16);x.set_ylim(-1,30)
+x.annotate('Güney kapısı\ndenizin -45 m altına indiği\n4 ile 5 bin yıl kara',(8.2,9.3),(4.5,20.5),fontsize=10.5,ha='center',arrowprops=dict(arrowstyle='-',lw=1),bbox=dict(fc='white',ec='none',alpha=.93,pad=2.5))
+x.legend(handles=[Patch(color=c,label=l) for c,l in(('#e79a4c',"ata, dönem 5'teki yeri"),('#8fae9b','kapıyı geçerse tuttuğu yer'),('#d8cfa8','buzulda açılan taban'))],loc='upper center',bbox_to_anchor=(.5,-.07),ncol=3,fontsize=9.5,frameon=False)
+x.set_xticks([-30,-15,0,15],['30° B','15° B','0°','15° D']);x.set_yticks([0,10,20,30],['0°','10° K','20°','30°']);x.tick_params(length=0,colors='#555');[c.set_visible(False) for c in x.spines.values()];x.set_title('Dönem 5: ata güney kapısını geçerse',loc='left',fontsize=12.5,weight='bold');f.savefig(sys.argv[1],bbox_inches='tight',pad_inches=.12)

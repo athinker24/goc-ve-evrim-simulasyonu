@@ -1,6 +1,6 @@
 # İnsan 18: deniz çekilince ata kuzeye çıkıyor
 
-**Dönem 5, 2,68 → 2,35 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, beşinci döneme geç". Sıradaki konu güney kapısı; dönemin kalanı ondan sonra.
+**Dönem 5, 2,68 → 2,35 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, beşinci döneme geç". Sıradaki konu güney kapısı; dönemin kalanı ondan sonra.
 
 ## Sıçramanın sebebi
 

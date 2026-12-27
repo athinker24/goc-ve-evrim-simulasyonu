@@ -7,12 +7,12 @@ from scipy import ndimage as nd
 from scipy.sparse.csgraph import dijkstra,connected_components
 import insan_arazi as ar,insan_besin as be,insan_yirtici as yi
 v=lambda k,d:float(os.environ.get(k,d));S=os.environ['ATLAS_GECICI']+'/';F=int(os.environ.get('FAZ','1'));EK=os.environ.get('EK_AD','');DK=os.environ.get('DERE_EK','')
-HIZ,EN,AA,AC,DE,GAL,OLUM=v('HIZ',.07),v('ENAZ',1000),v('ADIM_A',25),v('ADIM_C',5),v('DERE',.05),v('GAL',.2),v('OLUM',1);YARI=36700/2;ADK=['ilik','serin'];E8=np.ones((3,3))
+HIZ,EN,AA,AC,DE,GAL,OLUM=v('HIZ',.07),v('ENAZ',1000),v('ADIM_A',25),v('ADIM_C',5),v('DERE',.05),v('GAL',.2),v('OLUM',1);YARI=36700/2;GB=globals().get('GB',False);ADK=['ilik','serin'];E8=np.ones((3,3))
 YO={'güneydoğu':(17,20,2.5,7.7),'orta':(12,19.5,7.7,12.8),'kuzeydoğu':(19.5,25,8.4,16.6),'batı':(5,12,7,12.8),'daha batı':(-20,5,-2,24),'kuzey (24 K üstü)':(-20,48,24,45)}
 def oku(u):
-    e=np.load(S+f'f{F}_{u}/ortam.npz');la,lo=e['lat'],e['lon'];a,b=(la<45)&(la>-2),(lo>-20)&(lo<48);s=np.ix_(a,b);X=np.load(S+'insan_sabit.npz');D=np.load(S+f'insan/kita/dere_f{F}_{u}{DK}.npz');q=lambda k:e[k][s];M=np.load(S+f'f{F}_{u}/maske3.npz');Y=np.load(S+f'f{F}_yayilim.npz');sh=M['A'].shape
+    e=np.load(S+f'f{F}_{u}/ortam.npz');la,lo=e['lat'],e['lon'];a,b=((la<35)&(la>-2),(lo>-45)&(lo<16)) if GB else ((la<45)&(la>-2),(lo>-20)&(lo<48));s=np.ix_(a,b);X=np.load(S+'insan_sabit.npz');D=np.load(S+f'insan/{"gb" if GB else "kita"}/dere_f{F}_{u}{DK}.npz');q=lambda k:e[k][s];M=np.load(S+f'f{F}_{u}/maske3.npz');Y=np.load(S+f'f{F}_yayilim.npz');sh=M['A'].shape
     P=e['P'][(slice(None),)+s].astype(np.float32);T=e['T'][(slice(None),)+s].astype(np.float32);kara=q('kara');kara=kara&~(q('sahan')&(q('Z')<-v('TABAN_EN',999))) if 'sahan' in e.files else kara;bi=q('biom');ku=q('kurak');Tk=q('Tk');Py=q('Py');dq=X['dq'][s];km=(la[0]-la[1])*111.195
-    ia,ib=np.minimum(np.flatnonzero(a)//3,sh[0]-1),np.minimum(np.flatnonzero(b)//3,sh[1]-1);kb=np.ix_(ia,ib);bk=Y['gi' if u=='ilik' else 'gc'][kb]==1;bk=bk|(nd.binary_dilation(bk,E8,iterations=4)&kara) # büyük kıta; kaba kıyı payı
+    ia,ib=np.minimum(np.flatnonzero(a)//3,sh[0]-1),np.minimum(np.flatnonzero(b)//3,sh[1]-1);kb=np.ix_(ia,ib);bk=np.isin(Y['gi' if u=='ilik' else 'gc'][kb],(1,2,5) if GB else (1,));bk=bk|(nd.binary_dilation(bk,E8,iterations=4)&kara) # büyük kıta; kaba kıyı payı
     d=nd.distance_transform_edt(~((dq>=.5)|q('gol')|(D['qk']>=DE)))*km;irm=dq>=300;orman=np.isin(bi,(1,2,4))&kara;yas=(P>=50).sum(0);ge=((d<=12.5)|(ku<=4)|(yas>=2))&kara&~irm&(Tk>=4)&bk
     A=np.isin(bi,(2,3,16))&(Tk>=10)&(Py>=700)&((d<=10)|(ku<=4))&ge;C=orman&(Tk>=8)&(Py>=1100)&kara&bk&~irm;z=be.yog(P,T,bi,ku,d<2,be.ayarla())
     c=np.exp(3.5*q('egim')/100)*np.where(orman,1.3,1.);on='i_' if u=='ilik' else 'c_';av={t:sum(p*np.unpackbits(Y[on+n])[:sh[0]*sh[1]].reshape(sh).astype(np.float32) for n,p in yi.PAY[t].items() if on+n in Y.files) for t in'AC'}
