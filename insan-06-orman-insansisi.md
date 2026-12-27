@@ -30,7 +30,7 @@ Buradan çıkan: yıl boyu meyve olduğundan ağaçtan inmeye gerek yok. Yerde y
 | Beden | kol bacaktan uzun, geniş göğüs, kuyruk yok; ayak baş parmağı dalı kavrar |
 | Hız | yerde 12 km/sa; ağaçta çevik |
 | Görünüş | siyaha yakın kızıl kahve uzun kıl, omuzları kül grisi (atayla ortak soy izi); kısa yüz, koyu ten |
-| Ses kesesi | dişide de erkekte de var, atadan küçük |
+| Ses kesesi | dişide de erkekte de var; küçük, şişmedikçe dışarıdan belli olmaz |
 | Diş | kalın mine, orta boy köpek dişi |
 | Etkin | gündüz |
 | Topluluk | küçük küme, 5 ile 12 birey |
@@ -51,7 +51,7 @@ Buradan çıkan: yıl boyu meyve olduğundan ağaçtan inmeye gerek yok. Yerde y
 - **Kütle ve ayak:** *Danuvius* için [17 ile 31 kg, güçlü kavrayan ayak baş parmağı](https://livescience.com/danuvius-ape-new-species.html), kalın mine.
 - **Dalda dik durma:** [Böhme vd. 2019](https://link.springer.com/article/10.1038/s41586-019-1731-0) *Danuvius*'un dik yürüdüğünü öne sürdü; [Williams vd. 2020](https://www.nature.com/articles/s41586-020-2736-4.pdf) kanıtı yetersiz buluyor, asılmayı kabul ediyor. Elle tutunarak dik yürüme ise yaşayan bir insansıda gözlenmiş: [Thorpe vd. 2007](https://www.eurekalert.org/news-releases/718749), Sumatra orangutanı.
 - **Meyve payı ve doğum aralığı:** bonoboda [meyve yüzde 57](https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-bonobo/), iki doğum arası 4 ile 6 yıl.
-- **TAHMİN:** boy, beyin, hız, küme, yurt, ömür, ses. **TASARIM:** renk, kesenin görünmesi, eşlerin çağrısı.
+- **TAHMİN:** boy, beyin, hız, küme, yurt, ömür, ses. **TASARIM:** renk, eşlerin çağrısı.
 
 ## Hesaba ne verir
 
