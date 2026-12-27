@@ -61,7 +61,7 @@ Bu sonuç, açık arazide en çok 5 km gidebildiği varsayımına bağlı: 15 km
 | Güneydoğu / kuzeydoğu / batı çekirdeği | 6 / 10 / 7 | 21 / 34 / 22 |
 | Orta düzlük | çekirdek değil | 36 |
 
-A ata, C kardeş, D'nin elenmesi değişmiyor. **Değişen:** üç ayrı çekirdek yok. Güneydoğu, orta ve kuzeydoğu 112 bin km²'lik tek bir kuşakta birleşiyor; batı ayrı duruyor. Beş koşulun birlikte sağlandığı en geniş yer hâlâ güneydoğu (8), kuzeydoğu hemen ardında (7). Alet ve etin kuzeydoğuda başlaması artık zorunluluk değil, tercih. Kuzeydoğunun lehine kalan: çekirdeklerin en genişlerinden biri ve atanın en kalabalık olduğu yer (km² başına 0,38 birey; güneydoğuda 0,20).
+A ata, C kardeş, D'nin elenmesi değişmiyor. **Değişen:** üç ayrı çekirdek yok. Güneydoğu, orta ve kuzeydoğu 112 bin km²'lik tek bir kuşakta birleşiyor; batı ayrı duruyor. Beş koşulun birlikte sağlandığı en geniş yer hâlâ güneydoğu (8), kuzeydoğu hemen ardında (7). Alet ve etin kuzeydoğuda başlaması artık zorunluluk değil, tercih. Kuzeydoğunun lehine kalan: çekirdeklerin en genişlerinden biri ve ata orada batıdaki kadar sık (km² başına yaklaşık 0,4 birey; güneydoğuda 0,2).
 
 ## Ne kadar sağlam
 
