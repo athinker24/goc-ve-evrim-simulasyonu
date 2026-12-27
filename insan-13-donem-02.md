@@ -1,6 +1,6 @@
 # İnsan 13: dönem 2, ata ormandan savana itiliyor
 
-**3,67 → 3,34 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, ikinci döneme geç". İklim, deniz ve hayvanlar `atlas-faz-02.md`'deki gibi; başlangıç yeri dönem 1'in sonu.
+**3,67 → 3,34 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, ikinci döneme geç". İklim, deniz ve hayvanlar `atlas-faz-02.md`'deki gibi; başlangıç yeri dönem 1'in sonu.
 
 ## Sonuç
 

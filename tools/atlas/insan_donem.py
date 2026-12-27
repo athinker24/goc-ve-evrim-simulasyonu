@@ -1,7 +1,7 @@
 """İnsansıların dönem yayılması, 3,3 km ızgara: FAZ=1 python3 insan_donem.py. Eski insan_yayil.py'nin yerine geçer; kurallar insan-07 ile insan-11.
 Önce KITA=1 insan_dere.py. Dönem iki uç arasında 9 kez gidip gelir. Her yarım çevrimde: yer değişince ADIM km içindeki uygun yere çekilir, sonra HIZ km/yıl (eğim ve ormanla yavaşlar) yayılır.
 Ata: sulu savan ve açık ağaçlıkta yaşar; ormandan geçer; başka yerde bir seferde en çok ADIM_A km. Orman insansısı: ormanda yaşar; dere boyu ormanından (GAL m3/s) geçer; açıkta en çok ADIM_C km.
-Nüfus: besin tavanı (insan_besin) - yırtıcı (insan_yirtici); ENAZ bireyin altındaki kopuk topluluk söner. Çıktı insan/d<FAZ><EK_AD>.npz/.json"""
+Nüfus: besin tavanı (insan_besin) - yırtıcı (insan_yirtici); ENAZ bireyin altındaki kopuk topluluk söner. BAS: başka bir başlangıç dosyası (ör. d2). Çıktı insan/d<FAZ><EK_AD>.npz/.json"""
 import os,sys,json,numpy as np;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from scipy import ndimage as nd
 from scipy.sparse.csgraph import dijkstra,connected_components
@@ -27,7 +27,7 @@ R={};P={};bas={'A':'güneydoğu','C':'kuzeydoğu'}
 for t in'AC':
     ag={u:aga(u,t) for u in ADK};ad=AA if t=='A' else AC
     if F==1:m=O['ilik']['uy'][t]&O['serin']['uy'][t]&kut(bas[t])
-    else:m=np.load(S+f'insan/d{F-1}{os.environ.get("ONCE",EK)}.npz')['c_'+t]
+    else:m=np.load(S+'insan/'+os.environ.get('BAS',f'd{F-1}{os.environ.get("ONCE",EK)}')+'.npz')['c_'+t]
     P['b_'+t]=m.copy();ilk=np.full(m.shape,999.,np.float32);iz=[];sonan=[];once={}
     for s in range(18):
         u=ADK[s%2];q=O[u];G,Rm=ag[u];ka=nd.distance_transform_edt(~m)*q['km']<=ad+.1;kay=np.flatnonzero(ka&q['uy'][t]&Rm) # iklim dönünce çekilme
