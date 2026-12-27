@@ -3,7 +3,7 @@ Yerde yılda ölüm payı (yırtıcıların toplamı) ile bedenin en çok artı�
 Besin ayarındaki şempanzeler zaten leoparla yaşadığından yalnız onlardan fazlası (TABAN üstü) düşülür."""
 import os,sys,json,numpy as np;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));from insan_besin import *
 # yılda ölen pay, yırtıcı oradayken. A: ata, C: orman insansısı. Ölçek: Tai şempanzesi 0,055 (leopar), 24 maymun topluluğu ortanca 0,03
-PAY={'A':{'megantereon':.03,'pachycrocuta':.015,'homotherium':.02,'huracan':.015,'protocyon':.007,'hyaenodon':.01,'pithecophaga':.006,'dev-asya-civeti':.003},'C':{'megantereon':.006,'huracan':.004,'pithecophaga':.012,'dev-asya-civeti':.004}}
+PAY={'A':{'megantereon':.03,'pachycrocuta':.015,'homotherium':.02,'huracan':.015,'protocyon':.007,'hyaenodon':.01,'pithecophaga':.006,'dev-asya-civeti':.003,'ada-timsahi':.005,'halic-timsahi':.005},'C':{'megantereon':.006,'huracan':.004,'pithecophaga':.012,'dev-asya-civeti':.004}}
 TABAN=.02                                        # ayar yerlerindeki şempanzelerin yırtıcı kaybı, VARSAYIM (0,01 ile 0,03 sınanır)
 def artis(ilk=13,ara=4.5,yav=.7,er=.025,omur=40):
     """Euler-Lotka: yılda en çok artış. yav: ilk doğuma sağ kalan pay (yırtıcısız), er: erişkinin yıllık ölümü (yırtıcısız)"""

@@ -1,10 +1,10 @@
 """Güney kapısından geçiş: FAZ=5 python3 insan_kapi.py. Önce KITA=gb insan_dere.py, insan_donem.py. Kurallar insan_donem.py'ninki (aynı kod), pencere 45 B ile 16 D.
-Her çevrim: deniz -44 m (kapı kapalı) KAP bin yıl, -51 m (açık) ACIK bin yıl, -44 KAP, ılık kalan süre. NABIZ kez. Güneybatının yırtıcıları benzerlerine göre eklenir (VARSAYIM): 15-G ve 14-D = Megantereon, 15-E = .002, koşucu avcı kuş 15-F .01, kara timsahı .005. YK: karşıdaki yırtıcı kaybının çarpanı.
-BASLA: büyük kıtadaki başlangıç dosyasının eki. Çıktı insan/kapi<FAZ><EK_AD>.npz: b_ (karşıdaki yer), aşama aşama sayılar ekrana."""
+Her çevrim: deniz -44 m (kapı kapalı) KAP bin yıl, -51 m (açık) ACIK bin yıl, -44 KAP, ılık kalan süre. NABIZ kez. Güneybatının yırtıcıları benzerlerine göre eklenir (VARSAYIM): 15-G ve 14-D = Megantereon, 15-E = .002, koşucu avcı kuş 15-F .01. YK: karşıdaki yırtıcı kaybının çarpanı.
+BATI: karşıda önceki dönemden kalan yer (ör. kapi6_son). BASLA: büyük kıtadaki başlangıç dosyasının eki. Çıktı insan/kapi<FAZ><EK_AD>.npz: b_ (karşıdaki yer), aşama aşama sayılar ekrana."""
 import os,sys,numpy as np;Y0=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,Y0);os.environ.setdefault('FAZ','5');GB=True
 src=open(os.path.join(Y0,'insan_donem.py')).read().split("R={};P={}")[0].split('YO={')[0]+"def oku"+open(os.path.join(Y0,'insan_donem.py')).read().split("def oku")[1].split("O={u:oku")[0]
-exec(compile(src.replace('__file__','Y0+"/x"'),'donem','exec'));yi.PAY['A'].update({'15-G':.03,'14-D':.03,'15-E':.002,'15-F':.01,'ada-timsahi':.005})
-for k_ in('15-G','14-D','15-E','15-F','ada-timsahi'):yi.PAY['A'][k_]*=v('YK',1)
+exec(compile(src.replace('__file__','Y0+"/x"'),'donem','exec'));yi.PAY['A'].update({'15-G':.03,'14-D':.03,'15-E':.002,'15-F':.01})
+for k_ in('15-G','14-D','15-E','15-F'):yi.PAY['A'][k_]*=v('YK',1)
 AC_,KAP,NAB=v('ACIK',4.5),v('KAP',4),int(v('NABIZ',7));O={}
 for ad,u,tb in(('ilik','ilik',999),('kapali','serin',44),('acik','serin',999)):
     os.environ['TABAN_EN']=str(tb);O[ad]=oku(u);os.environ.pop('TABAN_EN')
@@ -13,7 +13,9 @@ o=O['acik'];la,lo=o['la'],o['lo'];LO,LA=np.meshgrid(lo,la);Z=np.load(S+f'insan/d
 i=np.abs(Z['lat'][:,None]-la).argmin(0);j=np.abs(Z['lon'][:,None]-lo).argmin(0);ok=(np.abs(Z['lat'][i]-la)<.02)[:,None]&(np.abs(Z['lon'][j]-lo)<.02)[None];m=Z['c_A'][np.ix_(i,j)]&ok
 # karşı yaka: -44 m'de ayrı kara parçası; büyük kıtayla (11 D, 9,3 K) bağlı olmayan
 L,_=nd.label(O['kapali']['kara'],E8);bk=L[np.abs(la-9.3).argmin(),np.abs(lo-11).argmin()];x=nd.distance_transform_edt(L!=bk);y=nd.distance_transform_edt((L==bk)|(L==0));kar=y<x
-m&=~kar;ag={k:aga(k,'A')[0] for k in O};R_={k:aga(k,'A')[1] for k in O};sure=36.7;son=[];ilk=None;t=0.;cev=np.zeros(m.shape,np.uint8)
+m&=~kar
+if os.environ.get('BATI'):m|=np.load(S+'insan/'+os.environ['BATI']+'.npz')['b_']&kar
+ag={k:aga(k,'A')[0] for k in O};R_={k:aga(k,'A')[1] for k in O};sure=36.7;son=[];ilk=None;t=0.;cev=np.zeros(m.shape,np.uint8)
 print('karşıda uygun yer bin km2',{k:round(float(q['al'][q['uy']['A']&kar].sum())) for k,q in O.items()})
 for c in range(NAB):
     for k,bin_ in(('kapali',KAP),('acik',AC_),('kapali',KAP),('ilik',sure-AC_-2*KAP)):

@@ -7,13 +7,13 @@
 | Ilık / serin | Ata | Orman insansısı |
 |---|---|---|
 | Alan, bin km² | 683 / 831 | 427 / 527 |
-| Nüfus, rekabetle, etsiz, bin | 150 / 233 | 613 / 868 |
-| **Etle, bin** | **154 / 238** | değişmiyor |
-| Yontan, bin | 63 / 75 | yok |
+| Nüfus, rekabetle, etsiz, bin | 128 / 211 | 613 / 868 |
+| **Etle, bin** | **131 / 215** | değişmiyor |
+| Yontan, bin | 55 / 67 | yok |
 
 Dönem 4'te etle 162 / 157 bindi. Ilıkta kuzey kıyısının kazandırdığını yeni gelen yer primatı geri alıyor.
 
-**Düzeltme (`insan-22`):** nüfuslar, 2,60 MYÖ'de büyük kıtaya geçen yer primatı (`15-primat`) unutulduğu için ılıkta 186, serinde 289 bin yazılmıştı. Aşağıdaki sağlamlık çizelgesi düzeltmeden öncedir, yaklaşık 0,82 ile çarpılmalı. Yeni tür yok, kıtadan çıkış yok.
+**Düzeltme (`insan-22`):** nüfuslar, 2,60 MYÖ'de büyük kıtaya geçen yer primatı (`15-primat`) unutulduğu için ılıkta 186, serinde 289 bin yazılmıştı. **İkinci düzeltme (`insan-24`):** adadan 2,60 MYÖ'de geçen kara timsahı da atanın evinde ve ölüm hesabında yoktu; etle 154 / 238 yerine 131 / 215 bin. Yer değişmedi. Aşağıdaki sağlamlık çizelgesi iki düzeltmeden de öncedir, ana değer için ılıkta 0,73, serinde 0,75 ile çarpılmalı. Yeni tür yok, kıtadan çıkış yok.
 
 ## Dönem 4'ün izleme listesi
 

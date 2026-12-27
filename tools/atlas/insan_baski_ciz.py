@@ -1,0 +1,7 @@
+"""Karşı kıtada kılıç dişlinin boşalttığı yer, davranıştan önce ve sonra: python3 insan_baski_ciz.py <çıktı.png>. Önce insan_baski.py karsi."""
+import os,sys,numpy as np,matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt;from matplotlib.colors import to_rgb;from matplotlib.patches import Patch
+Z=np.load(os.environ['ATLAS_GECICI']+'/insan/baski7.npz');ij=np.ix_(Z['ia'],Z['ib']);la,lo=Z['la'],Z['lo'];plt.rcParams['font.family']='DejaVu Sans';f,ax=plt.subplots(2,1,figsize=(7,6.6),dpi=200);C=('#c4511d','#eeb27a','#4d4a46')
+for x,k,t in zip(ax,('once','sonra'),('Şimdi','Yuva yükselip topluluk büyüyünce')):
+    p=np.where(Z['K']>0,Z[k]/np.maximum(Z['K'],1e-9),0)[ij];q=np.full(Z['A'].shape+(3,),to_rgb('#dbe7ee'));q[Z['kara']]=to_rgb('#efece5');A=Z['A'];q[A]=to_rgb(C[0]);q[A&(p<.5)]=to_rgb(C[1]);q[A&(p<.1)]=to_rgb(C[2])
+    x.imshow(q,extent=(lo[0],lo[-1],la[-1],la[0]),aspect=1.02,interpolation='nearest');x.set_xlim(-39,10);x.set_ylim(1,16);x.set_xticks([-30,-15,0],['30° B','15° B','0°']);x.set_yticks([5,10,15],['5° K','10°','15°']);x.tick_params(length=0,colors='#555');[c.set_visible(False) for c in x.spines.values()];x.set_title(t,loc='left',fontsize=12,weight='bold')
+ax[1].legend(handles=[Patch(color=c,label=l) for c,l in zip(C,('besinin yarısından çoğunu dolduruyor','seyrek','neredeyse yok'))],loc='upper center',bbox_to_anchor=(.5,-.12),ncol=3,fontsize=9.8,frameon=False);f.tight_layout(pad=.6);f.savefig(sys.argv[1],bbox_inches='tight',pad_inches=.12)

@@ -1,17 +1,19 @@
 # İnsan 23: dönem 6, iki kıtanın atası
 
-**2,35 → 2,02 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, altıncı dönemin kalanını hesapla". Beden `insan-21`, geçiş `insan-22`; ikisi de onaylı.
+**2,35 → 2,02 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, altıncı dönemin kalanını hesapla". Beden `insan-21`, geçiş `insan-22`; ikisi de onaylı.
 
 ## Sonuç (dönem sonu)
 
 | Ilık / serin | Ata, evinde | Ata, karşı kıtada | Orman insansısı |
 |---|---|---|---|
 | Alan, bin km² | 735 / 891 | 2784 / 3028 | 428 / 515 |
-| Nüfus, rekabetle, etsiz, bin | 161 / 249 | 438 / 477 | 622 / 849 |
-| **Etle, bin** | **165 / 254** | et payı yok sayıldı | değişmiyor |
-| Yontan, bin | 68 / 78 | yok | yok |
+| Nüfus, rekabetle, etsiz, bin | 138 / 224 | 438 / 477 | 622 / 849 |
+| **Etle, bin** | **142 / 228** | et payı yok sayıldı | değişmiyor |
+| Yontan, bin | 58 / 68 | yok | yok |
 
-Atanın toplamı ılıkta yaklaşık 600, serinde 730 bin; ılıkta ilk kez orman insansısına yaklaştı. Yeni tür yok.
+Atanın toplamı ılıkta yaklaşık 580, serinde 705 bin; ılıkta ilk kez orman insansısına yaklaştı. Yeni tür yok.
+
+**Düzeltme (`insan-24`):** onaydan sonra bulundu. Kara timsahı atanın evinde de yaşıyor ama ölüm hesabında yoktu; evdeki nüfus etle 165 / 254 yerine 142 / 228 bin. Yerler ve sonuç aynı.
 
 ## Dönem 5'in izleme listesi
 
@@ -28,7 +30,7 @@ Batıyı kesen taşsız kuşak ılıkta 142, serinde 154 km. Kuzeydoğu ile kuze
 
 | | Taşa ve leşe ulaşan, bin | Bu dönemde bulunma olasılığı |
 |---|---|---|
-| Batı | 15 | yaklaşık yüzde 14 |
+| Batı | 12 | yaklaşık yüzde 11 |
 | Kuzey kıyısı | 13 | yaklaşık yüzde 12 |
 | Karşı kıta | en çok 4 | en çok yüzde 3 |
 
@@ -53,13 +55,13 @@ Tek olaya dayandığı için kaba bir ölçü. Öneri: bu dönemde bulunmuyor. O
 
 Karşı kıtadaki liste `insan-22`'de.
 
-## Ne kadar sağlam (evinde, ılık / serin, orman insansısıyla rekabetten ve etten önce; ana koşu 186 / 280 bin)
+## Ne kadar sağlam (evinde, ılık / serin, orman insansısıyla rekabetten ve etten önce; ana koşu 163 / 255 bin)
 
 | Değişen | Ata, bin |
 |---|---|
-| Yırtıcı kaybı bir buçuk kat | 90 / 155 |
-| Yırtıcı kaybı yarı | 302 / 388 |
-| Dereler kurakta iki yerine bir ay dayanır | 114 / 182, kapı kapalı |
+| Yırtıcı kaybı bir buçuk kat | 59 / 111 |
+| Yırtıcı kaybı yarı | 296 / 383 |
+| Dereler kurakta iki yerine bir ay dayanır | 102 / 171, kapı kapalı |
 
 ## Genel değerlendirme
 
