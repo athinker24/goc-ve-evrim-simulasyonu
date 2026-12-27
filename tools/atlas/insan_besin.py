@@ -31,6 +31,10 @@ def yog(P,T,bi,kurak,irmak,ay,kok=.15,rakip=.25,g=None,kap=150.,gec=.5,n=3,**k):
     # ata: açık alanda yağışlı mevsimde birikip kurakta kazılan kök ve sert tohum; yer maymunu payı düşülür
     u=kok*(1-ort)*w.mean(0);ya,na=yoksul(f+u,n);A_=L(ya)*(36/KUT)**-.75*(1-rakip)
     return dict(A=A_,C=C,y=y,ya=ya,ay=ne,f=f,u=u)
+def rakipler(S,F,p,la,lo):
+    """atanın besininden komşu primatların aldığı pay: yer maymunu .25; yer primatı (15-primat) RAK2, varsayılan .15 = .25 x yoksul mevsimde meyvenin yaklaşık payı .6 (VARSAYIM; kök kazamaz)"""
+    u='ilik' if p=='i_' else 'serin';M=np.load(S+f'f{F}_{u}/maske3.npz');Y=np.load(S+f'f{F}_yayilim.npz');k='15-primat';i=np.abs(M['lat'][:,None]-la).argmin(0);j=np.abs(M['lon'][:,None]-lo).argmin(0)
+    return .25+float(os.environ.get('RAK2',.15))*(np.unpackbits(Y[p+k])[:M['A'].size].reshape(M['A'].shape)[np.ix_(i,j)] if p+k in Y.files else 0)
 def oku(u,S):
     e=np.load(S+f'f1_{u}/ortam.npz');la,lo=e['lat'],e['lon'];s=np.ix_((la<24)&(la>0),(lo>5)&(lo<25));X=np.load(S+'insan_sabit.npz')['dq'][s]>=.5
     q=lambda k:e[k][(slice(None),)+s].astype(float);bi=e['biom'][s].copy();Z=np.load(S+'insan/f1.npz');on='i_' if u=='ilik' else 'c_';M=np.load(S+f'f1_{u}/maske3.npz');LA,LO=la[la<24],lo

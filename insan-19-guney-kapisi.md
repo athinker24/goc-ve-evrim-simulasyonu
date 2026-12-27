@@ -2,6 +2,8 @@
 
 **Dönem 5, 2,68 → 2,35 MYÖ. Durum: onaylandı, ata bu dönemde geçmiyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, güney kapısına geç".
 
+**Düzeltme (`insan-22`):** yer primatının rekabeti ve karşının iki yırtıcısı hesapta yoktu; karşıdaki 811 bin yerine yaklaşık 440 bin. Yerler ve yollar aynı.
+
 ## Sonuç
 
 **Onaylı kurallarla geçemiyor, ama kıl payı.** Kapı bu dönemde 7 kez, her seferinde 4 ile 5 bin yıl kara oluyor. Batıdaki ata kapının ağzında yaşıyor; engel uzaklık ya da süre değil, geçidin ortasındaki **susuz savan**. Kurak mevsim 7 ay sürüyor ve kalıcı su seyrek.

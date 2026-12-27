@@ -2,6 +2,8 @@
 
 **Dönem 5, 2,68 → 2,35 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, beşinci döneme geç". Sıradaki konu güney kapısı; dönemin kalanı ondan sonra.
 
+**Düzeltme (`insan-22`):** yer primatının rekabeti ve karşının iki yırtıcısı hesapta yoktu; 284 ve 182 bin yerine 233 ve 150 bin. Yerler ve yollar aynı.
+
 ## Sıçramanın sebebi
 
 Ön koşudaki 216 bin gerçekti, üstelik eksikti: o hesap 18° K'nin kuzeyini saymıyordu. Tamamı 284 bin. Sebep yeni bir beceri değil, **deniz**. İlk büyük buzullarda deniz 51 m alçalıyor, sığ taban kara oluyor.

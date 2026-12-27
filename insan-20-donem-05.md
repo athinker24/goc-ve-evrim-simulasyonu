@@ -7,11 +7,13 @@
 | Ilık / serin | Ata | Orman insansısı |
 |---|---|---|
 | Alan, bin km² | 683 / 831 | 427 / 527 |
-| Nüfus, rekabetle, etsiz, bin | 182 / 284 | 613 / 868 |
-| **Etle, bin** | **186 / 289** | değişmiyor |
-| Yontan, bin | 78 / 93 | yok |
+| Nüfus, rekabetle, etsiz, bin | 150 / 233 | 613 / 868 |
+| **Etle, bin** | **154 / 238** | değişmiyor |
+| Yontan, bin | 63 / 75 | yok |
 
-Dönem 4'te etle 162 / 157 bindi. Ilıktaki artışın çoğu kuzey kıyısındaki yeni yurttan. Yeni tür yok, kıtadan çıkış yok.
+Dönem 4'te etle 162 / 157 bindi. Ilıkta kuzey kıyısının kazandırdığını yeni gelen yer primatı geri alıyor.
+
+**Düzeltme (`insan-22`):** nüfuslar, 2,60 MYÖ'de büyük kıtaya geçen yer primatı (`15-primat`) unutulduğu için ılıkta 186, serinde 289 bin yazılmıştı. Aşağıdaki sağlamlık çizelgesi düzeltmeden öncedir, yaklaşık 0,82 ile çarpılmalı. Yeni tür yok, kıtadan çıkış yok.
 
 ## Dönem 4'ün izleme listesi
 

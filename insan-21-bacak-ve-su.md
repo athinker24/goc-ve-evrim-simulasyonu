@@ -1,6 +1,6 @@
 # İnsan 21: daha uzun bacak, daha az su
 
-**Dönem 6, 2,35 → 2,02 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, altıncı döneme geç". Bu belge yalnız bedeni ve kapının açılıp açılmadığını ele alır; karşı kıtada ne olduğu sıradaki konu.
+**Dönem 6, 2,35 → 2,02 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, altıncı döneme geç". Bu belge yalnız bedeni ve kapının açılıp açılmadığını ele alır; karşı kıtada ne olduğu sıradaki konu.
 
 ## Ne kadar değişsin
 
