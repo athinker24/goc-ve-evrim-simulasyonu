@@ -1,6 +1,6 @@
 # İnsan 16: düzenli yontma ve et
 
-**Dönem 4, 3,01 → 2,68 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, dördüncü döneme geç". Dönemin kalanı (yayılma, kıstak, besin zinciri) bu karardan sonra sunulacak.
+**Dönem 4, 3,01 → 2,68 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, dördüncü döneme geç".
 
 ## Bilgi nereye ulaşıyor
 
