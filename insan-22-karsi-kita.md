@@ -1,6 +1,6 @@
 # İnsan 22: ata karşı kıtada
 
-**Dönem 6, 2,35 → 2,02 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, kapıdan geçişi hesapla". Beden `insan-21`'de onaylandı.
+**Dönem 6, 2,35 → 2,02 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, kapıdan geçişi hesapla". Beden `insan-21`'de onaylandı.
 
 ## Sonuç
 
@@ -38,7 +38,7 @@ En tehlikelisi kılıç dişli metateryan: ata geceyi ağaçta geçiriyor, o ağ
 
 ## Ne yapamıyor
 
-- **Karşıda yontma yok.** Geçen topluluk batının aletsiz topluluğu. Üstelik oradaki atanın yalnız yüzde 1'i volkanik taşa, yüzde 26'sı kuvars dahil herhangi bir taşa ulaşıyor. Yontmanın orada kendiliğinden bulunması zor.
+- **Karşıda yontma yok.** Geçen topluluk batının aletsiz topluluğu. Üstelik oradaki atanın yalnız yüzde 1'i volkanik taşa, yüzde 26'sı kuvars dahil herhangi bir taşa ulaşıyor (ırmak çakılıyla 27). Yontmanın orada kendiliğinden bulunması zor.
 - **Ayrı tür olmuyor.** Kapı en çok 32 bin yıl kapalı kalıyor, 1300 nesil. Sınır 25 bin nesil.
 
 ## Karşının hayvanlarına etkisi

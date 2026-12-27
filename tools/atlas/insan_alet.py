@@ -3,7 +3,7 @@ Ata nüfusu (orman insansısıyla rekabetten sonra, UZAN .5), volkanik taşa ula
 import os,sys,numpy as np;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)));S=os.environ['ATLAS_GECICI']+'/'
 import insan_besin as be;from scipy import ndimage as nd
 ES,UZ,TK,CK=(float(os.environ.get(k,d)) for k,d in(('ESIK',1500),('UZAN',.5),('TAS_KM',13),('CAKIL_KM',150)));X=np.load(S+'insan_sabit.npz');ay=be.ayarla()
-YO={'güneydoğu':(17,20,2.5,7.7),'orta':(12,19.5,7.7,12.8),'kuzeydoğu':(19.5,25,8.4,16.6),'batı':(5,12,7,12.8)}
+YO={'güneydoğu':(17,20,2.5,7.7),'orta':(12,19.5,7.7,12.8),'kuzeydoğu':(19.5,25,8.4,16.6),'batı':(5,12,7,12.8),'kuzey kıyısı':(19.5,24.5,16.6,23)}
 for F in map(int,sys.argv[1:]):
     Z=np.load(S+f'insan/d{F}.npz');la,lo=Z['lat'],Z['lon'];w=(slice((la>24).sum(),(la>0).sum()),slice((lo<4).sum(),(lo<26).sum()));lx,ly=np.meshgrid(lo[w[1]],la[w[0]]);km=(la[0]-la[1])*111.195
     for u,p in(('ilik','i_'),('serin','c_')):
