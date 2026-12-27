@@ -1,6 +1,6 @@
 # İnsan 4: iki soyun ayrılması
 
-**Yaklaşık 7 → 5,4 MYÖ. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Yavaş yavaş gideceğiz acele yok", "Teker teker bakalım". `insan-03-donem-01.md`'nin sayıları bu ve sonraki maddeler bitene kadar geçicidir.
+**Yaklaşık 7 → 5,4 MYÖ. Durum: onaylandı (27 Aralık); ayrılma VARSAYIM olarak.** Sahibinin isteği: "Yavaş yavaş gideceğiz acele yok", "Teker teker bakalım". `insan-03-donem-01.md`'nin sayıları bu ve sonraki maddeler bitene kadar geçicidir.
 
 ## Öneri
 
