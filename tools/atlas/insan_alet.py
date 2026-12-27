@@ -5,7 +5,7 @@ import insan_besin as be;from scipy import ndimage as nd
 ES,UZ,TK,CK=(float(os.environ.get(k,d)) for k,d in(('ESIK',1500),('UZAN',.5),('TAS_KM',13),('CAKIL_KM',150)));X=np.load(S+'insan_sabit.npz');ay=be.ayarla()
 YO={'güneydoğu':(17,20,2.5,7.7),'orta':(12,19.5,7.7,12.8),'kuzeydoğu':(19.5,25,8.4,16.6),'batı':(5,12,7,12.8)}
 for F in map(int,sys.argv[1:]):
-    Z=np.load(S+f'insan/d{F}.npz');la,lo=Z['lat'],Z['lon'];w=(slice((la>18).sum(),(la>0).sum()),slice((lo<4).sum(),(lo<26).sum()));lx,ly=np.meshgrid(lo[w[1]],la[w[0]]);km=(la[0]-la[1])*111.195
+    Z=np.load(S+f'insan/d{F}.npz');la,lo=Z['lat'],Z['lon'];w=(slice((la>24).sum(),(la>0).sum()),slice((lo<4).sum(),(lo<26).sum()));lx,ly=np.meshgrid(lo[w[1]],la[w[0]]);km=(la[0]-la[1])*111.195
     for u,p in(('ilik','i_'),('serin','c_')):
         e=np.load(S+f'f{F}_{u}/ortam.npz');s=np.ix_((e['lat']<45)&(e['lat']>-2),(e['lon']>-20)&(e['lon']<48));k=lambda x:x[s][w];t=lambda x:np.stack([k(q) for q in x]).astype(float);D=np.load(S+f'insan/kita/dere_f{F}_{u}.npz')
         dy=nd.distance_transform_edt(~((X['dq'][s]>=.5)|(D['qk']>=.05)))[w]*km;r=be.yog(t(e['P']),t(e['T']),k(e['biom']),k(e['kurak']),dy<2,ay);a=np.clip((r['ya']-r['u'])/np.maximum(r['ya'],1e-6),0,1);A,C=Z[p+'A'][w],Z[p+'C'][w];N=np.where(A&C,Z['N'+p+'A'][w]*(1-a)/(1-a*UZ),Z['N'+p+'A'][w])*A

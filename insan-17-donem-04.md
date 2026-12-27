@@ -1,6 +1,6 @@
 # İnsan 17: dönem 4, taş yontan yarı
 
-**3,01 → 2,68 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, dördüncü dönemin kalanını hesapla". İklim, deniz ve hayvanlar `atlas-faz-04.md`'deki gibi; yontma ve et `insan-16`'da onaylandı.
+**3,01 → 2,68 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, dördüncü dönemin kalanını hesapla". İklim, deniz ve hayvanlar `atlas-faz-04.md`'deki gibi; yontma ve et `insan-16`'da onaylandı.
 
 ## Sonuç
 

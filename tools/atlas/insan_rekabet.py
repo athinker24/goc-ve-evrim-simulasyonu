@@ -7,7 +7,7 @@ import insan_besin as be;from scipy import ndimage as nd
 YO={'güneydoğu':(17,20,2.5,7.7),'orta':(12,19.5,7.7,12.8),'kuzeydoğu':(19.5,25,8.4,16.6),'batı':(5,12,7,12.8)};Z=np.load(S+f'insan/d{F}.npz');la,lo=Z['lat'],Z['lon'];LO,LA=np.meshgrid(lo,la)
 X=np.load(S+'insan_sabit.npz');ay=be.ayarla();print('sabit',X.files)
 for u,p in(('ilik','i_'),('serin','c_')):
-    e=np.load(S+f'f{F}_{u}/ortam.npz');s=np.ix_((e['lat']<45)&(e['lat']>-2),(e['lon']>-20)&(e['lon']<48));w=(slice((la>18).sum(),(la>0).sum()),slice((lo<4).sum(),(lo<26).sum()));k=lambda x:x[s][w];t=lambda x:np.stack([k(q) for q in x]).astype(float)
+    e=np.load(S+f'f{F}_{u}/ortam.npz');s=np.ix_((e['lat']<45)&(e['lat']>-2),(e['lon']>-20)&(e['lon']<48));w=(slice((la>24).sum(),(la>0).sum()),slice((lo<4).sum(),(lo<26).sum()));k=lambda x:x[s][w];t=lambda x:np.stack([k(q) for q in x]).astype(float)
     P,T=t(e['P']),t(e['T']);bi,ku,al=k(e['biom']),k(e['kurak']),k(e['A'])*1000;D=np.load(S+f'insan/kita/dere_f{F}_{u}.npz');dy=nd.distance_transform_edt(~((X['dq'][s]>=.5)|(D['qk']>=.05)))[w]*(la[0]-la[1])*111.195
     A,C,NA,NC=(Z[p+'A'][w],Z[p+'C'][w],Z['N'+p+'A'][w],Z['N'+p+'C'][w]);lx,ly=LO[w],LA[w];r=be.yog(P,T,bi,ku,dy<2,ay);a=np.clip((r['ya']-r['u'])/np.maximum(r['ya'],1e-6),0,1);or_=A&C;kut=lambda n:(lx>YO[n][0])&(lx<YO[n][1])&(ly>YO[n][2])&(ly<YO[n][3])
     print(u,'nüfus',round(NA.sum()),round(NC.sum()),'ortak yer bin km2',round(float(al[or_].sum())),'orada meyve payı a',round(float(np.average(a[or_],weights=NA[or_])),2),'ata/orman ins. yoğunluk ortak yerde',round(float(NA[or_].sum()/al[or_].sum()),2),round(float(NC[or_].sum()/al[or_].sum()),2))

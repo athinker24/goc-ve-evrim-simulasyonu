@@ -30,6 +30,7 @@ if len(sys.argv)>5 and den<0:
     D=np.load(S+'d0.45.npy');dl=nd.map_coordinates(D,[(65-LA)/.03,(LO+45)/.03],order=1,mode='nearest') # 0,03 derece, 65K 45B köşesi
     yeni=~kara&~o['gol']&(dl<=-den)&(LA>-3);ix=nd.distance_transform_edt(~kara,return_distances=False,return_indices=True)
     for k in('Tk','Ts','Ty','Py','kurak','gor','sekil','top','SST'):o[k]=np.where(yeni,o[k][tuple(ix)],o[k])
+    for t_ in range(12):T[t_]=np.where(yeni,T[t_][tuple(ix)],T[t_]);P[t_]=np.where(yeni,P[t_][tuple(ix)],P[t_])
     bi=np.where(yeni,bi[tuple(ix)],bi);ya=np.where(yeni,ya[tuple(ix)],ya);o['Z']=np.where(yeni,-dl,o['Z']);o['egim']=np.where(yeni,.5,o['egim']);o['Q']=np.where(yeni,0,o['Q'])
     kara=kara|yeni;o['sahan']=yeni;print('sahanlik bin km2',(o['A'][yeni].sum()*1000).round())
 bi[~kara]=0;ya[~kara]=0
