@@ -27,7 +27,7 @@ Buradan çıkan: ağaçlar aralıklı olduğundan yerde yürümek, gece ağaca �
 | Yürüyüş | yerde hep iki ayak, saatte 3,5 km; dizler tam açılır, bacak kısa |
 | Tırmanma | iyi: uzun kol, kıvrık parmak, güçlü omuz. Ayak baş parmağı artık dalı kavramaz |
 | Hız | en çok 18 km/sa, kısa süre |
-| Görünüş | kısa, seyrekçe koyu kıl; koyu ten; öne çıkık geniş yüz, iri elmacık; erkekte boğaz kesesi |
+| Görünüş | kısa, sert, koyu kahve kıl, omuzlarda kül grisi; koyu ten; öne çıkık geniş yüz, iri elmacık; erkekte boğaz kesesi |
 | Diş | kalın mine, büyük azı; köpek dişi küçülmüş |
 | Etkin | sabah ve ikindi; öğlen gölgede |
 | Topluluk | 25 ile 40 birey, gündüz küçük kümelere ayrılır, gece birleşir |
