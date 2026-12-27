@@ -31,24 +31,38 @@ Sıklık: büyüklük 6 için 110, 7 için 1200 yılda bir (yayımlanan aralık 
 
 ## 2. İklim oynaklığı
 
-Dönem 1'de iklim ılık ile serin arasında 36,7 bin yılda bir gidip gelir; 9 çevrim. 
+Dönem 1'de iklim ılık ile serin arasında 36,7 bin yılda bir gidip gelir; 9 çevrim. Üstüne bir döngü daha var: eksen yaklaşık 24 bin yılda bir döner ve Güneş'e en yakın gün mevsimler arasında kayar. Dünyam'ın yörüngesinin dışmerkezliği 0,0167 (`uretim/gok/aylar.json`). Atlasın iklim motoru daire yörünge kullandığı için bu döngü ayrıca koşturuldu (`iklim_yorunge.py`; atlas değişmedi).
 
-**Düzeltme (27 Aralık).** Burada önce "Dünyam'ın yörüngesi daire" yazıyordu; yanlıştı. Geçerli gök verisi (`uretim/gok/aylar.json`) yörüngeye 0,0167 dışmerkezlik veriyor, Yeryüzü'nün bugünkü değeri. Daire olan yalnız iklim motorunun sadeleştirmesi. Yani eksen devinimiyle gelen yağış döngüsü Dünyam'da **var**, ama hesapta yok. Büyüklüğü henüz hesaplanmadı. Dışmerkezliğin milyonlarca yıldaki değişimi de tanımlı değil (komşu gezegenler tanımsız).
+**Sınama:** dışmerkezlik sıfırken betik, dönemin geçerli serin koşusunu aynen veriyor (en büyük fark 0,000004 mm).
 
-Ne kadar duyarlı olduğunu görmek için yağış yüzde 20 azaltılıp artırıldı:
+| Daire yörüngeye göre | En yakın gün yazda | En yakın gün kışta |
+|---|---|---|
+| Yazın gelen ışık (10° K) | +%3,4 | −%3,3 |
+| Yıllık yağış, bütün yöre | −%0,2 | +%0,2 |
+| Yıllık yağış, kuzeydoğu | −%1,1 | +%1,1 |
+| Yıllık yağış, batı | −%1,2 | +%0,7 |
+| Batıda eylül yağışı | 139 → 107 mm | 139 → 167 mm |
+| Ata alanı, bin km² (daire 719) | 715 | 722 |
+| Kuzeydoğu ormanı, bin km² (daire 180) | 177 | 181 |
+
+**Bu döngü atanın yerini oynatmıyor.** Yağışın toplamı değil, yağmur mevsiminin bitişi kayıyor: en yakın gün yazda iken yaz yağmuru biraz artıyor, eylül ve ekim yağmuru azalıyor.
+
+**Motor bu etkiyi az gösteriyor olabilir.** Yeryüzü için yayımlanan bir model sonucunda [yaz ışığındaki yüzde 7 artış muson yağmurunu en az yüzde 17 artırıyor](https://www.nature.com/scitable/knowledge/library/green-sahara-african-humid-periods-paced-by-82884405/). Aynı oran burada yaklaşık yüzde 8 eder; motor yaz aylarında yüzde 2 veriyor. Motorun Yeryüzü'nün geçmiş yağmurlu çağlarında sınanması yapılmadı. Bu yüzden daha büyük bir oynama ayrıca denendi:
 
 | | Ilık | Serin | Yağış −%20 | Yağış +%20 |
 |---|---|---|---|---|
-| Ata alanı, bin km² | 691 | 719 | 572 | 756 |
-| Atanın kuzeydoğusu | 101 | 109 | **130** | 106 |
-| Kuzeydoğu ormanı | 170 | 180 | **92** | 187 |
+| Ata alanı, bin km² | 691 | 719 | 628 | 792 |
+| Atanın kuzeydoğusu | 101 | 109 | **131** | 108 |
+| Kuzeydoğu ormanı | 170 | 180 | **117** | 194 |
 | Kuzeydoğu yolu | açık | açık | açık | açık |
 
 - **Ilık ile serin arasında az değişir:** iki uçta ortak yer, ata için yüzde 78, orman insansısı için yüzde 83.
-- **Kuraklık ikisini ters etkiler:** kuzeydoğu ormanı yarıya iner, yerine açılan ağaçlık atanın olur.
-- **Kalıcı yer:** serin uçtaki yerinin yüzde 59'unda ata dört denemede de yaşar. Orta ve batı düzlükleri, güneydoğu ve kuzeydoğunun güneyi. Kopukluk olmadığından bu dönemde iklim yüzünden yeni tür beklenmez.
+- **Kuraklık ikisini ters etkiler:** yağış yüzde 20 azalınca kuzeydoğu ormanı üçte bir küçülür, atanın oradaki yeri büyür.
+- **Kalıcı yer:** serin uçtaki yerinin yüzde 67'sinde ata dört denemede de yaşar: orta ve batı düzlükleri, güneydoğu, kuzeydoğunun güneyi. Bu dönemde iklim yüzünden yeni tür beklenmez.
 
-**Açık:** devinim döngüsünün gerçek büyüklüğü iklim motorunda dışmerkezlikle hesaplanacak mı, sahibine soruldu. Yağış −%20 ve +%20 yalnız sınamadır.
+**Düzeltme (27 Aralık).** Bu bölümün ilk hâlinde iki yanlış vardı. Yörünge için "daire" yazıyordu. Yağış denemesi de dönem 1'in yenilenmeden önceki, 2 °C soğuk koşusundan üretilmişti ("orman yarıya iner", kalıcı yer yüzde 59). Asıl hesaplar doğru koşuyu kullanıyordu, değişmedi.
+
+**Öneri:** eksen döngüsü dönemlere ayrı bir uç olarak girmez. Dışmerkezlik bütün dönemlerde 0,0167 sayılır, **VARSAYIM** (Yeryüzü'nde 0 ile yaklaşık 0,06 arasında değişiyor; Dünyam'ınki tanımlı değil).
 
 ## Ne kadar güvenilir
 
@@ -57,4 +71,4 @@ Ne kadar duyarlı olduğunu görmek için yağış yüzde 20 azaltılıp artır�
 - Patlamanın yok ettiği alan ve toparlanma süresi benim tahminim. Kalın kül altında toprağın tam toparlanması [2000 yıldan uzun sürebiliyor](https://faculty.washington.edu/moral/publications/RDM_Grishin.pdf).
 - Yıldan yıla kuraklık hesapta yok; atlas yalnız ortalama yılı tutar.
 
-Yeniden üretim: `ik_f1_serin.npz`'nin yağışı 0,8 ve 1,2 ile çarpılır, `faz_ortam.py`, `insan_dere.py`; sonra `insan_oynak.py`, `insan_oynak_ciz.py`.
+Yeniden üretim: `iklim_yorunge.py` (`DIS=0.0167 GUNBERI=90` ve `270`, `--res 0.5 --dT 3 --deniz -8 --egiklik 22.3`); yağış denemesi için aynı koşunun yağışı 0,8 ve 1,2 ile çarpılır, `faz_ortam.py`, `insan_dere.py`; sonra `insan_oynak.py`, `insan_oynak_ciz.py`.
