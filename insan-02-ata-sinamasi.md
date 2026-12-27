@@ -2,6 +2,8 @@
 
 **Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, ata adaylarını bu etkenlerle yeniden sına". `insan-01-ata-adaylari.md`'deki alanların yerine buradakiler geçer: su kuralı değişti.
 
+**Not (27 Aralık):** Dereler hesaplanınca sınama yinelendi. Seçim aynı kaldı; A'nın yeri ve dönüşüm yerleri büyüdü, üç çekirdekten ikisi ortadaki düzlükle birleşti. Yeni sayılar `insan-03-donem-01.md`'de.
+
 ## Ne değişti
 
 - **Su:** eskiden yalnız iri ırmağa 10 km şartı vardı. Atlasın ırmak ağı küçük dereleri içermiyor, bu yüzden yağışlı yerler haksız yere eleniyordu. Şimdi kurak ayı 4 ya da az olan yerde dere her yerde sayılır (VARSAYIM); daha kurak yerde en kurak ayda da akan iri ırmağa ya da göle 10 km aranır.

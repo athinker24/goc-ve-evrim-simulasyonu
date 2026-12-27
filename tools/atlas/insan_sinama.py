@@ -4,12 +4,18 @@ import os,sys,re,json,numpy as np
 from scipy import ndimage as nd
 e=lambda k,d:float(os.environ.get(k,d));S=os.environ['ATLAS_GECICI']+'/';KS,SK,CK,TK=e('KURAK_SU',4),e('SU_KM',10),e('CAKIL_KM',150),e('TAS_KM',13);EK=os.environ.get('EK_AD','')
 os.makedirs(S+'sinama',exist_ok=True);X=np.load(S+'insan_sabit.npz');X={k:X[k] for k in X.files};E8=np.ones((3,3))
+def dere(ad,z):
+    """DERE=1: insan_dere.py'nin (KITA=1) kurak ayda 50 l/s üstü dereleri; bugün f12_bugun"""
+    m=np.zeros(z['kara'].shape,bool)
+    if os.environ.get('DERE'):
+        D=np.load(S+f'insan/kita/dere_{ad}.npz');la,lo=z['lat'],z['lon'];m[np.ix_((la<45)&(la>-2),(lo>-20)&(lo<48))]=D['qk']>=.05
+    return m
 for ad in sys.argv[1:]:
     z=np.load(f'{S}{ad}/ortam.npz');z={k:z[k] for k in z.files if k not in('T','P')};M=np.load(f'{S}{ad}/maske3.npz');f=int(re.match(r'f(\d+)',ad)[1]);u=ad.split('_')[1];Y=np.load(f'{S}f{f}_yayilim.npz')
     b=z['biom'].copy();kara=z['kara'];dkm=(z['lat'][0]-z['lat'][1])*111.195;uz=lambda m:nd.distance_transform_edt(~m)*dkm;pc=2*round(10/dkm)+1;ort=lambda m:nd.uniform_filter(m.astype(np.float32),pc)
     if f>9:
         t=np.load(f'{S}f{f}_ilik/ortam.npz')['biom'];m=np.isin(t,(1,2))&(b==4)&(z['Tk']>=15.5);b[m]=t[m]
-    B=lambda *a:np.isin(b,a);k=lambda x:z['Tk']>=x;P=z['Py'];iri=(uz((X['dq']>=.5)|z['gol'])<=SK);su=iri|(z['kurak']<=KS)
+    B=lambda *a:np.isin(b,a);k=lambda x:z['Tk']>=x;P=z['Py'];dr=dere(ad,z);iri=(uz((X['dq']>=.5)|z['gol']|dr)<=SK);su=iri|(z['kurak']<=KS)
     aday={'A':B(2,3,16)&k(10)&(P>=700)&su,'B':B(3,16,9)&k(4)&(P>=500)&su,'C':B(1,2,4)&k(8)&(P>=1100),'D':B(1,2)&k(14)&(P>=1400)}
     # ağaçlık karışık: 10 km çevrede hem kapalı hem açık örtü en az yüzde 20
     kp=ort((z['yapi']==1)&kara);ac=ort((z['yapi']>=2)&kara);ov=ort(z['egim']<8);tp=ort(z['egim']>=20)

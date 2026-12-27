@@ -1,4 +1,4 @@
-"""Dönem 1 insansı yayılma haritası: python3 insan_yayil_ciz.py <çıktı.png>. Önce insan_yayil.py."""
+"""ESKİ: yerine insan_donem.py geçti, sonuçları geçersiz. Dönem 1 insansı yayılma haritası: python3 insan_yayil_ciz.py <çıktı.png>. Önce insan_yayil.py."""
 import os,sys,numpy as np,matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt
 from matplotlib.colors import to_rgb;from matplotlib.patches import Patch
 S=os.environ['ATLAS_GECICI']+'/';Z=np.load(S+'insan/f1.npz');M=np.load(S+'f1_serin/maske3.npz');lon,lat=Z['lon'],Z['lat'];kes=np.ix_(np.isin(M['lat'],lat),np.isin(M['lon'],lon));sh=M['A'].shape

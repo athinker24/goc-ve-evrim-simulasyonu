@@ -1,4 +1,4 @@
-"""İnsansıların yayılması: FAZ=1 python3 insan_yayil.py. Önce insan_sabit.py, insan_sinama.py. Çıktı insan/f<FAZ><EK_AD>.npz ve .json (ATLAS_GECICI).
+"""ESKİ: yerine insan_donem.py geçti, sonuçları geçersiz. İnsansıların yayılması: FAZ=1 python3 insan_yayil.py. Önce insan_sabit.py, insan_sinama.py. Çıktı insan/f<FAZ><EK_AD>.npz ve .json (ATLAS_GECICI).
 Dönem iki uç arasında 9 kez gidip gelir. Cephe uygun yerde HIZ km/yıl ilerler, uygun olmayan karayı en çok SIC km aşar, en kurak ayda IRMAK m3/s üstü akan ırmağı geçemez.
 Birbirine SIC km'den yakın yerler tek topluluktur; ENAZ bireyin altındaki topluluk her yarım çevrimin sonunda söner. Hepsi VARSAYIM (insan-03-donem-01.md)."""
 import os,json,numpy as np

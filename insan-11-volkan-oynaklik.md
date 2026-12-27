@@ -1,6 +1,6 @@
 # İnsan 11: volkan ve iklim oynaklığı
 
-**Dönem 1. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Onaylıyorum, volkanlara ve iklim oynaklığına geç". Yedi maddenin sonuncusu.
+**Dönem 1. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, volkanlara ve iklim oynaklığına geç". Yedi maddenin sonuncusu.
 
 ## 1. Volkanlar
 
@@ -62,7 +62,7 @@ Dönem 1'de iklim ılık ile serin arasında 36,7 bin yılda bir gidip gelir; 9 
 
 **Düzeltme (27 Aralık).** Bu bölümün ilk hâlinde iki yanlış vardı. Yörünge için "daire" yazıyordu. Yağış denemesi de dönem 1'in yenilenmeden önceki, 2 °C soğuk koşusundan üretilmişti ("orman yarıya iner", kalıcı yer yüzde 59). Asıl hesaplar doğru koşuyu kullanıyordu, değişmedi.
 
-**Öneri:** eksen döngüsü dönemlere ayrı bir uç olarak girmez. Dışmerkezlik bütün dönemlerde 0,0167 sayılır, **VARSAYIM** (Yeryüzü'nde 0 ile yaklaşık 0,06 arasında değişiyor; Dünyam'ınki tanımlı değil).
+**Öneri:** eksen döngüsü dönemlere ayrı bir uç olarak girmez. Dışmerkezlik bütün dönemlerde 0,0167 sayılır, **VARSAYIM** (Yeryüzü'nde [0 ile 0,07 arasında değişiyor](https://science.nasa.gov/science-research/earth-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/); Dünyam'ınki tanımlı değil).
 
 ## Ne kadar güvenilir
 

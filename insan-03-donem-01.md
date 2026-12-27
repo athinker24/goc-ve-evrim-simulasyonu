@@ -1,69 +1,98 @@
-# İnsan 3: dönem 1, ağaçtan inenler yayılıyor
+# İnsan 3: dönem 1, iki soy yerleşiyor
 
-**4,00 → 3,67 MYÖ. Durum: sayılar GEÇİCİ. Ayrılma, beden, besine göre nüfus, yırtıcı, arazi, orman şeridi ve volkan ele alındıktan sonra yeniden hesaplanacak (`insan-04-ayrilma.md` ile başladı).** Sahibinin isteği: "Onaylıyorum, ilk dönemin yayılmasını hesapla". İklim, deniz ve hayvanlar `atlas-faz-01.md`'dekiyle aynı. Adaylar ve çekirdekler `insan-02-ata-sinamasi.md`'de onaylandı.
+**4,00 → 3,67 MYÖ. Durum: yeniden hesaplandı, öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, ilk dönemi yeniden hesapla". Yedi eksik (ayrılma, beden, besin, yırtıcı, arazi, orman şeridi, volkan ve iklim oynaklığı; `insan-04` ile `insan-11`) hesaba girdi. İlk hesabın sayıları geçersiz.
 
 ## Sonuç
 
-| | Ata (açık ağaçlık insansısı) | Orman insansısı |
+Sayılar ılık / serin uç.
+
+| | Ata | Orman insansısı |
 |---|---|---|
-| Başlangıç | güneydoğu savanı, 12 bin km² | bitişik orman, 63 bin km² |
-| Dönem sonu, ılık / serin | 229 / 252 bin km² | 248 / 251 bin km² |
-| Büyük kıtadaki uygun yer (45° K'ye kadar), ılık / serin | 552 / 588 | 923 / 869 |
-| Nüfus, serin uç | 76 bin (25 ile 227 bin) | 500 bin (126 bin ile 1 milyon) |
-| Topluluk | tek, hepsi bağlı | tek, hepsi bağlı |
+| Başlangıç | güneydoğu, 68 bin km² | kuzeydoğu ormanı, 155 bin km² |
+| Dönem sonu alanı, bin km² | 630 / 653 | 433 / 448 |
+| Nüfus, bin | 185 / 192 | 607 / 663 |
+| Nüfus aralığı (yırtıcı payı), serin, bin | 88 ile 324 | 520 ile 674 |
+| Topluluk | tek, hepsi bağlı | ana topluluk ve kuzeydoğuda kopuk bir parça |
+
+Serin uçta nereye dağıldılar (alan bin km² / nüfus bin):
+
+| | Güneydoğu | Orta | Kuzeydoğu | Batı |
+|---|---|---|---|---|
+| Ata | 85 / 17 | 268 / 70 | 109 / 41 | 119 / 47 |
+| Orman insansısı | 100 / 95 | 115 / 139 | 180 / 352 | 0 |
+
+Yöre kutularının dışında kalan küçük yerler toplama dahildir, tabloda yoktur.
 
 ## Olaylar
 
-**1. Ata güneydoğudan çıkıyor.** Güneydoğu savanı, kıtanın geri kalan ağaçlığından bir yağmur ormanı şeridiyle ayrılıyor: 18° D boyunca 6,9 ile 7,9° K arası, yaklaşık 110 km, içinde küçük açıklıklar var. Ata açıklıktan açıklığa geçerek şeridi aşıyor. Kuzeydoğu çekirdeğine yaklaşık 12, batı çekirdeğine 11 bin yılda varıyor. Tetikleyici T6 (yoğunluk taşması).
+1. **Ata üç yöreye yayılıyor.** Kuzeydoğuya ilk varış yaklaşık 5 bin, batıya 12 bin yılda. İlk 20 bin yılda ulaşabileceği yerlerin neredeyse hepsinde. Tetikleyici T6 (yoğunluk taşması).
+2. **Orman insansısı güneye iniyor.** Dere boyu ormanlarını izleyip güneydoğu ormanına yaklaşık 10 bin yılda varıyor. Orman eskiden boş kalıyordu, artık dolu.
+3. **Sonra durağanlık.** İklim salınımı ata alanını yalnız 630 ile 653 bin km² arasında oynatıyor. 24° K'nin kuzeyindeki 293 bin km² uygun yere kimse ulaşamıyor, arada kurak kara var. Güney kapısından geçiş yok.
 
-**2. Orman insansısı ormanında kalıyor.** Kuzeydoğudaki 153 bin km²'lik orman boş: arada yaklaşık 59 km kuru ağaçlık var, ağaçtan ayrılmayan hayvan geçmiyor. Sonraki dönemlerin fırsatı.
+## Besin zinciri (serin uç)
 
-**3. Dönemin kalanında durağanlık.** Yayılma ilk çevrimde bitiyor; sonraki sekiz iklim salınımı alanı yalnız 229 ile 252 bin km² arasında oynatıyor. Ata 32° K'nin kuzeyindeki ikinci uygun kuşağa ulaşamıyor, arada geniş kurak kara var. Deniz geçişi yok.
+| Hayvan | Atanın yerinin yüzdesi | Orman insansısının yerinin yüzdesi |
+|---|---|---|
+| *Paradolichopithecus* (yer maymunu, rakip) | 97 | 77 |
+| *Pachycrocuta* (sırtlan) | 80 | 30 |
+| *Protocyon* (sürü avcısı) | 57 | 4 |
+| *Megantereon* (pusucu) | 38 | 41 |
+| *Pithecophaga* (kartal) | 22 | 91 |
 
-## Besin zinciri
-
-- **Yer maymunu** atanın yerinin tamamında var. Aynı boyda; ata kök, sert kabuklu ve leşe kayar. Kural 5.5'e göre beden değişimi bir dönem gecikir: bu dönemde yalnız davranış.
-- **Pachycrocuta** atanın yerinin yüzde 77 ile 78'inde, **Megantereon** 37 ile 39'unda. Ata geceyi ağaçta geçirir. Leş, sırtlanın olmadığı saatte, gündüz ortasında aranır.
-- **Orman insansısının** baş düşmanı Megantereon (yüzde 57 ile 60).
-- İkisinin ortak yeri 25 ile 33 bin km², orman kenarı.
+İki insansının ortak yeri 114 bin km²; ikisinin de nüfusunun yüzde 18'i orada. Ortaklık en çok güneydoğuda: atanın oradaki yerinin yüzde 76'sında, nüfusunun yüzde 64'ünde orman insansısı da var. **Aralarındaki rekabet nüfustan düşülmedi.** En kötü durumda ata ortak yerin tamamını kaybeder: 192 binden yaklaşık 157 bine iner.
 
 ## Evrim
 
-- **Ata:** yalnız davranış. Dik yürüme başlangıç bedeninde var; alet yok. Bir kuşak 25 yıl, dönem yaklaşık 13 bin nesil.
-- **Orman insansısı:** değişim yok.
+- **Ata:** yalnız davranış. Kural 5.5: beden değişimi bir dönem gecikir. 13 bin nesil.
+- **Orman insansısı:** değişim yok. 16,5 bin nesil.
 
-## Karar gereken
+## Kopuk orman parçası
 
-**İki soy ne zaman ayrıldı?** Tür sınırın 25 bin nesil, yani 25 yıllık kuşakla 625 bin yıl. 4,00 MYÖ'de ayrılsalardı bu dönemin sonunda 13 bin nesil geçmiş olurdu: henüz ayrı tür değil. Ayrıca birbirine bitişik yaşıyorlar. Önerim ayrılmayı **5 MYÖ'ye** koymak: 4,00 MYÖ'de ikisi de hazır tür olur. Ayrılmanın kendisi atlasın 12 dönemli hesabından önce kalır ve hesaplanmış değil, VARSAYIM olur.
+Kuzeydoğunun güney ucunda (21,4 ile 23,8° D, 8,8 ile 12,4° K) 22 bin km²'lik ormanda 41 bin orman insansısı ana topluluktan ayrı. Arada körfez ve 5 km'den geniş açık kara var. Her iki iklim ucunda da kopuk. Tür sınırı 25 bin nesil: kopukluk sürerse **yaklaşık 3,50 MYÖ'de, dönem 2'nin ortasında ayrı tür olur.**
+
+Bu sonuç, açık arazide en çok 5 km gidebildiği varsayımına bağlı: 15 km denendiğinde parça bağlı. 5 km tahmindir, ölçüm değildir. Dönem 2'de karar verilmeli; bu dönemde bir şey değiştirmiyor.
+
+## Ata sınaması dereyle yinelendi (`insan-02`)
+
+| | Eski | Dereyle |
+|---|---|---|
+| A'nın uygun yeri, ılık, bin km² | 664 | 1107 |
+| Dönüşüm yeri (en az dört koşul, 14 ucun 11'inde), bin km² | 50 | 147 |
+| Güneydoğu / kuzeydoğu / batı çekirdeği | 6 / 10 / 7 | 21 / 34 / 22 |
+| Orta düzlük | çekirdek değil | 36 |
+
+A ata, C kardeş, D'nin elenmesi değişmiyor. **Değişen:** üç ayrı çekirdek yok. Güneydoğu, orta ve kuzeydoğu 112 bin km²'lik tek bir kuşakta birleşiyor; batı ayrı duruyor. Beş koşulun birlikte sağlandığı en geniş yer hâlâ güneydoğu (8), kuzeydoğu hemen ardında (7). Alet ve etin kuzeydoğuda başlaması artık zorunluluk değil, tercih. Kuzeydoğunun lehine kalan: çekirdeklerin en genişlerinden biri ve atanın en kalabalık olduğu yer (km² başına 0,38 birey; güneydoğuda 0,20).
 
 ## Ne kadar sağlam
 
-Ana koşunun yanında 20 deneme yapıldı.
+13 deneme (serin uç):
 
 | Değişen | Sonuç |
 |---|---|
-| Hız yılda 0,07 km yerine 0,2 / 0,02 / 0,005 | varılan yer aynı; batıya varış 4 / 35 / 96 bin yıl |
-| En küçük topluluk 1000 yerine 5000 | aynı |
-| Yoğunluk düşük ya da yüksek | alan aynı, nüfus üçte bir ya da üç kat |
-| İri ırmak engeli hiç yok ya da sıkı | en çok yüzde 6 fark; güneyde engel sayılan ırmak hücresi yalnız 14 |
-| **Aşabildiği uygunsuz kara yarıya iner** | **ata güneydoğudan çıkamaz: 44 bin km², 13 bin birey** |
-| Orman insansısı yüzde 30 daha uzağa atlar | kuzeydoğu ormanı da dolar: 443 bin km² |
+| **Dereler kurakta iki yerine bir ay dayanır** | **ata 310 bin km², 103 bin birey; orman insansısı güneye inemez, 200 bin km²** |
+| Dere boyu ormanı hiç yok, ya da yalnız 5 m³/s üstünde | orman insansısı kuzeydoğuda kalır, 200 bin km², 390 bin birey |
+| Aynısı 1 m³/s üstünde | fark yok |
+| Atanın susuz karada gidebildiği 10 ya da 75 km | alan en çok 3 bin km² değişir |
+| Orman insansısının açıkta gidebildiği 15 km | alan aynı, kopuk parça bağlanır |
+| Hız 0,07 yerine 0,02 km/yıl | aynı yer, daha geç: batı dahil |
+| Hız 0,005 km/yıl | ata neredeyse aynı yere yaklaşık 180 bin yılda varır; orman insansısı güneye inemez |
+| En küçük topluluk 5000 | aynı |
+| Yırtıcı kaybı yarı / bir buçuk kat | ata 324 / 88 bin |
 
-Atanın çıkışı bir sayıya bağlı: art arda aşabildiği uygunsuz kara 34 km ise kalır, 45 km ise çıkar; ızgara 11 km olduğu için eşik daha ince ölçülemez. Kullanılan 75 km, D-skoru 4 ile 6 olan türlerin kilitli değeri. Orman insansısına 30 km verildi (D 0 ile 3).
+**En zayıf halka derelerin dayanma süresi.** Atanın üç yöreye yayılması her denemede ayakta; alanı ve nüfusu yarıya inebilir. Orman insansısının güneye inişi ise dereye ve hıza bağlı, daha zayıf bir sonuç.
 
 ## Varsayımlar
 
-- **Hız 0,07 km/yıl:** kural 3'ün cephe bağıntısı; yılda yüzde 0,5 büyüme ve kuşak başına 5 km yer değiştirme. İki sayının da kaynağı yok, bu yüzden 40 katlık aralık denendi.
-- **Yoğunluk:** ata 0,3 birey/km² (0,1 ile 0,9), orman insansısı 2 (0,5 ile 4). Dayanak şempanze: [savanda 0,1 ile 0,9, ormanda çoğunlukla 1,8 ile 4,7](https://discovery.ucl.ac.uk/10123169/1/journal.pone.0246628.pdf). Yer maymunuyla paylaşım ayrıca düşülmedi.
-- **Irmak:** en kurak ayda 300 m³/s üstü geçilmez. Büyük ırmaklar [şempanze ve bonoboda engeldir](https://pmc.ncbi.nlm.nih.gov/articles/PMC3609822); eşik sayısının kaynağı yok. Geçilmez hücre 11 km genişliğinde boş sayıldığından ırmak boyu alanı biraz düşük.
-- **En küçük topluluk 1000 birey:** kural 6, yavaş üreyen iri memeli.
-- Kenarda, birbirinden 11 km'lik hücrelerle ölçülen boşluk çaprazda 60 km'ye kadar çıkabilir.
+- Hız 0,07 km/yıl düz ve açık yerde; eğim ve orman yavaşlatır. Kaynağı yok, bu yüzden 14 katlık aralık denendi.
+- Geçiş kuralları: ata ormandan geçer ama derinine yerleşmez; susuz karada en çok 25 km. Orman insansısı 200 l/s üstü dere boyunca ormanda ilerler; açıkta en çok 5 km.
+- En kurak ayda 300 m³/s üstü akan ırmak geçilmez. En küçük topluluk 1000 birey.
+- Tek ortak hız ve sabit nüfus dengesi: yıldan yıla kuraklık, hastalık ve volkan patlaması yok.
 
 ## Dönem 2 için izleme
 
-1. Ata ile yer maymunu: beden ayrışması başlıyor mu?
-2. Orman insansısı kuzeydoğu ormanına geçebiliyor mu?
-3. Alet: kuzeydoğu çekirdeğindeki topluluk taş kullanmaya ne zaman başlar?
-4. Yağmur ormanı şeridi genişlerse güneydoğudaki ata kopar mı?
+1. Kopuk orman parçası: 5 km sınırı kalsın mı, parça yeni tür mü olsun?
+2. Ata ile yer maymunu: beden ayrışması başlıyor mu?
+3. Güneydoğuda iki insansının ortaklığı: biri ötekini itiyor mu?
+4. Alet: taşa ilk nerede ve ne zaman yöneliyor?
 
-Yeniden üretim: `tools/atlas/insan_yayil.py` (`FAZ=1`), `insan_yayil_ciz.py`. Sonuç `veri-donem/insan/`.
+Yeniden üretim: `KITA=1 insan_dere.py ilik|serin` (`TAU=1 EK=_t1` kısa su), `insan_donem.py` (`FAZ=1`), `insan_donem_ciz.py`; `DERE=1 EK_AD=_d` ile `insan_sinama.py` ve `insan_besik.py`. Sonuç `veri-donem/insan/d1.*`.
