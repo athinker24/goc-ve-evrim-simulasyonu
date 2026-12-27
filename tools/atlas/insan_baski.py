@@ -3,8 +3,7 @@ Yıllık ölüm payları insan_yirtici.PAY ve insan_kapi.py'deki ekler (VARSAYIM
 import os,sys,numpy as np;Y0=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,Y0);os.environ.setdefault('FAZ','7');GB=sys.argv[1]=='karsi';M_=open(os.path.join(Y0,'insan_donem.py')).read()
 exec(compile("import"+M_.split('"""',2)[2].split("import",1)[1].split('YO={')[0]+"def oku"+M_.split("def oku")[1].split("O={u:oku")[0],'donem','exec'))
 EKP={'15-G':.03,'14-D':.03,'15-E':.002,'15-F':.01};yi.PAY['A'].update(EKP if GB else {})
-# ölümün gece payı, VARSAYIM: pusucu kediler ve keseliler çoğu gece/alacakaranlık
-GECE={'megantereon':.7,'15-G':.7,'14-D':.7,'pachycrocuta':.5,'homotherium':.3,'huracan':.7,'protocyon':.2,'pithecophaga':0,'dev-asya-civeti':.5,'15-F':0,'ada-timsahi':.2,'halic-timsahi':.2,'hyaenodon':.5,'15-E':.5}
+GECE=yi.GECE
 u='ilik';q=oku(u);Y=np.load(S+f'f{F}_yayilim.npz');sh=q['sh'];al=q['al']
 if GB:Z=np.load(S+f'insan/kapi{F}_on.npz');A=Z['b_']&Z['kar']
 else:A=np.load(S+f'insan/d{F}.npz')['i_A']

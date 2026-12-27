@@ -1,6 +1,6 @@
 # İnsan 24: karşı kıtanın yırtıcıları atayı nasıl değiştiriyor
 
-**Dönem 7, 2,02 → 1,69 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, yedinci döneme geç". Baskı dönem 6'da başladı, sonucu kural 5.5'e göre burada.
+**Dönem 7, 2,02 → 1,69 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, yedinci döneme geç". Baskı dönem 6'da başladı, sonucu kural 5.5'e göre burada.
 
 ## Baskı (ılık uç)
 
@@ -35,7 +35,7 @@ Ortalama fark küçük, dağılım değil. Karşıda keseli kılıç dişlinin y
 - **Davranış, yalnız karşı kıtada:** topluluk 25 ile 40'tan **35 ile 55'e** çıkar. Bütün topluluk birbirine yakın ağaçlarda, daha yüksekte uyur; alacakaranlıktan önce ağaca varır.
 - **Beden:** değişmez. Tırmanmaya yarayan güçlü omuz ve kol, kıvrık parmak kaybolmaz; yuva bunları gerekli tutuyor. Boy, ağırlık, renk aynı, yeni resim gerekmez.
 - **Evinde:** değişmez. Oradaki kedilerle ve sırtlanla en az altı dönemdir yaşıyor.
-- **Tür:** tek. Kapı dönem 7'de 9 kez açılıyor (2,01; 1,98; 1,94; 1,90; 1,87; 1,83; 1,80; 1,76; 1,72 MYÖ), kapalı kaldığı en uzun süre yaklaşık 30 bin yıl, yani 1200 nesil; sınır 25 bin.
+- **Tür:** tek (gerekçe `insan-25`'te düzeltildi: açılışlar uzaktaki toplulukları karıştırmıyor). Kapı dönem 7'de 9 kez açılıyor (2,01; 1,98; 1,94; 1,90; 1,87; 1,83; 1,80; 1,76; 1,72 MYÖ), kapalı kaldığı en uzun süre yaklaşık 30 bin yıl, yani 1200 nesil; sınır 25 bin.
 
 **Sonuç:** karşıdaki ata 389'dan yaklaşık 616 bine, kılıç dişlinin yerinde 17'den 91 bine çıkar. Haritada doğu tarafındaki bir kuşak yine boş kalıyor.
 
