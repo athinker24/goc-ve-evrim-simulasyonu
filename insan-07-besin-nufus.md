@@ -1,5 +1,7 @@
 # İnsan 7: besine göre nüfus
 
+**Düzeltme (27 Aralık):** küçük dereler eklenince ata alanı 250 yerine yaklaşık 660 bin km² çıktı; aşağıdaki toplam nüfuslar eski alana göredir. Yenisi `insan-09-arazi.md`.
+
 **Dönem 1 iklimi. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, besine göre nüfusa geç". Yayılma alanı henüz geçici (`insan-03`); burada onaya sunulan, yerin kaç birey beslediğini bulan yöntem ve yoğunluklardır.
 
 ## Sonuç

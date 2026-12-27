@@ -1,6 +1,8 @@
 # İnsan 8: yırtıcı baskısı
 
-**Dönem 1. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Onaylıyorum, yırtıcı baskısına geç". Alan geçici (`insan-03`), besin tavanı `insan-07`'den.
+**Düzeltme (27 Aralık):** küçük dereler eklenince ata alanı 250 yerine yaklaşık 660 bin km² çıktı; aşağıdaki toplam nüfuslar eski alana göredir. Yenisi `insan-09-arazi.md`.
+
+**Dönem 1. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, yırtıcı baskısına geç". Alan geçici (`insan-03`), besin tavanı `insan-07`'den.
 
 ## Sonuç
 
