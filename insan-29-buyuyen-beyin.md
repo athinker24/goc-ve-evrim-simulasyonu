@@ -1,6 +1,6 @@
 # İnsan 29: büyüyen beyin ne işe yarıyor
 
-**Dönem 9, 1,36 → 1,03 MYÖ. Durum: öneri, onay bekliyor (27 Aralık).** Sahibinin isteği: "Onaylıyorum, dokuzuncu döneme geç". Yontan doğunun beyni dönem 8'de yüzde 10 büyüdü (`insan-27`).
+**Dönem 9, 1,36 → 1,03 MYÖ. Durum: onaylandı (27 Aralık).** Sahibinin isteği: "Onaylıyorum, dokuzuncu döneme geç". Yontan doğunun beyni dönem 8'de yüzde 10 büyüdü (`insan-27`).
 
 ## Taş daha uzağa taşınırsa
 
