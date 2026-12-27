@@ -18,7 +18,7 @@ Yontma kuzeydoğunun volkanik taşında başlar (`insan-14`). Bir topluluk onu a
 
 Yöre kutularının dışındaki yerler toplama dahildir. Ata nüfusunun yarısı yontmayı öğrenir (ılık uçta 76 bin). **Batıdaki volkanik taşlı yöreye bilgi ulaşmaz:** arada ırmak tortusu üstünde, sert taşı olmayan geniş bir düzlük var.
 
-Yontanların yalnız dörtte biri volkanik taş kullanır, kalanı kuvars. Yeryüzünde [yaklaşık 1,7 MYÖ'de kuvars çakılı yontulduğu](https://www.nature.com/articles/s41598-023-40793-3) bilinen yerler var; 3 MYÖ için örnek bulamadım.
+Yontanların yalnız dörtte biri volkanik taş kullanır, kalanı kuvars. Yeryüzünde Kenya'daki Sare-Abururu'da [yaklaşık 1,7 MYÖ'de kuvars çakılı ustaca yontulmuş](https://www.pubmed.gov/38581918/); 3 MYÖ için örnek bulamadım.
 
 ## Et ne kadar
 
