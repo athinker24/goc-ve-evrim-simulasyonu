@@ -1,6 +1,6 @@
 # Halk görselleri
 
-**Durum: 4 geldi ve kabul edildi, dokuzu bekliyor (28 Aralık).** Görünüş `insan-51-halklar.md`'den, arazi atlastan. Üslup gerçek fotoğraf, 3:4 dikey; herkes aynı sargıyı giyer. Her tarif **yeni** bir sohbete yapıştırılır, seçeneklerden 3:4 işaretlenir.
+**Durum: on resim de geldi (28 Aralık). 4 kabul edildi; 5, 6, 7, 8, 10 tarife uyuyor, sahibinin onayı bekleniyor. 1, 2, 3 (beden ince değil, ten açık) ve 9 (beden tıknaz değil) için düzeltme önerildi.** Görünüş `insan-51-halklar.md`'den, arazi atlastan. Üslup gerçek fotoğraf, 3:4 dikey; herkes aynı sargıyı giyer. Her tarif **yeni** bir sohbete yapıştırılır, seçeneklerden 3:4 işaretlenir.
 
 **Bakılacaklar:** ten, saç ve göz tabloya uyuyor mu; kadın belirgin kısa mı; burunlar farklı mı; ayaklar kesilmemiş mi; sargılar aynı mı.
 
@@ -11,6 +11,8 @@
 ## 1 · Güneydoğu, atanın yurdu
 
 `halk-01` · Kuru orman ve savan, tepelik; yıl boyu 18 ile 23 °C, 5 kurak ay.
+
+![Güneydoğu, atanın yurdu](gorseller/halk-01.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A real photograph, not an illustration. Close full-length documentary portrait, in the manner of a respectful museum anthropology record, of two adults, a WOMAN on the left and a MAN on the right, both about 30, from the same fictional people of hunter-gatherers.
@@ -32,6 +34,8 @@ CAMERA: full-frame camera, 50 mm lens at chest height, f/5.6, both people sharp 
 
 `halk-02` · Kuru ağaçlık ve savan, yaklaşık 800 m yüksek yayla; 17 ile 23 °C.
 
+![Güney ortası](gorseller/halk-02.webp)
+
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A real photograph, not an illustration. Close full-length documentary portrait, in the manner of a respectful museum anthropology record, of two adults, a WOMAN on the left and a MAN on the right, both about 30, from the same fictional people of hunter-gatherers.
 
@@ -51,6 +55,8 @@ CAMERA: full-frame camera, 50 mm lens at chest height, f/5.6, both people sharp 
 ## 3 · Güneybatı
 
 `halk-03` · Savan, kuru ağaçlık ve yer yer yağmur ormanı; üçünün en yağışlısı, 1600 mm.
+
+![Güneybatı](gorseller/halk-03.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A real photograph, not an illustration. Close full-length documentary portrait, in the manner of a respectful museum anthropology record, of two adults, a WOMAN on the left and a MAN on the right, both about 30, from the same fictional people of hunter-gatherers.
@@ -72,6 +78,8 @@ CAMERA: full-frame camera, 50 mm lens at chest height, f/5.6, both people sharp 
 
 `halk-05` · Çalılık ve yarı çöl, dik yamaç; yılda 350 mm yağış, 9 kurak ay.
 
+![Batı cebi](gorseller/halk-05.webp)
+
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A real photograph, not an illustration. Close full-length documentary portrait, in the manner of a respectful museum anthropology record, of two adults, a WOMAN on the left and a MAN on the right, both about 30, from the same fictional people of hunter-gatherers.
 
@@ -91,6 +99,8 @@ CAMERA: full-frame camera, 50 mm lens at chest height, f/5.6, both people sharp 
 ## 6 · Kuzeybatı kıyısı
 
 `halk-06` · Bozkır ve açık orman, düz ova; en soğuk ay 4, en sıcak ay 18 °C.
+
+![Kuzeybatı kıyısı](gorseller/halk-06.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A real photograph, not an illustration. Close full-length documentary portrait, in the manner of a respectful museum anthropology record, of two adults, a WOMAN on the left and a MAN on the right, both about 30, from the same fictional people of hunter-gatherers.
@@ -112,6 +122,8 @@ CAMERA: full-frame camera, 50 mm lens at chest height, f/5.6, both people sharp 
 
 `halk-07` · Yaprak döken orman ve açık ağaçlık, dağ eteği; 5 ile 22 °C, 1450 mm.
 
+![Dağların güneyi](gorseller/halk-07.webp)
+
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A real photograph, not an illustration. Close full-length documentary portrait, in the manner of a respectful museum anthropology record, of two adults, a WOMAN on the left and a MAN on the right, both about 30, from the same fictional people of hunter-gatherers.
 
@@ -131,6 +143,8 @@ CAMERA: full-frame camera, 50 mm lens at chest height, f/5.6, both people sharp 
 ## 8 · İç kuşak
 
 `halk-08` · Bozkır, yaklaşık 900 m yüksek; en soğuk ay −8, en sıcak ay 18 °C.
+
+![İç kuşak](gorseller/halk-08.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A real photograph, not an illustration. Close full-length documentary portrait, in the manner of a respectful museum anthropology record, of two adults, a WOMAN on the left and a MAN on the right, both about 30, from the same fictional people of hunter-gatherers.
@@ -152,6 +166,8 @@ CAMERA: full-frame camera, 50 mm lens at chest height, f/5.6, both people sharp 
 
 `halk-09` · Tundra ve tayga, yaklaşık 1000 m; en soğuk ay −17, en sıcak ay 10 °C. Bu örtüyle orada yaşanmaz; resim kuralıdır.
 
+![Uzak kuzey](gorseller/halk-09.webp)
+
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A real photograph, not an illustration. Close full-length documentary portrait, in the manner of a respectful museum anthropology record, of two adults, a WOMAN on the left and a MAN on the right, both about 30, from the same fictional people of hunter-gatherers.
 
@@ -171,6 +187,8 @@ CAMERA: full-frame camera, 50 mm lens at chest height, f/5.6, both people sharp 
 ## 10 · Batı ormanı
 
 `halk-10` · Serin karışık orman ve tayga, düz; en soğuk ay −6, en sıcak ay 19 °C.
+
+![Batı ormanı](gorseller/halk-10.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A real photograph, not an illustration. Close full-length documentary portrait, in the manner of a respectful museum anthropology record, of two adults, a WOMAN on the left and a MAN on the right, both about 30, from the same fictional people of hunter-gatherers.
