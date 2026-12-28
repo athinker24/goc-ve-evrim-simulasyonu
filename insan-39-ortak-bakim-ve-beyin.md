@@ -25,6 +25,8 @@ Yavru sütten yaklaşık 10 ay erken kesilir ve o süre başkalarınca beslenirs
 - **Eldeki:** yontanın eti kişi başına günde yaklaşık 350 kcal (ılık), 140 kcal (buzul). Etin yüzde 5 ile 31'i yeter.
 - Aletsiz batıda ve kuzeyde bu et yok.
 
+**Düzeltme (dönem 14):** uzayan çocukluğun ek ölümü burada sayılmamıştı. Sayılınca gereken aralık 4,2 yıl, paylaşım 21 ile 55 kcal, nüfus 139 / 214 bin. Karar değişmiyor (`insan-41`).
+
 **Yeryüzü'nden:** büyük beynin üremeyi yavaşlatması, [yavruyu başkalarının da beslediği türlerde görünmüyor](https://pmc.ncbi.nlm.nih.gov/articles/PMC2657741) (Isler ve van Schaik). İki yazar insan soyundaki ilk büyümeyi [ortak bakıma bağlıyor](https://www.journals.uchicago.edu/doi/10.1086/667623). Aynı derginin yorumlarında buna karşı çıkanlar da var.
 
 ## Doğum

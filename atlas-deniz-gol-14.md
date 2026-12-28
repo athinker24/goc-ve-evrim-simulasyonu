@@ -1,6 +1,6 @@
 # Atlas Dönem 14: deniz ve göl hayvanları
 
-**330 → 660 bin yıl sonra. Durum: onay bekliyor (28 Aralık).** Sahibinin isteği: "Evet" (dönem 14 kara hayvanlarının onayı, ardından deniz ve göl). Kara hayvanları `atlas-faz-14.md`.
+**330 → 660 bin yıl sonra. Durum: onaylandı (28 Aralık).** Sahibinin isteği: "Evet" (dönem 14 kara hayvanlarının onayı, ardından deniz ve göl). Kara hayvanları `atlas-faz-14.md`.
 
 ## Sonuç
 
