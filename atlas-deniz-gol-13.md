@@ -1,6 +1,6 @@
 # Atlas Dönem 13: deniz ve göl hayvanları
 
-**Bugün → 330 bin yıl sonra. Durum: onay bekliyor (28 Aralık).** Sahibinin isteği: "Onaylıyorum, deniz ve göl hayvanlarına geç". Kara hayvanları `atlas-faz-13.md`.
+**Bugün → 330 bin yıl sonra. Durum: onaylandı (28 Aralık).** Sahibinin isteği: "Onaylıyorum, deniz ve göl hayvanlarına geç". Kara hayvanları `atlas-faz-13.md`.
 
 ## Sonuç
 

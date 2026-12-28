@@ -2,7 +2,7 @@
 Önce KITA=1 insan_dere.py. Dönem iki uç arasında 9 kez gidip gelir. Her yarım çevrimde: yer değişince ADIM km içindeki uygun yere çekilir, sonra HIZ km/yıl (eğim ve ormanla yavaşlar) yayılır.
 Ata: sulu savan ve açık ağaçlıkta yaşar; ormandan geçer; başka yerde bir seferde en çok ADIM_A km. Orman insansısı: ormanda yaşar; dere boyu ormanından (GAL m3/s) geçer; açıkta en çok ADIM_C km.
 Nüfus: besin tavanı (insan_besin) - yırtıcı (insan_yirtici); ENAZ bireyin altındaki kopuk topluluk söner. BAS: başka bir başlangıç dosyası (ör. d2). TABAN_EN: açılan deniz tabanının en çok derinliği, m (0: taban yok). SU: sudan uzaklık sınırlarının çarpanı (daha uzun bacak, az su kaybı). SOGUK_A, YAGIS_A: atanın dayandığı en soğuk ay (10 C) ve yıllık yağış (700 mm); ORMAN_A: savandan ormanın kaç km içinde yaşar (0); ORMAN_DISI: orman insansısının yerini veren dönem dosyası (ör. d10_deg), ata oraya yerleşmez; ACIK_BESIN: savanda besinin çarpanı (1); ORMAN_RAK: atanın yeni girdiği ormanda (biyom 1, 4) başka hayvanların aldığı besin payı (0). Çıktı insan/d<FAZ><EK_AD>.npz/.json"""
-import os,sys,json,numpy as np;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import os,sys,json,numpy as np;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))). ILK, ARA: atanın ilk doğum yaşı (13) ve doğum aralığı (4,5 yıl)
 from scipy import ndimage as nd
 from scipy.sparse.csgraph import dijkstra,connected_components
 import insan_arazi as ar,insan_besin as be,insan_yirtici as yi
