@@ -33,4 +33,17 @@
 
 5. **Burun ayırt edici özellik değil, gevşek eğilim.** Sahibinin sözü: "Burun genel olarak zaten aileden aileye de çok değişiyo". Resimlerde aynı halkın kişilerine farklı burunlar verilir. Yalnız ortalama genişlik iklimi izler: 1, 2, 3 geniş; 4 genişçe; 7 orta; 5, 6 ortadan dar; 8, 10 dar; 9 en dar. Kemer ve çıkıntı halka bağlanmadı.
 
+6. **Saç.** Sahibinin sözü: "Onaylıyorum, saçlar böyle kalsın". Güneyin sık kıvırcığı güneşe karşı korumaya dayanır; gerisi tasarım (VARSAYIM). Ortalamadır, halkın içinde değişir.
+
+| Halk | Biçim | Renk |
+|---|---|---|
+| 1, 2, 3 | sık kıvırcık | siyah |
+| 4 | kıvırcık | bakır kızılı |
+| 5 | iri bukleli | siyah |
+| 6 | dalgalı | koyu kahve |
+| 7 | düz, kalın telli | siyah |
+| 8 | düz | koyu kahve |
+| 9 | düz, ince telli | açık kahve |
+| 10 | dalgalı | kestane |
+
 Adlar geçicidir.
