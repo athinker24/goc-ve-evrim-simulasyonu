@@ -1,6 +1,6 @@
 # İnsan 42: taşsız kuşağı ne aşar
 
-**Dönem 14, 330 → 660 bin yıl sonra. Durum: onay bekliyor (28 Aralık).** Sahibinin isteği: "Onaylıyorum, taşsız kuşağı neyin aşacağına geç". Yontan doğunun beyni 690 ile 750 cm³ (`insan-41`).
+**Dönem 14, 330 → 660 bin yıl sonra. Durum: onaylandı (28 Aralık).** Sahibinin isteği: "Onaylıyorum, taşsız kuşağı neyin aşacağına geç". Yontan doğunun beyni 690 ile 750 cm³ (`insan-41`).
 
 ## Kısa yanıt
 
@@ -62,7 +62,7 @@ Bu kabul edilirse dönem sonunda büyük beyinli ata **bütün evde** yaşar: do
 - Batının eski biçiminden ne kaldığı hesaplanmadı.
 - Karşı kıtaya geçiş, dönemin kalanında.
 
-## Öneri
+## Karar (onaylandı)
 
 1. **Kazma değneği ve kökün paylaşılması:** kökten yüzde 25 fazla yararlanma (VARSAYIM).
 2. **Taş taşıma 20'den 30 km'ye** (VARSAYIM; Acheul yerlerinde görülen aralığın üstü, `insan-29`).
