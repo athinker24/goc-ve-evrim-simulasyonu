@@ -76,4 +76,6 @@ Kaynaklar (özet düzeyinde okundu): Relethford 1994 ve 2002 (çeşitliliğin pa
 
 9. **Resim düzeni.** Sahibinin sözü: "Tek resim olsun, kadın ve erkek yan yana". Tam boy, on halk, on resim.
 
+10. **Giyim: hepsinde aynı sade örtü.** Sahibi iklime göre giyim yerine bunu seçti ("B"). Amaç beden ve yüzü göstermek; gerçek giyim ayrı konudur, soğuk kuralındaki dikilmiş kürk (`insan-49`) geçerlidir.
+
 Adlar geçicidir.
