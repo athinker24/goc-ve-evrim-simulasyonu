@@ -1,6 +1,6 @@
 # İnsan 39: beyin yüzde 25 büyüyebilir mi
 
-**Dönem 13, bugün → 330 bin yıl sonra. Durum: onay bekliyor (28 Aralık).** Sahibinin isteği: "Başla". Yontan doğunun beyni bugün 440 ile 480 cm³ (`insan-37`). İnsanın dönem 17'ye yetişmesi için her dönem yüzde 25 büyümesi gerekiyor (`insan-38`).
+**Dönem 13, bugün → 330 bin yıl sonra. Durum: onaylandı (28 Aralık).** Sahibinin isteği: "Başla". Yontan doğunun beyni bugün 440 ile 480 cm³ (`insan-37`). İnsanın dönem 17'ye yetişmesi için her dönem yüzde 25 büyümesi gerekiyor (`insan-38`).
 
 ## Kısa yanıt
 
@@ -45,7 +45,7 @@ Beynin farkı kapatması için yırtıcı kaybını yaklaşık üçte bir azaltm
 
 Evet. Kuşakta binde birlik kazançla dönem sonunda yontanların yüzde 69'u taşıyor, batıya ve kuzeye geçmiyor. Üçte biri taşımıyor; doğunun içinde de çeşitlilik kalır.
 
-## Öneri
+## Karar (onaylandı)
 
 | | Yontan doğu | Batı, kuzey, karşı kıta |
 |---|---|---|
