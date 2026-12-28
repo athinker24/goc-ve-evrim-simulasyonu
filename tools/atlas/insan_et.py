@@ -6,7 +6,7 @@ F=int(sys.argv[1]);X=np.load(S+'insan_sabit.npz');ay=be.ayarla();Z=np.load(S+f'i
 YO={'güneydoğu':(17,20,2.5,7.7),'orta':(12,19.5,7.7,12.8),'kuzeydoğu':(19.5,25,8.4,16.6),'batı':(5,12,7,12.8),'kuzey kıyısı':(19.5,24.5,16.6,23)};kut=lambda n:(lx>YO[n][0])&(lx<YO[n][1])&(ly>YO[n][2])&(ly<YO[n][3])
 for u,p in(('ilik','i_'),('serin','c_')):
     e=np.load(S+f'f{F}_{u}/ortam.npz');s=np.ix_((e['lat']<45)&(e['lat']>-2),(e['lon']>-20)&(e['lon']<48));k=lambda x:x[s][w];t=lambda x:np.stack([k(q) for q in x]).astype(float);D=np.load(S+f'insan/kita/dere_f{F}_{u}.npz');al=k(e['A'])*1000;kara=k(e['kara'])
-    dy=nd.distance_transform_edt(~((X['dq'][s]>=.5)|(D['qk']>=.05)))[w]*km;r=be.yog(t(e['P']),t(e['T']),k(e['biom']),k(e['kurak']),dy<2,ay,rakip=be.rakipler(S,F,p,la[w[0]],lo[w[1]]));r['A']=np.where(np.isin(k(e['biom']),(1,4)),r['A']*(1-float(os.environ.get('ORMAN_RAK',0))),r['A']);a=np.clip((r['ya']-r['u'])/np.maximum(r['ya'],1e-6),0,1);A,C=Z[p+'A'][w],Z[p+'C'][w];yo=np.nan_to_num(r['A']*np.where(A&C,(1-a)/(1-a*.5),1))*A
+    dy=nd.distance_transform_edt(~((X['dq'][s]>=.5)|(D['qk']>=.05)))[w]*km;r=be.yog(t(e['P']),t(e['T']),k(e['biom']),k(e['kurak']),dy<2,ay,rakip=be.rakipler(S,F,p,la[w[0]],lo[w[1]]),kok=.15*float(os.environ.get('KOK',1)));r['A']=np.where(np.isin(k(e['biom']),(1,4)),r['A']*(1-float(os.environ.get('ORMAN_RAK',0))),r['A']);a=np.clip((r['ya']-r['u'])/np.maximum(r['ya'],1e-6),0,1);A,C=Z[p+'A'][w],Z[p+'C'][w];yo=np.nan_to_num(r['A']*np.where(A&C,(1-a)/(1-a*.5),1))*A
     vk=(X['volk'][s][w]<=13)|(nd.distance_transform_edt(~((X['cakil'][s]<=150)&(X['dq'][s]>0)))[w]*km<=10);kv=X['kuv'][s][w]<=13
     mm=float(os.environ.get('CAKIL_MM',0))
     if mm:q_=np.load(S+f'insan/cakil_f{F}_{u}.npz');yk=lambda x:nd.distance_transform_edt(~(q_[x]>=mm))[w]*km<=13;kv=kv|yk('kuv');vk=vk|yk('vol')
@@ -20,7 +20,7 @@ for u,p in(('ilik','i_'),('serin','c_')):
                 L,_=nd.label(G&(d<=max(g/2,1)),E8);m=lambda n:np.bincount(L[ta&A&vk&kut(n)] if n!='orta' else L[ta&A&kut(n)],minlength=L.max()+1);P,Q=m(x),m(y);P[0]=Q[0]=0;return P.any() and Q.any() and P.argmax()==Q.argmax()
             print(F,u,ad,x,'->',y,'en geniş taşsız kuşak km',next((g for g in range(2,600,4) if bag(g)),None))
     pen=np.ix_(np.flatnonzero((M['lat']>-1)&(M['lat']<26)),np.flatnonzero((M['lon']>3)&(M['lon']<27)))
-    m0=sum(q*tur(n) for n,q in yi.PAY['A'].items());sr=tur('pachycrocuta');r0=yi.artis();top=lambda y:(lambda K:(np.add.at(K,ij,al*y),K)[1])(np.zeros(sh))
+    m0=sum(q*tur(n) for n,q in yi.PAY['A'].items());sr=tur('pachycrocuta');r0=yi.artis(float(os.environ.get('ILK',13)),float(os.environ.get('ARA',4.5)));top=lambda y:(lambda K:(np.add.at(K,ij,al*y),K)[1])(np.zeros(sh))
     def nuf(sec,pay,risk):
         z=vk&A&sum(kut(n) for n in sec).astype(bool);ek=np.where(z,BM[ij]*.05*pay*1500/(1400*365),0);K=top(yo+ek);zz=top(yo*z)/np.maximum(top(yo),1e-9);N=np.zeros(sh);N[pen]=yi.denge(K[pen],np.maximum(m0+risk*sr*zz-yi.TABAN,0)[pen],r0,yil=2000);f=np.where(K>0,N/np.maximum(K,1e-9),0)[ij]*al*(yo+ek);return f.sum(),f[z].sum(),float((ek*al)[z].sum()/((yo+ek)*al)[z].sum())
     # bilgi alanı: kuzeydoğunun volkanik taşından başlar, taş kaynakları arası en çok TASI*2 km (iki komşu yurt da 13 km'den taş getirir)

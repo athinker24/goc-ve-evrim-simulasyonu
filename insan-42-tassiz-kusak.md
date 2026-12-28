@@ -2,6 +2,8 @@
 
 **Dönem 14, 330 → 660 bin yıl sonra. Durum: onaylandı (28 Aralık).** Sahibinin isteği: "Onaylıyorum, taşsız kuşağı neyin aşacağına geç". Yontan doğunun beyni 690 ile 750 cm³ (`insan-41`).
 
+**Düzeltme (`insan-43`):** aşağıdaki kazançlar iki biçimi eşit hızla ürüyor sayıyor. Doğrusu yayılmanın doğum aralığının 3,75 yıla inmesini de istediği. Karar aynı.
+
 ## Kısa yanıt
 
 **Taş aşmıyor, insan aşıyor.** Kazma değneği taş istemez. Büyük beyin ile ortak bakım kök ve yumruyla beslenirse taşsız yerde de işe yarar, evin tamamına yayılır. Yontma bilgisi taşlı yerlerde kalır.
