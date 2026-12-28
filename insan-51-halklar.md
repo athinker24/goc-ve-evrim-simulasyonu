@@ -74,4 +74,6 @@ Kaynaklar (özet düzeyinde okundu): Relethford 1994 ve 2002 (çeşitliliğin pa
 | 8 | az | seyrek |
 | 9 | çok az | seyrek |
 
+9. **Resim düzeni.** Sahibinin sözü: "Tek resim olsun, kadın ve erkek yan yana". Tam boy, on halk, on resim.
+
 Adlar geçicidir.
