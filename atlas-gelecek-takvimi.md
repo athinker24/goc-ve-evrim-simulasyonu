@@ -1,6 +1,6 @@
 # Geleceğin takvimi: bugünden 1,65 milyon yıl sonrasına
 
-**Durum: onay bekliyor (28 Aralık).** Sahibinin isteği: "Onaylıyorum, geleceğin takvimini çıkar". İnsan bugünden sonra çıkacak (`insan-38`).
+**Durum: onaylandı (28 Aralık).** Sahibi insan için dönem 17'nin sonunu ve o çağda denizin 0 m olmasını da onayladı. Sahibinin isteği: "Onaylıyorum, geleceğin takvimini çıkar". İnsan bugünden sonra çıkacak (`insan-38`).
 
 ## Sonuç
 

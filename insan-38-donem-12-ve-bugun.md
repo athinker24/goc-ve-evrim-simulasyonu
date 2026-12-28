@@ -99,4 +99,4 @@ Bu tarih bugünkü insana **ulaşmıyor** (`insan-37`). Üç yol var:
 - Karşı kıtanın kürklü biçimi ve yontan doğu için resim: istenirse.
 - Atlasa ekleme: yapılmadı.
 
-Yeniden üretim: `insan_bugun.py` (bugünü `FAZ=13` olarak açar), `insan_dere.py`, `insan_cakil.py`, `insan_donem.py` (`FAZ=13 BAS=d12`), `insan_kapi.py` (`SOGUK_A=7 BATI=kapi12_kurk EK_AD=_kurk`, öbür ayarlar `insan-36`'daki gibi), `insan_karisma.py _kurk` (`FAZ=12 TAKVIM=0:16,43:67,43:67,47:75`), `insan_et.py`, `insan_bati.py`, `insan_komsu.py 12 13`, `insan_bugun_ciz.py`. Sonuç `veri-donem/insan/d12*` ve `bugun*` (rekabetten ve etten önce; `d12-karsi` ile `bugun-karsi` kürkle).
+Yeniden üretim: `insan_bugun.py` (bugünü `FAZ=120` olarak açar), `insan_dere.py`, `insan_cakil.py`, `insan_donem.py` (`FAZ=120 BAS=d12`), `insan_kapi.py` (`SOGUK_A=7 BATI=kapi12_kurk EK_AD=_kurk`, öbür ayarlar `insan-36`'daki gibi), `insan_karisma.py _kurk` (`FAZ=12 TAKVIM=0:16,43:67,43:67,47:75`), `insan_et.py`, `insan_bati.py`, `insan_komsu.py 12 120`, `insan_bugun_ciz.py`. Sonuç `veri-donem/insan/d12*` ve `bugun*` (rekabetten ve etten önce; `d12-karsi` ile `bugun-karsi` kürkle).

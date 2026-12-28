@@ -1,7 +1,7 @@
 """Faz 1 yayılımı: iki iklim ucu 9 kez değişir; tür, uygun parçaya karadan en çok sıçrama uzaklığı kadar boşlukla geçer.
 Sıçrama (km, kilitli) D-skorundan: 0-3 30, 4-6 75, 7-9 150, 10+ 300. Faz 1 başlangıcı: türün iki uçta da uygun kalan en büyük parçası; sonraki fazlar önceki fazın sonundan başlar.
 Boğazı geçen topluluklar EK içinde. Ortam değişkeni FAZ (yoksa 1).
-Faz 12 son buzuldan bugünkü atlasa (f12_bugun) bir adımla biter; npz'de n_/kn_, json'da n.
+Faz 12 ve 17 son buzuldan bugünkü atlasa (f<N>_bugun) bir adımla biter; npz'de n_/kn_, json'da n. Faz 13 bugünkü yerlerden başlar.
 Faz 5'ten başlayarak ada ve güney kapısı da serin uçta kara olabilir: bütün türler tek alanda yayılır, Stegodon'un üç topluluğu tek tür sayılır.
 Faz 4'ten başlayarak Köprü Kıstağı kara (yurt kodu 4): iki kıtanın türleri ikisinde de yayılabilir. Pachycrocuta, avının yaşadığı çölü 300 km'ye kadar aşar."""
 import os,json,sys,numpy as np
@@ -9,6 +9,8 @@ from scipy import ndimage as nd
 S=os.environ['ATLAS_GECICI']+'/';SP=json.load(open(os.environ['TUR_REPO']+'/data/species.json'))
 FAZ=int(os.environ.get('FAZ','1'));F=f'f{FAZ}_';I,C=(np.load(S+F+a+'/maske3.npz') for a in('ilik','serin'))
 ON=np.load(S+f'f{FAZ-1}_yayilim.npz') if FAZ>1 else None
+if FAZ==13: # gelecek bugünkü yerlerden başlar
+    ON={**{k:ON[k] for k in ON.files if k[:2] not in('c_','n_','kc','kn')},**{k.replace('n_','c_',1):ON[k] for k in ON.files if k[:2] in('n_','kn')}};ON=type('Y',(dict,),dict(files=property(list)))(ON)
 EK={} if FAZ==1 else {'15-primat-gece@ara':('15-primat-gece',5)} if FAZ>4 else {'stegodon@gb':('stegodon',2),'stegodon@ara':('stegodon',5),'15-primat-gece@ara':('15-primat-gece',5)}
 A=I['A']*1000;LO,LA=np.meshgrid(I['lon'],I['lat']);px=(I['lat'][0]-I['lat'][1])*111.2;E8=np.ones((3,3));yan=C['yan']
 SP['synthetoceras']=dict(ad='Soğuk orman Synthetoceras\'ı',kademe='buyuk-otobur',kutle_kg=[300,400],nesil_yil=7,koken_bolge=1,ilk_faz=0,d_skor=6,e_skor=6)
@@ -35,7 +37,7 @@ def yurt(ad):
     if 'sahan' in E.files: # açılan taban en yakın karanın yurdunu alır
         ix=nd.distance_transform_edt(g==0,return_distances=False,return_indices=True);g=np.where(E['sahan'],g[tuple(ix)],g)
     return g[1:g.shape[0]//3*3:3,1:g.shape[1]//3*3:3]
-gi,gc=yurt('ilik'),yurt('serin');SON=FAZ==12
+gi,gc=yurt('ilik'),yurt('serin');SON=FAZ in(12,17)
 if SON:N_,gn=np.load(S+F+'bugun/maske3.npz'),yurt('bugun')
 kod={'bk':1,'gb':2,'ada':3,'ara':5};sic=lambda d:30 if d<=3 else 75 if d<=6 else 150 if d<=9 else 300
 out={};pay=dict(gi=gi,gc=gc,**(dict(gn=gn) if SON else {}))
@@ -55,7 +57,7 @@ for t,s_t,k in [(t,t,kod[yer(t)]) for t,v in sorted(SP.items(),key=lambda x:yrt(
             if FAZ>5 and t=='16-C':x_&=~z_['m_protocyon']
             if FAZ>6 and t=='mamut':x_&=LA>=51 # Faz 7 kararı: mamut kuzeyde kalır, güney bozkırı Elasmotherium'un
             if FAZ==6 and t=='plesiogulo':x_[:]=False
-            if FAZ==12 and t=='elasmotherium':x_&=~((LO<5)&(LA<50)) # Faz 12 kararı: güney cebi söndü
+            if FAZ>=12 and t=='elasmotherium':x_&=~((LO<5)&(LA<50)) # Faz 12 kararı: güney cebi söndü
             if t=='ada-timsahi': # anakarada çöl ve kurak çalılık dev varanidin
                 b_=np.load(S+F+u_a+'/ortam.npz')['biom'];b_=b_[1:b_.shape[0]//3*3:3,1:b_.shape[1]//3*3:3];x_&=~(np.isin(b_,(10,13,14))&(G_!=3))
     cd=c.copy() # sığınaksız serin yer
