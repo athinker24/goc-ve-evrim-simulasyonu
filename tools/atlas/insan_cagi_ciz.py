@@ -1,6 +1,6 @@
 """Sınıf başına insandan sonraki durum: python3 insan_cagi_ciz.py <png>"""
 import os,sys,json,matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt
-L=json.load(open(os.environ['TUR_REPO']+'/veri-donem/insan/insan-cagi-oneri.json'))['turler'];SI=[('otobur','İri otoburlar'),('yirtici','Büyük yırtıcılar'),('primat','Primatlar'),('kucuk','Küçük memeliler'),('kus','Kuşlar'),('surungen','Sürüngenler'),('gol','Göl hayvanları'),('deniz','Deniz hayvanları')]
+L=json.load(open(os.environ['TUR_REPO']+'/veri-donem/insan/insan-cagi-hesap.json'))['turler'];SI=[('otobur','İri otoburlar'),('yirtici','Büyük yırtıcılar'),('primat','Primatlar'),('kucuk','Küçük memeliler'),('kus','Kuşlar'),('surungen','Sürüngenler'),('gol','Göl hayvanları'),('deniz','Deniz hayvanları')]
 D=[('sondu','#8f2d1b','Söndü','w'),('agir-azaldi','#d98a4a','Yarıdan az kaldı','k'),('azaldi','#e9d3a2','Azaldı','k'),('ayni','#3f7a55','Hemen hemen aynı','w')];plt.rcParams['font.family']='DejaVu Sans';f,x=plt.subplots(figsize=(7.6,5.2),dpi=200)
 for i,(s,a) in enumerate(SI):
     l=0

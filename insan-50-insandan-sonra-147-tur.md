@@ -232,7 +232,7 @@ Sayılar insansız → insanla.
 | Kütük zambağı | bilinmiyor | %100 | aynı |
 | Süzgeçli zırhlı | bilinmiyor | %100 | aynı |
 
-## Öneri
+## Öneri (kabul edilmedi)
 
 1. Yeni soğuk kuralı −10 sınırının yerine geçsin.
 2. İnsan çağının listesi bu tabloyla değişsin: 10 yerine 18 kayıp. Atlasın bugünkü listesi değişmez.
