@@ -21,4 +21,14 @@
 | 9 | Uzak kuzey | 12° D, 57° K | 40 | çok açık |
 | 10 | Batı ormanı | 26° B, 47° K | 54 | açık |
 
+4. **Beden farkı belirgin.** Yönü iklimden, sayılar tasarım (VARSAYIM). Erkek, ortalama; kadın yaklaşık 13 cm kısa.
+
+| Halk | Boy, cm | Ağırlık, kg | Biçim |
+|---|---|---|---|
+| 1, 2, 3 | 173 | 62 | ince gövde, uzun kol ve bacak |
+| 4 | 171 | 65 | güneye yakın, biraz dolgun |
+| 5, 6, 7 | 170 | 67 | orta |
+| 8, 10 | 167 | 69 | geniş gövde, kısaca kol ve bacak |
+| 9 | 164 | 71 | en geniş gövde, en kısa kol ve bacak |
+
 Adlar geçicidir.
