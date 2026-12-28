@@ -1,6 +1,6 @@
 # Halk görselleri, çizim
 
-**Durum: 9 geldi, öbür dokuzu bekliyor (28 Aralık).** Sahibi çizimi de denemek istedi ("Çizim deneyelim bir de bence", "Sıfırdan deneyelim"). Görünüş `insan-51-halklar.md`'den; fotoğraf hâlleri `insan-gorsel-02-halklar.md`'de yedek. Çizim, hayvan resimleriyle aynı kâğıt ve sulu boya üslubundadır ve beden farkını fotoğraftan iyi gösterir. Her tarif **yeni** bir sohbete, resim eklemeden yapıştırılır, 3:4 seçilir.
+**Durum: on çizim de geldi (28 Aralık), çizim ile fotoğraf arasındaki seçim sahibinde.** Sahibi çizimi de denemek istedi ("Çizim deneyelim bir de bence", "Sıfırdan deneyelim"). Görünüş `insan-51-halklar.md`'den; fotoğraf hâlleri `insan-gorsel-02-halklar.md`'de yedek. Çizim, hayvan resimleriyle aynı kâğıt ve sulu boya üslubundadır ve beden farkını fotoğraftan iyi gösterir. Her tarif **yeni** bir sohbete, resim eklemeden yapıştırılır, 3:4 seçilir.
 
 ## 9 · Uzak kuzey
 
@@ -11,6 +11,8 @@
 ## 1 · Güneydoğu, atanın yurdu
 
 `halk-cizim-01` · Kuru orman ve savan, tepelik; yıl boyu 18 ile 23 °C, 5 kurak ay.
+
+![Güneydoğu, atanın yurdu](gorseller/halk-cizim-01.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
@@ -32,6 +34,8 @@ FRAMING: the two people stand close together and fill almost the full height of 
 
 `halk-cizim-02` · Kuru ağaçlık ve savan, yaklaşık 800 m yüksek yayla; 17 ile 23 °C.
 
+![Güney ortası](gorseller/halk-cizim-02.webp)
+
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
 
@@ -51,6 +55,8 @@ FRAMING: the two people stand close together and fill almost the full height of 
 ## 3 · Güneybatı
 
 `halk-cizim-03` · Savan, kuru ağaçlık ve yer yer yağmur ormanı; üçünün en yağışlısı, 1600 mm.
+
+![Güneybatı](gorseller/halk-cizim-03.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
@@ -72,6 +78,8 @@ FRAMING: the two people stand close together and fill almost the full height of 
 
 `halk-cizim-04` · Maki ve sert yapraklı çalılık, dik yamaç; 13 ile 22 °C, 5 kurak ay.
 
+![Büyük ada](gorseller/halk-cizim-04.webp)
+
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
 
@@ -91,6 +99,8 @@ FRAMING: the two people stand close together and fill almost the full height of 
 ## 5 · Batı cebi
 
 `halk-cizim-05` · Çalılık ve yarı çöl, dik yamaç; yılda 350 mm yağış, 9 kurak ay.
+
+![Batı cebi](gorseller/halk-cizim-05.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
@@ -112,6 +122,8 @@ FRAMING: the two people stand close together and fill almost the full height of 
 
 `halk-cizim-06` · Bozkır ve açık orman, düz ova; en soğuk ay 4, en sıcak ay 18 °C.
 
+![Kuzeybatı kıyısı](gorseller/halk-cizim-06.webp)
+
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
 
@@ -131,6 +143,8 @@ FRAMING: the two people stand close together and fill almost the full height of 
 ## 7 · Dağların güneyi
 
 `halk-cizim-07` · Yaprak döken orman ve açık ağaçlık, dağ eteği; 5 ile 22 °C, 1450 mm.
+
+![Dağların güneyi](gorseller/halk-cizim-07.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
@@ -152,6 +166,8 @@ FRAMING: the two people stand close together and fill almost the full height of 
 
 `halk-cizim-08` · Bozkır, yaklaşık 900 m yüksek; en soğuk ay −8, en sıcak ay 18 °C.
 
+![İç kuşak](gorseller/halk-cizim-08.webp)
+
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
 
@@ -171,6 +187,8 @@ FRAMING: the two people stand close together and fill almost the full height of 
 ## 10 · Batı ormanı
 
 `halk-cizim-10` · Serin karışık orman ve tayga, düz; en soğuk ay −6, en sıcak ay 19 °C.
+
+![Batı ormanı](gorseller/halk-cizim-10.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
