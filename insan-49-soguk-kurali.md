@@ -73,3 +73,7 @@ Kıl payı yaşayan: Euceratherium, 1.020 hayvan. Bozkır atı 12.600, Sarkastod
 2. "Hayvanlarda ne değişiyor" bölümü kullanılmıyor: hiçbir tür sönmüyor.
 
 Yeniden üretim: `GERCEK=1 SOGUK=-37 EK_AD=_g GECICI=50 ADIM=100 DENIZ=30 SECIM=30 insan_dunya.py`, `insan_etki.kos('dunya17_g.npz')`, `insan_soguk_ciz.py`. Binford verisi depoya konmadı (CRAN `binford` 0.1.0, GPL-3).
+
+## Atlasa işlendi (28 Aralık)
+
+Sahibinin sözü: "Onaylıyorum, tarihleri kaydır ve insanı haritaya koy". Atlasın bugünü artık dönem 17'nin sonu; bu repodaki "bugün" (dönem 12'nin sonu) orada 1,65 milyon yıl önce. Hayvan tarihi atlasta 5,65 milyon yıl önce başlar. Bu repodaki belgelerin tarihleri değiştirilmedi. `veri-donem/insan/d17-dunya.npz`'ye boş yerlerin nedeni eklendi (`neden`: 1 çok kurak, 2 çok soğuk, 3 buz, 4 ulaşılmamış). Atlas dalı: `insan-cagi`, yayına girmedi.
