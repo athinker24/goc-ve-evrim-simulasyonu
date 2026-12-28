@@ -1,0 +1,1345 @@
+{
+"ne": "147 atlas türünün insandan sonraki hâli. ÖNERİ, onay bekliyor; onaylı liste insan-cagi.json. Üretici: tools/atlas/insan_cagi_hepsi.py; insan-50",
+"sayi": {
+"azaldi": 59,
+"ayni": 40,
+"sondu": 18,
+"agir-azaldi": 30
+},
+"turler": [
+{
+"id": "16-A",
+"ad": "Beş boynuzlu cüce artiodaktil",
+"sinif": "kucuk",
+"insansiz": 1241566,
+"insanla": 892519,
+"kalan": 0.719,
+"durum": "azaldi"
+},
+{
+"id": "16-C",
+"ad": "Uçamayan yer kuşu",
+"sinif": "kus",
+"insansiz": 500031,
+"insanla": 348112,
+"kalan": 0.696,
+"durum": "azaldi"
+},
+{
+"id": "16-C-guney",
+"ad": "Güney yer kuşu",
+"sinif": "kus",
+"insansiz": 284491,
+"insanla": 225305,
+"kalan": 0.792,
+"durum": "azaldi"
+},
+{
+"id": "ada-timsahi",
+"ad": "Karasal ada timsahı",
+"sinif": "surungen",
+"insansiz": 683019,
+"insanla": 544501,
+"kalan": 0.797,
+"durum": "azaldi"
+},
+{
+"id": "pachyrukhos-ada",
+"ad": "Ada Pachyrukhos'u",
+"sinif": "kucuk",
+"insansiz": 2361636,
+"insanla": 2004729,
+"kalan": 0.849,
+"durum": "azaldi"
+},
+{
+"id": "12-A-ada",
+"ad": "Ada çöl kemirgeni",
+"sinif": "kucuk",
+"insansiz": 1244344,
+"insanla": 1243396,
+"kalan": 0.999,
+"durum": "ayni"
+},
+{
+"id": "toplu-otlayici",
+"ad": "Mızrak boynuzlu otlayıcı",
+"sinif": "otobur",
+"insansiz": 12730,
+"insanla": 583,
+"kalan": 0.046,
+"durum": "sondu"
+},
+{
+"id": "step-ati-b5",
+"ad": "Bozkır atı",
+"sinif": "otobur",
+"insansiz": 53273,
+"insanla": 12575,
+"kalan": 0.236,
+"durum": "agir-azaldi"
+},
+{
+"id": "uc-parmakli-at",
+"ad": "Üç parmaklı at",
+"sinif": "otobur",
+"insansiz": 2419,
+"insanla": 252,
+"kalan": 0.104,
+"durum": "sondu"
+},
+{
+"id": "uc-parmakli-at-kuzeydogu",
+"ad": "Kuzeydoğu üç parmaklı atı",
+"sinif": "otobur",
+"insansiz": 809,
+"insanla": 358,
+"kalan": 0.443,
+"durum": "agir-azaldi"
+},
+{
+"id": "dev-deve",
+"ad": "Dev deve",
+"sinif": "otobur",
+"insansiz": 21304,
+"insanla": 822,
+"kalan": 0.039,
+"durum": "sondu"
+},
+{
+"id": "elasmotherium",
+"ad": "Elasmotherium",
+"sinif": "otobur",
+"insansiz": 6284,
+"insanla": 76,
+"kalan": 0.012,
+"durum": "sondu"
+},
+{
+"id": "elasmotherium-kuzey",
+"ad": "Kuzey Elasmotherium'u",
+"sinif": "otobur",
+"insansiz": 1660,
+"insanla": 185,
+"kalan": 0.112,
+"durum": "sondu"
+},
+{
+"id": "homotherium",
+"ad": "Homotherium",
+"sinif": "yirtici",
+"insansiz": 6198,
+"insanla": 726,
+"kalan": 0.117,
+"durum": "sondu"
+},
+{
+"id": "b5-step-kusu",
+"ad": "Yürüyen bozkır kartalı",
+"sinif": "kus",
+"insansiz": 114734,
+"insanla": 87702,
+"kalan": 0.764,
+"durum": "azaldi"
+},
+{
+"id": "palaeocastor",
+"ad": "Palaeocastor",
+"sinif": "kucuk",
+"insansiz": 7509328,
+"insanla": 6648331,
+"kalan": 0.885,
+"durum": "azaldi"
+},
+{
+"id": "palaeocastor-kuzeydogu",
+"ad": "Kuzeydoğu Palaeocastor'u",
+"sinif": "kucuk",
+"insansiz": 918260,
+"insanla": 816212,
+"kalan": 0.889,
+"durum": "azaldi"
+},
+{
+"id": "spirocerus",
+"ad": "Spirocerus",
+"sinif": "otobur",
+"insansiz": 344457,
+"insanla": 86249,
+"kalan": 0.25,
+"durum": "agir-azaldi"
+},
+{
+"id": "pachyrukhos",
+"ad": "Pachyrukhos",
+"sinif": "kucuk",
+"insansiz": 5747488,
+"insanla": 4777788,
+"kalan": 0.831,
+"durum": "azaldi"
+},
+{
+"id": "bathornis",
+"ad": "Bathornis",
+"sinif": "kus",
+"insansiz": 8710948,
+"insanla": 4321106,
+"kalan": 0.496,
+"durum": "agir-azaldi"
+},
+{
+"id": "procapra",
+"ad": "Kısa bacaklı bozkır ceylanı",
+"sinif": "kucuk",
+"insansiz": 4298132,
+"insanla": 4175287,
+"kalan": 0.971,
+"durum": "ayni"
+},
+{
+"id": "gyps-melitensis",
+"ad": "Dev akbaba",
+"sinif": "kus",
+"insansiz": 735663,
+"insanla": 276686,
+"kalan": 0.376,
+"durum": "agir-azaldi"
+},
+{
+"id": "chasmaporthetes",
+"ad": "Koşucu sırtlan",
+"sinif": "yirtici",
+"insansiz": 475756,
+"insanla": 106727,
+"kalan": 0.224,
+"durum": "agir-azaldi"
+},
+{
+"id": "pachycrocuta",
+"ad": "Kısa yüzlü dev sırtlan",
+"sinif": "yirtici",
+"insansiz": 1469948,
+"insanla": 730199,
+"kalan": 0.497,
+"durum": "agir-azaldi"
+},
+{
+"id": "vulpes-alopecoides",
+"ad": "Bozkır tilkisi",
+"sinif": "kucuk",
+"insansiz": 1179479,
+"insanla": 1083117,
+"kalan": 0.918,
+"durum": "ayni"
+},
+{
+"id": "dev-leporid",
+"ad": "Dev tavşan",
+"sinif": "kucuk",
+"insansiz": 42061124,
+"insanla": 31691022,
+"kalan": 0.753,
+"durum": "azaldi"
+},
+{
+"id": "synthetoceras",
+"ad": "Çatal burun boynuzlu",
+"sinif": "otobur",
+"insansiz": 790661,
+"insanla": 163086,
+"kalan": 0.206,
+"durum": "agir-azaldi"
+},
+{
+"id": "tarak-boynuzlu-geyik",
+"ad": "Tarak boynuzlu geyik",
+"sinif": "otobur",
+"insansiz": 444596,
+"insanla": 55069,
+"kalan": 0.124,
+"durum": "agir-azaldi"
+},
+{
+"id": "bataklik-geyigi",
+"ad": "Bataklık geyiği",
+"sinif": "otobur",
+"insansiz": 10281,
+"insanla": 705,
+"kalan": 0.069,
+"durum": "sondu"
+},
+{
+"id": "leptomeryx",
+"ad": "Leptomeryx",
+"sinif": "kucuk",
+"insansiz": 985900,
+"insanla": 467423,
+"kalan": 0.474,
+"durum": "agir-azaldi"
+},
+{
+"id": "leptomeryx-dogu",
+"ad": "Doğu Leptomeryx'i",
+"sinif": "kucuk",
+"insansiz": 247381,
+"insanla": 129925,
+"kalan": 0.525,
+"durum": "azaldi"
+},
+{
+"id": "sarkastodon",
+"ad": "Sarkastodon",
+"sinif": "yirtici",
+"insansiz": 17633,
+"insanla": 2585,
+"kalan": 0.147,
+"durum": "agir-azaldi"
+},
+{
+"id": "sarkastodon-guneydogu",
+"ad": "Güneydoğu Sarkastodon'u",
+"sinif": "yirtici",
+"insansiz": 18158,
+"insanla": 333,
+"kalan": 0.018,
+"durum": "sondu"
+},
+{
+"id": "eomellivora",
+"ad": "Eomellivora",
+"sinif": "kucuk",
+"insansiz": 987751,
+"insanla": 883871,
+"kalan": 0.895,
+"durum": "azaldi"
+},
+{
+"id": "zodiolestes",
+"ad": "Zodiolestes",
+"sinif": "kucuk",
+"insansiz": 1828357,
+"insanla": 1597985,
+"kalan": 0.874,
+"durum": "azaldi"
+},
+{
+"id": "lynx-issiodorensis",
+"ad": "Uzun boyunlu ata vaşak",
+"sinif": "yirtici",
+"insansiz": 998054,
+"insanla": 223158,
+"kalan": 0.224,
+"durum": "agir-azaldi"
+},
+{
+"id": "dev-kuzgun",
+"ad": "Dev kuzgun",
+"sinif": "kus",
+"insansiz": 1622883,
+"insanla": 1361964,
+"kalan": 0.839,
+"durum": "azaldi"
+},
+{
+"id": "b1-kucuk-kus",
+"ad": "Kozalak kıran",
+"sinif": "kus",
+"insansiz": 1791537,
+"insanla": 1791537,
+"kalan": 1,
+"durum": "ayni"
+},
+{
+"id": "mamut",
+"ad": "Mamut",
+"sinif": "otobur",
+"insansiz": 4303,
+"insanla": 276,
+"kalan": 0.064,
+"durum": "sondu"
+},
+{
+"id": "puma-pardoides",
+"ad": "Kar sürü kedisi",
+"sinif": "yirtici",
+"insansiz": 114403,
+"insanla": 48208,
+"kalan": 0.421,
+"durum": "agir-azaldi"
+},
+{
+"id": "panthera-blytheae",
+"ad": "Yamaç panteri",
+"sinif": "yirtici",
+"insansiz": 7877,
+"insanla": 4592,
+"kalan": 0.583,
+"durum": "azaldi"
+},
+{
+"id": "tossunnoria-b5",
+"ad": "Soğuk dağ Tossunnoria'sı",
+"sinif": "otobur",
+"insansiz": 102641,
+"insanla": 58408,
+"kalan": 0.569,
+"durum": "azaldi"
+},
+{
+"id": "tossunnoria",
+"ad": "Kuru vadi Tossunnoria'sı",
+"sinif": "otobur",
+"insansiz": 310529,
+"insanla": 251383,
+"kalan": 0.81,
+"durum": "azaldi"
+},
+{
+"id": "pelagornis-b1",
+"ad": "Kemik dişli deniz kuşu",
+"sinif": "kus",
+"insansiz": 968,
+"insanla": 657,
+"kalan": 0.678,
+"durum": "azaldi"
+},
+{
+"id": "sivatherium",
+"ad": "Sivatherium",
+"sinif": "otobur",
+"insansiz": 66583,
+"insanla": 397,
+"kalan": 0.006,
+"durum": "sondu"
+},
+{
+"id": "boselaphin-b7",
+"ad": "Savan Boselaphin'i",
+"sinif": "otobur",
+"insansiz": 344526,
+"insanla": 3985,
+"kalan": 0.012,
+"durum": "agir-azaldi"
+},
+{
+"id": "boselaphin-b7-dogu",
+"ad": "Doğu Boselaphin'i",
+"sinif": "otobur",
+"insansiz": 88026,
+"insanla": 539,
+"kalan": 0.006,
+"durum": "sondu"
+},
+{
+"id": "huracan",
+"ad": "Huracan",
+"sinif": "yirtici",
+"insansiz": 104166,
+"insanla": 807,
+"kalan": 0.008,
+"durum": "sondu"
+},
+{
+"id": "huracan-dogu",
+"ad": "Doğu Huracan'ı",
+"sinif": "yirtici",
+"insansiz": 20266,
+"insanla": 14,
+"kalan": 0.001,
+"durum": "sondu"
+},
+{
+"id": "proailurus",
+"ad": "Proailurus",
+"sinif": "kucuk",
+"insansiz": 11683,
+"insanla": 11296,
+"kalan": 0.967,
+"durum": "ayni"
+},
+{
+"id": "proailurus-dogu",
+"ad": "Doğu Proailurus'u",
+"sinif": "kucuk",
+"insansiz": 7564,
+"insanla": 6658,
+"kalan": 0.88,
+"durum": "azaldi"
+},
+{
+"id": "vishnuonyx",
+"ad": "Vishnuonyx",
+"sinif": "kucuk",
+"insansiz": 10696,
+"insanla": 5514,
+"kalan": 0.516,
+"durum": "azaldi"
+},
+{
+"id": "megantereon",
+"ad": "Megantereon",
+"sinif": "yirtici",
+"insansiz": 53772,
+"insanla": 36570,
+"kalan": 0.68,
+"durum": "azaldi"
+},
+{
+"id": "kolobin-primat",
+"ad": "Yer kolobini",
+"sinif": "primat",
+"insansiz": 1522170,
+"insanla": 172488,
+"kalan": 0.113,
+"durum": "agir-azaldi"
+},
+{
+"id": "toxodon",
+"ad": "Toxodon",
+"sinif": "otobur",
+"insansiz": 12082,
+"insanla": 11740,
+"kalan": 0.972,
+"durum": "ayni"
+},
+{
+"id": "palaeolama",
+"ad": "Palaeolama",
+"sinif": "otobur",
+"insansiz": 29788,
+"insanla": 28678,
+"kalan": 0.963,
+"durum": "ayni"
+},
+{
+"id": "arctotherium",
+"ad": "Arctotherium",
+"sinif": "yirtici",
+"insansiz": 12444,
+"insanla": 1982,
+"kalan": 0.159,
+"durum": "agir-azaldi"
+},
+{
+"id": "protocyon",
+"ad": "Protocyon",
+"sinif": "yirtici",
+"insansiz": 1449305,
+"insanla": 611026,
+"kalan": 0.422,
+"durum": "agir-azaldi"
+},
+{
+"id": "protocyon-guneybati",
+"ad": "Güneybatı Protocyon'u",
+"sinif": "yirtici",
+"insansiz": 20090,
+"insanla": 19938,
+"kalan": 0.992,
+"durum": "ayni"
+},
+{
+"id": "lycalopex",
+"ad": "Çöl Lycalopex'i",
+"sinif": "kucuk",
+"insansiz": 42618,
+"insanla": 42618,
+"kalan": 1.0,
+"durum": "ayni"
+},
+{
+"id": "karakulak",
+"ad": "Çöl sıçrayıcısı",
+"sinif": "kucuk",
+"insansiz": 198559,
+"insanla": 191717,
+"kalan": 0.966,
+"durum": "ayni"
+},
+{
+"id": "leptoptilos",
+"ad": "Dev marabu",
+"sinif": "kus",
+"insansiz": 6288,
+"insanla": 5510,
+"kalan": 0.876,
+"durum": "azaldi"
+},
+{
+"id": "dev-eagle-owl",
+"ad": "Dev kaya baykuşu",
+"sinif": "kus",
+"insansiz": 76956,
+"insanla": 72967,
+"kalan": 0.948,
+"durum": "ayni"
+},
+{
+"id": "stegodon",
+"ad": "Stegodon",
+"sinif": "otobur",
+"insansiz": 432922,
+"insanla": 19844,
+"kalan": 0.046,
+"durum": "agir-azaldi"
+},
+{
+"id": "mangrov-chevrotain",
+"ad": "Mangrov geyiği",
+"sinif": "kucuk",
+"insansiz": 117026,
+"insanla": 103527,
+"kalan": 0.885,
+"durum": "azaldi"
+},
+{
+"id": "dev-asya-civeti",
+"ad": "Dev civet",
+"sinif": "kucuk",
+"insansiz": 1396567,
+"insanla": 410652,
+"kalan": 0.294,
+"durum": "agir-azaldi"
+},
+{
+"id": "paradolichopithecus",
+"ad": "Yer maymunu",
+"sinif": "primat",
+"insansiz": 12452790,
+"insanla": 599850,
+"kalan": 0.048,
+"durum": "agir-azaldi"
+},
+{
+"id": "15-primat",
+"ad": "Uluyan yer primatı",
+"sinif": "primat",
+"insansiz": 20518170,
+"insanla": 3075076,
+"kalan": 0.15,
+"durum": "agir-azaldi"
+},
+{
+"id": "15-primat-bk",
+"ad": "Büyük kıta yer primatı",
+"sinif": "primat",
+"insansiz": 5180959,
+"insanla": 1836878,
+"kalan": 0.355,
+"durum": "agir-azaldi"
+},
+{
+"id": "15-primat-ara",
+"ad": "Ara ada yer primatı",
+"sinif": "primat",
+"insansiz": 387477,
+"insanla": 172427,
+"kalan": 0.445,
+"durum": "agir-azaldi"
+},
+{
+"id": "pithecophaga",
+"ad": "Taçlı orman kartalı",
+"sinif": "kus",
+"insansiz": 101267,
+"insanla": 74678,
+"kalan": 0.737,
+"durum": "azaldi"
+},
+{
+"id": "boynuzgaga",
+"ad": "Miğferli boynuzgaga",
+"sinif": "kus",
+"insansiz": 31979,
+"insanla": 27023,
+"kalan": 0.845,
+"durum": "azaldi"
+},
+{
+"id": "halic-timsahi",
+"ad": "Haliç timsahı",
+"sinif": "surungen",
+"insansiz": 17570,
+"insanla": 11271,
+"kalan": 0.641,
+"durum": "azaldi"
+},
+{
+"id": "ada-timsahi-dogu",
+"ad": "Doğu kara timsahı",
+"sinif": "surungen",
+"insansiz": 105222,
+"insanla": 79290,
+"kalan": 0.754,
+"durum": "azaldi"
+},
+{
+"id": "11-A",
+"ad": "Sis kemirgeni",
+"sinif": "kucuk",
+"insansiz": 1989460,
+"insanla": 1966294,
+"kalan": 0.988,
+"durum": "ayni"
+},
+{
+"id": "11-B",
+"ad": "Sis burunlu otobur",
+"sinif": "otobur",
+"insansiz": 58491,
+"insanla": 56959,
+"kalan": 0.974,
+"durum": "ayni"
+},
+{
+"id": "11-C",
+"ad": "Kıyı sansarı",
+"sinif": "kucuk",
+"insansiz": 22272,
+"insanla": 22065,
+"kalan": 0.991,
+"durum": "ayni"
+},
+{
+"id": "11-D",
+"ad": "Kıyı yürüyüşçüsü",
+"sinif": "yirtici",
+"insansiz": 1820,
+"insanla": 1784,
+"kalan": 0.98,
+"durum": "ayni"
+},
+{
+"id": "11-E",
+"ad": "Kürek kanatlı dalgıç",
+"sinif": "kus",
+"insansiz": 3370,
+"insanla": 2617,
+"kalan": 0.777,
+"durum": "azaldi"
+},
+{
+"id": "12-A",
+"ad": "Dev çöl sıçrayıcısı",
+"sinif": "kucuk",
+"insansiz": 102871368,
+"insanla": 102594072,
+"kalan": 0.997,
+"durum": "ayni"
+},
+{
+"id": "12-B",
+"ad": "Göçebe çöl otoburu",
+"sinif": "otobur",
+"insansiz": 1095538,
+"insanla": 1062383,
+"kalan": 0.97,
+"durum": "ayni"
+},
+{
+"id": "dev-varanid",
+"ad": "Dev varan",
+"sinif": "surungen",
+"insansiz": 42584,
+"insanla": 40436,
+"kalan": 0.95,
+"durum": "ayni"
+},
+{
+"id": "pelagornis-chilensis",
+"ad": "Güney kemik dişli deniz kuşu",
+"sinif": "kus",
+"insansiz": 4998,
+"insanla": 4798,
+"kalan": 0.96,
+"durum": "ayni"
+},
+{
+"id": "13-A",
+"ad": "Kaya kemirgeni",
+"sinif": "kucuk",
+"insansiz": 280805,
+"insanla": 269051,
+"kalan": 0.958,
+"durum": "ayni"
+},
+{
+"id": "13-B",
+"ad": "Hançer dişli dağ otoburu",
+"sinif": "otobur",
+"insansiz": 8916,
+"insanla": 7760,
+"kalan": 0.87,
+"durum": "azaldi"
+},
+{
+"id": "13-D",
+"ad": "Maki sansarı",
+"sinif": "kucuk",
+"insansiz": 53824,
+"insanla": 46961,
+"kalan": 0.872,
+"durum": "azaldi"
+},
+{
+"id": "13-E",
+"ad": "Maki hâkimi",
+"sinif": "yirtici",
+"insansiz": 25206,
+"insanla": 15138,
+"kalan": 0.601,
+"durum": "azaldi"
+},
+{
+"id": "13-F",
+"ad": "Kayalık burun kartalı",
+"sinif": "kus",
+"insansiz": 4552,
+"insanla": 4025,
+"kalan": 0.884,
+"durum": "azaldi"
+},
+{
+"id": "13-primat",
+"ad": "Taş kıran maymun",
+"sinif": "primat",
+"insansiz": 1913086,
+"insanla": 1549664,
+"kalan": 0.81,
+"durum": "azaldi"
+},
+{
+"id": "14-A",
+"ad": "Ağaç tırmanıcı yaprakçı",
+"sinif": "kucuk",
+"insansiz": 11914447,
+"insanla": 10535832,
+"kalan": 0.884,
+"durum": "azaldi"
+},
+{
+"id": "14-B",
+"ad": "Yağmur ormanı devi",
+"sinif": "otobur",
+"insansiz": 30735,
+"insanla": 988,
+"kalan": 0.032,
+"durum": "sondu"
+},
+{
+"id": "14-C",
+"ad": "İnce orman avcısı",
+"sinif": "kucuk",
+"insansiz": 198994,
+"insanla": 176903,
+"kalan": 0.889,
+"durum": "azaldi"
+},
+{
+"id": "14-D",
+"ad": "Bıçak dişli pusucu",
+"sinif": "yirtici",
+"insansiz": 44093,
+"insanla": 16062,
+"kalan": 0.364,
+"durum": "agir-azaldi"
+},
+{
+"id": "14-E",
+"ad": "Dev asılan maymun",
+"sinif": "primat",
+"insansiz": 2482698,
+"insanla": 1819964,
+"kalan": 0.733,
+"durum": "azaldi"
+},
+{
+"id": "14-F",
+"ad": "Batı boynuzgagası",
+"sinif": "kus",
+"insansiz": 125694,
+"insanla": 108179,
+"kalan": 0.861,
+"durum": "azaldi"
+},
+{
+"id": "14-F-dogu",
+"ad": "Doğu boynuzgagası",
+"sinif": "kus",
+"insansiz": 77587,
+"insanla": 67643,
+"kalan": 0.872,
+"durum": "azaldi"
+},
+{
+"id": "14-G",
+"ad": "Batı orman kartalı",
+"sinif": "kus",
+"insansiz": 125413,
+"insanla": 96172,
+"kalan": 0.767,
+"durum": "azaldi"
+},
+{
+"id": "14-G-dogu",
+"ad": "Doğu orman kartalı",
+"sinif": "kus",
+"insansiz": 73580,
+"insanla": 59469,
+"kalan": 0.808,
+"durum": "azaldi"
+},
+{
+"id": "14-H",
+"ad": "Orman tarayıcısı",
+"sinif": "otobur",
+"insansiz": 2821730,
+"insanla": 2091207,
+"kalan": 0.741,
+"durum": "azaldi"
+},
+{
+"id": "15-A",
+"ad": "Benekli orman kemirgeni",
+"sinif": "kucuk",
+"insansiz": 8513675,
+"insanla": 7203035,
+"kalan": 0.846,
+"durum": "azaldi"
+},
+{
+"id": "15-B",
+"ad": "Dev nehir kemirgeni",
+"sinif": "otobur",
+"insansiz": 385741,
+"insanla": 238506,
+"kalan": 0.618,
+"durum": "azaldi"
+},
+{
+"id": "15-C",
+"ad": "Çatal burunlu savan otlayıcısı",
+"sinif": "otobur",
+"insansiz": 11048935,
+"insanla": 5598899,
+"kalan": 0.507,
+"durum": "azaldi"
+},
+{
+"id": "15-D",
+"ad": "Sırık bacaklı tarayıcı",
+"sinif": "otobur",
+"insansiz": 129581,
+"insanla": 34042,
+"kalan": 0.263,
+"durum": "agir-azaldi"
+},
+{
+"id": "15-E",
+"ad": "Kıvrak ağaç keselisi",
+"sinif": "kucuk",
+"insansiz": 331682,
+"insanla": 288266,
+"kalan": 0.869,
+"durum": "azaldi"
+},
+{
+"id": "15-F",
+"ad": "Balta gagalı koşucu",
+"sinif": "kus",
+"insansiz": 2844454,
+"insanla": 1518573,
+"kalan": 0.534,
+"durum": "azaldi"
+},
+{
+"id": "15-G",
+"ad": "Kılıç dişli kesici",
+"sinif": "yirtici",
+"insansiz": 383727,
+"insanla": 197687,
+"kalan": 0.515,
+"durum": "azaldi"
+},
+{
+"id": "15-primat-gece",
+"ad": "Gece primatı",
+"sinif": "primat",
+"insansiz": 94542720,
+"insanla": 85246399,
+"kalan": 0.902,
+"durum": "ayni"
+},
+{
+"id": "15-primat-gece-ara",
+"ad": "Ara ada gece primatı",
+"sinif": "primat",
+"insansiz": 1817155,
+"insanla": 1692453,
+"kalan": 0.931,
+"durum": "ayni"
+},
+{
+"id": "ada-kaplumbagasi",
+"ad": "Boynuzlu kara kaplumbağası",
+"sinif": "surungen",
+"insansiz": 128136,
+"insanla": 10168,
+"kalan": 0.079,
+"durum": "agir-azaldi"
+},
+{
+"id": "ada-yilani",
+"ad": "Boğucu ada yılanı",
+"sinif": "surungen",
+"insansiz": 214438,
+"insanla": 197552,
+"kalan": 0.921,
+"durum": "ayni"
+},
+{
+"id": "dev-nehir-timsahi",
+"ad": "Dev nehir timsahı",
+"sinif": "surungen",
+"insansiz": 728,
+"insanla": 449,
+"kalan": 0.617,
+"durum": "azaldi"
+},
+{
+"id": "hexaprotodon-b7",
+"ad": "Hexaprotodon",
+"sinif": "otobur",
+"insansiz": 4369,
+"insanla": 0,
+"kalan": 0.0,
+"durum": "sondu"
+},
+{
+"id": "euceratherium",
+"ad": "Euceratherium",
+"sinif": "otobur",
+"insansiz": 4427,
+"insanla": 1023,
+"kalan": 0.231,
+"durum": "agir-azaldi"
+},
+{
+"id": "13-C",
+"ad": "Pençeli yüksek tarayıcı",
+"sinif": "otobur",
+"insansiz": 14493,
+"insanla": 9351,
+"kalan": 0.645,
+"durum": "azaldi"
+},
+{
+"id": "hyaenodon",
+"ad": "Hyaenodon",
+"sinif": "yirtici",
+"insansiz": 2601,
+"insanla": 252,
+"kalan": 0.097,
+"durum": "sondu"
+},
+{
+"id": "dorcatherium",
+"ad": "Dorcatherium",
+"sinif": "kucuk",
+"insansiz": 3876,
+"insanla": 1396,
+"kalan": 0.36,
+"durum": "agir-azaldi"
+},
+{
+"id": "sivatherium-dogu",
+"ad": "Doğu Sivatherium'u",
+"sinif": "otobur",
+"insansiz": 5499,
+"insanla": 0,
+"kalan": 0.0,
+"durum": "sondu"
+},
+{
+"id": "kolobin-primat-dogu",
+"ad": "Doğu kolobini",
+"sinif": "primat",
+"insansiz": 227105,
+"insanla": 62373,
+"kalan": 0.275,
+"durum": "agir-azaldi"
+},
+{
+"id": "avci-mors",
+"ad": "Avcı mors",
+"sinif": "deniz",
+"insansiz": 2700,
+"insanla": 1791,
+"kalan": 0.663,
+"durum": "azaldi"
+},
+{
+"id": "kiyi-ayisi",
+"ad": "Kıyı ayısı",
+"sinif": "deniz",
+"insansiz": 3160,
+"insanla": 2466,
+"kalan": 0.78,
+"durum": "azaldi"
+},
+{
+"id": "desmostylus",
+"ad": "Desmostylus",
+"sinif": "deniz",
+"insansiz": 13077,
+"insanla": 11018,
+"kalan": 0.843,
+"durum": "azaldi"
+},
+{
+"id": "uzun-boyunlu-fok",
+"ad": "Uzun boyunlu fok",
+"sinif": "deniz",
+"insansiz": 3049,
+"insanla": 2809,
+"kalan": 0.921,
+"durum": "ayni"
+},
+{
+"id": "deniz-tembeli",
+"ad": "Deniz tembel hayvanı",
+"sinif": "deniz",
+"insansiz": 22054,
+"insanla": 21318,
+"kalan": 0.967,
+"durum": "ayni"
+},
+{
+"id": "deniz-inegi",
+"ad": "Deniz ineği",
+"sinif": "deniz",
+"insansiz": 111285,
+"insanla": 72991,
+"kalan": 0.656,
+"durum": "azaldi"
+},
+{
+"id": "bati-balinasi",
+"ad": "Batı balinası",
+"sinif": "deniz",
+"insansiz": 3645,
+"insanla": 3597,
+"kalan": 0.987,
+"durum": "ayni"
+},
+{
+"id": "dogu-balinasi",
+"ad": "Doğu balinası",
+"sinif": "deniz",
+"insansiz": 1009,
+"insanla": 975,
+"kalan": 0.966,
+"durum": "ayni"
+},
+{
+"id": "aci-su-balinasi",
+"ad": "Acı su balinası",
+"sinif": "deniz",
+"insansiz": 8663,
+"insanla": 8201,
+"kalan": 0.947,
+"durum": "ayni"
+},
+{
+"id": "mors-disli-yunus",
+"ad": "Mors dişli yunus",
+"sinif": "deniz",
+"insansiz": 1614,
+"insanla": 1563,
+"kalan": 0.969,
+"durum": "ayni"
+},
+{
+"id": "uzun-burunlu-yunus",
+"ad": "Uzun burunlu yunus",
+"sinif": "deniz",
+"insansiz": 45240,
+"insanla": 43116,
+"kalan": 0.953,
+"durum": "ayni"
+},
+{
+"id": "dev-mersin",
+"ad": "Dev mersin balığı",
+"sinif": "deniz",
+"insansiz": 368,
+"insanla": 130,
+"kalan": 0.353,
+"sayi_guvenilmez": 1,
+"durum": "agir-azaldi"
+},
+{
+"id": "disli-avci-balina",
+"ad": "Dişli avcı balina",
+"sinif": "deniz",
+"insansiz": 16178,
+"insanla": 16178,
+"kalan": 1.0,
+"durum": "ayni"
+},
+{
+"id": "dev-kopekbaligi",
+"ad": "Dev köpekbalığı",
+"sinif": "deniz",
+"insansiz": 21706,
+"insanla": 21706,
+"kalan": 1.0,
+"sayi_guvenilmez": 1,
+"durum": "ayni"
+},
+{
+"id": "kiyi-ahtapotu",
+"ad": "Kıyı ahtapotu",
+"sinif": "deniz",
+"insansiz": 34032,
+"insanla": 33635,
+"kalan": 0.988,
+"sayi_guvenilmez": 1,
+"durum": "ayni"
+},
+{
+"id": "dev-ahtapot",
+"ad": "Dev avcı ahtapot",
+"sinif": "deniz",
+"insansiz": 19959,
+"insanla": 19959,
+"kalan": 1.0,
+"sayi_guvenilmez": 1,
+"durum": "ayni"
+},
+{
+"id": "yelkenli-ahtapot",
+"ad": "Yelkenli ahtapot",
+"sinif": "deniz",
+"insansiz": 28266741,
+"insanla": 28266741,
+"kalan": 1.0,
+"sayi_guvenilmez": 1,
+"durum": "ayni"
+},
+{
+"id": "duz-kabuklu",
+"ad": "Düz kabuklu",
+"sinif": "deniz",
+"insansiz": 17378,
+"insanla": 17378,
+"kalan": 1.0,
+"sayi_guvenilmez": 1,
+"durum": "ayni"
+},
+{
+"id": "sarmal-kabuklu",
+"ad": "Sarmal kabuklu",
+"sinif": "deniz",
+"insansiz": 12567,
+"insanla": 12477,
+"kalan": 0.993,
+"sayi_guvenilmez": 1,
+"durum": "ayni"
+},
+{
+"id": "dev-kaplumbaga",
+"ad": "Dev deniz kaplumbağası",
+"sinif": "deniz",
+"insansiz": 55338,
+"insanla": 50805,
+"kalan": 0.918,
+"durum": "ayni"
+},
+{
+"id": "kutuk-zambagi",
+"ad": "Kütük zambağı",
+"sinif": "deniz",
+"insansiz": 37048421,
+"insanla": 37048421,
+"kalan": 1.0,
+"sayi_guvenilmez": 1,
+"durum": "ayni"
+},
+{
+"id": "suzgecli-zirhli",
+"ad": "Süzgeçli zırhlı",
+"sinif": "deniz",
+"insansiz": 651857,
+"insanla": 651857,
+"kalan": 1.0,
+"sayi_guvenilmez": 1,
+"durum": "ayni"
+},
+{
+"id": "deniz-akrebi",
+"ad": "Deniz akrebi",
+"sinif": "deniz",
+"insansiz": 3263,
+"insanla": 1727,
+"kalan": 0.529,
+"sayi_guvenilmez": 1,
+"durum": "azaldi"
+},
+{
+"id": "yuzen-flamingo",
+"ad": "Yüzen flamingo",
+"sinif": "gol",
+"insansiz": 4680,
+"insanla": 3061,
+"kalan": 0.654,
+"durum": "azaldi"
+},
+{
+"id": "keseli-su-avcisi",
+"ad": "Keseli su avcısı",
+"sinif": "gol",
+"insansiz": 2802,
+"insanla": 2360,
+"kalan": 0.842,
+"durum": "azaldi"
+},
+{
+"id": "ucamayan-dalgic",
+"ad": "Uçamayan dalgıç kuş",
+"sinif": "gol",
+"insansiz": 3536,
+"insanla": 2280,
+"kalan": 0.645,
+"durum": "azaldi"
+},
+{
+"id": "boynuz-kaplumbaga",
+"ad": "Boynuz kabuklu kaplumbağa",
+"sinif": "gol",
+"insansiz": 4205,
+"insanla": 620,
+"kalan": 0.147,
+"durum": "sondu"
+},
+{
+"id": "dev-semender",
+"ad": "Dev solungaçlı semender",
+"sinif": "gol",
+"insansiz": 189,
+"insanla": 144,
+"kalan": 0.762,
+"sayi_guvenilmez": 1,
+"durum": "azaldi"
+},
+{
+"id": "dev-kugu",
+"ad": "Dev kuğu",
+"sinif": "gol",
+"insansiz": 27325,
+"insanla": 22111,
+"kalan": 0.809,
+"durum": "azaldi"
+}
+]
+}
