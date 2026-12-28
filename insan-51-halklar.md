@@ -31,4 +31,6 @@
 | 8, 10 | 167 | 69 | geniş gövde, kısaca kol ve bacak |
 | 9 | 164 | 71 | en geniş gövde, en kısa kol ve bacak |
 
+5. **Burun ayırt edici özellik değil, gevşek eğilim.** Sahibinin sözü: "Burun genel olarak zaten aileden aileye de çok değişiyo". Resimlerde aynı halkın kişilerine farklı burunlar verilir. Yalnız ortalama genişlik iklimi izler: 1, 2, 3 geniş; 4 genişçe; 7 orta; 5, 6 ortadan dar; 8, 10 dar; 9 en dar. Kemer ve çıkıntı halka bağlanmadı.
+
 Adlar geçicidir.
