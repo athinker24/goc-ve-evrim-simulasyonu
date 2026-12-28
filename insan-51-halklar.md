@@ -1,6 +1,6 @@
 # İnsan 51: halklar, soru cevap
 
-**Bugün, dönem 17'nin sonu. Durum: sürüyor (28 Aralık).** Sahibinin isteği: "Artık son göçler de yaşanmış her bölgenin kendi halkı oluşmaya başlamış olarak düşünelim", "Sıra sıra o zaman soru cevap düşünme ile ilerleyelim". Hepsi tek tür. Sınır çizilmedi; numaralar merkezdir, komşular arasında geçiş vardır.
+**Bugün, dönem 17'nin sonu. Durum: on halk atlasın dalında (28 Aralık).** Sahibinin isteği: "Artık son göçler de yaşanmış her bölgenin kendi halkı oluşmaya başlamış olarak düşünelim", "Sıra sıra o zaman soru cevap düşünme ile ilerleyelim". Hepsi tek tür. Sınır çizilmedi; numaralar merkezdir, komşular arasında geçiş vardır.
 
 ## Kararlar
 
@@ -78,8 +78,10 @@ Kaynaklar (özet düzeyinde okundu): Relethford 1994 ve 2002 (çeşitliliğin pa
 
 10. **Giyim: hepsinde aynı sade örtü.** Sahibi iklime göre giyim yerine bunu seçti ("B"). Amaç beden ve yüzü göstermek; gerçek giyim ayrı konudur, soğuk kuralındaki dikilmiş kürk (`insan-49`) geçerlidir.
 
-11. **Resim üslubu.** Sahibinin sözü: "Boş arka plan olmasın yaşadıkları bölgeye göre olsun. Ayrıca çok el çizimi karikatür gibi oluyor". Arka plan her halkın atlastaki yeri; üslup fotoğraf gerçekliğinde (hayvanların sulu boya levhasından ayrılır).
+11. **Resim üslubu.** Sahibinin sözü: "Boş arka plan olmasın yaşadıkları bölgeye göre olsun. Ayrıca çok el çizimi karikatür gibi oluyor". Arka plan her halkın atlastaki yeri; üslup önce fotoğraf gerçekliğindeydi; sonra çizim denendi ve dış çizgisiz, gerçekçi sulu boya seçildi (`insan-gorsel-03-halk-cizim.md`). Fotoğraflar yedek.
 
 12. **Çerçeve ve örtü.** 3:4 dikey, yakın, tam boy. Örtü tunikten sargıya döndü; sahibinin sözü: "Kıyafet olarak göğüsu ve kasığı örten sargılar şeklinde olsa daha iyi olmaz mı". Kadında göğüs sargısı ve uyluk ortasına inen kalça sargısı, erkekte yalnız kalça sargısı; on halkta aynı.
+
+13. **Atlasta.** Sahibinin sözü: "Onaylıyorum, dala ekle". `insan-cagi` dalında on numara ve on sayfa. Nüfus (herkes en yakın merkeze sayıldı), bin kişi: 1: 150, 2: 280, 3: 215, 4: 75, 5: 15, 6: 135, 7: 330, 8: 175, 9: 85, 10: 195. Komşuluk yakınlıktan (VARSAYIM): 1-2, 2-3, 6-10, 7-8, 8-9, 8-10, 9-10; 4'ü deniz, 5'i çöl ayırır.
 
 Adlar geçicidir.
