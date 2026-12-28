@@ -46,4 +46,21 @@
 | 9 | düz, ince telli | açık kahve |
 | 10 | dalgalı | kestane |
 
+7. **Yüz ve göz.** Sahibinin sözü: "Onaylıyorum, yüzler ve gözler böyle kalsın". Yüz hafif bir eğilimdir; çeşitliliğin çoğu halkın içindedir. Çeneler avcı toplayıcı olarak gelişkin. Geniş yüz yalnız 9'da iklime bağlanabilir. Açık göz 10'da bir kez doğdu, komşularına azalarak yayıldı. Oranlar ve doğduğu yer tasarım (VARSAYIM).
+
+| Halk | Yüz | Göz rengi, % |
+|---|---|---|
+| 1 | oval, dengeli | koyu kahve 70, kahve 30 |
+| 2 | 1 gibi, biraz uzun | koyu kahve 70, kahve 30 |
+| 3 | kısa, dolgun | koyu kahve 75, kahve 25 |
+| 4 | geniş alın, daralan | koyu kahve 35, kahve 60, açık kahve 5 |
+| 5 | uzun, dar | koyu kahve 15, kahve 40, açık kahve 45 |
+| 6 | dengeli, geniş çene | koyu kahve 15, kahve 45, ela 25, mavi gri 15 |
+| 7 | oval | koyu kahve 65, kahve 35 |
+| 8 | genişçe, belli elmacık; örtülü kapak seyrek | koyu kahve 25, kahve 60, ela 10, mavi gri 5 |
+| 9 | en geniş, geniş elmacık; örtülü kapak sık | koyu kahve 10, kahve 50, ela 15, mavi gri 25 |
+| 10 | uzunca, belirgin çene | kahve 25, ela 25, mavi gri 50 |
+
+Kaynaklar (özet düzeyinde okundu): Relethford 1994 ve 2002 (çeşitliliğin payları), von Cramon-Taubadel 2011 (çene ve beslenme), Hubbe 2009 (aşırı soğuk), Eiberg 2008 ve Fu 2016 (mavi göz), Edwards 2016 (kahve tonları).
+
 Adlar geçicidir.
