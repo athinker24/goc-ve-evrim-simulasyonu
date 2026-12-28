@@ -1,4 +1,4 @@
-"""İnsanın kara hayvanlarına etkisi: python3 insan_etki.py. Önce GECICI=50 insan_dunya.py (ana ve EK_AD=_s20). Hiçbir hayvan kaydını değiştirmez, yalnız hesaplar.
+"""KULLANILMIYOR (sahibinin kararı: insan çağında hiçbir tür sönmedi, insan-48). İnsanın kara hayvanlarına etkisi: python3 insan_etki.py. Önce GECICI=50 insan_dunya.py (ana ve EK_AD=_s20). Hiçbir hayvan kaydını değiştirmez, yalnız hesaplar.
 Her 10 km gözde: av ölümü h = r*(yöre) x insan yoğunluğu/0,12 x s; üreme r = 1,5 W^-0,36 (Caughley ve Krebs 1983). h >= r ise orada kalmaz, değilse K(1 - h/r).
 r*: Yeryüzü'nde 44 kg üstü kaybın payından (p): ağırlıklar 44 ile 7000 kg arasında üstel eşit dağılmış sayılırsa yok olan en hafifin r'si. ev p .18 (Afrika; kaynaklar .05 ile .21), karşı kıta .35 (Avrasya), kuzey ve ada .80 (Amerikalar, Avustralya). VARSAYIM: atanın yaşadığı yer o kıtaya benzer.
 İnsan yoğunluğu: insan_dunya sayısı ortancası 0,12/km2 olacak biçimde ölçeklenir. Birey: faz_denetim.py'nin ölçüsü. Yırtıcı ve leşçi: avının kalan payı kadar. Sonuç iki uçtan (bugün, son buzul) küçüğü."""

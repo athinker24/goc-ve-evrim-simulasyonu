@@ -13,9 +13,10 @@
 | `sinama/<ad>.json, .npz` | adayların etken sınaması (`insan-02-ata-sinamasi.md`): `m_` aday yeri, `k_` koşul, `BM` av kg/km², `yr` iri yırtıcı sayısı |
 | `insan_sabit.npz` | volkanik ve kuvarslı kayaya uzaklık (km), kaya türü, volkan ve yangın sınıfı, en kurak ayın debisi, ırmak çakılının yolu (km) |
 | `insan/f<dönem>.npz, .json` | ata (`A`) ve orman insansısının (`C`) yeri: `b_` başlangıç, `i_` ılık, `c_` serin, `ilk_` varış (bin yıl) |
-| `insan/insan-cagi.json` | insan çağının hayvan listesi: 147 tür, `durum`, insansız ve insanla sayısı (`insan-48-insan-cagi-listesi.md`). Atlasın bugünkü listesi değil |
-| `insan/insan-cagi-oneri.json` | aynı liste, yeni soğuk kuralıyla ve 147 türün hepsi hesaplanmış (`insan-50`). ÖNERİ, onaylı değil |
-| `insan/d17-etki.json` | insanın av baskısının ham sonucu, dört deneme |
+| `insan/d17-dunya.npz` | insanın yeri ve sayısı, yeni soğuk kuralıyla (`insan-49`); `bin_birey` ortanca yoğunluğa ölçekli, toplam 1,65 milyon |
+| `insan/insan-cagi.json` | atlasın bugününün, yani insan çağının hayvan listesi: 147 tür, hepsi yaşıyor (`insan-48-insan-cagi-listesi.md`) |
+| `insan/insan-cagi-hesap.json` | insanın av baskısı hesabı, 147 tür (`insan-50`). KULLANILMIYOR |
+| `insan/d17-etki.json` | insanın av baskısının ham sonucu, dört deneme. KULLANILMIYOR |
 | `insan/ayrilma_<ad>.npz` | ayrılma sınaması, güneyde orman (`C`) ve ağaçlık (`A`): `e75` +7,5 °C, `e60` +6 °C, `ilik1` dönem 1 ılık |
 
 Her dönem dosyasında `su` ve `kiyi`: 10 m³/s üstü ırmağa ya da göle, ve denize uzaklık (km, en çok 255), ince ızgaradan ölçülü. Irmak yakınlığı için `Q` değil `su` kullanılır: küçültme ince ırmakları kaybeder.

@@ -4,7 +4,7 @@
 
 ## Sonuç
 
-**İnsan geldi.** Tek tür, iki kıtada ve büyük adada, 13,3 milyon km² yerde (karanın yüzde 41'i). Güneydoğudaki atadan 5,65 milyon yıl sonra.
+**İnsan geldi.** Tek tür, iki kıtada ve büyük adada, 22,2 milyon km² yerde (karanın yüzde 68'i; soğuk kuralı `insan-49` ile yenilendi). Güneydoğudaki atadan 5,65 milyon yıl sonra.
 
 | Nüfus | |
 |---|---|
@@ -43,6 +43,8 @@ Görünüş, alet, topluluk ve konuşma satırları hesap değil, önceki dönem
 
 ## Nerede yaşamıyor
 
+**Bu bölüm ve yukarıdaki nüfus tablosu eski −10 °C sınırıyla.** Yeni kuralla yalnız çöller boş (10,5 milyon km²), nüfus ortanca yoğunlukla 1,65 milyon (`insan-49`).
+
 | Boş kara, milyon km² | |
 |---|---|
 | En soğuk ayı −10 °C'nin altında | 8,8 |
@@ -67,7 +69,7 @@ Yaşıyor: 300 ile 340 cm³, kuzeydoğu ve orta ormanlarında, 406 bin km². **A
 
 - Dünya ızgarası dönem 16'nın kuralıyla sınandı: toplamda ılıkta yüzde 2, buzulda yüzde 3 sapıyor; evde yüzde 25'e kadar fazla.
 - İlk denemede iki hata vardı, düzeltildi: 30 km'lik deniz geçişi aslında çöl kıyısı boyunca susuz yolculuğu sayıyordu; kışı donan yerlerde bitkiye bir taban yoğunluk veriliyordu.
-- Hayvanlar insansız hesaplandı. İnsanla ne oldukları `insan-47` ve `insan-48` belgelerinde: 10 tür sönüyor.
+- Hayvanlar insansız hesaplandı. Sahibinin kararı: insan çağında hiçbir tür sönmedi (`insan-48`).
 - Her dönemin ateş, mızrak, pişirme ve su kabı etkisi VARSAYIM. Sıraları Yeryüzü'ndekine benziyor, tarihleri bu dünyanın takvimine göre seçildi.
 
 ## Bundan sonraya kalan

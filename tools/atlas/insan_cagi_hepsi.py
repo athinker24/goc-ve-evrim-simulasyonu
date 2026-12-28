@@ -1,4 +1,4 @@
-"""147 atlas türünün hepsi, insandan sonra (öneri): python3 insan_cagi_hepsi.py [av katı] -> insan-cagi-oneri.json (yalnız katsız koşuda). Kara: insan_etki, deniz/göl/kuş: insan_etki_su, ikisi de yeni soğuk kuralıyla (dunya17_g).
+"""147 atlas türünün hepsi, insandan sonra (öneri): python3 insan_cagi_hepsi.py [av katı] -> insan-cagi-hesap.json (yalnız katsız koşuda). Kara: insan_etki, deniz/göl/kuş: insan_etki_su, ikisi de yeni soğuk kuralıyla (dunya17_g).
 Söndü: 1000 ve üstünden 1000'in altına iner ve yarıdan azı kalır. Balık ve omurgasızda birey sayısı güvenilmez: yalnız kalan pay (%2 altı) sayılır. Göl hayvanında sayı = göl alanı x aynı yoğunluk kuralı."""
 import os,sys,json,insan_etki as e,insan_etki_su as w
 Q=float(sys.argv[1]) if len(sys.argv)>1 else 1.;R=e.kos('dunya17_g.npz',Q=Q);W=w.kos(Q=Q);AT=w.T;L=[];OMG={'dev-mersin','dev-kopekbaligi','kiyi-ahtapotu','dev-ahtapot','yelkenli-ahtapot','duz-kabuklu','sarmal-kabuklu','kutuk-zambagi','suzgecli-zirhli','deniz-akrebi','dev-semender'}
@@ -23,4 +23,4 @@ for x in L:c.setdefault(x['sinif'],{}).setdefault(x['durum'],[]).append(x['ad'])
 print(Q,len(L),n,'SÖNEN',[x['ad'] for x in L if x['durum']=='sondu'])
 if Q==1:
     print({k:{d:len(y) for d,y in v.items()} for k,v in c.items()});print('zayıf',[(x['ad'],x['insansiz'],x['insanla']) for x in L if x['insanla']<1500 and x['durum']!='sondu'])
-    json.dump(dict(ne='147 atlas türünün insandan sonraki hâli. ÖNERİ, onay bekliyor; onaylı liste insan-cagi.json. Üretici: tools/atlas/insan_cagi_hepsi.py; insan-50',sayi=n,turler=L),open(os.environ['TUR_REPO']+'/veri-donem/insan/insan-cagi-oneri.json','w'),ensure_ascii=False,indent=0)
+    json.dump(dict(ne='İnsanın av baskısı hesabı, KULLANILMIYOR: sahibinin kararıyla hiçbir tür sönmedi; geçerli liste insan-cagi.json. Üretici: tools/atlas/insan_cagi_hepsi.py; insan-50',sayi=n,turler=L),open(os.environ['TUR_REPO']+'/veri-donem/insan/insan-cagi-hesap.json','w'),ensure_ascii=False,indent=0)

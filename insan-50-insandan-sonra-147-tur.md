@@ -1,5 +1,7 @@
 # İnsan 50: insandan sonra 147 tür
 
+**KULLANILMIYOR.** Karar (28 Aralık, sahibin sözü): "o hayvanların insanların bu dönemde yok olmadığını varsayalım. Yani atlası bugünü göstersin". Hiçbir tür sönmedi; geçerli liste `insan-48`. Aşağısı yalnız yapılmış hesabın kaydı.
+
 **Dönem 17'nin sonu, 1650 bin yıl sonra. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Atlastaki türlerin hepsini insanlık sonrası olarak hesaplayalım ya". Yeni soğuk kuralı (`insan-49`) kullanıldı. Onaylı liste (`insan-48`, 10 kayıp) ve atlas değişmedi.
 
 ## Sonuç
@@ -235,4 +237,4 @@ Sayılar insansız → insanla.
 1. Yeni soğuk kuralı −10 sınırının yerine geçsin.
 2. İnsan çağının listesi bu tabloyla değişsin: 10 yerine 18 kayıp. Atlasın bugünkü listesi değişmez.
 
-Yeniden üretim: `insan_etki_su.py`, `insan_cagi_hepsi.py`, `insan_cagi_ciz.py`. Sonuç `veri-donem/insan/insan-cagi-oneri.json`.
+Yeniden üretim: `insan_etki_su.py`, `insan_cagi_hepsi.py`, `insan_cagi_ciz.py`. Sonuç `veri-donem/insan/insan-cagi-hesap.json`.

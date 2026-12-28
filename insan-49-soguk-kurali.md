@@ -1,6 +1,6 @@
 # İnsan 49: soğuk kuralı, gerçek dünyaya göre
 
-**Dönem 17'nin sonu. Durum: öneri, onay bekliyor.** Sahibinin isteği: "-10 kuralını gerçek dünyaya göre düzenleyelim". `insan-46` ile `insan-48` onaya kadar değişmedi.
+**Dönem 17'nin sonu. Durum: soğuk kuralı geçerli; hayvan kayıpları kullanılmıyor.** Karar (28 Aralık, sahibin sözü): "o hayvanların insanların bu dönemde yok olmadığını varsayalım. Yani atlası bugünü göstersin". Sahibinin isteği: "-10 kuralını gerçek dünyaya göre düzenleyelim".
 
 ## Yeryüzü ne diyor
 
@@ -67,9 +67,9 @@ Kıl payı yaşayan: Euceratherium, 1.020 hayvan. Bozkır atı 12.600, Sarkastod
 - Kuzeyin av ayarı insanı ilk kez gören kıtalardan (Amerikalar, Avustralya). İklimin payı büyükse kayıp fazla gösteriliyor.
 - Balık ve deniz ürünü yok; kuzey kıyıları ve göller olduğundan seyrek görünüyor.
 
-## Öneri
+## Karar
 
-1. Yeni soğuk kuralı −10 sınırının yerine geçsin.
-2. Yedi yeni kayıp insan çağının listesine eklensin. Atlasın bugünkü listesi yine değişmez.
+1. Yeni soğuk kuralı −10 sınırının yerine geçti.
+2. "Hayvanlarda ne değişiyor" bölümü kullanılmıyor: hiçbir tür sönmüyor.
 
 Yeniden üretim: `GERCEK=1 SOGUK=-37 EK_AD=_g GECICI=50 ADIM=100 DENIZ=30 SECIM=30 insan_dunya.py`, `insan_etki.kos('dunya17_g.npz')`, `insan_soguk_ciz.py`. Binford verisi depoya konmadı (CRAN `binford` 0.1.0, GPL-3).

@@ -1,5 +1,7 @@
 # İnsan 47: insanın hayvanlara etkisi
 
+**KULLANILMIYOR.** Karar (28 Aralık, sahibin sözü): "o hayvanların insanların bu dönemde yok olmadığını varsayalım. Yani atlası bugünü göstersin". Hiçbir tür sönmedi; geçerli liste `insan-48`. Aşağısı yalnız yapılmış hesabın kaydı.
+
 **Dönem 17'nin sonu, 1650 bin yıl sonra. Durum: kesin, sahibi onayladı.** Kayıplar insan çağının listesinde: `insan-48-insan-cagi-listesi.md`. Sahibinin isteği: "Onaylıyorum, insanın hayvanlara etkisini hesapla". Hiçbir hayvan kaydı değiştirilmedi.
 
 ## Sonuç
