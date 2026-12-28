@@ -80,4 +80,6 @@ Kaynaklar (özet düzeyinde okundu): Relethford 1994 ve 2002 (çeşitliliğin pa
 
 11. **Resim üslubu.** Sahibinin sözü: "Boş arka plan olmasın yaşadıkları bölgeye göre olsun. Ayrıca çok el çizimi karikatür gibi oluyor". Arka plan her halkın atlastaki yeri; üslup fotoğraf gerçekliğinde (hayvanların sulu boya levhasından ayrılır).
 
+12. **Çerçeve ve örtü.** 3:4 dikey, yakın, tam boy. Örtü tunikten sargıya döndü; sahibinin sözü: "Kıyafet olarak göğüsu ve kasığı örten sargılar şeklinde olsa daha iyi olmaz mı". Kadında göğüs sargısı ve uyluk ortasına inen kalça sargısı, erkekte yalnız kalça sargısı; on halkta aynı.
+
 Adlar geçicidir.
