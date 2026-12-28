@@ -1,0 +1,24 @@
+# İnsan 51: halklar, soru cevap
+
+**Bugün, dönem 17'nin sonu. Durum: sürüyor (28 Aralık).** Sahibinin isteği: "Artık son göçler de yaşanmış her bölgenin kendi halkı oluşmaya başlamış olarak düşünelim", "Sıra sıra o zaman soru cevap düşünme ile ilerleyelim". Hepsi tek tür. Sınır çizilmedi; numaralar merkezdir, komşular arasında geçiş vardır.
+
+## Kararlar
+
+1. **Ayrılık 60 bin yıl** (VARSAYIM). Üst sınır 110 bin: kuzey ile güney en geç o arayla buluşuyor (`insan-46`).
+2. **On halk.** Dokuzu öneriydi, 10'u sahibi ekledi.
+3. **Ten: en açığı buğday.** Sıra morötesinden (açık gökyüzü, bulutsuz; ozon Yeryüzü'ndeki gibi), tonlar tasarım.
+
+| No | Halk | Merkez | Morötesi, ekvatora göre % | Ten |
+|---|---|---|---|---|
+| 1 | Güneydoğu, atanın yurdu | 17° D, 9° K | 102 | çok koyu kahve |
+| 2 | Güney ortası | 13° B, 8° K | 104 | çok koyu kahve |
+| 3 | Güneybatı | 31° B, 7° K | 104 | çok koyu kahve |
+| 4 | Büyük ada | 10° B, 31° K | 79 | koyu kahve |
+| 5 | Batı cebi | 40° B, 30° K | 83 | koyu kahve |
+| 6 | Kuzeybatı kıyısı | 37° B, 39° K | 62 | açık kahve |
+| 7 | Dağların güneyi | 20° D, 35° K | 71 | kahve |
+| 8 | İç kuşak | 3° D, 46° K | 61 | açık kahve |
+| 9 | Uzak kuzey | 12° D, 57° K | 40 | buğday |
+| 10 | Batı ormanı | 26° B, 47° K | 54 | koyu buğday |
+
+Adlar geçicidir.
