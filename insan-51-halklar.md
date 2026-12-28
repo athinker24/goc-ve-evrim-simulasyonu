@@ -63,4 +63,15 @@
 
 Kaynaklar (özet düzeyinde okundu): Relethford 1994 ve 2002 (çeşitliliğin payları), von Cramon-Taubadel 2011 (çene ve beslenme), Hubbe 2009 (aşırı soğuk), Eiberg 2008 ve Fu 2016 (mavi göz), Edwards 2016 (kahve tonları).
 
+8. **Vücut kılı ve sakal.** Erkeklere göre, ortalama; kadınlarda sıra aynı, kıl daha az ve ince. Hepsi `insan-46`daki "seyrek kıl" çerçevesinde. Sahibinin düzeltmesi: "8 daha seyrek olsun" (öneri ikisinde de ortaydı). Tasarım ağırlıklı (VARSAYIM); koyu tende az kıl Dhugga 2014'e (76 erkek), 7'nin seyrek sakalı Adhikari 2016'ya dayanır. Soğuğa bağlanmadı.
+
+| Halk | Vücut kılı | Sakal |
+|---|---|---|
+| 1, 2, 3, 4 | az | orta |
+| 5 | orta | gür |
+| 6, 10 | çok | gür |
+| 7 | az | seyrek |
+| 8 | az | seyrek |
+| 9 | çok az | seyrek |
+
 Adlar geçicidir.
