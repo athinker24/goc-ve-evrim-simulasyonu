@@ -20,10 +20,11 @@ def birey(t,u,q):
     m=kg(t);A=D[u]['A']*1e3;BB=D[u]['BM']*A*1e3
     if m<21.5 or 'primat' in kd(t):return A*1e3*(.26 if et(t) else 7.7*(m/11)**-.75)*q
     return BB*.6*.009/m*(3 if kd(t)=='surungen' else 1)*q if et(t) or kd(t)=='surungen' else BB*.1/m*q
+AVT=([-25,-15,-5,0],[68/35,74.5/35,45/35,1.]) # soğukta besinin av payı / genel ortanca (Binford)
 def kos(dos,Q=1.,P=(.18,.35,.8),ver=False):
     Z=np.load(S+'insan/'+dos);R={};kal_={}
     for u,b in(('n','bugun'),('c','serin')):
-        al=np.maximum(D[u]['A']*1e3,1e-9);H=Z[b+'_N']/al;H=H*.12/np.median(H[Z[b+'_yer']]);H=nd.uniform_filter(H,3);G=Y['gn' if u=='n' else 'gc'];G0=Y['gn'];G=np.where(G==0,G0,G);bas=np.where((G==1)&(LA<24)&(LO>4),rs(P[0]),np.where((G==2)|(G==5),rs(P[1]),rs(P[2])));kal={}
+        al=np.maximum(D[u]['A']*1e3,1e-9);H=Z[b+'_N']/al;TK=Z['Tk' if u=='n' else 'serin_Tk'] if 'serin_Tk' in Z.files else None;H=H*.273 if TK is not None else H*.12/np.median(H[Z[b+'_yer']]);H=H*(np.interp(TK,*AVT) if TK is not None else 1);H=nd.uniform_filter(H,3);G=Y['gn' if u=='n' else 'gc'];G0=Y['gn'];G=np.where(G==0,G0,G);bas=np.where((G==1)&(LA<24)&(LO>4),rs(P[0]),np.where((G==2)|(G==5),rs(P[1]),rs(P[2])));kal={}
         for t in ts+['k:'+k for k in ks]:
             a=t[2:] if t.startswith('k:') else t;pre='k' if t.startswith('k:') else '';ky=pre+u+'_'+a
             if ky not in Y.files:continue
