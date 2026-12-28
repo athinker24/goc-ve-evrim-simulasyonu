@@ -1,6 +1,6 @@
 # İnsan 40: dönem 13
 
-**Bugün → 330 bin yıl sonra. Durum: onay bekliyor (28 Aralık).** Sahibinin isteği: "Onaylıyorum, dönem 13'ün kalanını hesapla". Beyin ve ortak bakım `insan-39`'da onaylandı.
+**Bugün → 330 bin yıl sonra. Durum: onaylandı (28 Aralık).** Sahibinin isteği: "Onaylıyorum, dönem 13'ün kalanını hesapla". Beyin ve ortak bakım `insan-39`'da onaylandı.
 
 ## Sonuç
 
@@ -31,7 +31,7 @@ Büyük beyni ve ortak bakımı dönem sonunda yontan doğunun yaklaşık yüzde
 
 ## Yontma üçüncü kez bulunuyor mu
 
-Bu dönemde kuzey kıyısında en çok yüzde 12, karşı kıtada en çok yüzde 8; ikisinden biri en çok yüzde 19. **Bulunmuyor** (öneri).
+Bu dönemde kuzey kıyısında en çok yüzde 12, karşı kıtada en çok yüzde 8; ikisinden biri en çok yüzde 19. **Bulunmuyor** (onaylandı).
 
 Karşı kıtanın olasılığı birikiyor: dönem 6'dan bu dönemin sonuna kabaca yüzde 45. Hiç bulunmaması hâlâ biraz daha olası, ama yazı tura kadar. Kuzeyde her buzul taşı ulaşılmaz kıldığı için birikmiyor.
 
