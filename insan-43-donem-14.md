@@ -8,7 +8,7 @@
 
 | Bin birey, dönem sonu | Ilık | Buzul | Dönem 13 |
 |---|---|---|---|
-| Ata, evinde, etle | 151 | 235 | 144 / 225 |
+| Ata, evinde, etle | 157 | 241 | 144 / 225 |
 | Ata, karşı kıtada | 607 | 481 | 547 / 399 |
 | Orman insansısı | 650 | 600 | 642 / 600 |
 | Yontan doğu | 64 | 83 | 57 / 78 |
