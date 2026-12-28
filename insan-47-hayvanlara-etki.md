@@ -4,7 +4,7 @@
 
 ## Sonuç
 
-**120 kara soyundan 10'u insanla birlikte yaşayamıyor: 6 tür ve 4 kopuk kardeş topluluk.** 44 kg üstü 29 otçulun 11'i de yarıdan aza iniyor. Kayıp güneyde değil, insanın ilk kez geldiği kuzeyde toplanıyor.
+**Hesaba giren 102 kara soyundan (85 tür, 17 kopuk kardeş topluluk) 10'u insanla birlikte yaşayamıyor: 6 tür ve 4 kardeş topluluk.** 44 kg üstü 29 otçul türün 4'ü sönüyor, 7'si daha yarıdan aza iniyor. Kayıp güneyde değil, insanın ilk kez geldiği kuzeyde toplanıyor.
 
 | Sönen | Ağırlık, kg | İnsansız | İnsanla |
 |---|---|---|---|
