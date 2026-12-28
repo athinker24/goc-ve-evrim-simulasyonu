@@ -1,6 +1,6 @@
 # Atlas Dönem 14: iki sığ, bir derin buzul (kara hayvanları)
 
-**330 → 660 bin yıl sonra. Durum: onay bekliyor (28 Aralık).** Sahibinin isteği: "Evet" (dönem 13 onayı, ardından dönem 14'e hayvanlardan başlama). Deniz ve göl hayvanları burada yok, ayrı bakılacak.
+**330 → 660 bin yıl sonra. Durum: onaylandı (28 Aralık).** Sahibinin isteği: "Evet" (dönem 13 onayı, ardından dönem 14'e hayvanlardan başlama). Deniz ve göl hayvanları burada yok, ayrı bakılacak.
 
 ## Durum
 
