@@ -22,7 +22,7 @@ Yavru sütten yaklaşık iki yıl erken kesilip topluluğa geçiyor.
 
 | Kişi başına günde kcal | Ilık | Buzul |
 |---|---|---|
-| Gereken paylaşım | 22 ile 129 | 22 ile 129 |
+| Gereken paylaşım | 25 ile 129 | 25 ile 129 |
 | Yontanın eti | 350 | **140** |
 
 Aralığın üst ucunda buzulun etinin neredeyse tamamı yavruya gidiyor. Et yetmediği yerde kök ve yumru da paylaşılmalı.
@@ -36,7 +36,7 @@ Hesabın en belirsiz yeri, beyin büyüdükçe çocukluğun ne kadar uzadığı.
 | Gereken doğum aralığı, yıl | D14 | D15 | D16 | D17 |
 |---|---|---|---|---|
 | Karekök (`insan-37`'den beri kullanılan) | 3,75 | 3,3 | 2,8 | **2,3** |
-| Bugünkü insana ayarlı (ilk doğum 19 yaş) | 4,2 | 3,9 | 3,7 | 3,4 |
+| Bugünkü insana ayarlı (ilk doğum 19 yaş) | 4,1 | 3,8 | 3,5 | 3,3 |
 
 Karekök dönem 17'nin insanına 24 yaşında ilk doğum veriyor. Avcı toplayıcılarda bu 17,5 ile 19,5; yani **karekök bedeli abartıyor**. İnsana ayarlı ölçüyle yol sonuna kadar açık.
 
