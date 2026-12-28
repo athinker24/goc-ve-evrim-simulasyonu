@@ -1,6 +1,6 @@
 # Halk görselleri
 
-**Durum: on resim de geldi (28 Aralık). 4 kabul edildi; 5, 6, 7, 8, 10 tarife uyuyor, sahibinin onayı bekleniyor. 1, 2, 3 (beden ince değil, ten açık) ve 9 (beden tıknaz değil) için düzeltme önerildi.** Görünüş `insan-51-halklar.md`'den, arazi atlastan. Üslup gerçek fotoğraf, 3:4 dikey; herkes aynı sargıyı giyer. Her tarif **yeni** bir sohbete yapıştırılır, seçeneklerden 3:4 işaretlenir.
+**Durum: on resim de var (28 Aralık). 4 kabul edildi, öbür dokuzu sahibinin onayını bekliyor. 1, 2, 3 ikinci denemede koyulaştı; araç beden yapısını değiştiremedi.** Beden farkı resimden değil `insan-51` tablosundaki boy ve kilodan okunur. Görünüş `insan-51-halklar.md`'den, arazi atlastan. Üslup gerçek fotoğraf, 3:4 dikey; herkes aynı sargıyı giyer. Her tarif **yeni** bir sohbete yapıştırılır, seçeneklerden 3:4 işaretlenir.
 
 **Bakılacaklar:** ten, saç ve göz tabloya uyuyor mu; kadın belirgin kısa mı; burunlar farklı mı; ayaklar kesilmemiş mi; sargılar aynı mı.
 
