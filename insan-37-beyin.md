@@ -1,6 +1,6 @@
 # İnsan 37: yontanların beyni yeniden büyüyor mu
 
-**Dönem 12, 0,37 MYÖ → bugün. Durum: sahibi uyurken verildi, sabah gözden geçirilecek (27 Aralık).** Sahibinin isteği: "Onaylıyorum, beyin konusuna geç. Ben uyumaya gidiyorum. Sabaha kadar bu işi bitir onayımı sorma".
+**Dönem 12, 0,37 MYÖ → bugün. Durum: onaylandı (28 Aralık).** Sahibinin isteği: "Onaylıyorum, beyin konusuna geç. Ben uyumaya gidiyorum. Sabaha kadar bu işi bitir onayımı sorma".
 
 ## Bedeli
 
@@ -30,7 +30,7 @@ Büyük beyin yırtıcıya giden atayı azaltırsa bedel kapanır. Yüzde 10 iç
 
 ## Bugünkü insana varılmıyor
 
-Bu konunun en önemli sonucu bu, ve bir karar istiyor. Bugünkü insanın beyni yaklaşık 1350 cm³. Yontan doğu bugün 440 ile 480 cm³'te.
+Bu konunun en önemli sonucu bu, ve sahibi kararını verdi: insan bugünden sonra çıkacak (`insan-38`). Bugünkü insanın beyni yaklaşık 1350 cm³. Yontan doğu bugün 440 ile 480 cm³'te.
 
 Kilitli bütçe her dönemde en çok yüzde 25. Dönem 8'de doğu 420 cm³'teydi. Sonraki dört dönemin **hepsinde en üst sınır** kullanılsa bile bugün 1025 cm³ olurdu. Ben dönem 9, 10 ve 11'de beyni hiç büyütmedim; o dönemlerde "beden değişmiyor" derken beyni ayrıca sormadığımı da açıkça yazmalıyım.
 

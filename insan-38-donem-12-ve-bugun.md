@@ -1,6 +1,6 @@
 # İnsan 38: dönem 12 ve bugün
 
-**0,37 MYÖ → bugün. Durum: sahibi uyurken verildi, sabah gözden geçirilecek (27 Aralık).** İsteği: "Sabaha kadar bu işi bitir onayımı sorma". Kış kürkü (`insan-36`) onaylı, beyin `insan-37`.
+**0,37 MYÖ → bugün. Durum: onaylandı (28 Aralık).** İsteği: "Sabaha kadar bu işi bitir onayımı sorma". Kış kürkü (`insan-36`) onaylı, beyin `insan-37`.
 
 ## Sonuç (etsiz sayılar rekabetli)
 
@@ -75,7 +75,15 @@ Kimin nerede yaşadığı bu denemelerde değişmiyor; sayılar iki üç kat oyn
 - Yontma iki kez bulundu ve iki kez de taşın bittiği yerde durdu. Bu dünyada ilerlemeyi iklimden çok **taşsız kuşaklar** sınırlıyor.
 - Karşı kıtayı insansı bir tür doldurdu, ama aletsiz.
 
-## Senin vermen gereken karar
+## Karar: insan bugünden sonra çıkacak
+
+**Sahibin kararı (28 Aralık): "Üçüncü".** Bu tarih olduğu gibi kalır. Atlasın bugününde insan yok; ata ile orman insansısı var. İnsan ileride çıkar.
+
+**Ne kadar ileride:** yontan doğunun 440 ile 480 cm³'lük beyni, kilitli bütçenin üst sınırıyla (dönem başına yüzde 25) 1350 cm³'e **5 dönemde**, yaklaşık 1,65 milyon yılda varır. Alt sınırla (yüzde 10) 11 ile 12 dönem, yaklaşık 3,6 ile 4 milyon yıl.
+
+`resources/insan_oncesi_ve_fiziksel_tipler.md` geçmişin değil, o gelecekteki insanın kaynağı olur; yerleri eski haritadan alınmaz.
+
+## Karardan önce sunulan seçenekler
 
 Bu tarih bugünkü insana **ulaşmıyor** (`insan-37`). Üç yol var:
 
