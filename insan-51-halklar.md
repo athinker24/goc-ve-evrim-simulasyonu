@@ -78,4 +78,6 @@ Kaynaklar (özet düzeyinde okundu): Relethford 1994 ve 2002 (çeşitliliğin pa
 
 10. **Giyim: hepsinde aynı sade örtü.** Sahibi iklime göre giyim yerine bunu seçti ("B"). Amaç beden ve yüzü göstermek; gerçek giyim ayrı konudur, soğuk kuralındaki dikilmiş kürk (`insan-49`) geçerlidir.
 
+11. **Resim üslubu.** Sahibinin sözü: "Boş arka plan olmasın yaşadıkları bölgeye göre olsun. Ayrıca çok el çizimi karikatür gibi oluyor". Arka plan her halkın atlastaki yeri; üslup fotoğraf gerçekliğinde (hayvanların sulu boya levhasından ayrılır).
+
 Adlar geçicidir.
