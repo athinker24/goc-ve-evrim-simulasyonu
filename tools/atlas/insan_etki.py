@@ -7,7 +7,7 @@ S=os.environ['ATLAS_GECICI']+'/';SP=json.load(open(os.environ['TUR_REPO']+'/data
 SP['synthetoceras']=dict(ad='Synthetoceras',kademe='buyuk-otobur',kutle_kg=[300,400]);SP['ada-kaplumbagasi']=dict(ad='Ada kaplumbağası',kademe='surungen-otobur',kutle_kg=[120,180]);SP['ada-yilani']=dict(ad='Ada yılanı',kademe='surungen',kutle_kg=[15,25])
 Y=np.load(S+'f17_yayilim.npz');O=json.load(open(S+'f17_yayilim.json'));sh=tuple(Y['sh']);g=lambda k:np.unpackbits(Y[k])[:sh[0]*sh[1]].reshape(sh).astype(bool)
 ts=[t for t in O if 'n_'+t in Y.files];ks=[k[3:] for k in Y.files if k.startswith('kn_')];kg=lambda t:float(np.mean(SP[t.split('@')[0]]['kutle_kg']));kd=lambda t:SP[t.split('@')[0]]['kademe'];rs=lambda p:1.5*(7000*np.exp(-p*np.log(7000/44)))**-.36
-UCMAZ=('bathornis','15-F');LES=('gyps-melitensis',);YERDE=('paradolichopithecus','13-primat','15-primat')
+UCMAZ=('bathornis','15-F','16-C');LES=('gyps-melitensis',);YERDE=('paradolichopithecus','13-primat','15-primat')
 et=lambda t:'etobur' in kd(t)
 def r_s(t):
     W=kg(t);r=1.5*W**-.36;k=kd(t)

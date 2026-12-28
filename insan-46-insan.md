@@ -61,19 +61,18 @@ Evet. Kapı en çok 54 bin yıl kapalı, yaklaşık 2200 kuşak; ayrı tür içi
 
 ## Orman insansısı
 
-Yaşıyor: 300 ile 340 cm³, kuzeydoğu ve orta ormanlarında, 406 bin km². **Ama ormanının tamamına artık insan da girebiliyor.** Yiyeceğin yarısını kaybederse 650 binden kabaca 325 bine iner. İnsan onu avlarsa ne olacağı hesaplanmadı.
+Yaşıyor: 300 ile 340 cm³, kuzeydoğu ve orta ormanlarında, 406 bin km². **Ama ormanının tamamına artık insan da girebiliyor.** Yiyeceğin yarısını kaybederse 650 binden kabaca 325 bine iner. Sahibinin kararı: insan onu avlamıyor, orman insansısı yaşıyor (`insan-47`).
 
 ## Ne kadar sağlam
 
 - Dünya ızgarası dönem 16'nın kuralıyla sınandı: toplamda ılıkta yüzde 2, buzulda yüzde 3 sapıyor; evde yüzde 25'e kadar fazla.
 - İlk denemede iki hata vardı, düzeltildi: 30 km'lik deniz geçişi aslında çöl kıyısı boyunca susuz yolculuğu sayıyordu; kışı donan yerlerde bitkiye bir taban yoğunluk veriliyordu.
-- Hayvanlar insansız hesaplandı. Büyük otobur ve yırtıcıların insanla ne olacağı **açık karar**. Hiçbir hayvan kaydı değiştirilmedi.
+- Hayvanlar insansız hesaplandı. İnsanla ne oldukları `insan-47` ve `insan-48` belgelerinde: 10 tür sönüyor.
 - Her dönemin ateş, mızrak, pişirme ve su kabı etkisi VARSAYIM. Sıraları Yeryüzü'ndekine benziyor, tarihleri bu dünyanın takvimine göre seçildi.
 
 ## Bundan sonraya kalan
 
-1. İnsanın hayvanlara etkisi.
-2. Bölgelere göre fiziksel tipler (`resources/insan_oncesi_ve_fiziksel_tipler.md`; yerleri eski haritada).
-3. İnsan verisinin atlasa eklenmesi.
+1. Bölgelere göre fiziksel tipler (`resources/insan_oncesi_ve_fiziksel_tipler.md`; yerleri eski haritada).
+2. İnsan verisinin atlasa eklenmesi.
 
 Yeniden üretim: `KITA=dunya insan_dere.py ilik|bugun|serin 12`, `serin 10`; `GECICI=50 ADIM=100 DENIZ=0,30 SECIM=30 insan_dunya.py`; sınama `DENE=16 KUTLE=53 KOK=1.5 ET=.1 GECE_C=.5 GUN_C=.75 ILK=17.7 ARA=3.99`; `insan_bogaz.py`, `insan_dunya_ciz.py`; `insan_secilim.py 16 ev|karsi 1343 1074`. Sonuç `veri-donem/insan/d17-dunya.npz`.

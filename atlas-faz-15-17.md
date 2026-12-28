@@ -38,7 +38,7 @@ Deniz hayvanlarının ılık çağdaki yeri bugünküyle aynı. Sığ son buzuld
 
 ## Bu tablonun en büyük eksiği
 
-**İnsansıların hayvanlara etkisi sayılmadı.** Sahibinin kararı hâlâ geçerli: hiçbir hayvan kaydı değiştirilmez. Ama dönem 15'ten sonra büyük beyinli, alet kullanan ata iki kıtada yaşıyor (`insan-43`). Yeryüzü'nde iri hayvanların bir bölümünün yok oluşu insanın yayılmasıyla aynı döneme düşer. Burada "sönen yok" demek, "insansı sayılmazsa sönen yok" demektir.
+**İnsansıların hayvanlara etkisi sayılmadı.** Sahibinin kararı hâlâ geçerli: hiçbir hayvan kaydı değiştirilmez. Ama dönem 15'ten sonra büyük beyinli, alet kullanan ata iki kıtada yaşıyor (`insan-43`). Yeryüzü'nde iri hayvanların bir bölümünün yok oluşu insanın yayılmasıyla aynı döneme düşer. Burada "sönen yok" demek, "insansı sayılmazsa sönen yok" demektir. **Sonradan hesaplandı:** insan yayılınca 10 tür sönüyor (`insan-47`, liste `insan-48`).
 
 ## Ne kadar sağlam
 

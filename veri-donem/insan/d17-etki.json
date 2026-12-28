@@ -703,6 +703,17 @@
 "soğuğa çıkan": 866544,
 "insanli": 56
 },
+"16-C": {
+"ad": "Uçamayan yer kuşu",
+"kg": 3.5,
+"kademe": "buyuk-kus",
+"once": 784522,
+"ana": 573147,
+"yarı": 678835,
+"iki kat": 361772,
+"soğuğa çıkan": 566729,
+"insanli": 94
+},
 "ada-timsahi": {
 "ad": "Karasal ada timsahı",
 "kg": 225.0,
@@ -1064,6 +1075,28 @@
 "yarı": 188215,
 "iki kat": 28400,
 "soğuğa çıkan": 125456,
+"insanli": 100
+},
+"k:16-C@guney": {
+"ad": "Uçamayan yer kuşu",
+"kg": 3.5,
+"kademe": "buyuk-kus",
+"once": 284491,
+"ana": 225230,
+"yarı": 254861,
+"iki kat": 165968,
+"soğuğa çıkan": 223430,
+"insanli": 84
+},
+"k:16-C@bati": {
+"ad": "Uçamayan yer kuşu",
+"kg": 3.5,
+"kademe": "buyuk-kus",
+"once": 32272,
+"ana": 26859,
+"yarı": 29566,
+"iki kat": 21445,
+"soğuğa çıkan": 26694,
 "insanli": 100
 },
 "k:protocyon@guneybati": {

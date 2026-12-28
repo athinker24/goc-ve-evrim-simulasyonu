@@ -1,10 +1,10 @@
 # İnsan 47: insanın hayvanlara etkisi
 
-**Dönem 17'nin sonu, 1650 bin yıl sonra. Durum: öneri, onay bekliyor.** Sahibinin isteği: "Onaylıyorum, insanın hayvanlara etkisini hesapla". Hiçbir hayvan kaydı değiştirilmedi.
+**Dönem 17'nin sonu, 1650 bin yıl sonra. Durum: kesin, sahibi onayladı.** Kayıplar insan çağının listesinde: `insan-48-insan-cagi-listesi.md`. Sahibinin isteği: "Onaylıyorum, insanın hayvanlara etkisini hesapla". Hiçbir hayvan kaydı değiştirilmedi.
 
 ## Sonuç
 
-**Hesaba giren 102 kara soyundan (85 tür, 17 kopuk kardeş topluluk) 10'u insanla birlikte yaşayamıyor: 6 tür ve 4 kardeş topluluk.** 44 kg üstü 29 otçul türün 4'ü sönüyor, 7'si daha yarıdan aza iniyor. Kayıp güneyde değil, insanın ilk kez geldiği kuzeyde toplanıyor.
+**İnsanla birlikte 10 kara soyu yaşayamıyor: 6 tür ve 4 kardeş topluluk.** Atlasta kardeş topluluklar ayrı tür sayıldığı için bu, hesaba giren 103 atlas türünden 10'u demek. 44 kg üstü 29 otçul türün 4'ü sönüyor, 7'si daha yarıdan aza iniyor. Kayıp güneyde değil, insanın ilk kez geldiği kuzeyde toplanıyor.
 
 | Sönen | Ağırlık, kg | İnsansız | İnsanla |
 |---|---|---|---|
@@ -15,7 +15,7 @@
 | Huracan | 70 | 124.000 | 800 |
 | Megaherbivor (14-B) | 2000 | 31.000 | 980 |
 
-Dört kardeş topluluk: Sivatherium, Huracan ve Boselaphin'in doğu kolları, Sarkastodon'un güneydoğu kolu. Sönme sınırı projenin eski kuralı: 1000 hayvan. 14-B tam sınırda. Hyaenodon ile Huracan avlandığı için değil, avı bittiği için sönüyor.
+Bu tabloda ana türün sayısına kardeş toplulukları da giriyor; `insan-48` ikisini ayrı sayar, o yüzden oradaki sayılar biraz küçük. Dört kardeş topluluk: Sivatherium, Huracan ve Boselaphin'in doğu kolları, Sarkastodon'un güneydoğu kolu. Sönme sınırı projenin eski kuralı: 1000 hayvan. 14-B tam sınırda. Hyaenodon ile Huracan avlandığı için değil, avı bittiği için sönüyor.
 
 **Ağır darbe alıp yaşayanlar:** Boselaphin (%2 kalıyor), Stegodon (%5), dev papionin (%5), ada kaplumbağası (%8), Arctotherium (%16), Dorcatherium (%36, 1.400 hayvan).
 
@@ -57,13 +57,13 @@ Oranlar [Koch ve Barnosky'den aktaran Our World in Data](https://ourworldindata.
 - Yeryüzü'ndeki kayıpların insan yüzünden olduğu çoğunluğun görüşü, ama [tartışma sürüyor](https://pmc.ncbi.nlm.nih.gov/articles/PMC11895740/). İklimin payı büyükse bu hesap kaybı fazla gösterir.
 - Daha önce büyük beyinli atanın olduğu yerlerde avcılık bir dönem önce başladı; hayvanlar alışmış sayıldı.
 - Primatların üremesi aynı ağırlıktaki hayvanın beşte biri alındı ([yünlü maymun 0,14](https://pmc.ncbi.nlm.nih.gov/articles/PMC4468262)). Ağaçtakiler dörtte bir avlanıyor sayıldı (VARSAYIM). Timsah ve kaplumbağa ölçüleri de VARSAYIM.
-- Uçan kuşlar (akbaba dışında), deniz ve göl hayvanları hesaba katılmadı. Yırtıcıların insan eliyle öldürülmesi ve boşalan yeri küçük otçulların doldurması da yok.
+- Uçan kuşlar (akbaba dışında), Kürek kanatlı dalgıç, deniz ve göl hayvanları hesaba katılmadı. Yırtıcıların insan eliyle öldürülmesi ve boşalan yeri küçük otçulların doldurması da yok.
 - Nehir timsahı insansız da 700 hayvan; o yüzden sayılmadı. İnsanla 450.
 
-## Öneri
+## Karar (sahibi onayladı)
 
-1. **Atlasın bugünkü hayvan listesi değişmesin.** Atlas bugünü gösteriyor; insan 1650 bin yıl sonra geliyor. Bu 10 soy bugün yaşıyor.
-2. Kayıplar yalnız insan çağının listesine yazılsın: 6 tür ve 4 kardeş topluluk, ana hesapla.
-3. Orman insansısı yaşasın: insan ormana seyrek girsin, onu avlamasın.
+1. **Atlasın bugünkü hayvan listesi değişmiyor.** Atlas bugünü gösteriyor; insan 1650 bin yıl sonra geliyor. Bu 10 soy bugün yaşıyor.
+2. Kayıplar yalnız insan çağının listesine yazıldı: 6 tür ve 4 kardeş topluluk, ana hesapla.
+3. Orman insansısı yaşıyor: insan ormana seyrek giriyor, onu avlamıyor.
 
 Yeniden üretim: `insan_etki.py`, `insan_etki_ciz.py`. Sonuç `veri-donem/insan/d17-etki.json`.
