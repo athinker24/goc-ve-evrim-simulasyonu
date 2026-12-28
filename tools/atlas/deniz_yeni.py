@@ -2,7 +2,7 @@
 Çıktı: her faz dolu yer ve topluluklar. Topluluk: bir iklim çevriminin hiçbir düzeyinde buluşamayan parçalar. KM: sıçrama katı (sınama). Sınırlar, başlangıç yöresi ve sıçrama VARSAYIM."""
 import sys
 _t=sys.argv[1];_d=__file__;sys.argv=['x'];exec(open(_d.replace('yeni.py','faz.py')).read().split('if __name__')[0])
-KM=float(os.environ.get('KM','1'));SOG=float(os.environ.get('SOG','.7'))-.7;DOGU=(18,54,20,56);EK=os.environ.get('EK','')   # SOG: deniz soğuması çarpanı sınaması; EK: çıktı dosyası eki
+KM=float(os.environ.get('KM','1'));SOG=float(os.environ.get('SOG','.7'))-.7;DOGU=(18,54,20,56);EK=os.environ.get('EK','')   # SOG: deniz soğuması çarpanı sınaması; EK: çıktı dosyası eki. Gelecek: BASF=13 SONF=13 EK=_13 (önceki dönemin dosyasından sürer)
 # başlangıç yöresi, aşabildiği elverişsiz su (km; yavrusu akıntıyla sürüklenenlerde uzun), nesil (yıl)
 YENI={'kiyi-ahtapotu':(BT,300,1.5),'dev-ahtapot':(BT,600,5),'yelkenli-ahtapot':(OK,2000,1),'duz-kabuklu':(BT,300,12),'sarmal-kabuklu':(GB,300,12),
  'dev-kaplumbaga':((-52,54,-9,30),2000,25),'kutuk-zambagi':(OK,2000,8),'suzgecli-zirhli':(BT,2000,10),'deniz-akrebi':(IC,150,8)}
@@ -17,7 +17,9 @@ def yore(m,ici):
     r['kuzey']=n-sum(r.values());return ' '.join(f'{a} %{100*b/n:.0f}' for a,b in r.items() if b>.03*n)
 def kos(t):
     kt,km,ne=YENI[t];km*=KM;kt={'dogu':DOGU,'ic':IC,'gb':GB}.get(os.environ.get('YORE'),kt);g=None;eski=None;C={}
-    for faz in range(1,13):
+    B_=int(os.environ.get('BASF','1'))
+    if B_>1:z=np.load(S+f'deniz_yeni_{t}{"" if B_==13 else "_%d"%(B_-1)}.npz');g,eski=z[f'ilik{B_-1}'],z[f'top{B_-1}']   # BASF: tarihe bu dönemden başla
+    for faz in range(B_,int(os.environ.get('SONF','12'))+1):
         z=np.load(S+f'deniz_f{faz}.npz');ici=z['ici'];O={u:{x:z[f'{u}_{x}'] for x in('deniz','d','k','s','yuk','agiz','tat')}|{'kiyi':nd.distance_transform_edt(z[u+'_deniz'])*8} for u in('ilik','serin')}
         for u in O:                                              # eski fazların kaydı donma sınırından önceydi
             for x in 'ks':O[u][x]=np.maximum(O[u][x]+SOG*UC[faz][u][0],-1.9)

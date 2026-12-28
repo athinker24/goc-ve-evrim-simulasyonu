@@ -107,6 +107,7 @@ KD={'sivatherium@dogu':lambda:LO>22,'kolobin-primat@dogu':lambda:LO>22,'huracan@
     '15-primat@bk':lambda:gc==1,'15-primat@ara':lambda:gc==5,'14-F@dogu':lambda:LO>-22,'14-G@dogu':lambda:LO>-22}
 if FAZ>10:KD.update({'leptomeryx@dogu':lambda:LO>-7,'16-C@guney':lambda:(LA<28)&(LO>-6.5),'protocyon@guneybati':lambda:(LO<-36)&(gc==2)}) # Faz 11
 if FAZ>11:KD.update({'elasmotherium@kuzey':lambda:(LA>56)|(LO<8)&(LA>50),'12-A@ada':lambda:gc==3,'pachyrukhos@ada':lambda:gc==3}) # Faz 12
+if FAZ>12:KD.update({'vulpes-alopecoides@bati':lambda:(LA>46.5)&(LA<54.5)&(LO>-19)&(LO<-10.5),'16-C@bati':lambda:LO<-12}) # Dönem 13
 u_=lambda q:np.unpackbits(q)[:A.size].reshape(A.shape).astype(bool);kar={}
 if FAZ>9:
     for a in dict.fromkeys(x.split('@')[0] for x in KD):

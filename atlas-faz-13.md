@@ -1,6 +1,6 @@
 # Atlas Dönem 13: gelecek başlıyor (kara hayvanları)
 
-**Bugün → 330 bin yıl sonra. Durum: onay bekliyor (28 Aralık).** Sahibinin isteği: "Onaylıyorum, dönem 13'e hayvanlardan başla". Deniz ve göl hayvanları burada yok, ayrı bakılacak.
+**Bugün → 330 bin yıl sonra. Durum: onaylandı (28 Aralık).** Sahibinin isteği: "Onaylıyorum, dönem 13'e hayvanlardan başla". Deniz ve göl hayvanları burada yok, ayrı bakılacak.
 
 ## Durum
 
@@ -18,7 +18,7 @@ Yaşayan 99 soyun 96'sının yeri dönem 12 ile en çok yüzde 1 fark ediyor. Ye
 
 Bu, uçlar aynı olduğu için beklenen sonuç; dünyanın gerçekten durduğunu kanıtlamaz.
 
-## Olay: iki kopuk topluluk ayrı tür ölçütünü geçiyor (karar bekliyor)
+## Olay: iki kopuk topluluk ayrı tür oldu
 
 | | Batı tilkisi (*Vulpes alopecoides*) | Batı ada yer kuşu (16-C) |
 |---|---|---|
@@ -28,7 +28,7 @@ Bu, uçlar aynı olduğu için beklenen sonuç; dünyanın gerçekten durduğunu
 | Nesil (sınır 25 bin) | **25,5 bin** | 45 bin |
 | Bağlanması için gereken adım | 440 km (türünki 150) | 770 km (türünki 30) |
 | Yurdunun farkı | bozkır; yazı 21 °C, kalanının 13,5 | düz ve yağışlı; buzulda kışı 12 °C, kalanının 4 |
-| Önerilen fark (VARSAYIM) | yaklaşık yüzde 10 küçük, kulakları büyük, yaz postu kısa | boyu aynı, parmakları uzun |
+| Farkı (VARSAYIM, onaylandı) | yaklaşık yüzde 10 küçük, kulakları büyük, yaz postu kısa | boyu aynı, parmakları uzun |
 
 **Eksik bırakılmıştı.** İkisi de aynı ölçütü dönem 12'de de geçiyordu (tilki 27,5 bin, kuş 50 bin nesil); o belgede yazılmadı. Kurala göre bugün de ayrı tür sayılabilirler.
 
@@ -36,7 +36,7 @@ Bu, uçlar aynı olduğu için beklenen sonuç; dünyanın gerçekten durduğunu
 
 **Aleyhte:** tilki sınırın hemen üstünde ve her buzulda anasıyla yeniden buluşuyor. Dönem 10'da tam sınırdaki Vishnuonyx tek tür bırakılmıştı. Kuşun ılık çağdaki yeri 940 km², ölçütün 10 bin km²'lik en küçük topluluk koşulunun çok altında; yalnız buzulda koşulu sağlıyor.
 
-**Öneri:** ikisi de dönem 13'te ayrı tür olsun, bugünkü 118 tür ve atlas değişmesin. O zaman tür sayısı 120 olur.
+**Sahibin kararı (28 Aralık):** ikisi de dönem 13'te ayrı tür. Bugünkü 118 tür ve atlas değişmez. Kara türleri 120 oldu.
 
 ## İzlenenler
 
