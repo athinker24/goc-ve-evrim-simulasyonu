@@ -1,6 +1,6 @@
 # İnsan 41: beyin bir kez daha yüzde 25 büyüyebilir mi
 
-**Dönem 14, 330 → 660 bin yıl sonra. Durum: onay bekliyor (28 Aralık).** Sahibinin isteği: "Onaylıyorum, dönem 14'te yontan doğunun beyniyle başla". Yontan doğunun beyni dönem 13 sonunda 550 ile 600 cm³ (`insan-39`).
+**Dönem 14, 330 → 660 bin yıl sonra. Durum: onaylandı (28 Aralık).** Sahibinin isteği: "Onaylıyorum, dönem 14'te yontan doğunun beyniyle başla". Yontan doğunun beyni dönem 13 sonunda 550 ile 600 cm³ (`insan-39`).
 
 ## Kısa yanıt
 
@@ -52,7 +52,7 @@ Bu dönemde de yanıtı yok: hesap büyümeye izin veriyor, zorlamıyor. Dönem 
 
 Beynin erişkine ek yükü günde yaklaşık 31 kcal.
 
-## Öneri, yalnız yontan doğu
+## Karar (onaylandı), yalnız yontan doğu
 
 | | Dönem 13 sonu | Dönem 14 sonu |
 |---|---|---|

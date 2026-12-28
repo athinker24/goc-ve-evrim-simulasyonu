@@ -76,7 +76,7 @@ Hesabın görmediği: eski kıyı çizgilerinde dalganın yığdığı çakıl v
 
 ## Genel değerlendirme
 
-Deniz atanın nabzı oldu. Ata artık üç yerde: aletli doğu, aletsiz batı, aletsiz kuzey. Üçü her buzulda birleştiği için tek tür. Kuzey kıyısı bir yedek yurt: kuzeydoğu kurur ya da yanardağla kapanırsa soy oradan sürebilir.
+Deniz atanın nabzı oldu. Ata artık üç yerde: aletli doğu, aletsiz batı, aletsiz kuzey. Üçü her buzulda birleştiği için tek tür. *(Düzeltme, `insan-42`: dönem 10'dan beri kuzey buzulun dibinde değil, deniz −45 ile −55 m arasındayken bağlanıyor; yine tek tür.)* Kuzey kıyısı bir yedek yurt: kuzeydoğu kurur ya da yanardağla kapanırsa soy oradan sürebilir.
 
 ## Dönem 6 için izleme
 
