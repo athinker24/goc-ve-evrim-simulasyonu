@@ -13,7 +13,7 @@ Bu bir hesap sonucu değil, varsayım. Av hesabı (`insan-47`, `insan-49`un hayv
 
 Önceki sürüm 10 kaybı listeliyordu; git geçmişinde duruyor.
 
-## Açık kalan: tarihler
+## Tarihler
 
 Atlasın hayvan geçmişi "4 milyon yıl önce" başlıyor ve "son 370 bin yıl" ile bitiyor. İnsan ise bu bugünden 1650 bin yıl sonra (dönem 17 sonu) hesaplanmıştı. İkisi aynı bugün olunca takvim yeniden etiketlenmeli:
 
@@ -23,6 +23,6 @@ Atlasın hayvan geçmişi "4 milyon yıl önce" başlıyor ve "son 370 bin yıl"
 | Dönem 12'nin sonu | bugün | 1,65 milyon yıl önce |
 | Dönem 13 ile 17 | yok | son 1,65 milyon yıl |
 
-O beş dönemde hiçbir tür sönmedi, yeni tür ayrılmadı (`atlas-faz-13` ile `15-17`). Atlasa dokunulmadı; karar sahibinde.
+O beş dönemde hiçbir tür sönmedi, yeni tür ayrılmadı (`atlas-faz-13` ile `15-17`). Karar (28 Aralık): "Onaylıyorum, tarihleri kaydır ve insanı haritaya koy". Atlasın `insan-cagi` dalında yapıldı, yayına girmedi.
 
 Liste: `veri-donem/insan/insan-cagi.json`. Yeniden üretim: `tools/atlas/insan_cagi.py`.
