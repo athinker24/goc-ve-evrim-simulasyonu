@@ -1,6 +1,6 @@
 # Halk görselleri, çizim
 
-**Durum: on çizim de geldi (28 Aralık), çizim ile fotoğraf arasındaki seçim sahibinde.** Sahibi çizimi de denemek istedi ("Çizim deneyelim bir de bence", "Sıfırdan deneyelim"). Görünüş `insan-51-halklar.md`'den; fotoğraf hâlleri `insan-gorsel-02-halklar.md`'de yedek. Çizim, hayvan resimleriyle aynı kâğıt ve sulu boya üslubundadır ve beden farkını fotoğraftan iyi gösterir. Her tarif **yeni** bir sohbete, resim eklemeden yapıştırılır, 3:4 seçilir.
+**Durum: on çizim de geldi (28 Aralık), atlasta çizimler kullanılacak; 8 ikinci denemede düzeldi.** Beden farkı çizimde görünür; 3 beklenenden biraz dolgun. Sahibi çizimi de denemek istedi ("Çizim deneyelim bir de bence", "Sıfırdan deneyelim"). Görünüş `insan-51-halklar.md`'den; fotoğraf hâlleri `insan-gorsel-02-halklar.md`'de yedek. Çizim, hayvan resimleriyle aynı kâğıt ve sulu boya üslubundadır ve beden farkını fotoğraftan iyi gösterir. Her tarif **yeni** bir sohbete, resim eklemeden yapıştırılır, 3:4 seçilir.
 
 ## 9 · Uzak kuzey
 
