@@ -1,6 +1,6 @@
 # İnsan 51: halklar, soru cevap
 
-**Bugün, dönem 17'nin sonu. Durum: on halk atlasın dalında (28 Aralık).** Sahibinin isteği: "Artık son göçler de yaşanmış her bölgenin kendi halkı oluşmaya başlamış olarak düşünelim", "Sıra sıra o zaman soru cevap düşünme ile ilerleyelim". Hepsi tek tür. Sınır çizilmedi; numaralar merkezdir, komşular arasında geçiş vardır.
+**Bugün, dönem 17'nin sonu. Durum: on halk atlasta yayında (31 Aralık).** Sahibinin isteği: "Artık son göçler de yaşanmış her bölgenin kendi halkı oluşmaya başlamış olarak düşünelim", "Sıra sıra o zaman soru cevap düşünme ile ilerleyelim". Hepsi tek tür. Sınır çizilmedi; numaralar merkezdir, komşular arasında geçiş vardır.
 
 ## Kararlar
 
@@ -82,6 +82,6 @@ Kaynaklar (özet düzeyinde okundu): Relethford 1994 ve 2002 (çeşitliliğin pa
 
 12. **Çerçeve ve örtü.** 3:4 dikey, yakın, tam boy. Örtü tunikten sargıya döndü; sahibinin sözü: "Kıyafet olarak göğüsu ve kasığı örten sargılar şeklinde olsa daha iyi olmaz mı". Kadında göğüs sargısı ve uyluk ortasına inen kalça sargısı, erkekte yalnız kalça sargısı; on halkta aynı.
 
-13. **Atlasta.** Sahibinin sözü: "Onaylıyorum, dala ekle". `insan-cagi` dalında on numara ve on sayfa. Nüfus (herkes en yakın merkeze sayıldı), bin kişi: 1: 150, 2: 280, 3: 215, 4: 75, 5: 15, 6: 135, 7: 330, 8: 175, 9: 85, 10: 195. Komşuluk yakınlıktan (VARSAYIM): 1-2, 2-3, 6-10, 7-8, 8-9, 8-10, 9-10; 4'ü deniz, 5'i çöl ayırır.
+13. **Atlasta.** Sahibinin sözü: "Onaylıyorum, dala ekle". On numara ve on sayfa, 31 Aralık'ta yayına alındı (sahibi: "main'e al"). Nüfus (herkes en yakın merkeze sayıldı), bin kişi: 1: 150, 2: 280, 3: 215, 4: 75, 5: 15, 6: 135, 7: 330, 8: 175, 9: 85, 10: 195. Komşuluk yakınlıktan (VARSAYIM): 1-2, 2-3, 6-10, 7-8, 8-9, 8-10, 9-10; 4'ü deniz, 5'i çöl ayırır.
 
 Adlar geçicidir.

@@ -23,6 +23,6 @@ Atlasın hayvan geçmişi "4 milyon yıl önce" başlıyor ve "son 370 bin yıl"
 | Dönem 12'nin sonu | bugün | 1,65 milyon yıl önce |
 | Dönem 13 ile 17 | yok | son 1,65 milyon yıl |
 
-O beş dönemde hiçbir tür sönmedi, yeni tür ayrılmadı (`atlas-faz-13` ile `15-17`). Karar (28 Aralık): "Onaylıyorum, tarihleri kaydır ve insanı haritaya koy". Atlasın `insan-cagi` dalında yapıldı, yayına girmedi.
+O beş dönemde hiçbir tür sönmedi, yeni tür ayrılmadı (`atlas-faz-13` ile `15-17`). Karar (28 Aralık): "Onaylıyorum, tarihleri kaydır ve insanı haritaya koy". 31 Aralık'ta atlasta yayına alındı.
 
 Liste: `veri-donem/insan/insan-cagi.json`. Yeniden üretim: `tools/atlas/insan_cagi.py`.

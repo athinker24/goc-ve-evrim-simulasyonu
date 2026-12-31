@@ -10,6 +10,22 @@ Veri modelinin çekirdeği: **Tür × Faz × Bölge = bir kayıt.** Kayıtta: ko
 
 ---
 
+## ŞU ANKİ DURUM: ATLAS DÖNEMİ (31 Aralık 2026, önce bunu oku)
+
+Sahibi türleri kendi dünyasının atlasına taşıdı: `athinker24/dunyam-atlas-mobil`. **Coğrafya ve iklimde esas olan atlas.** Aşağıdaki 16 bölgeli
+harita, faz takvimi, komşuluklar ve `resources/` eski ve farazidir; atlas işinde kullanılmaz. Mutlak Kurallar 1-5 geçerlidir.
+
+- **Hayvanlar:** `atlas-eslestirme.md`, `atlas-faz-01..17`, `atlas-deniz-*`, `atlas-gol-*`, varsayımlar `atlas-varsayimlar.md`. Atlasta 147 yaşayan tür
+  (118 kara, 23 deniz, 6 göl). Hesap `tools/atlas/`, resimler `gorseller/`.
+- **İnsan:** `insan-01..51`. 17 dönem; ata 5,65 milyon yıl önce, bugün insanın çağı. Tek insan türü. Hiçbir hayvan insan yüzünden sönmedi (sahibinin
+  varsayımı), av kaybı hesapları (`insan-47`, `48`, `50`) atlasta kullanılmıyor. Yaşanır yer: `insan-49`.
+- **Halklar:** `insan-51-halklar.md` (on halk, kararlar), çizimler `insan-gorsel-03-halk-cizim.md`. Adlar geçici.
+- **Tarih kayması:** buradaki belgelerde "bugün" dönem 12'nin sonudur; atlasta 1,65 milyon yıl önce.
+- Atlasın iklimi, bitkisi ya da arazisi değişirse yerler burada yeniden hesaplanır, atlasa oradaki `tur_al.py`, `deniz_al.py`, `gol_al.py` ve
+  `insan.py --kaynak` ile alınır. Hepsi atlasta yayında.
+
+---
+
 ## MUTLAK KURALLAR
 
 ### 1. Tür isimleri = vücut şablonu, tarih DEĞİL

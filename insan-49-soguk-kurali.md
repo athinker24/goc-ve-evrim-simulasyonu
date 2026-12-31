@@ -76,4 +76,4 @@ Yeniden üretim: `GERCEK=1 SOGUK=-37 EK_AD=_g GECICI=50 ADIM=100 DENIZ=30 SECIM=
 
 ## Atlasa işlendi (28 Aralık)
 
-Sahibinin sözü: "Onaylıyorum, tarihleri kaydır ve insanı haritaya koy". Atlasın bugünü artık dönem 17'nin sonu; bu repodaki "bugün" (dönem 12'nin sonu) orada 1,65 milyon yıl önce. Hayvan tarihi atlasta 5,65 milyon yıl önce başlar. Bu repodaki belgelerin tarihleri değiştirilmedi. `veri-donem/insan/d17-dunya.npz`'ye boş yerlerin nedeni eklendi (`neden`: 1 çok kurak, 2 çok soğuk, 3 buz, 4 ulaşılmamış). Atlas dalı: `insan-cagi`, yayına girmedi.
+Sahibinin sözü: "Onaylıyorum, tarihleri kaydır ve insanı haritaya koy". Atlasın bugünü artık dönem 17'nin sonu; bu repodaki "bugün" (dönem 12'nin sonu) orada 1,65 milyon yıl önce. Hayvan tarihi atlasta 5,65 milyon yıl önce başlar. Bu repodaki belgelerin tarihleri değiştirilmedi. `veri-donem/insan/d17-dunya.npz`'ye boş yerlerin nedeni eklendi (`neden`: 1 çok kurak, 2 çok soğuk, 3 buz, 4 ulaşılmamış). 31 Aralık'ta yayına alındı.
