@@ -1,6 +1,6 @@
 # Tarım 4: yayılma
 
-**Durum: öneri, sahibinin onayını bekliyor (1 Ocak 2027).**
+**Durum: onaylandı, orta karışmayla (1 Ocak 2027).** Sahibi: "Onaylıyorum, saban, sulama ve nüfus artışına geç".
 
 ## Yöntem
 
