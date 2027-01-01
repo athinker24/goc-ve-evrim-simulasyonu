@@ -38,21 +38,39 @@ Nüfus x kişi başına açılan alan. Alt uç 1,8 ha (HYDE'ın tarla ve otlağ�
 | 8 | 5 (3 ile 8) | 27 (15 ile 46) |
 | 7 | 1 (1 ile 2) | 28 (16 ile 48) |
 | 1 | 3 (2 ile 6) | 22 (12 ile 38) |
+| İki sıra arası havza (tayga dışı) | 10 (6 ile 17) | 40 (23 ile 69) |
 | Tayga (bütün dünya) | 2 (1 ile 3) | 8 (4 ile 13) |
 
 Açılma yöre ortalaması; gerçekte nehir boyları ve iyi topraklar çok daha açık, araları orman. Maden, gemi ve kömür için kesim ayrıca hesaplanmadı. Hayvanlar sönmez (sahibinin varsayımı), ovadan koruya ve kuzeye çekilir. Atlasın bitki haritası doğal örtüdür.
 
+## İki sıra arası havza
+
+Sahibinin sorusu: "Şu kısmı çok mu göz ardı ediyoruz sanki?" Evet. İlk hesap nehirleri yalnız kurak kuşakta, sulama suyu olarak sayıyordu; yağmurlu yerdeki nehrin etkisi sıfırdı.
+
+- **Yer:** yaklaşık 13° B ile 5° B, 41° ile 55° K; 910 bin km². Batısında 500 ile 1.100 m'lik alçak, doğusunda 2.500 ile 3.900 m'lik yüksek sıra. Güneyi 43° K'da körfeze açılıyor.
+- **Nehir:** dünyanın en yüksek debisi, 31.600 m³/s. 200 m³/s üstü kol 1.000 km²'ye 8,6 km; 10'un batı ovasında 4,7. Debisi 5.000 üstü 1.800 km kol var.
+- **Toprak:** ovasında (45 ile 50° K) buğday puanı 80, 10'un ovasıyla aynı. Yarıya yakını tayga. Kış soğuk, en soğuk ayın ortancası -14 °C; nehir kışın donar.
+- **Tarih:** tarım 6.500, saban yaklaşık 3.050 yıl önce. 2.000 yıl önce 2 milyon kişi, dünyanın %7'si.
+
+**Düzeltme, bütün dünyaya aynı kuralla:** kasabaya tahıl karadan 40 km, nehirden 200 km uzaktan gelebilir. Roma fiyat fermanında (ORBIS) kg ve km başına araba 0,035, nehir yukarı 0,0068, aşağı 0,0034 denarius: nehir 5 ile 10 kat ucuz; 5 alındı. Çağlayan, kış donu ve deniz taşıması hesapta yok.
+
 ## İlk kasaba adayları
 
-40 km içinde 15 bin kişi toplanan yer, 400 km aralıkla (VARSAYIM). Ticaret yolu, maden ve savunma hesapta yok; bunlar kasaba değil, kasabayı besleyebilecek yerler.
+Çevresinde sürekli tarımla yaşayan 15 bin kişi olan yer (VARSAYIM). Kasaba değil, kasabayı besleyebilecek yerler; maden, ticaret ve savunma yok.
 
-1. **35,5° B 40,8° K (6):** 5.150 yıl önce. Buğday yurdunun sulanan nehri. Yedi denemenin yedisinde de ilk sırada; nüfus yavaş artarsa 2.850'ye iniyor.
-2. **0,7° D 42,5° K (8):** 3.550 yıl önce. Bozkırın ortasından geçen nehir.
-3. Sonrakiler 3.450 ile 2.950 yıl önce: 2 ve 3'ün çeltik ovaları (16,5° B 12,5° K; 32,6° B 12,5° K; 21,9° B 1,8° K ve on yer daha) ile 8'de 3,6° D 46,3° K. Sabanlı ya da setli tarla kişi/km²'de 4 yerine 2 beslerse güneydekiler eşiğe ulaşmıyor; 8 alırsa sayıları artıyor.
+**En erken üç:** 35,1° B 40,6° K (6, sulanan nehir) 5.800; 32,6° B 13,2° K (3, kuzeydeki sulanan nehir) 5.400; 33,7° B 44,1° K (6) 5.250 yıl önce. Sonra 2'nin setli çeltik nehirleri 4.400'den, 8'in bozkır nehri (0,5° D 44,3° K) 4.200'den, 10 3.450'den, havza 3.150'den. Tarihler nehir taşımasının ucuzluğuna duyarlı (3 kat: 5.600, 5.150; havza 2.950), en erken yer bütün denemelerde 6'da.
 
-10 kalabalık ama geç: ilk uygun yeri 2.900 yıl önce. **7'nin çöl nehri (20° D 33° K) ilk şehirler arasında değil:** tarım oraya geç vardığı için eşiği 1.600 yıl önce geçiyor; `tarim-05`'teki adaylık sonraki döneme kalıyor.
+**2.000 yıl önce çevresi en kalabalık on yer, bin kişi:** 16,9° B 9,5° K (2) 124; 33,0° B 47,7° K (10) 115; 10,8° B 10,9° K (2) 114; 19,1° B 43,5° K (10) 109; **9,2° B 50,1° K (havza) 108; 10,6° B 44,7° K (havza) 106**; 27,2° B 49,1° K (10) 102; 0,5° D 44,3° K (8) 93; 36,1° B 41,0° K (6) 89; 19,5° B 6,1° K (2) 85. Nehir 10 kat ucuz alınırsa havzanın iki yeri birinci ve ikinci; 3 kat alınırsa altıncı ve sekizinci; nehir taşıması hiç yoksa listede yok.
 
-Betikler: `tools/atlas/tarim_son.py`, `tarim_son_ciz.py`.
+**Modelin bugününde** 7'nin çöl nehri (18,1° D 33,6° K) 139 bin ile birinci, havzanın kuzeyi 136 bin ile ikinci. 7 geç ama büyük bir merkez: eşiği 2.300 yıl önce geçiyor.
+
+## Açık kalan
+
+- **Halk bölüşümü.** Havzanın %78'i 8'e, %22'si 10'a yazılı, çünkü herkes kuş uçuşu en yakın merkeze sayıldı. Yokuşu ve 2.000 m üstünü zorlaştıran kara yoluyla %60'ı 10'a, %40'ı 8'e düşüyor. Karar sahibinin.
+- **Yayılma hızı.** Tarım nehir boyunca 4 kat hızlı ilerleseydi (Tuna ve Ren'de 4 ile 6 km/yıl; Davison vd.) havzaya 6.500 yerine 7.400, 8'e 4.700 yerine 6.000, 7'ye 2.700 yerine 4.800, 9'un elverişli yerine 2.100 yerine 4.800 yıl önce varırdı. Kullanılan 1 km/yıl Avrupa ortalamasıdır ve nehirleri zaten içerir; onaylı tarihler korundu, bu üst uçtur.
+- Taşkın ovası toprağı ve nehir balığı nüfusa eklenmedi.
+
+Betikler: `tools/atlas/tarim_son.py`, `tarim_son_ciz.py`, `tarim_suyolu.py`.
 
 ## Simülasyonun özeti
 

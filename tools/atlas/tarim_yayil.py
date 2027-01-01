@@ -1,4 +1,4 @@
-"""Tarımın yayılması: python3 tarim_yayil.py <tarim_ilkel çıktısı> <tarim_yabani çıktısı> <çıktı.npz>. Ayar: HIZ (km/yıl, 1), TEKNE (km, 60; 0 kapalı), ESIK (40), MU (.0005), SURU (km/yıl, 1), KENAR (km, 50), KAY (yıl, güneydoğunun başlangıcını öne alır).
+"""Tarımın yayılması: python3 tarim_yayil.py <tarim_ilkel çıktısı> <tarim_yabani çıktısı> <çıktı.npz>. Ayar: HIZ (km/yıl, 1), TEKNE (km, 60; 0 kapalı), ESIK (40), MU (.0005), SURU (km/yıl, 1), KENAR (km, 50), KAY (yıl, güneydoğunun başlangıcını öne alır), NEHIR (1).
 Dört paketin cephesi 22 km ızgarada ayrı ayrı yürür. Geçim biçimini önce iklim ve bitki kuşağı belirler, ekin puanı onun içinde ikinci ölçüttür (VARSAYIM):
   sürü: bozkır biyomu, kurak iklimli (Köppen BS) her açık yer ve yılda 150 mm üstü yağan yarı çöl; yalnız sürü hayvanı olan paketle (kuzeybatı, güneydoğu).
   tarla: orman, savan, açık orman, maki; bir de bozkırın KENAR km'ye kadar ormana komşu, kurak olmayan kenarı. Puan >= ESIK/2; taygada >= ESIK.
@@ -35,6 +35,11 @@ if TEK:
     den=nd.binary_closing(np.pad(K,4),structure=np.hypot(*np.mgrid[-2:3,-2:3])*KM<=TEK/2+KM/2)[4:-4,4:-4]&~K
 elif True: K=K&~((abs(LO-7.3)<1.3)&(LA>8)&(LA<11.5)&(nd.uniform_filter(K.astype(float),3)<1)) # bogaz kapali kalsin
 H,W=K.shape;komsu=[(i,j,np.hypot(i,j)) for i in(-1,0,1) for j in(-1,0,1) if i or j];cs=np.cos(r(la))
+NEH=E('NEHIR',1);neh=np.zeros((H,W),bool) # NEHIR: 200 m3/s üstü nehir boyunca hız çarpanı (sınama; LBK Tuna ve Ren'de ~4)
+if NEH>1:
+    import json
+    for n in json.load(open(os.environ['ATLAS_REPO']+'/data/su.json'))['nehirler']:
+        xy=np.cumsum(np.asarray(n['p'],float).reshape(-1,2),0)/100;g=10**(np.asarray(n['q'],float)/10)>=200;m=min(len(xy),len(g));xy=xy[:m][g[:m]];ri=np.round((la[0]-xy[:,1])/(la[0]-la[1])).astype(int).clip(0,H-1);ci=np.round((xy[:,0]-lo[0])/(lo[1]-lo[0])).astype(int).clip(0,W-1);neh[ri,ci]=True
 def cephe(p,t0,src,oteki):
     """t: varış; F: çiftçi soyu"""
     t=np.full((H,W),np.inf);F=np.zeros((H,W));bit=np.zeros((H,W),bool);h=[];s=S[p];tr,sr=uygun(p)
@@ -48,10 +53,10 @@ def cephe(p,t0,src,oteki):
             x,y=i+a,j+c
             if not(0<=x<H and 0<=y<W) or bit[x,y] or not(K[x,y] or den[x,y]):continue
             d=np.hypot(a,c*cs[i])*KM;q=s[x,y]
-            iy=den[x,y] or sr[x,y] or (tr[x,y] and q>=ESK);v=u+d/(SURU if sr[x,y] else HIZ*(1 if iy else .5 if tr[x,y] else .2))
+            d/=NEH if neh[i,j] and neh[x,y] else 1;iy=den[x,y] or sr[x,y] or (tr[x,y] and q>=ESK);v=u+d/(SURU if sr[x,y] else HIZ*(1 if iy else .5 if tr[x,y] else .2))
             if K[x,y] and not iy:v=min(v,max(u,oteki[x,y])+d/HIZ)
             if v<t[x,y]:
-                t[x,y]=v;F[x,y]=F[i,j]*np.exp(-MU*d*yog[x,y]/7.4*60/max(q,20)) if K[x,y] else F[i,j];heapq.heappush(h,(v,x,y))
+                t[x,y]=v;F[x,y]=F[i,j]*np.exp(-MU*np.hypot(a,c*cs[i])*KM*yog[x,y]/7.4*60/max(q,20)) if K[x,y] else F[i,j];heapq.heappush(h,(v,x,y))
     return t,F
 YU={h:es for _,h,_,es in ast.literal_eval(re.search(r'^YURT=(\[.*?\])$',open(os.path.dirname(os.path.abspath(__file__))+'/tarim_yabani_ciz.py').read(),re.M|re.S)[1])} # 3. adımın onaylı yurtları: en az iki ekin bir arada
 src={p:K&(halk==h)&(sum(Y[e][np.ix_(yi,yj)].astype(int) for e in YU[h].split())>=2)&(S[p]>=ESK) for p,h,_,_ in PK}
