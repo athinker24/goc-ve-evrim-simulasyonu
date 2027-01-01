@@ -15,7 +15,7 @@ ilk=np.full(K.shape,-1);S_={}
 for y in range(10000,-1,-dt):
     C=t.guc(y);N=np.where(C>0,C/(1+(np.maximum(C/np.maximum(N,1e-9),1e-9)-1)*np.exp(-t.R*dt)),N);
     sul=np.minimum(N,(t.sut>=y)*t.va*t.DSU*t.sp/70);b=(t.tar>=y)&((t.sab>=y)|(t.setli>=y));s=np.where(b,N,sul);c=cevre(s);ilk[(ilk<0)&(c>=ES)]=y
-    for x in range(1,11):
+    for x in range(1,h.max()+1):
         p=s[h==x].sum()/N[h==x].sum()
         if p>=.5 and x not in gec:gec[x]=y
     d=s.sum()/N.sum()
@@ -23,15 +23,15 @@ for y in range(10000,-1,-dt):
     if y in(4000,3000,2000,0):S_[y]=(N.copy(),s.copy(),c)
 if __name__=='__main__':
     print('büyük ölçeğe geçiş (yıl önce):',dict(sorted(gec.items())))
-    for y in(3000,2000):print(y,'sürekli tarımla yaşayan %',{x:round(100*S_[y][1][h==x].sum()/S_[y][0][h==x].sum()) for x in range(1,11)},'dünya',round(100*S_[y][1].sum()/S_[y][0].sum()))
+    for y in(3000,2000):print(y,'sürekli tarımla yaşayan %',{x:round(100*S_[y][1][h==x].sum()/S_[y][0][h==x].sum()) for x in range(1,h.max()+1)},'dünya',round(100*S_[y][1].sum()/S_[y][0].sum()))
     ac={};n0=S_[0][0];n17=n0*150e6/n0.sum()
     for y,n,ha in((3000,S_[3000][0],HA),(2000,S_[2000][0],HA),(0,n17,HA)):
         g=np.minimum(n*ha/100/np.maximum(A,1),.9);ac[y]=g;f=lambda m:100*(g*A)[m].sum()/A[m].sum()
-        print(('bugün, 150 milyon' if y==0 else y),'açılan: bütün orman %.1f'%f(orm),{b:round(f(K&np.isin(bm,[q for q in AD if AD[q]==b])),1) for b in dict.fromkeys(AD.values())},'halk ormanı',{x:round(f(orm&(h==x)),1) for x in range(1,11)},'10 tayga dışı %.1f'%f(orm&(h==10)&(bm!=7)))
+        print(('bugün, 150 milyon' if y==0 else y),'açılan: bütün orman %.1f'%f(orm),{b:round(f(K&np.isin(bm,[q for q in AD if AD[q]==b])),1) for b in dict.fromkeys(AD.values())},'halk ormanı',{x:round(f(orm&(h==x)),1) for x in range(1,h.max()+1)},'10 tayga dışı %.1f'%f(orm&(h==10)&(bm!=7)))
     n,_,c=S_[2000];p=c.copy();p[c<ES]=0;q=np.where(p>0,ilk*1e6+p,0);kas=[];LO,LA=np.meshgrid(lo,la)
     while q.max()>0 and len(kas)<16:
         a,b=np.unravel_index(q.argmax(),q.shape);kas.append((a,b));q[np.hypot((LA-la[a]),(LO-lo[b])*np.cos(np.radians(la[a])))*111.2<400]=0
-    va7=(h==7)&(t.va>0)&(LA>30)&(LA<36);print('7 büyük vadi: çevresinde en çok',{y:round(S_[y][2][va7].max()) for y in S_},'eşik',ilk[va7].max());print('eşiği geçen yer',{x:(int(((c>=ES)&(h==x)).sum()),int(ilk[(h==x)].max())) for x in range(1,11)})
+    va7=(h==7)&(t.va>0)&(LA>30)&(LA<36);print('7 büyük vadi: çevresinde en çok',{y:round(S_[y][2][va7].max()) for y in S_},'eşik',ilk[va7].max());print('eşiği geçen yer',{x:(int(((c>=ES)&(h==x)).sum()),int(ilk[(h==x)].max())) for x in range(1,h.max()+1)})
     hv=K&(LO>-13.2)&(LO<-4.75)&(LA>40.6)&(LA<54.8);print('iki sıra arası havza: sürekli tarım % ',{y:round(100*S_[y][1][hv].sum()/S_[y][0][hv].sum()) for y in S_},'eşik',ilk[hv].max(),'açılan orman %',{y:round(float(100*(ac[y]*A)[orm&hv&(bm!=7)].sum()/A[orm&hv&(bm!=7)].sum()),1) for y in ac})
     for y in(2000,0):
         q=np.where(K,S_[y][2],0);l=[]

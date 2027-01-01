@@ -40,7 +40,7 @@ Geçen ama seçilmeyenler: iki Boselaphin, Euceratherium, tarak boynuzlu geyik (
 ## Ne çıkıyor
 
 - **Kuzeybatının (6) hem tahılı hem iri hayvanı var.** Spirocerus evcilleşirse en güçlü tarım merkezi orası.
-- **İç kuşağın (7, 8) hayvanı bol, ekini yok denecek kadar az.** Çobanlık burada doğar.
+- **İç kuşağın (7, 8) hayvanı bol, ekini yok denecek kadar az.** Çobanlık burada doğar. (Düzeltme: `son2000-01-baslangic.md`; kum darısı listede yoktu, 7'nin ekini var.)
 - **Güneyin (2, 3) ekini bol, iri hayvanı yok.** Savan sürüsü (çatal burunlu) panikten eleniyor. Güneybatıda saban çekecek hayvan dışarıdan gelmeli.
 - **9 ve 10'un önerilen sürü hayvanı yok** (10'un kenarında az Spirocerus).
 

@@ -1,4 +1,4 @@
-"""Tarımdan önceki nüfusa nehir ve göl balıkçılığı: python3 insan_nehir_balik.py <tarim_yayil çıktısı> <soğuk ekin zarfı npz> <png>. Ayar: QN 200 (m3/s), KM 15, KIYI 1 (deniz kıyısı da sayılsın mı).
+"""Tarımdan önceki nüfusa nehir ve göl balıkçılığı: python3 insan_nehir_balik.py <tarim_yayil çıktısı> <soğuk ekin zarfı npz> <png>. Ayar: QN 200 (m3/s), KM 15, KIYI 0 (1: deniz kıyısı da), CIK (yeni nüfusun npz yolu, tarim_yayil.py BALIK okur).
 Yoğunluk: Binford'un balığa dayanan topluluklarının ortancası, en soğuk aya göre (insan_etki_su.py'deki KB). İnsan yaşayan ve suya KM'den yakın yerde eski yoğunluktan büyükse o alınır (VARSAYIM). Resmin sol paneli soğuk kuşağın yabani ekinleri."""
 import os,sys,json,numpy as np;from scipy import ndimage as nd
 E=lambda k,d:float(os.environ.get(k,d));QN,KM,KY=E('QN',200),E('KM',15),E('KIYI',0)
@@ -13,9 +13,10 @@ for v in json.load(open(os.environ['ATLAS_REPO']+'/data/su.json'))['nehirler']:
         n=max(2,int(np.hypot(*(xy[a+1]-xy[a]))/.05)+1);x,y=np.linspace(xy[a,0],xy[a+1,0],n),np.linspace(xy[a,1],xy[a+1,1],n);r=np.round((la[0]-y)/(la[0]-la[1])).astype(int);c=np.round((x-lo[0])/(lo[1]-lo[0])).astype(int);o=(r>=0)&(r<len(la))&(c>=0)&(c<len(lo));su[r[o],c[o]]=True
 if KY:su|=~kara
 yak=nd.distance_transform_edt(~su)*h_<=KM;yas=N>0;Y=np.where(yas&yak,np.maximum(N,np.interp(Tk,*KB)*A),N)
+if 'CIK' in os.environ:np.savez_compressed(os.environ['CIK'],bin_birey=(Y/1e3).astype(np.float32))
 def yaz(ad,m):print(f"{ad:8s} eski {N[m].sum()/1e3:5.0f} bin ({100*N[m].sum()/A[m&yas].sum():.1f}/100 km2) -> {Y[m].sum()/1e3:5.0f} ({100*Y[m].sum()/A[m&yas].sum():.1f})  x{Y[m].sum()/max(N[m].sum(),1):.2f}")
 yaz('dünya',yas);yaz('havza',hv&yas)
-for x in range(1,11):yaz('halk %d'%x,(hk==x)&yas)
+for x in range(1,12):yaz('halk %d'%x,(hk==x)&yas)
 if len(sys.argv)>3:
     import matplotlib.pyplot as plt;from matplotlib.colors import to_rgb;from matplotlib.patches import Patch
     f,X=plt.subplots(2,1,figsize=(7.2,15.6),dpi=170,gridspec_kw=dict(hspace=.2));B=np.load(sys.argv[2]);bl,bo=B['lat'],B['lon'];bi=np.abs(bl[:,None]-la).argmin(0);bj=np.abs(bo[:,None]-lo).argmin(0);g=lambda e:B[e][np.ix_(bi,bj)]
