@@ -1,6 +1,6 @@
 # Tarım 7: iki sıra arası havza, ilk aşamadan bugüne denetim
 
-**Durum: öneri, sahibinin onayını bekliyor (1 Ocak 2027).** Sahibinin sözü: "Şu kısmı çok mu göz ardı ediyoruz sanki?", "Sadece orman açısından değil ilk aşamadan bu ana kadar". Yer: 13° ile 5° B, 41° ile 55° K, 910 bin km² (`tarim-06`).
+**Durum: onaylandı, on birinci halkla (1 Ocak 2027).** "Onaylıyorum, on birinci halkı ekle, görünüşüne geç". Görünüşü: `insan-51-halklar.md`, 11. Sahibinin sözü: "Şu kısmı çok mu göz ardı ediyoruz sanki?", "Sadece orman açısından değil ilk aşamadan bu ana kadar". Yer: 13° ile 5° B, 41° ile 55° K, 910 bin km² (`tarim-06`).
 
 | Aşama | Ne yapılmıştı | Denetimde ne çıktı | Sonuç |
 |---|---|---|---|
@@ -35,7 +35,7 @@ Bin kişi, eski → yeni: dünya 1.651 → 2.015 (1.793 ile 2.290); 1 152 → 16
 
 Havzanın güneyi, nehrin ağzı, 100 km²'de 40 kişiyi aşıyor: dünyanın en sık yaşanan birkaç yerinden biri. Deniz kıyısının balığı sayılmadı. Üst sınır gibi okunmalı: Binford'un toplulukları suya en bağlı olanlar, her nehir balıkça zengin değil.
 
-## Öneri: on birinci halk
+## On birinci halk (onaylandı)
 
 Önce havzanın 10'un doğu kolu sayılması önerilmişti; yalnız iklim ve dağa bakılmıştı. Bütün aşamalar bir arada ayrı bir halkı destekliyor:
 

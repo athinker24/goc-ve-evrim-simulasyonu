@@ -84,4 +84,14 @@ Kaynaklar (özet düzeyinde okundu): Relethford 1994 ve 2002 (çeşitliliğin pa
 
 13. **Atlasta.** Sahibinin sözü: "Onaylıyorum, dala ekle". On numara ve on sayfa, 31 Aralık'ta yayına alındı (sahibi: "main'e al"). Nüfus (herkes en yakın merkeze sayıldı), bin kişi: 1: 150, 2: 280, 3: 215, 4: 75, 5: 15, 6: 135, 7: 330, 8: 175, 9: 85, 10: 195. Komşuluk yakınlıktan (VARSAYIM): 1-2, 2-3, 6-10, 7-8, 8-9, 8-10, 9-10; 4'ü deniz, 5'i çöl ayırır.
 
+## On birinci halk: Nehir ağzı (geçici ad)
+
+**Varlığı onaylandı (1 Ocak 2027), görünüşü öneri.** Merkez 9,5° B 45,5° K (havzadaki nüfusun ağırlık noktası). Dayanak `tarim-07-havza-denetimi.md`. Atlasta henüz yok.
+
+- **Hesaptan:** en yakın merkeze sayınca 84 bin kişi; 8 176'dan 128'e, 10 193'ten 158'e iner. Morötesi, ekvatora göre %56 (nehir ağzında 60); 10'da 54, 8'de 61. Kış -5 °C (ağızda 1), yaz 16, yağış 1.760 mm (ağızda 2.040); %95 kapalı orman. Komşuları 8, 9, 10.
+- **Ten (öneri):** açık buğday, 10 ile 8 arası.
+- **Beden (öneri):** 8 ve 10 gibi 167 cm, 70 kg; geniş gövde, kısaca kol ve bacak.
+- **Burun (öneri):** ortadan dar.
+- **Saç, göz, yüz, kıl:** soruldu.
+
 Adlar geçicidir.
