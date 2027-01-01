@@ -1,6 +1,6 @@
 # Tarım 5: saban, sulama, gübre ve nüfus
 
-**Durum: öneri, sahibinin onayını bekliyor (1 Ocak 2027).**
+**Durum: onaylandı (1 Ocak 2027).** Sahibi: "Onaylıyorum, orman kaybını da katarak son adıma geç".
 
 ## Teknikler ne zaman
 
