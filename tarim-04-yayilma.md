@@ -4,48 +4,58 @@
 
 ## Yöntem
 
-Ekinlerin nerede yetiştiği atlasın kendi ekin modelinden, sulama olmadan, 11 km ızgarada yeniden hesaplandı (`tarim_ilkel.py`; atlasın yayındaki yağmur haritasıyla r = 0,98, ortalama 4 puan yüksek). Model 16-17. yüzyıl tekniğini varsayar; ilk çiftçi için eşikler bu yüzden sınandı. Dört merkezin cephesi 22 km ızgarada yürür (`tarim_yayil.py`). Hepsi VARSAYIM:
+Sahibi ilk sonucu düzeltti: çobanlık yalnız ekin hiç yetişmeyen yerde başlıyordu, bozkırın %86'sı tarla çıkmıştı. "İklimleri de daha genel değerlendirmen lazım", "Yayılmayı iklim ve bitki kuşaklarına göre yeniden hesapla". Geçim biçimini artık önce atlasın iklimi (Köppen, aylık veriden) ve bitki kuşağı belirliyor; ekin puanı onun içinde ikinci ölçüt (`tarim_yayil.py`, 22 km ızgara). Hepsi VARSAYIM:
 
-- Temel ekinin puanı 40 ve üstüyse yılda 1 km, 20 ile 40 arasıysa yarısı, daha kötüyse 0,2 km ve tarla yok.
-- Yaklaşık 60 km'ye kadar deniz tekneyle geçilir.
-- Çobanlık, ekin yetişmeyen otlakta yılda 2,4 km. Yalnız kuzeybatı ve güneydoğu takımıyla.
-- Karışma: cephe ilerledikçe yerli soy çiftçiye karışır; yerli ne kadar kalabalık, ekin ne kadar kötüyse o kadar çok.
+| Kuşak | Geçim |
+|---|---|
+| Orman, savan, açık orman, maki | tarla; temel ekinin puanı 20 ve üstü (atlasın modeli, sulamasız: `tarim_ilkel.py`) |
+| Bozkır; kurak iklimli (BS) bütün açık yerler; yılda 150 mm üstü yağan yarı çöl | sürü, dere boyunda küçük tarla |
+| Bozkırın ormana 50 km'den yakın, kurak olmayan kenarı | tarla |
+| Tayga | avcı; yalnız puanı 40 üstü yerlerde tarla |
+| Tundra, buz, çöl, kimsenin yaşamadığı yer | avcı toplayıcı ya da boş |
+
+Sürü için hayvan gerekir: yalnız kuzeybatı ve güneydoğu takımı götürür. Güneybatı ve güney ortasının iri evcil hayvanı yok; kurak yerde ancak puan 40 üstüyse tarla açar. Hız yılda 1 km (zayıf tarlada yarısı, uygun olmayan yerde 0,2); deniz tekneyle 60 km'ye kadar. Yeryüzü desteği: ilk Avrupa çiftçileri (LBK) doğuda ormanlı bozkırın kenarında yavaşlıyor (Vegetation History and Archaeobotany 2023); Kuzey Kazakistan'ın Tunç Çağı toplulukları ağırlıkla sığır, koyun, keçi ve at yetiştiriyor (Archaeological and Anthropological Sciences 2018).
+
+Kuşakların sonucu, alanın % tarla / sürü / avcı ya da boş: serin karışık orman 96/0/4, savan 93/2/5, kuru ağaçlık 97/0/3, maki 84/1/15, kurak çalılık 46/22/32, **bozkır 36/56/8**, tayga 22/0/78, yarı çöl 0/5/95, çöl ve tundra 0/0/100. Sahibinin işaretlediği bozkır 29/58/14 (önceki sonuç 83/12/5).
 
 ## Sonuç
 
-"Yarısı": ekin yetişen yerin yarısına tarımın vardığı zaman (yıl önce). Aralık hız 0,7 ve 1,3 km/yıl, eşik 30 ve 50, tekne 0, 30 ve 120 km denemelerinin uçları.
+"Yarısı": tarlaya ya da sürüye elverişli yerin yarısına varış, yıl önce. Aralık: hız 0,7 ile 1,3, sürü hızı 0,6 ile 2,4, kenar 0 ile 100 km, eşik 30 ile 50, tekne 30 km.
 
-| Halk | Yarısı | Aralık | Ekini nereden | Tarım / çoban / avcı, yerdeki eski nüfusa göre % |
+| Halk | Yarısı | Aralık | Nereden | Alanın % tarla / sürü / avcı ya da boş |
 |---|---|---|---|---|
-| 6 Kuzeybatı kıyısı | 8.500 | 8.500 | kendi | 99 / 1 / 0 |
-| 10 Batı ormanı | 7.800 | 8.000 ile 7.400 | 6'dan | 79 / 12 / 9 |
-| 3 Güneybatı | 7.000 | 7.000 | kendi | 99 / 0 / 1 |
-| 2 Güney ortası | 5.100 | 5.500 ile 5.100 | batısı 3'ten, doğusu kendi | 89 / 10 / 1 |
-| 8 İç kuşak | 4.600 | 5.500 ile 2.900 | 6'dan | 81 / 16 / 3 |
-| 1 Güneydoğu | 3.500 | 3.600 ile 3.400 | kendi, batısı 2'den | 89 / 10 / 1 |
-| 9 Uzak kuzey | 3.100 | 4.400 ile 800 | 6'dan | 20 / 44 / 36 |
-| 7 Dağların güneyi | 2.400 | 3.900 ile yarıya varmıyor | 6'dan | 90 / 7 / 3 |
-| 4 Büyük ada | 2.100 | 3.500 ile yarıya varmıyor | 6 ve 2'den, denizle | 85 / 12 / 3 |
-| 5 Batı cebi | 300 | 2.200 ile yarıya varmıyor | 6'dan, denizle | 34 / 46 / 20 |
+| 6 Kuzeybatı kıyısı | 8.500 | 8.500 | kendi | 52 / 24 / 24 |
+| 10 Batı ormanı | 7.800 | 8.000 ile 7.500 | 6'dan | 61 / 2 / 37 |
+| 3 Güneybatı | 7.000 | 7.000 | kendi | 59 / 4 / 37 |
+| 2 Güney ortası | 5.100 | 5.400 ile 5.100 | kendi, batısı 3'ten | 67 / 8 / 25 |
+| 8 İç kuşak | 4.700 | 5.600 ile 3.000 | 6'dan | 45 / 28 / 26 |
+| 1 Güneydoğu | 3.500 | 3.600 ile 3.400 | kendi, batısı 2'den | 46 / 6 / 48 |
+| 7 Dağların güneyi | 2.700 | 4.100 ile 200 | 6'dan | 43 / 17 / 40 |
+| 9 Uzak kuzey | 2.100 | 4.100 ile yarıya varmıyor | 6'dan | 5 / 3 / 92 |
+| 4 Büyük ada | 2.000 | 3.200 ile yarıya varmıyor | 6 ve 2'den, denizle | 44 / 9 / 47 |
+| 5 Batı cebi | 1.100 | 2.800 ile yarıya varmıyor | 6'dan, denizle | 13 / 5 / 82 |
 
-Tarım yapılan kara: 7.000 yıl önce %14, 5.000'de %30, 3.000'de %46, 2.000'de %52.
+Karada tarla / sürü: 7.000 yıl önce %11 / 1, 5.000'de 24 / 2, 3.000'de 37 / 6, 2.000'de 40 / 8.
 
-- **Güney kapısı geçiliyor.** Çeltik 1'in batısına yaklaşık 4.000 yıl önce, sorgumdan önce varıyor ve ekin yerinin %29'unu alıyor. Tekne 30 km olsa da sonuç aynı. Sorgum 1.700 yıl erken evcilleşirse çeltiğin payı %5'e iniyor.
-- **4 ve 5 tekneye bağlı.** Tekne 60 km'den az geçebiliyorsa bugüne kadar yarıya varmıyor.
-- **3'ün 2'deki payı üst sınır.** Mısır 2'nin batısına 6.700 yıl önce giriyor, ama 2 yabani çeltiği 8.300'den beri ekiyor. Model bu ilk ekicileri çiftçi saymıyor.
+- **9 avcı toplayıcı kalıyor.** Tundra ve tayga; ren gibi sürülecek hayvanı da yok (`tarim-02`).
+- **Güney kapısı geçiliyor.** Çeltik 1'in batısına yaklaşık 3.900 yıl önce, sorgumdan önce varıyor; elverişli yerin %24'ü.
+- **4 ve 5 tekneye bağlı.**
+- **3'ün 2'deki payı üst sınır.** Mısır 2'nin batısına 6.700 yıl önce giriyor, ama 2 yabani çeltiği 8.300'den beri ekiyor; model bu ilk ekicileri çiftçi saymıyor.
+- **Buğday yurdunun %43'ü sürü kuşağında.** İlk tarlalar yurdun ormana yakın, yağışlı kenarında; iç bozkırda Spirocerus sürüsü.
+- **Eksik:** nehir boyu ve vaha tarımı ayrı hesaplanmadı (sulama adımında). Savan sürüleri hayvan hastalıklarına göre sınanmadı.
 
 ## Kim yer değiştirdi, kim karıştı
 
-Çiftçi takımını getirenlerin soyunun payı, %. 6, 3 ve 1'de bunun çoğu kendi soyu.
+Tarla ya da sürüyü getirenlerin soyunun payı, %. 6, 3 ve 1'de bunun çoğu kendi soyu.
 
 | Karışma | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Az | 92 | 89 | 99 | 81 | 93 | 97 | 45 | 71 | 72 | 92 |
-| **Orta (öneri)** | 79 | 72 | 96 | 58 | 80 | 90 | 9 | 35 | 34 | 77 |
-| Çok | 59 | 52 | 90 | 33 | 55 | 77 | 0 | 7 | 5 | 49 |
+| Az | 93 | 87 | 98 | 81 | 89 | 97 | 43 | 68 | 66 | 93 |
+| **Orta (öneri)** | 81 | 70 | 94 | 57 | 69 | 91 | 8 | 32 | 25 | 78 |
+| Çok | 62 | 51 | 87 | 31 | 38 | 77 | 0 | 6 | 2 | 50 |
 
 Karışma hızı hesaplanamıyor. Yeryüzü'nde iki uç da var: Britanya'nın ilk çiftçileri çoğunlukla Ege kökenli ve yerli payı küçük (Brace 2019); Aşağı Ren ve Maas'ta yerli payı yaklaşık yarı, 3.000 yıl sürüyor (Olalde 2025, ön baskı). Kıtanın başka yerlerinde yerli payı zamanla artıyor (Lipson 2017). Orta değer bu yüzden seçildi; sayısı ölçülmedi.
 
-**Halkların görünüşüne etkisi:** orta ve çok karışmada 7, 8 ve 9 çoğunlukla kendi soyu kalıyor; az karışmada 8 ve 9 kalmıyor. **10 her denemede yarı ya da daha çok 6'nın soyu.** `insan-51`'deki görünüş tarımdan önceki hal; bugünkü 10, tarlalarda 6'ya yaklaşır, kuzey ormanında eski hali sürer. 5 de aynı, ama tarım oraya çok geç vardığı için değişim yeni.
+**Halkların görünüşüne etkisi:** orta ve çok karışmada 7, 8 ve 9 çoğunlukla kendi soyu kalıyor; az karışmada 8 ve 9 kalmıyor. **10 her denemede en az yarı yarıya 6'nın soyu.** `insan-51`'deki görünüş tarımdan önceki hal; bugünkü 10, tarlalarda 6'ya yaklaşır, kuzey ormanında eski hali sürer. 5 de aynı, ama tarım oraya çok geç vardığı için değişim yeni.
 
 Dosyalar: `tarim_ilkel.py`, `tarim_yayil.py`, `tarim_yayil_ciz.py` (`tools/atlas/`).
