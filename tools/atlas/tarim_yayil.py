@@ -1,4 +1,4 @@
-"""Tarımın yayılması: python3 tarim_yayil.py <tarim_ilkel çıktısı> <tarim_yabani çıktısı> <çıktı.npz>. Ayar: HIZ (km/yıl, 1), TEKNE (km, 60; 0 kapalı), ESIK (40), MU (.0005), SURU (km/yıl, 1), KENAR (km, 50), KAY (yıl, güneydoğunun başlangıcını öne alır), NEHIR (1), KUMDARI (yıl önce; 0 kapalı: 7'de beşinci merkez, tarim_kumdari.py çıktısı ve SOGUK=soğuk ekinlerin tarim_yabani çıktısı ister), H12 (on ikinci halkın merkezi: boylam,enlem), BALIK (insan_nehir_balik.py CIK çıktısı; yerli nüfusu onunla). Halklar 11 (tarim-01..06 on halkla koşuldu).
+"""Tarımın yayılması: python3 tarim_yayil.py <tarim_ilkel çıktısı> <tarim_yabani çıktısı> <çıktı.npz>. Ayar: HIZ (km/yıl, 1), TEKNE (km, 60; 0 kapalı), ESIK (40), MU (.0005), SURU (km/yıl, 1), KENAR (km, 50), KAY (yıl, güneydoğunun başlangıcını öne alır), NEHIR (1), KUMDARI (yıl önce; 0 kapalı: 7'de beşinci merkez, tarim_kumdari.py çıktısı ve SOGUK=soğuk ekinlerin tarim_yabani çıktısı ister), H12 (on ikinci halkın merkezi: boylam,enlem), ENGEL (1: dağ sırası ne halk sınırında ne cephede aşılır, engel.py; 0 eski kuş uçuşu), BALIK (insan_nehir_balik.py CIK çıktısı; yerli nüfusu onunla). Halklar 11 (tarim-01..06 on halkla koşuldu).
 Dört paketin cephesi 22 km ızgarada ayrı ayrı yürür. Geçim biçimini önce iklim ve bitki kuşağı belirler, ekin puanı onun içinde ikinci ölçüttür (VARSAYIM):
   sürü: bozkır biyomu, kurak iklimli (Köppen BS) her açık yer ve yılda 150 mm üstü yağan yarı çöl; yalnız sürü hayvanı olan paketle (kuzeybatı, güneydoğu).
   tarla: orman, savan, açık orman, maki; bir de bozkırın KENAR km'ye kadar ormana komşu, kurak olmayan kenarı. Puan >= ESIK/2; taygada >= ESIK.
@@ -17,6 +17,10 @@ HM={1:(17,9),2:(-13,8),3:(-31,7),4:(-10,31),5:(-40.5,30),6:(-37,39),7:(20,35),8:
 if 'H12' in os.environ:HM[12]=tuple(float(x) for x in os.environ['H12'].split(','))
 r=np.radians
 halk=np.stack([np.sin(r(LA))*np.sin(r(y))+np.cos(r(LA))*np.cos(r(y))*np.cos(r(LO-x)) for x,y in HM.values()]).argmax(0)+1
+ENG=E('ENGEL',0)
+if ENG:
+    import engel;assert engel.z.shape==K.shape and abs(engel.la-la).max()<.1;halk=engel.bolusum(HM,K,la,lo).argmin(0)+1
+    halk[(halk==12)&(LO>33)&(LA<np.interp(LO,[33,36,39.4,44],[39.8,41.4,42,42]))]=7 # tasarım: 7 ile 12'nin sınırı sıranın kendisi, uçtaki geçitten denize kadar
 yi=np.abs(Y['lat'][:,None]-la).argmin(0);yj=np.abs(Y['lon'][:,None]-lo).argmin(0)
 D=np.load('veri-donem/insan/d17-dunya.npz');di=np.abs(D['lat'][:,None]-la).argmin(0);dj=np.abs(D['lon'][:,None]-lo).argmin(0);V=(np.load(os.environ['BALIK'])['bin_birey'] if 'BALIK' in os.environ else D['bin_birey']).astype(float);V/=(np.cos(r(D['lat']))[:,None]*(.0989737*111.195)**2/1e5)
 yog=nd.uniform_filter(V,3)[np.ix_(di,dj)]*K;yog[yog<.01]=0 # kisi/100km2
@@ -55,7 +59,7 @@ def cephe(p,t0,src,oteki):
         bit[i,j]=True
         for a,c,_ in komsu:
             x,y=i+a,j+c
-            if not(0<=x<H and 0<=y<W) or bit[x,y] or not(K[x,y] or den[x,y]):continue
+            if not(0<=x<H and 0<=y<W) or bit[x,y] or not(K[x,y] or den[x,y]) or (ENG and not engel.G[a,c][i,j]):continue
             d=np.hypot(a,c*cs[i])*KM;q=s[x,y]
             d/=NEH if neh[i,j] and neh[x,y] else 1;iy=den[x,y] or sr[x,y] or (tr[x,y] and q>=ESK);v=u+d/(SURU if sr[x,y] else HIZ*(1 if iy else .5 if tr[x,y] else .2))
             if K[x,y] and not iy:v=min(v,max(u,oteki[x,y])+d/HIZ)
@@ -66,6 +70,8 @@ YU={h:es for _,h,_,es in ast.literal_eval(re.search(r'^YURT=(\[.*?\])$',open(os.
 src={p:K&(halk==h)&(sum(Y[e][np.ix_(yi,yj)].astype(int) for e in YU[h].split())>=2)&(S[p]>=ESK) for p,h,_,_ in PK if p!='KD'}
 if KD: # kum darısı: yabani bittiği, puanı ESIK üstü, yerlisi dünya ortalamasından (7,4) sık yer; yurt 7 ve doğusu
     YK=np.load(os.environ['SOGUK']);src['KD']=K&np.isin(halk,(7,12))&YK['kumdari'][np.ix_(yi,yj)].astype(bool)&(S['KD']>=ESK)&(yog>=7.4)
+    for k in(7,12):print('kum darısı kaynağı halk',k,int((src['KD']&(halk==k)).sum()),'hücre')
+    if ENG:src['KD']&=halk==7 # tek merkez: sıranın güneyi
 if __name__=='__main__':
     TT={p:np.full((H,W),np.inf) for p,*_ in PK};FF={}
     for tur in range(3):

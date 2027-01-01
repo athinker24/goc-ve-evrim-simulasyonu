@@ -50,5 +50,5 @@ if __name__=='__main__':
     L,m=nd.label(nd.binary_dilation(va>0,iterations=2))
     for i in np.argsort(-nd.sum(U,L,range(1,m+1)))[:9]+1:
         g=(L==i)&(va>0);w=U[g];a,b=np.nonzero(g);print('  vadi %.0f km2, %.0f bin kişi, merkez %.1f D %.1f K, halk %d, en erken %d, debi %d, puan %d'%(va[g].sum(),w.sum()/1e3,(lo[b]*w).sum()/w.sum(),(la[a]*w).sum()/w.sum(),np.bincount(halk[g]).argmax(),sut[g].max(),qm[g].max(),np.median(sp[g])))
-    print('saban varış (tarla alanının yarısı, yıl önce):',{x:int(np.median(sab[(halk==x)&(tar>=0)&(bm!=1)])) for x in range(1,halk.max()+1)})
+    print('saban varış (tarla alanının yarısı, yıl önce):',{x:int(np.median(sab[q])) for x in range(1,halk.max()+1) for q in [(halk==x)&(tar>=0)&(bm!=1)] if q.any()})
     np.savez_compressed(sys.argv[2],**{f'n{y}':v.astype(np.float32) for y,v in son.items()},sab=sab,va=va,sut=sut,setli=setli,U=U,tar=tar,sur=sur,K=K,la=la,lo=lo,A=A,halk=halk)

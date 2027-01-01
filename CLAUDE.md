@@ -22,7 +22,7 @@ harita, faz takvimi, komşuluklar ve `resources/` eski ve farazidir; atlas işin
 - **Halklar:** `insan-51-halklar.md` (on bir halk, kararlar; 11'inci de atlasta yayında; doğuda 12'nci öneri, onaylanmadı), çizimler `insan-gorsel-03-halk-cizim.md`. Adlar geçici.
 - **Tarım (büyük ölçekli tarıma kadar bitti):** `tarim-01..07`. Son buzul 10 bin yıl önce biter; hedef 3.000 ile 2.000 yıl önce büyük ölçekli tarım; atlasın bugünü 17-18. yüzyıl düzeyi.
   Her belgenin durum satırı onayı gösterir. Atlastaki insan haritası ve halklar tarımdan önceki haldir, simülasyon bitene kadar dokunulmaz.
-- **Son 2.000 yıl (sürüyor):** `son2000-01-baslangic.md`, öneri. Bütün dünya taranır, atlanan yer bırakılmaz (sahibinin isteği).
+- **Son 2.000 yıl (sürüyor):** `son2000-01-baslangic.md`, öneri. Bütün dünya taranır, atlanan yer bırakılmaz (sahibinin isteği). 3.000 m üstü sıra halk sınırı ve engeldir (`engel.py`), kuş uçuşu uzaklık kullanılmaz.
 - **Tarih kayması:** buradaki belgelerde "bugün" dönem 12'nin sonudur; atlasta 1,65 milyon yıl önce.
 - Atlasın iklimi, bitkisi ya da arazisi değişirse yerler burada yeniden hesaplanır, atlasa oradaki `tur_al.py`, `deniz_al.py`, `gol_al.py` ve
   `insan.py --kaynak` ile alınır. Hepsi atlasta yayında.

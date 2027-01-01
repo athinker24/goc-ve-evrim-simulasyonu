@@ -26,34 +26,42 @@ Kum darısı benzetmeyle 6.000 yıl önce evcilleşir (Xinglonggou yaklaşık 7.
 
 Puan atlasın ekin modelinden, sıcaklık ve pH FAO EcoCrop 8280'den, su katsayıları inci darısından (VARSAYIM). Merkez: 7 ve doğusunda yabani kum darısı biten, puanı 40 üstü, yoğunluğu ortalamanın (7,4) üstünde yer.
 
-**On ikinci halk adayı.** Merkez 34,5° D 39,5° K; 2,66 milyon km², nehir balığıyla 179 bin kişi (10'da 174, 11'de 106). 7 488'den 326'ya, 9 90'dan 74'e iner. Merkez nüfusun ağırlık noktası, yüksek dağ sırasının üstüne düşüyor. Doğunun nüfusunun yaklaşık yarısı sıranın güneyindeki ılık ormanlı kıyıda; numara oraya konabilir.
+**On ikinci halk adayı, düzeltilmiş.** İlk öneri (merkez 34,5° D 39,5° K) yanlıştı: sahibi ortasından geçilemez bir dağ sırası geçtiğini gördü. Ölçüm: 14° ile 38° D arasında sıranın en alçak geçidi yaklaşık 3.300 m; geçit yalnız uçlarda, batıda 9,8° D 39,4° K (1.950 m) ve doğuda 39,4° D 42° K (1.300 m). Güney kıyısından kuzey bozkıra kuş uçuşu 1.000 km, dolaşınca yaklaşık 2.700 km (yükseklikle ağırlıklı).
+
+Yeni öneri: **12 yalnız sıranın kuzeyi**, merkez 30° D 45° K, 3,0 milyon km², nehir balığıyla 106 bin kişi (11'de 105). Güney kıyısı kesintisiz şerit olarak 7'de kalır (7 412 bin). Doğu ucundaki geçidin güneyi de 7'nin (tasarım kararı).
+
+## Dağ engeli (`engel.py`)
+
+Halk sınırı kuş uçuşu uzaklıkla çiziliyordu, tarımın cephesi de dağı aşıyordu. Artık 3.000 m üstü geçilmez (VARSAYIM) ve uzaklık dağı dolaşarak ölçülür (1.000 m altı 1, 2.000 m'de 2, 3.000 m'de 5, deniz 3; VARSAYIM). 11 halkla dünya nüfusunun %7'si halk değiştiriyor; en büyüğü 7'den 8'e 66 bin, 9'dan 8'e 19 bin. Atlastaki halk haritası eski sınırla duruyor, 7. adımda yenilenecek.
 
 ## Sonuç
 
-Bin kişi, 2.000 yıl önce. "Önce" 11 halkla, kum darısı yok.
+Kum darısı tek yerde, sıranın güneyinde başlıyor. Bin kişi, 2.000 yıl önce; ikisi de dağ engelli.
 
 | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Dünya |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Önce | 1.826 | 6.950 | 5.534 | 653 | 21 | 2.306 | 1.496 | 1.917 | 163 | 7.101 | 3.535 | | 31,5 milyon |
-| Şimdi | 1.832 | 6.966 | 5.560 | 656 | 21 | 2.306 | 1.694 | 1.933 | 141 | 7.101 | 3.535 | 1.004 | 32,7 milyon |
+| 11 halk, kum darısı yok | 1.812 | 6.848 | 5.782 | 434 | 22 | 2.311 | 779 | 2.315 | 62 | 7.165 | 3.568 | | 31,1 milyon |
+| 12 halk, kum darısı var | 1.818 | 6.864 | 5.807 | 434 | 22 | 2.311 | 1.417 | 1.891 | 46 | 7.166 | 3.568 | 1.157 | 32,5 milyon |
 
-- **7:** tarım 2.700 yerine 5.900, doğuda 1.500 yerine 5.800 yıl önce (elverişli yerin yarısı). 4.000 yıl önce 7 ile 12 birlikte 2,3 milyon; önce yarım milyondu.
-- **Kasaba adayları:** 7'nin nehri (17,9° D 33,6° K) 5.750 yıl önce, 6'nınkinden (5.800) hemen sonra. 2.000 yıl önce çevresi 122 bin kişiyle dünyada ikinci.
-- Büyük ölçekli tarıma geçiş: 11 3.150, 8 2.300, 7 2.200, 12 1.700. Öbürleri en çok 50 yıl değişiyor.
+- **7:** tarım 2.300 yerine 5.900 yıl önce. **12:** 3.800 yıl önce (elverişli yerin yarısı), %88'i kum darısıyla, sırayı uçlardan dolaşarak; kuzeye ilk varış yaklaşık 4.500.
+- 12'de getirenlerin soy payı %23: halk büyük ölçüde kendi yerlisi. Elverişli yer tarla ile sürü arasında yarı yarıya.
+- **Kasaba adayları:** 7'nin nehri (17,9° D 33,6° K) 5.750 yıl önce, 6'nınkinden (5.800) hemen sonra. 12'de eski koşudaki erken kasabalar (4.800 ve 4.300) dağın iki yanında birden başlatma hatasındandı.
+- Büyük ölçekli tarıma geçiş: 2 4.400, 3 4.200, 4 3.750, 1 ve 6 3.450, 10 3.400, 11 3.150, 8 2.300, 7 2.100, 12 1.950. 5 ve 9 geçmiyor.
 - Açılan orman 2.000 yıl önce %5,5, değişmedi.
 
 ## Küçük düzeltmeler
 
-- **4'ün nüfusu.** 2.000 yıl önceki 656 binin yalnız 41 bini adada; kalanı karşı anakara kıyısında. Kıyı en yakın anakara halkına, çoğu 2'ye sayılmalı. (`tarim-06` adaya 70 bin demişti, küçük adaları da sayıyordu.)
+- **4'ün nüfusu.** Dağ engelinden önceki 653 binin yalnız 41 bini adadaydı; kalanı karşı anakara kıyısında (şimdi toplam 434 bin). Kıyı en yakın anakara halkına, çoğu 2'ye sayılmalı. (`tarim-06` adaya 70 bin demişti, küçük adaları da sayıyordu.)
 - **2'nin doğusu** (0° D 11° K, güney kapısı) ve **kuzeydoğusu** (6° B 18° K) merkezden uzak ve 2.000 yıl önce kalabalık, ama tarımdan önce seyrek: ayrı halk değil, 2'nin sonradan doldurduğu yer.
 - Atlasın inci darısı güneyde 850 bin km² zayıf yeri açabilir; nüfus hesabında yok.
 
 ## Ne kadar sağlam
 
-- 7'de merkez 5.000 ile 7.000 arasında nereye konursa konsun 2.000 yıl önceki sonuç aynı (dünya 32,7 ile 32,8 milyon). Erken kasabaların sırası tarihe duyarlı: 7.000'de 7 birinci, 5.000'de dördüncü.
+- Dağ sınırı 2.500 ya da 3.500 m alınırsa 12'ye varış en çok 200 yıl oynuyor.
+- Dağ engelinden önceki koşuda: 7'de merkez 5.000 ile 7.000 arasında nereye konursa konsun 2.000 yıl önceki sonuç aynı (dünya 32,7 ile 32,8 milyon). Erken kasabaların sırası tarihe duyarlı: 7.000'de 7 birinci, 5.000'de dördüncü.
 - Serine dayanıklı kum darısı (alt sınır 10 °C) sonucu %1'den az değiştiriyor.
 - Kum darısının yeri GBIF kayıtlarından; bitki Yeryüzü'nde yaygın yabani ot olduğu için yabani yer geniş çıkmış olabilir.
 - Deniz kıyısının balığı eklenirse tarımdan önceki dünya 2,0 yerine 2,1 milyon; 2.000 yıl öncesi değişmiyor.
-- **Açık kalan büyük sorun:** model hiçbir yeni teknik eklenmezse bugüne 46,5 milyon kişiyle varıyor. Hedef kabaca 150 milyon. Aradaki fark son 2.000 yılın tekniklerinden gelmeli (6. adım).
+- **Açık kalan büyük sorun:** model hiçbir yeni teknik eklenmezse bugüne 46,4 milyon kişiyle varıyor. Hedef kabaca 150 milyon. Aradaki fark son 2.000 yılın tekniklerinden gelmeli (6. adım).
 
-Betikler: `dunya_denetim.py`, `tarim_kumdari.py`, `tarim_baslangic_ciz.py`; `tarim_yayil.py`ye `KUMDARI`, `H12`, `BALIK` ayarları eklendi, ayarsız sonuç eskisiyle aynı. (`tools/atlas/`)
+Betikler: `dunya_denetim.py`, `tarim_kumdari.py`, `tarim_baslangic_ciz.py`, `engel.py`, `dag_sinir_ciz.py`; `tarim_yayil.py`ye `KUMDARI`, `H12`, `BALIK`, `ENGEL` ayarları eklendi, ayarsız sonuç eskisiyle aynı. (`tools/atlas/`)
