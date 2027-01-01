@@ -49,9 +49,36 @@ Kum darısı tek yerde, sıranın güneyinde başlıyor. Bin kişi, 2.000 yıl �
 - Büyük ölçekli tarıma geçiş: 2 4.400, 3 4.200, 4 3.750, 1 ve 6 3.450, 10 3.400, 11 3.150, 8 2.300, 7 2.100, 12 1.950. 5 ve 9 geçmiyor.
 - Açılan orman 2.000 yıl önce %5,5, değişmedi.
 
+## Güncel halk sınırı (1 Ocak 2027, ikinci koşu)
+
+Yukarıdaki tablodan sonra iki hata düzeltildi (`KARA=1`): kendi halkı olan kara parçası artık denizin öte yanındaki halka yazılmaz; dağların içinde kapalı kalan 1.918 hücre (8 bin kişi) hiçbir merkeze ulaşamadığı için 1'e yazılıyordu, şimdi en yakın halkın. Dünya toplamı ve tarımın takvimi birebir aynı, yalnız kimin nerede sayıldığı değişti.
+
+| Halk | bin km² | Tarımdan önce, bin | 2.000 yıl önce, bin | Kış °C | Yaz °C | Yağış mm |
+|---|---|---|---|---|---|---|
+| 1 | 2.875 | 165 | 1.810 | 19 | 23 | 1.300 |
+| 2 | 4.039 | 349 | 7.244 | 17 | 23 | 1.360 |
+| 3 | 3.590 | 254 | 5.819 | 19 | 23 | 1.730 |
+| 4 | 949 | 41 | 43 | 13 | 22 | 810 |
+| 5 | 1.899 | 15 | 22 | 9 | 17 | 360 |
+| 6 | 1.915 | 151 | 2.311 | 4 | 17 | 840 |
+| 7 | 4.569 | 415 | 1.420 | 5 | 21 | 1.550 |
+| 8 | 2.543 | 162 | 1.892 | -2 | 16 | 840 |
+| 9 | 2.259 | 47 | 47 | -15 | 6 | 280 |
+| 10 | 3.309 | 180 | 7.166 | -5 | 17 | 770 |
+| 11 | 1.844 | 106 | 3.568 | -5 | 16 | 1.500 |
+| 12 | 3.249 | 109 | 1.160 | -11 | 17 | 460 |
+
+İklim tarımdan önceki nüfusla ağırlıklı, en soğuk ve en sıcak üç ayın ortalaması (`halk_kunye.py`). Görünüşler onaylı, değişmedi. 4 büyük ölçeğe 3.750 değil 1.400 yıl önce geçiyor; eski tarih karşı kıyınındı. 1: 3.500.
+
+**Tarım merkezleri onaylı yerinde.** Yeni sınırla 2'ye geçen kuzey kıyısındaki yabani çeltik de merkez sayılınca çeltik orada aynı anda başlıyor ve adaya 1.650 yıl erken geçiyordu; bu yüzden merkezler eski yurt sınırıyla tutuldu.
+
+**Açık soru.** Aynı anda başlayan merkezler tek bitişik alan değil: çeltik 2'de iki ayrı öbek (doğu 4,8° B 12,4° K; batı 19,7° B 6,2° K). Yalnız en büyük öbek bırakılırsa (`BOS`), 3'ün 2.000 yıl önceki nüfusu 5,8 yerine 3,8 ile 4,4 milyon; 3'te büyük ölçek 4.200 yerine 3.300. Toplam ve öbür halklar az oynuyor.
+
+**8 ile 11.** Aralarındaki sıra 50,5° K'nin kuzeyinde 3.000 m'de delikli; batı yamacında 8'e kalan 127 bin km²'de 2.000 yıl önce 54 bin kişi var.
+
 ## Küçük düzeltmeler
 
-- **4'ün nüfusu.** Dağ engelinden önceki 653 binin yalnız 41 bini adadaydı; kalanı karşı anakara kıyısında (şimdi toplam 434 bin). Kıyı en yakın anakara halkına, çoğu 2'ye sayılmalı. (`tarim-06` adaya 70 bin demişti, küçük adaları da sayıyordu.)
+- **4'ün nüfusu.** Dağ engelinden önceki 653 binin yalnız 41 bini adadaydı; kalanı karşı anakara kıyısında (o koşuda toplam 434 bin). Düzeltildi: kıyının çoğu 2'ye geçti, yukarıdaki tablo. (`tarim-06` adaya 70 bin demişti, küçük adaları da sayıyordu.)
 - **2'nin doğusu** (0° D 11° K, güney kapısı) ve **kuzeydoğusu** (6° B 18° K) merkezden uzak ve 2.000 yıl önce kalabalık, ama tarımdan önce seyrek: ayrı halk değil, 2'nin sonradan doldurduğu yer.
 - Atlasın inci darısı güneyde 850 bin km² zayıf yeri açabilir; nüfus hesabında yok.
 

@@ -103,7 +103,7 @@ Saç, göz, yüz ve kıl tasarımdır (VARSAYIM); sahibi öneriyi olduğu gibi k
 
 **Varlığı onaylandı (1 Ocak 2027); görünüşte sahibi saç için A'yı seçti, gerisine itirazı olmadı; çizimi alındı.** Merkez 30° D 45° K; yurdu doğudaki büyük sıranın kuzeyi (`son2000-01-baslangic.md`). Atlasta yok.
 
-- **Hesaptan:** tarımdan önce 106 bin kişi, 3,0 milyon km². Morötesi, ekvatora göre %60 (8'de 62, 6'da 61, 9'da 35; yeni sınırla). Kış -12 °C, yaz 18, yağış 450 mm, ortalama yükseklik 1.000 m; nüfusun %50'si bozkırda, %19'u serin karışık ormanda, %20'si taygada. Komşuları 8 ve 9; 7 ile arasında sıra var.
+- **Hesaptan:** tarımdan önce 106 bin kişi, 3,0 milyon km² (güncel sınırla 109 bin, 3,2 milyon; on iki halkın güncel yurdu `son2000-01`de). Morötesi, ekvatora göre %60 (8'de 62, 6'da 61, 9'da 35; yeni sınırla). Kış -12 °C, yaz 18, yağış 450 mm, ortalama yükseklik 1.000 m; nüfusun %50'si bozkırda, %19'u serin karışık ormanda, %20'si taygada. Komşuları 8 ve 9; 7 ile arasında sıra var.
 - **Ten:** koyu buğday, 8 gibi.
 - **Beden:** 8 ile 9 arası: erkek 166 cm 70 kg, kadın 153 cm 60 kg; geniş gövde, kısa kol ve bacak.
 - **Burun:** dar.

@@ -1,4 +1,4 @@
-"""Tarımın yayılması: python3 tarim_yayil.py <tarim_ilkel çıktısı> <tarim_yabani çıktısı> <çıktı.npz>. Ayar: HIZ (km/yıl, 1), TEKNE (km, 60; 0 kapalı), ESIK (40), MU (.0005), SURU (km/yıl, 1), KENAR (km, 50), KAY (yıl, güneydoğunun başlangıcını öne alır), NEHIR (1), KUMDARI (yıl önce; 0 kapalı: 7'de beşinci merkez, tarim_kumdari.py çıktısı ve SOGUK=soğuk ekinlerin tarim_yabani çıktısı ister), H12 (on ikinci halkın merkezi: boylam,enlem), ENGEL (1: dağ sırası ne halk sınırında ne cephede aşılır, engel.py; 0 eski kuş uçuşu), BALIK (insan_nehir_balik.py CIK çıktısı; yerli nüfusu onunla). Halklar 11 (tarim-01..06 on halkla koşuldu).
+"""Tarımın yayılması: python3 tarim_yayil.py <tarim_ilkel çıktısı> <tarim_yabani çıktısı> <çıktı.npz>. Ayar: HIZ (km/yıl, 1), TEKNE (km, 60; 0 kapalı), ESIK (40), MU (.0005), SURU (km/yıl, 1), KENAR (km, 50), KAY (yıl, güneydoğunun başlangıcını öne alır), NEHIR (1), KUMDARI (yıl önce; 0 kapalı: 7'de beşinci merkez, tarim_kumdari.py çıktısı ve SOGUK=soğuk ekinlerin tarim_yabani çıktısı ister), H12 (on ikinci halkın merkezi: boylam,enlem), ENGEL (1: dağ sırası ne halk sınırında ne cephede aşılır, engel.py; 0 eski kuş uçuşu), KARA (1: halk sınırı denizi ancak halksız adaya aşar), BALIK (insan_nehir_balik.py CIK çıktısı; yerli nüfusu onunla). Halklar 11 (tarim-01..06 on halkla koşuldu).
 Dört paketin cephesi 22 km ızgarada ayrı ayrı yürür. Geçim biçimini önce iklim ve bitki kuşağı belirler, ekin puanı onun içinde ikinci ölçüttür (VARSAYIM):
   sürü: bozkır biyomu, kurak iklimli (Köppen BS) her açık yer ve yılda 150 mm üstü yağan yarı çöl; yalnız sürü hayvanı olan paketle (kuzeybatı, güneydoğu).
   tarla: orman, savan, açık orman, maki; bir de bozkırın KENAR km'ye kadar ormana komşu, kurak olmayan kenarı. Puan >= ESIK/2; taygada >= ESIK.
@@ -19,8 +19,16 @@ r=np.radians
 halk=np.stack([np.sin(r(LA))*np.sin(r(y))+np.cos(r(LA))*np.cos(r(y))*np.cos(r(LO-x)) for x,y in HM.values()]).argmax(0)+1
 ENG=E('ENGEL',0)
 if ENG:
-    import engel;assert engel.z.shape==K.shape and abs(engel.la-la).max()<.1;halk=engel.bolusum(HM,K,la,lo).argmin(0)+1
-    halk[(halk==12)&(LO>33)&(LA<np.interp(LO,[33,36,39.4,44],[39.8,41.4,42,42]))]=7 # tasarım: 7 ile 12'nin sınırı sıranın kendisi, uçtaki geçitten denize kadar
+    import engel;assert engel.z.shape==K.shape and abs(engel.la-la).max()<.1;UZ=engel.bolusum(HM,K,la,lo);kay_h=UZ.argmin(0)+1 # kay_h: onaylı merkezlerin yurt sınırı
+    if E('KARA',0): # KARA=1: kendi halkı olan kara parçası denizin öte yanındaki halka yazılmaz; halksız adalar en yakına
+        L_,_=nd.label(K,np.ones((3,3)));mk=[L_[K&(u==u[K].min())][0] for u in UZ];print('merkezlerin kara parçası',dict(zip(HM,map(int,mk))))
+        dolu=np.isin(L_,mk)
+        for n_,u in enumerate(UZ):u[dolu&(L_!=mk[n_])]=np.inf
+    halk=UZ.argmin(0)+1
+    if E('KARA',0): # dağların içinde kapalı kalan hücre en yakın ulaşılan hücrenin halkına
+        ul=K&np.isfinite(UZ.min(0));_e=nd.distance_transform_edt(~ul,return_distances=False,return_indices=True);halk=np.where(K&~ul,halk[tuple(_e)],halk);print('kapalı hücre',int((K&~ul).sum()))
+    for halk in(kay_h,halk):halk[(halk==12)&(LO>33)&(LA<np.interp(LO,[33,36,39.4,44],[39.8,41.4,42,42]))]=7 # tasarım: 7 ile 12'nin sınırı sıranın kendisi, uçtaki geçitten denize kadar
+if not ENG:kay_h=halk
 yi=np.abs(Y['lat'][:,None]-la).argmin(0);yj=np.abs(Y['lon'][:,None]-lo).argmin(0)
 D=np.load('veri-donem/insan/d17-dunya.npz');di=np.abs(D['lat'][:,None]-la).argmin(0);dj=np.abs(D['lon'][:,None]-lo).argmin(0);V=(np.load(os.environ['BALIK'])['bin_birey'] if 'BALIK' in os.environ else D['bin_birey']).astype(float);V/=(np.cos(r(D['lat']))[:,None]*(.0989737*111.195)**2/1e5)
 yog=nd.uniform_filter(V,3)[np.ix_(di,dj)]*K;yog[yog<.01]=0 # kisi/100km2
@@ -67,11 +75,16 @@ def cephe(p,t0,src,oteki):
                 t[x,y]=v;F[x,y]=F[i,j]*np.exp(-MU*np.hypot(a,c*cs[i])*KM*yog[x,y]/7.4*60/max(q,20)) if K[x,y] else F[i,j];heapq.heappush(h,(v,x,y))
     return t,F
 YU={h:es for _,h,_,es in ast.literal_eval(re.search(r'^YURT=(\[.*?\])$',open(os.path.dirname(os.path.abspath(__file__))+'/tarim_yabani_ciz.py').read(),re.M|re.S)[1])} # 3. adımın onaylı yurtları: en az iki ekin bir arada
-src={p:K&(halk==h)&(sum(Y[e][np.ix_(yi,yj)].astype(int) for e in YU[h].split())>=2)&(S[p]>=ESK) for p,h,_,_ in PK if p!='KD'}
+src={p:K&(kay_h==h)&(sum(Y[e][np.ix_(yi,yj)].astype(int) for e in YU[h].split())>=2)&(S[p]>=ESK) for p,h,_,_ in PK if p!='KD'}
 if KD: # kum darısı: yabani bittiği, puanı ESIK üstü, yerlisi dünya ortalamasından (7,4) sık yer; yurt 7 ve doğusu
-    YK=np.load(os.environ['SOGUK']);src['KD']=K&np.isin(halk,(7,12))&YK['kumdari'][np.ix_(yi,yj)].astype(bool)&(S['KD']>=ESK)&(yog>=7.4)
+    YK=np.load(os.environ['SOGUK']);src['KD']=K&np.isin(kay_h,(7,12))&YK['kumdari'][np.ix_(yi,yj)].astype(bool)&(S['KD']>=ESK)&(yog>=7.4)
     for k in(7,12):print('kum darısı kaynağı halk',k,int((src['KD']&(halk==k)).sum()),'hücre')
-    if ENG:src['KD']&=halk==7 # tek merkez: sıranın güneyi
+    if ENG:src['KD']&=kay_h==7 # tek merkez: sıranın güneyi
+if E('BOS',0): # sınama, varsayılan kapalı: tek merkez: her paketin en büyük öbeği; öbek içi boşluk en çok BOS km
+    BOS=E('BOS',0)
+    for p in src:
+        L_,m_=nd.label(nd.distance_transform_edt(~src[p])*KM<=BOS/2,np.ones((3,3)));say=np.bincount(L_[src[p]],minlength=m_+1);sira=np.argsort(-say)
+        print('merkez öbekleri',p,[(int(say[q]),'%.1f D %.1f K'%(LO[src[p]&(L_==q)].mean(),LA[src[p]&(L_==q)].mean())) for q in sira if say[q]]);src[p]&=L_==sira[0]
 if __name__=='__main__':
     TT={p:np.full((H,W),np.inf) for p,*_ in PK};FF={}
     for tur in range(3):
