@@ -230,7 +230,9 @@ FRAMING: the two people stand close together and fill almost the full height of 
 
 ## 12 · Doğu bozkırı
 
-`halk-cizim-12` · Yüksek, kuru bozkır, güneyinde geçilmez karlı sıra; kış -12, yaz 18 °C, 450 mm. Çizim bekleniyor.
+`halk-cizim-12` · Yüksek, kuru bozkır, güneyinde geçilmez karlı sıra; kış -12, yaz 18 °C, 450 mm. Geldi (1 Ocak 2027). Kalan kusur: erkeğin saçı istenen kızıldan çok kahve, vücut kılı tariften biraz fazla.
+
+![Doğu bozkırı](gorseller/halk-cizim-12.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
