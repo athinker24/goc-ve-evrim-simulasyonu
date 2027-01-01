@@ -1,6 +1,6 @@
 # Son 2.000 yıl 1: başlangıç hali, bütün dünya
 
-**Durum: öneri, onay bekliyor.** Sahibi: "sonraki adımları teker teker en baştan uygula dünya genelinde" (1 Ocak 2027). Adımlar: 1 başlangıç (bu belge), 2 yollar ve kasabalar, 3 maden ve zanaat, 4 devletler, 5 denizcilik ve temas, 6 nüfus ve orman, 7 17-18. yüzyıl düzeyi. Adım listesi de öneri.
+**Durum: onaylandı (1 Ocak 2027): 12 sıranın kuzeyinde, kum darısı 7'de beşinci merkez.** Sahibi: "sonraki adımları teker teker en baştan uygula dünya genelinde" (1 Ocak 2027). Adımlar: 1 başlangıç (bu belge), 2 yollar ve kasabalar, 3 maden ve zanaat, 4 devletler, 5 denizcilik ve temas, 6 nüfus ve orman, 7 17-18. yüzyıl düzeyi. Adım listesi öneri.
 
 ## Ne yapıldı
 
@@ -26,9 +26,9 @@ Kum darısı benzetmeyle 6.000 yıl önce evcilleşir (Xinglonggou yaklaşık 7.
 
 Puan atlasın ekin modelinden, sıcaklık ve pH FAO EcoCrop 8280'den, su katsayıları inci darısından (VARSAYIM). Merkez: 7 ve doğusunda yabani kum darısı biten, puanı 40 üstü, yoğunluğu ortalamanın (7,4) üstünde yer.
 
-**On ikinci halk adayı, düzeltilmiş.** İlk öneri (merkez 34,5° D 39,5° K) yanlıştı: sahibi ortasından geçilemez bir dağ sırası geçtiğini gördü. Ölçüm: 14° ile 38° D arasında sıranın en alçak geçidi yaklaşık 3.300 m; geçit yalnız uçlarda, batıda 9,8° D 39,4° K (1.950 m) ve doğuda 39,4° D 42° K (1.300 m). Güney kıyısından kuzey bozkıra kuş uçuşu 1.000 km, dolaşınca yaklaşık 2.700 km (yükseklikle ağırlıklı).
+**On ikinci halk, düzeltilmiş.** İlk öneri (merkez 34,5° D 39,5° K) yanlıştı: sahibi ortasından geçilemez bir dağ sırası geçtiğini gördü. Ölçüm: 14° ile 38° D arasında sıranın en alçak geçidi yaklaşık 3.300 m; geçit yalnız uçlarda, batıda 9,8° D 39,4° K (1.950 m) ve doğuda 39,4° D 42° K (1.300 m). Güney kıyısından kuzey bozkıra kuş uçuşu 1.000 km, dolaşınca yaklaşık 2.700 km (yükseklikle ağırlıklı).
 
-Yeni öneri: **12 yalnız sıranın kuzeyi**, merkez 30° D 45° K, 3,0 milyon km², nehir balığıyla 106 bin kişi (11'de 105). Güney kıyısı kesintisiz şerit olarak 7'de kalır (7 412 bin). Doğu ucundaki geçidin güneyi de 7'nin (tasarım kararı).
+Onaylanan: **12 yalnız sıranın kuzeyi**, merkez 30° D 45° K, 3,0 milyon km², nehir balığıyla 106 bin kişi (11'de 105). Güney kıyısı kesintisiz şerit olarak 7'de kalır (7 412 bin). Doğu ucundaki geçidin güneyi de 7'nin (tasarım kararı).
 
 ## Dağ engeli (`engel.py`)
 
