@@ -205,3 +205,23 @@ BACKGROUND, REQUIRED, NOT BLANK PAPER: a small grassy clearing in a flat, cool m
 
 FRAMING: the two people stand close together and fill almost the full height of the sheet. Both whole bodies visible from hair to toes. Soft natural daylight. NOT a cartoon, NOT a caricature, NOT a comic, NOT anime, NOT a storybook illustration, NOT a 3D render, NOT a photograph. No text, no border.
 ```
+
+## 11 · Nehir ağzı
+
+`halk-cizim-11` · bekleniyor. Yağmurlu serin orman, dünyanın en gür nehrinin ağzı; en soğuk ay 1, en sıcak ay 14 °C, 2.000 mm.
+
+```text
+VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
+
+PAINTING STYLE: lifelike academic portrait painting. True human proportions, normal-sized eyes, real skin tones built from many thin transparent layers, soft natural shadows, individual strands of hair, real creases in the hide. Forms are modelled by light and shadow, NOT by outlines: no dark contour lines, no flat areas of colour, no simplified or enlarged features.
+
+BODIES, IMPORTANT: BROAD, STURDY PEOPLE. Wide deep chest, wide waist and hips, RATHER SHORT forearms and lower legs, strong calves. Healthy, not fat, not gym-built. The man is 167 cm, 70 kg; the woman is 154 cm, 60 kg. SHE IS CLEARLY SHORTER, the top of her head level with his mouth. Plain neutral standing posture, facing the viewer, arms loose at their sides, calm expressions, mouths closed.
+
+SKIN: LIGHT WHEAT, a light warm tan, clearly darker than fair skin, the same tone on the woman and the man. HAIR: THICK, WAVY, BLACK, not brown; hers falls below the shoulders, his to the jaw. FACES: MEDIUM LENGTH with VISIBLE CHEEKBONES and a WIDE, STRONG JAW. EYES: hers HAZEL, green-brown; his BROWN. NOSES: medium-narrow but clearly different: hers straight with a soft rounded tip, his longer with a slight hump. He has a SHORT, MEDIUM-DENSITY black beard and a MODERATE amount of dark chest, arm and leg hair. Ordinary, individual, slightly asymmetrical faces of two unrelated people, not models, not the likeness of any real person.
+
+CLOTHING: simple wraps of soft, undyed light-tan hide with worn edges, tied with plain hide cord. The woman wears a WIDE CHEST WRAP that fully covers the breasts, wound flat around the ribs, and a HIP WRAP from the waist to mid-thigh. The man wears the SAME HIP WRAP, chest bare. Opaque, practical everyday clothing. Barefoot. No jewellery, no body paint, no tattoos, no fur, no weapons, no tools.
+
+BACKGROUND, REQUIRED, NOT BLANK PAPER: the low bank of a VERY WIDE, slow grey-green river near its mouth, in a cool, rainy forest: tall mossy conifers and broadleaf trees close on one side, reeds, ferns and wet dark soil at their feet, the broad water and a far, misty forested shore behind, soft overcast sky. Painted softer and paler than the people, plants and ground around their feet, filling the sheet up to slightly ragged watercolour edges. No path, no buildings, no other people, no animals.
+
+FRAMING: the two people stand close together and fill almost the full height of the sheet. Both whole bodies visible from hair to toes. Soft natural daylight. NOT a cartoon, NOT a caricature, NOT a comic, NOT anime, NOT a storybook illustration, NOT a 3D render, NOT a photograph. No text, no border.
+```
