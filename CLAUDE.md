@@ -19,13 +19,13 @@ harita, faz takvimi, komşuluklar ve `resources/` eski ve farazidir; atlas işin
   (118 kara, 23 deniz, 6 göl). Hesap `tools/atlas/`, resimler `gorseller/`.
 - **İnsan:** `insan-01..51`. 17 dönem; ata 5,65 milyon yıl önce, bugün insanın çağı. Tek insan türü. Hiçbir hayvan insan yüzünden sönmedi (sahibinin
   varsayımı), av kaybı hesapları (`insan-47`, `48`, `50`) atlasta kullanılmıyor. Yaşanır yer: `insan-49`.
-- **Halklar:** `insan-51-halklar.md` (on iki halk, kararlar; 11'i atlasta yayında, 12'nci çizimiyle hazır, 7. adımda eklenecek), çizimler `insan-gorsel-03-halk-cizim.md`. Adlar geçici.
+- **Halklar:** `insan-51-halklar.md` (on iki halk, kararlar; 11'i atlasta yayında, 12'nci atlasın `ilk-tarim` dalında, yayın onayı bekliyor), çizimler `insan-gorsel-03-halk-cizim.md`. Adlar geçici.
 - **Tarım (büyük ölçekli tarıma kadar bitti):** `tarim-01..07`. Son buzul 10 bin yıl önce biter; hedef 3.000 ile 2.000 yıl önce büyük ölçekli tarım; atlasın bugünü 17-18. yüzyıl düzeyi.
-  Her belgenin durum satırı onayı gösterir. Atlastaki insan haritası ve halklar tarımdan önceki haldir, simülasyon bitene kadar dokunulmaz.
+  Her belgenin durum satırı onayı gösterir. Atlasa 2.000 yıl öncesine kadarki hali verildi (sahibinin isteği, 1 Ocak 2027; `tools/atlas/atlas_ilk_tarim.py` → `veri-donem/insan/ilk-tarim.*`, atlasta `uretim/insan/ilk_tarim.py --kaynak`): halk yurtları, ilk tarım, yayılma, orman kaybı. Kasaba ve yollar verilmedi.
 - **Son 2.000 yıl (sürüyor):** `son2000-01-baslangic.md` onaylı, `son2000-02-kasabalar-ve-yollar.md` öneri. Bütün dünya taranır, atlanan yer bırakılmaz (sahibinin isteği). 3.000 m üstü sıra halk sınırı ve engeldir (`engel.py`), kuş uçuşu uzaklık kullanılmaz.
 - **Tarih kayması:** buradaki belgelerde "bugün" dönem 12'nin sonudur; atlasta 1,65 milyon yıl önce.
-- Atlasın iklimi, bitkisi ya da arazisi değişirse yerler burada yeniden hesaplanır, atlasa oradaki `tur_al.py`, `deniz_al.py`, `gol_al.py` ve
-  `insan.py --kaynak` ile alınır. Hepsi atlasta yayında.
+- Atlasın iklimi, bitkisi ya da arazisi değişirse yerler burada yeniden hesaplanır, atlasa oradaki `tur_al.py`, `deniz_al.py`, `gol_al.py`,
+  `insan.py --kaynak` ve `ilk_tarim.py --kaynak` ile alınır. İlk tarım dışında hepsi atlasta yayında.
 
 ---
 
