@@ -2,7 +2,7 @@
 import json,urllib.request,sys,time
 from concurrent.futures import ThreadPoolExecutor as P
 # ekin: [(GBIF anahtari, lat0,lat1,lon0,lon1)] yabani atanin dogal alani (kutu)
-B=dict(nad=(28,42,32,50),afr=(-36,20,-18,52),med=(28,46,-10,48))
+B=dict(nad=(28,42,32,50),afr=(-36,20,-18,52),med=(28,46,-10,48),dka=(25,50,-105,-68),das=(30,54,100,146))
 TUR={
 'bugday':[(7387585,)+B['nad'],(4932502,)+B['nad'],(4154355,)+B['nad']],
 'arpa':[(2706075,28,42,32,62)],
@@ -25,7 +25,17 @@ TUR={
 'uzum':[(5832702,34,49,-10,55)],
 'hurma':[(6109699,12,33,34,62)],
 'muz':[(2762680,-10,28,90,150),(2762950,5,30,80,125)],
-'seker':[(2703923,-12,3,125,155),(2703935,-12,30,68,155)]}
+'seker':[(2703923,-12,3,125,155),(2703935,-12,30,68,155)],
+# soğuk ve ılık karasal kuşağın ekinleri (ek: doğu Kuzey Amerika ile doğu Asya)
+'soya':[(5359662,)+B['das']],
+'kumdari':[(5289684,)+B['das']],
+'aycicegi':[(9206251,)+B['dka']],
+'kabak':[(7740257,)+B['dka'],(8555531,)+B['dka'],(7778456,)+B['dka']],
+'iva':[(5402627,)+B['dka']],
+'kazayagi':[(3083920,)+B['dka']],
+'yerelmasi':[(3119175,)+B['dka']],
+'apios':[(2966796,)+B['dka']],
+'yabanipirinc':[(2703230,)+B['dka']]}
 U='https://api.gbif.org/v1/occurrence/search?'
 def al(a):
     k,l0,l1,o0,o1,of=a

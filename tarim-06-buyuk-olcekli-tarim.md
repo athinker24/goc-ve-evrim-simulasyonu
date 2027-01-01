@@ -66,7 +66,7 @@ Sahibinin sorusu: "Şu kısmı çok mu göz ardı ediyoruz sanki?" Evet. İlk he
 
 ## Açık kalan
 
-- **Halk bölüşümü.** Havzanın %78'i 8'e, %22'si 10'a yazılı, çünkü herkes kuş uçuşu en yakın merkeze sayıldı. Yokuşu ve 2.000 m üstünü zorlaştıran kara yoluyla %60'ı 10'a, %40'ı 8'e düşüyor. Karar sahibinin.
+- **Halk bölüşümü.** Havzanın %78'i 8'e, %22'si 10'a yazılı, çünkü herkes kuş uçuşu en yakın merkeze sayıldı. Yokuşu ve 2.000 m üstünü zorlaştıran kara yoluyla %60'ı 10'a, %40'ı 8'e düşüyor. Karar sahibinin; öneri `tarim-07`de.
 - **Yayılma hızı.** Tarım nehir boyunca 4 kat hızlı ilerleseydi (Tuna ve Ren'de 4 ile 6 km/yıl; Davison vd.) havzaya 6.500 yerine 7.400, 8'e 4.700 yerine 6.000, 7'ye 2.700 yerine 4.800, 9'un elverişli yerine 2.100 yerine 4.800 yıl önce varırdı. Kullanılan 1 km/yıl Avrupa ortalamasıdır ve nehirleri zaten içerir; onaylı tarihler korundu, bu üst uçtur.
 - Taşkın ovası toprağı ve nehir balığı nüfusa eklenmedi.
 

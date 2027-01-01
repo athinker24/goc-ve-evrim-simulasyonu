@@ -20,7 +20,7 @@ harita, faz takvimi, komşuluklar ve `resources/` eski ve farazidir; atlas işin
 - **İnsan:** `insan-01..51`. 17 dönem; ata 5,65 milyon yıl önce, bugün insanın çağı. Tek insan türü. Hiçbir hayvan insan yüzünden sönmedi (sahibinin
   varsayımı), av kaybı hesapları (`insan-47`, `48`, `50`) atlasta kullanılmıyor. Yaşanır yer: `insan-49`.
 - **Halklar:** `insan-51-halklar.md` (on halk, kararlar), çizimler `insan-gorsel-03-halk-cizim.md`. Adlar geçici.
-- **Tarım (son adımı onay bekliyor):** `tarim-01..06`. Son buzul 10 bin yıl önce biter; hedef 3.000 ile 2.000 yıl önce büyük ölçekli tarım; atlasın bugünü 17-18. yüzyıl düzeyi.
+- **Tarım (son adımı onay bekliyor):** `tarim-01..07`. Son buzul 10 bin yıl önce biter; hedef 3.000 ile 2.000 yıl önce büyük ölçekli tarım; atlasın bugünü 17-18. yüzyıl düzeyi.
   Her belgenin durum satırı onayı gösterir. Atlastaki insan haritası ve halklar tarımdan önceki haldir, simülasyon bitene kadar dokunulmaz.
 - **Tarih kayması:** buradaki belgelerde "bugün" dönem 12'nin sonudur; atlasta 1,65 milyon yıl önce.
 - Atlasın iklimi, bitkisi ya da arazisi değişirse yerler burada yeniden hesaplanır, atlasa oradaki `tur_al.py`, `deniz_al.py`, `gol_al.py` ve

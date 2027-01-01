@@ -42,7 +42,7 @@ Kuzeybatıda aynı noktada en çok 8 ekin; 144 bin km² yerde en az altısı bir
 - **Kuzeybatı kıyısı hesaptan çıktı.** Buğday, nohut, bezelye, keten, zeytin, üzüm ve yulafın en büyük kümesi üç genişlikte de burada. Arpa zayıf: orta ölçüyle 16 bin km², dar ölçüyle yok.
 - **Güneydeki ekinlerin yurdu seçimdir.** Mısır, muz, şeker, pamuk, tatlı patates, börülce güneyde birkaç halkın yanında birden yetişebilir. Öneri her halka ayrı bir takım verir.
 - **Darı ve hurma zayıf:** dağınık küçük parçalar. Çok sıcak ve kurak yer az.
-- **5, 7, 8, 9, 10'un önerilen yurdu yok.** 7'nin yanında küçük buğday, bezelye ve yulaf alanları, 8'in yanında yabani çavdar alanı var.
+- **5, 7, 8, 9, 10'un önerilen yurdu yok.** (10 için düzeltme: `tarim-07`, soğuğa dayanan ekinler eksikti.) 7'nin yanında küçük buğday, bezelye ve yulaf alanları, 8'in yanında yabani çavdar alanı var.
 - Yulaf ve çavdar Yeryüzü'nde tarla otuyken ekin olmuş sayılır; burada da sonradan evcilleşir.
 
 ## Ne kadar sağlam
