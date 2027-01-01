@@ -1,6 +1,6 @@
 # Tarım 2: evcilleşebilecek hayvanlar
 
-**Durum: eleme tamam, 13 hayvanlık öneri sahibinin onayını bekliyor (1 Ocak 2027).**
+**Durum: onaylandı, 13 hayvan Spirocerus dahil (1 Ocak 2027).** Sahibi: "Onaylıyorum, tarımın doğduğu merkezlere ve tarihlerine geç".
 
 ## Eleme
 
