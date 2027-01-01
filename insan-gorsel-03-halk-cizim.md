@@ -227,3 +227,23 @@ BACKGROUND, REQUIRED, NOT BLANK PAPER: the low bank of a VERY WIDE, slow grey-gr
 
 FRAMING: the two people stand close together and fill almost the full height of the sheet. Both whole bodies visible from hair to toes. Soft natural daylight. NOT a cartoon, NOT a caricature, NOT a comic, NOT anime, NOT a storybook illustration, NOT a 3D render, NOT a photograph. No text, no border.
 ```
+
+## 12 · Doğu bozkırı
+
+`halk-cizim-12` · Yüksek, kuru bozkır, güneyinde geçilmez karlı sıra; kış -12, yaz 18 °C, 450 mm. Çizim bekleniyor.
+
+```text
+VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.
+
+PAINTING STYLE: lifelike academic portrait painting. True human proportions, normal-sized eyes, real skin tones built from many thin transparent layers, soft natural shadows, individual strands of hair, real creases in the hide. Forms are modelled by light and shadow, NOT by outlines: no dark contour lines, no flat areas of colour, no simplified or enlarged features.
+
+BODIES, IMPORTANT: BROAD, STURDY PEOPLE OF A COLD COUNTRY. Wide deep chest, wide waist and hips, SHORT forearms and SHORT lower legs, strong calves. Healthy, not fat, not gym-built. The man is 166 cm, 70 kg; the woman is 153 cm, 60 kg. SHE IS CLEARLY SHORTER, the top of her head level with his mouth. Plain neutral standing posture, facing the viewer, arms loose at their sides, calm expressions, mouths closed.
+
+SKIN: DARK WHEAT, a warm medium tan, the same tone on the woman and the man. HAIR, IMPORTANT: STRAIGHT, THICK, HEAVY, DARK RED-BROWN, a deep auburn that is clearly reddish in the light, NOT black, NOT orange; hers falls below the shoulders, his to the jaw. FACES: RATHER LONG with HIGH CHEEKBONES, TAPERING to a narrower chin. EYES: hers LIGHT BROWN, amber; his BROWN; she has a slight fold of the upper eyelid, he does not. NOSES: narrow but clearly different: hers short and straight, his longer with a slight hump. He has a SHORT, MEDIUM-DENSITY dark red-brown beard and only SPARSE body hair. Ordinary, individual, slightly asymmetrical faces of two unrelated people, not models, not the likeness of any real person.
+
+CLOTHING: simple wraps of soft, undyed light-tan hide with worn edges, tied with plain hide cord. The woman wears a WIDE CHEST WRAP that fully covers the breasts, wound flat around the ribs, and a HIP WRAP from the waist to mid-thigh. The man wears the SAME HIP WRAP, chest bare. Opaque, practical everyday clothing. Barefoot. No jewellery, no body paint, no tattoos, no fur, no weapons, no tools.
+
+BACKGROUND, REQUIRED, NOT BLANK PAPER: a HIGH, DRY, OPEN GRASSLAND PLATEAU under a wide pale sky: short straw-yellow and grey-green grass, low grey shrubs and a few stones at their feet, a small scattered stand of larch and pine to one side, and along the whole horizon A LONG, UNBROKEN WALL OF VERY HIGH SNOW-COVERED MOUNTAINS. Painted softer and paler than the people, plants and ground around their feet, filling the sheet up to slightly ragged watercolour edges. No path, no buildings, no other people, no animals.
+
+FRAMING: the two people stand close together and fill almost the full height of the sheet. Both whole bodies visible from hair to toes. Soft natural daylight. NOT a cartoon, NOT a caricature, NOT a comic, NOT anime, NOT a storybook illustration, NOT a 3D render, NOT a photograph. No text, no border.
+```
