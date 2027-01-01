@@ -208,7 +208,9 @@ FRAMING: the two people stand close together and fill almost the full height of 
 
 ## 11 · Nehir ağzı
 
-`halk-cizim-11` · bekleniyor. Yağmurlu serin orman, dünyanın en gür nehrinin ağzı; en soğuk ay 1, en sıcak ay 14 °C, 2.000 mm.
+`halk-cizim-11` · Yağmurlu serin orman, dünyanın en gür nehrinin ağzı; en soğuk ay 1, en sıcak ay 14 °C, 2.000 mm.
+
+![Nehir ağzı](gorseller/halk-cizim-11.webp)
 
 ```text
 VERTICAL PORTRAIT FORMAT, 3:4, taller than wide. A REALISTIC WATERCOLOUR PAINTING on cream paper by a master scientific illustrator, museum quality, WITH A FULLY PAINTED LANDSCAPE BEHIND THE PEOPLE. Two adults, a WOMAN on the left and a MAN on the right, both about 30, smooth young adult faces, from the same fictional people of hunter-gatherers.

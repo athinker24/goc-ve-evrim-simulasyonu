@@ -86,7 +86,7 @@ Kaynaklar (özet düzeyinde okundu): Relethford 1994 ve 2002 (çeşitliliğin pa
 
 ## On birinci halk: Nehir ağzı (geçici ad)
 
-**Varlığı ve görünüşü onaylandı (1 Ocak 2027); çizimi bekleniyor.** Merkez 9,5° B 45,5° K (havzadaki nüfusun ağırlık noktası). Dayanak `tarim-07-havza-denetimi.md`. Atlasta henüz yok.
+**Varlığı ve görünüşü onaylandı (1 Ocak 2027); çizimi alındı.** Merkez 9,5° B 45,5° K (havzadaki nüfusun ağırlık noktası). Dayanak `tarim-07-havza-denetimi.md`. Atlasta `on-birinci-halk` dalında, yayında değil.
 
 - **Hesaptan:** en yakın merkeze sayınca 84 bin kişi; 8 176'dan 128'e, 10 193'ten 158'e iner. Morötesi, ekvatora göre %56 (nehir ağzında 60); 10'da 54, 8'de 61. Kış -5 °C (ağızda 1), yaz 16, yağış 1.760 mm (ağızda 2.040); %95 kapalı orman. Komşuları 8, 9, 10.
 - **Ten:** açık buğday, 10 ile 8 arası.
