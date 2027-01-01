@@ -1,6 +1,6 @@
 # Tarım 3: merkezler ve tarihler
 
-**Durum: öneri, sahibinin onayını bekliyor (1 Ocak 2027).**
+**Durum: onaylandı (1 Ocak 2027).** Sahibi: "Onaylıyorum, tarımın yayılmasına geç".
 
 ## Yer: dört merkez
 
