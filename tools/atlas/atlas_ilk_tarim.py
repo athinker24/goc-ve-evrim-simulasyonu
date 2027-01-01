@@ -6,7 +6,7 @@ K,la,lo,h=Y['K'],Y['la'],Y['lo'],Y['halk'];A=N['A'];LO,LA=np.meshgrid(lo,la);PK=
 tc,tp=Y['tc'],Y['tp'];V=np.stack([Y['t'+p] for p in SP]).argmin(0);suru=tp<tc;pak=np.where(suru,np.array([ad.index(p) for p in SP])[V],Y['ilk'])
 yil=10000-np.minimum(tc,tp);yil=np.where(K&np.isfinite(yil)&(yil>=2000),yil,0);var=yil>0
 src=np.stack([K&(Y['t'+p]==10000-t) for p,t in PK]);o=S['orm'];a2=np.where(o,S['a2'],np.nan);a3=None
-np.savez_compressed('veri-donem/insan/ilk-tarim.npz',la=la,lo=lo,kara=K,halk=np.where(K,h,0).astype(np.uint8),yil=np.round(yil).astype(np.int16),paket=np.where(var,pak+1,0).astype(np.uint8),suru=(suru&var),kaynak=src.any(0),acik=np.where(o,a2,-1).astype(np.float32),N0=N['n10000'],N2=N['n2000'],A=A.astype(np.float32))
+np.savez_compressed('veri-donem/insan/ilk-tarim.npz',la=la,lo=lo,kara=K,halk=np.where(K,h,0).astype(np.uint8),yil=np.round(yil).astype(np.int16),paket=np.where(var,pak+1,0).astype(np.uint8),suru=(suru&var),kaynak=np.where(src.any(0),src.argmax(0)+1,0).astype(np.uint8),acik=np.where(o,a2,-1).astype(np.float32),N0=N['n10000'],N2=N['n2000'],A=A.astype(np.float32))
 m=[]
 for i,(p,t) in enumerate(PK):
     s=src[i];L,c=nd.label(nd.distance_transform_edt(~s)*22.02<=100,np.ones((3,3)));say=np.bincount(L[s],minlength=c+1);k=s&(L==say.argmax());y0,x0=LA[k].mean(),LO[k].mean();c_=np.argwhere(k);z=c_[np.hypot(la[c_[:,0]]-y0,lo[c_[:,1]]-x0).argmin()]
