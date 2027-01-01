@@ -1,7 +1,7 @@
 """Yabani ekin haritaları: python3 tarim_yabani_ciz.py <tarim_yabani çıktısı> <yurt png> <ekinler png>. YURT önerisi tasarım."""
 import sys,numpy as np,matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt
 from matplotlib.colors import to_rgb
-sys.argv,ar=[sys.argv[0],sys.argv[1]],sys.argv;import tarim_yabani_kume as k
+ar=sys.argv;sys.argv=ar[:2];import tarim_yabani_kume as k
 plt.rcParams['font.family']='DejaVu Sans'
 TR=dict(bugday='Buğday',arpa='Arpa',cavdar='Çavdar',yulaf='Yulaf',misir='Mısır',celtik='Çeltik',sorgum='Sorgum',dari='Darı',patates='Patates',tpatates='Tatlı patates',manyok='Manyok',yam='Yam',nohut='Nohut, mercimek',bezelye='Bezelye, bakla',borulce='Börülce',pamuk='Pamuk',keten='Keten',zeytin='Zeytin',uzum='Üzüm',hurma='Hurma',muz='Muz',seker='Şeker kamışı')
 YURT=[('Kuzeybatı kıyısı',6,'#d9822b','bugday arpa nohut bezelye keten zeytin uzum yulaf cavdar'),('Güneybatı',3,'#2f7fc1','misir manyok muz seker'),('Güney ortası',2,'#1f9e89','celtik yam tpatates pamuk'),('Güneydoğu',1,'#a0468c','sorgum patates borulce'),('İç deniz kıyıları',4,'#b59a00','hurma dari')]

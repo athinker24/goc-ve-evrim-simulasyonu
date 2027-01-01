@@ -1,6 +1,6 @@
 # Tarım 1: yabani ekinlerin yerleri
 
-**Durum: hesap tamam, yurt seçimi sahibinin onayını bekliyor (1 Ocak 2027).** Çerçeve (sahibi onayladı): son buzul 10 bin yıl önce bitti, tarım onun içinde doğar, büyük ölçekli tarım 3.000 ile 2.000 yıl önce tamamlanır, atlasın bugünü 17-18. yüzyıl düzeyi ("hikaye o dönemde geçecek"). Atlastaki 1,65 milyon kişi ve on halk tarımdan önceki hal olur. Ara tarihler VARSAYIM.
+**Durum: onaylandı (1 Ocak 2027).** Sahibi: "Onaylıyorum, evcilleşebilecek hayvanlara geç". Çerçeve (sahibi onayladı): son buzul 10 bin yıl önce bitti, tarım onun içinde doğar, büyük ölçekli tarım 3.000 ile 2.000 yıl önce tamamlanır, atlasın bugünü 17-18. yüzyıl düzeyi ("hikaye o dönemde geçecek"). Atlastaki 1,65 milyon kişi ve on halk tarımdan önceki hal olur. Ara tarihler VARSAYIM.
 
 ## Yöntem
 
