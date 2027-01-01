@@ -72,7 +72,7 @@ Yukarıdaki tablodan sonra iki hata düzeltildi (`KARA=1`): kendi halkı olan ka
 
 **Tarım merkezleri onaylı yerinde.** Yeni sınırla 2'ye geçen kuzey kıyısındaki yabani çeltik de merkez sayılınca çeltik orada aynı anda başlıyor ve adaya 1.650 yıl erken geçiyordu; bu yüzden merkezler eski yurt sınırıyla tutuldu.
 
-**Açık soru.** Aynı anda başlayan merkezler tek bitişik alan değil: çeltik 2'de iki ayrı öbek (doğu 4,8° B 12,4° K; batı 19,7° B 6,2° K). Yalnız en büyük öbek bırakılırsa (`BOS`), 3'ün 2.000 yıl önceki nüfusu 5,8 yerine 3,8 ile 4,4 milyon; 3'te büyük ölçek 4.200 yerine 3.300. Toplam ve öbür halklar az oynuyor.
+**Açık soru.** Aynı anda başlayan merkezler tek bitişik alan değil: çeltik 2'de iki ayrı öbek (doğu 4,8° B 12,4° K; batı 19,7° B 6,2° K). Yalnız en büyük öbek bırakılırsa (`BOS`), 3'ün 2.000 yıl önceki nüfusu 5,8 yerine 3,8 ile 4,4 milyon; 3'te büyük ölçek 4.200 yerine 3.300. 1 ve 12 de yaklaşık %15 küçülüyor; 2, 6, 7, 8, 10 ve 11 neredeyse aynı.
 
 **8 ile 11.** Aralarındaki sıra 50,5° K'nin kuzeyinde 3.000 m'de delikli; batı yamacında 8'e kalan 127 bin km²'de 2.000 yıl önce 54 bin kişi var.
 
