@@ -88,3 +88,22 @@ Bilgi gemi bilinen denizde karadakinin 3 katı hızla gidiyor. Dayanağı Batı 
 - **Yok:** fırtına ve kayıp gemi, korsanlık, gemi kerestesi, balıkçılık nüfusu, okyanusun öbür yakası.
 
 Betikler (`tools/atlas/`): `son_deniz.sh` zinciri koşar; `deniz_bogaz`, `son_sefer`, `son_gemici`, `son_gemi_cag`, `son_deniz_ciz`.
+
+## Kıstaktaki kanal (hikaye kararı)
+
+Sahibi (2 Ocak 2027): "Şu kısımdaki karaya hikayede Panama benzeri bir kanal yaptıracağım". Kanalın yapılacağı karar; tarihi, yapanı ve hattı belli değil. 2.000 yıl öncesinin hesabına girmez.
+
+| | Kısa hat | Alçak hat |
+|---|---|---|
+| Uzunluk | 86 km | 256 km |
+| En yüksek yer | 220 m | 85 m, 50 m üstü yaklaşık 4 km |
+| Ortanca kot | 95 m | 3 m |
+| Uçları | 28,8° B ile 27,9° B, 30,4° K | 28,9° B 30,3° K ile 27,2° B 29,1° K |
+
+Kot 3,7 km'lik hücrenin ortalaması; gerçek sırt daha yüksek, vadi daha alçak olabilir.
+
+Kanal geçişi 2 gün alınırsa (VARSAYIM) yolculuk, gün: 6 ile 10'un ve 11'in iç deniz limanları 93'ten 24'e, 6 ile 3'ün iç deniz limanı 83'ten 24'e, 6 ile 4 77'den 29'a, 6 ile 7 82'den 30'a. Dört ayın (1, 4, 7, 10) en iyisi.
+
+**Su yok.** Hat boyunca yılda 74 ile 92 mm yağış; atlasta ortalaması 3 m³/sn'yi geçen en yakın nehir kolu 1.000 km'den uzakta. Panama gibi göl ve havuzla gemi kaldıran kanal tatlı su ister; burada deniz düzeyinde, havuzsuz kanal (Süveyş tipi) uyuyor.
+
+Betikler: `deniz_kanal`, `deniz_kanal_ciz`.
