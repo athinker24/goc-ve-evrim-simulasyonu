@@ -101,7 +101,7 @@ Saç, göz, yüz ve kıl tasarımdır (VARSAYIM); sahibi öneriyi olduğu gibi k
 
 ## On ikinci halk: Doğu bozkırı (geçici ad)
 
-**Varlığı onaylandı (1 Ocak 2027); görünüşte sahibi saç için A'yı seçti, gerisine itirazı olmadı; çizimi alındı.** Merkez 30° D 45° K; yurdu doğudaki büyük sıranın kuzeyi (`son2000-01-baslangic.md`). Atlasın `ilk-tarim` dalında, yayın onayı bekliyor.
+**Varlığı onaylandı (1 Ocak 2027); görünüşte sahibi saç için A'yı seçti, gerisine itirazı olmadı; çizimi alındı.** Merkez 30° D 45° K; yurdu doğudaki büyük sıranın kuzeyi (`son2000-01-baslangic.md`). Atlasta yayında (2 Ocak 2027).
 
 - **Hesaptan:** tarımdan önce 106 bin kişi, 3,0 milyon km² (güncel sınırla 109 bin, 3,2 milyon; on iki halkın güncel yurdu `son2000-01`de). Morötesi, ekvatora göre %60 (8'de 62, 6'da 61, 9'da 35; yeni sınırla). Kış -12 °C, yaz 18, yağış 450 mm, ortalama yükseklik 1.000 m; nüfusun %50'si bozkırda, %19'u serin karışık ormanda, %20'si taygada. Komşuları 8 ve 9; 7 ile arasında sıra var.
 - **Ten:** koyu buğday, 8 gibi.
