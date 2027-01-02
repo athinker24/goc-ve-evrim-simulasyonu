@@ -16,6 +16,11 @@ if os.environ.get('YAYIL'):
     _Y=np.load(os.environ['YAYIL']);_t=_Y['K']&(np.minimum(_Y['tc'],_Y['tp'])<=8000);_m=np.zeros((H,W),bool);_i,_j=np.nonzero(_t);_m[np.abs(lat[:,None]-_Y['la'][_i]).argmin(0),np.abs(lon[:,None]-_Y['lo'][_j]).argmin(0)]=True
     _e=nd.distance_transform_edt(~_m,return_distances=False,return_indices=True);_L,_O=lat[:,None]-lat[_e[0]],(lon[None]-lon[_e[1]])*np.cos(np.radians(lat))[:,None];yakin&=(np.hypot(_L,_O)*111.2<=ERZ).ravel()
 su=acik&(gol|(deniz&yakin));cs=np.where(gol,.2,DNZ)
+if os.environ.get('COL'): # çöl (Köppen BW) kara çarpanı COL kat
+    _T=O['T'].astype(np.float32);_P=O['P'].astype(np.float32);_o=_P[3:9].sum(0)/np.maximum(_P.sum(0),1e-6);_b=O['kara']&(_P.sum(0)<5*(2*_T.mean(0)+np.where(_o>=.7,28,np.where(_o<=.3,0,14))));car=np.where(_b[np.ix_(zi,zj)].ravel(),car*E('COL',3),car)
+if os.environ.get('GEMI'): # son_gemi_cag.py: YIL yıl önce gemi bilinen deniz GDZ (1/25; Roma 1/50), yelken bilinen deniz kayık bedeliyle
+    _g=np.load(os.environ['GEMI']);_y=E('YIL',2000);_i,_j=(np.abs(a[:,None]-b).argmin(0) for a,b in((_g['la'],lat),(_g['lo'],lon)));_m=lambda a:a[np.ix_(_i,_j)].ravel();_ge=_m(_g['gG'])>=_y;_ac=_m(_g['ac'])
+    _ic=np.zeros((H,W),bool);_ic[np.ix_((lat<=_g['la'][0])&(lat>=_g['la'][-1]),(lon>=_g['lo'][0])&(lon<=_g['lo'][-1]))]=True;_ic=_ic.ravel();su=acik&(gol|(deniz&_ic&(yakin|_ge|((_ac>=_y)&(_ac<9e4)))));cs=np.where(gol,.2,np.where(_ge&_ic,E('GDZ',1/25),DNZ))
 def graf(kcar=car):
     """kcar: kara çarpanı (yol açıldıkça düşer). Düğüm: hücreler, sonra nehir düğümleri."""
     s,t,km,_,_=KR.kenarlar((gk|su).reshape(H,W),lat,lon);a=np.where(gk,kcar,cs);u=km*(a[s]+a[t])/2;u[gk[s]!=gk[t]]=km[gk[s]!=gk[t]]/2*np.where(gk[s],a[s],a[t])[gk[s]!=gk[t]]+BIN

@@ -19,8 +19,10 @@ Zk=np.load(os.environ['ATLAS_GECICI']+'/ortam.npz');zz=nd.uniform_filter(np.wher
 dag=zz>=3000;cs=np.cos(np.radians(la));KM=22.02;kiyi=nd.distance_transform_edt(~K)*KM<=E("DENIZ",30)
 ob=lambda ad:Zk[ad][np.ix_(np.abs(Zk['lat'][:,None]-la).argmin(0),np.abs(Zk['lon'][:,None]-lo).argmin(0))]
 LAT=K&(ob('Tk')>=18)&(ob('Py')>=E('LATP',1000)) if E('LATERIT',1) else np.zeros((H,W),bool) # laterit demiri yerel: sıcak, yağışlı kuşak
-def cephe(t0,hiz):
-    """t0: kaynak yıl önce (nan yok). Varış yılı (yıl önce); -inf yok."""
+off=nd.distance_transform_edt(~K)*KM;VDN=E('VDN',3);DNAC=None;ERZ=int(E('ERZAK',300)/KM);yer_y=nd.maximum_filter(np.where(K,yer,-1),2*ERZ+1) # erzak: 300 km içinde çiftçi
+def cephe(t0,hiz,ac=None):
+    """t0: kaynak yıl önce (nan yok). Varış yılı (yıl önce); -1 yok. ac: deniz hücresinin açıldığı yıl (yıl önce; son_gemi_cag.py); verilirse açık hücrede hız VDN (3) katı."""
+    ac=DNAC if ac is None else ac
     t=np.where(np.isfinite(t0),-t0,np.inf);q=[(t[i,j],i,j) for i,j in np.argwhere(np.isfinite(t))];heapq.heapify(q)
     while q:
         u,i,j=heapq.heappop(q)
@@ -29,10 +31,11 @@ def cephe(t0,hiz):
         for a in(-1,0,1):
             for c in(-1,0,1):
                 x,y=i+a,j+c
-                if (a or c) and 0<=x<H and 0<=y<W and not dag[x,y] and (K[x,y] or kiyi[x,y]):
-                    v=u+np.hypot(a,c*cs[i])*KM/v0
+                if (a or c) and 0<=x<H and 0<=y<W and not dag[x,y] and (K[x,y] or kiyi[x,y] or (ac is not None and ac[x,y]>0)):
+                    sn=ac is not None and not K[x,y] and ac[x,y]>0;v=(max(u,-ac[x,y]) if sn and not kiyi[x,y] else u)+np.hypot(a,c*cs[i])*KM/(hiz*VDN if sn and ac[x,y]>=-u and yer_y[x,y]>=-u else v0)
                     if v<t[x,y]:t[x,y]=v;heapq.heappush(q,(v,x,y))
     return np.where(t<=0,-t,-1.)
+if os.environ.get('ACIK'):DNAC=np.load(os.environ['ACIK'])['ac'] # ACIK: son_gemi_cag.py çıktısı; GEMI değil, o taşıma ağını da 2.000'e çeker
 if __name__=='__main__':
     # her bakır yatağının çevresindeki çiftçi birikimi
     cu=np.flatnonzero(np.isin(T,SN['cu']));D=np.vstack([dijkstra(GT,directed=True,indices=md[cu[k:k+40]],limit=KOM)[:,kd] for k in range(0,len(cu),40)]);ic=np.isfinite(D).astype(np.float32)

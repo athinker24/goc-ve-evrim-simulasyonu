@@ -1,6 +1,6 @@
 # Son 2.000 yıl 1: başlangıç hali, bütün dünya
 
-**Durum: onaylandı (1 Ocak 2027): 12 sıranın kuzeyinde, kum darısı 7'de beşinci merkez.** Sahibi: "sonraki adımları teker teker en baştan uygula dünya genelinde" (1 Ocak 2027). Adımlar: 1 başlangıç (bu belge), 2 yollar ve kasabalar, 3 maden ve zanaat, 4 devletler, 5 denizcilik ve temas, 6 nüfus ve orman, 7 17-18. yüzyıl düzeyi. Adım listesi öneri.
+**Durum: onaylandı (1 Ocak 2027): 12 sıranın kuzeyinde, kum darısı 7'de beşinci merkez.** Sahibi: "sonraki adımları teker teker en baştan uygula dünya genelinde" (1 Ocak 2027). Adımlar: 1 başlangıç (bu belge), 2 yollar ve kasabalar, 3 maden ve zanaat, 4 devletler, 5 denizcilik ve temas, 6 nüfus ve orman, 7 17-18. yüzyıl düzeyi. 2 Ocak 2027: sahibinin onayıyla denizcilik devletlerin önüne geçti (dosya numarası 4).
 
 ## Ne yapıldı
 

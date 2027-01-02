@@ -4,8 +4,11 @@ import os,sys,numpy as np;from scipy.sparse import csr_matrix
 E=lambda k,d:float(os.environ.get(k,d));FAZ,ALF,MEN=E('FAZ',.05),E('ALF',1.1),E('MEN',40)
 Z=np.load(sys.argv[1]);b=[np.load(f'{sys.argv[2]}{k}.npz') for k in range(3)];i,j,n=b[0]['i'],b[0]['j'],int(b[0]['n'])
 M=csr_matrix((np.exp(-np.concatenate([x['u'] for x in b])/MEN).astype(np.float32),(np.concatenate([x['s'] for x in b]),np.concatenate([x['t'] for x in b]))),(n,n));MT=M.T.tocsr()
+if os.environ.get('BEDEL2'): # GYIL (2500) yıl öncesinden sonra gemili bedel
+    _c=[np.load(f"{os.environ['BEDEL2']}{k}.npz") for k in range(3)];assert (_c[0]['i']==i).all();M2=csr_matrix((np.exp(-np.concatenate([x['u'] for x in _c])/MEN).astype(np.float32),(np.concatenate([x['s'] for x in _c]),np.concatenate([x['t'] for x in _c]))),(n,n))
 P=np.zeros(n);ilk=np.full(n,-1);o={}
 for y in range(5500,1999,-500):
+    if os.environ.get('BEDEL2') and y<=E('GYIL',2500):M=M2;MT=M2.T.tocsr()
     O=Z[f's{y}'][i,j]*FAZ;P=np.maximum(P,1.);son=P
     for k in range(400):
         a=P**ALF;T=a*(MT@(O/np.maximum(M@a,1e-12)));P=np.maximum(.5*P+.5*T,1e-3)
