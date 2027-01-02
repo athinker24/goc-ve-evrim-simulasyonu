@@ -60,6 +60,22 @@ Toplam 549 yatağın çevresinde 2.000 yıl önce en az 500 çiftçi var.
 
 Kişi başına yılda 1,5 kg demir ve 82.500 ton için 27.000 km² baltalık ([Roma tartışmasından](https://www.cambridge.org/core/journals/journal-of-roman-archaeology/article/supply-of-metals-in-the-later-roman-empire-framing-the-question/D5964EA36165F3B079B177D59098A661); yazarı 82.500 tonu fazla buluyor). 2.000 yıl önce 16 bin ton, 5 bin km²; 150 milyon kişide 74 bin km², karanın %0,2'si. Demir ormanı dünya ölçeğinde açmaz, maden kasabasının çevresinde açar. Bakır, tuz kaynatma ve ev ateşi hesapta yok.
 
+## Deniz (2 Ocak 2027, sahibinin uyarısı)
+
+Sahibi: "2 ve 3 kuzeyden kara ile tamamen ayrı. Ama bu dünyada denizler bol ve deniz taşımacılığı o yüzden gerçek dünyadan çok daha etkili olur gibi".
+
+Ölçüm: güney (2, 3, 5) kuzeye tek yerden bağlı, 5 ile 6 arasında yaklaşık 29° B 30° K'de 80 ile 95 km'lik alçak kıstak. 2 ile 1 arasında deniz var. 2'den 11'e en ucuz yol (düz karada araba km'si):
+
+| | 2 ile 11 | Kuzey (6, 10, 11) ile güney (2, 3) arası gidiş gelişin payı |
+|---|---|---|
+| Yalnız kara ve nehir | 3.470 | %0,6 |
+| Kıyı kayığı (2. ve 3. adımda kullanılan) | 426 | %3,0 |
+| Roma gemisi (1/50), açık deniz | 119 | %5,0 |
+
+**Bu adımın zayıf yeri:** yukarıdaki tablolarda bilgi en çok 60 km genişlikte denizi aşıyor. 800 km'ye kadar aşabilirse (aynı hız, VARSAYIM) demir 4'e 1.350 yerine 2.100, 2'ye 1.000 yerine 1.600, 3'e 700 yerine 1.100 yıl önce varıyor; kuzeydeki tarihler ve ilk yer aynı. Gerçek değer gemiciliğin ne zaman başladığına bağlı.
+
+Kıyı Yeryüzü'nden daha çok değil: karanın %23'ü denize 100 km'den yakın (Yeryüzü için [%21](https://sciencedaily.com/releases/2014/07/140702122430.htm) deniyor; ölçüler aynı olmayabilir). Fark denizin yerinde: halkların ortasında. Denize 100 km'den yakın nüfus 1'de %54, 3'te %48, 2'de %35; 6'da %20, 11'de %8, 10'da %4.
+
 ## Ne kadar sağlam
 
 - **Yer sağlam:** denenen altı ayarın hepsinde bakır, tunç ve demir önce 11'in güneyinde.

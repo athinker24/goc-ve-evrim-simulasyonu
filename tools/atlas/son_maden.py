@@ -1,6 +1,6 @@
 """Maden çağları: python3 son_maden.py <yayil> <nufus> <çıktı.npz>. Bakır, kalaylı tunç, demir nerede başlar, ne zaman nereye varır; tuz, kalay, bakır, demir, gümüş, altın taşıma bedeli (son_ag.py).
 Saat: gerçekte İÖ 8500 buğday ile İS 1700 arası, Dünyam'da 8.300 ile 0 yıl önce: çarpan 0,81 (VARSAYIM). Bakır: yüzeydeki bakırın KOM (150) bedel km'si içinde çiftçi birikimi (kişi x yıl) bir eşiği aşınca; eşik, ilk yer CU0 (5450) yıl önce olacak biçimde ayarlı.
-Tunç: bakırı TG (1600) yıldır bilen ve kalayı KOM içinde olan yer. Demir: bakırı DG (3050) yıldır bilen ve demir cevheri KOM içinde olan yer. Yayılma: çiftçi ya da çoban yerinde VC 1,2, VT 4, VD 5 km/yıl, boşta altıda biri; 3.000 m üstü kapalı, 60 km'den dar deniz geçilir, o da hızla. VARSAYIM."""
+Tunç: bakırı TG (1600) yıldır bilen ve kalayı KOM içinde olan yer. Demir: bakırı DG (3050) yıldır bilen ve demir cevheri KOM içinde olan yer. Yayılma: çiftçi ya da çoban yerinde VC 1,2, VT 4, VD 5 km/yıl, boşta altıda biri; 3.000 m üstü kapalı, iki kıyıdan DENIZ (30) km içi deniz geçilir, o da hızla. VARSAYIM."""
 import os,sys,json,heapq,numpy as np;os.environ.setdefault('YAYIL',sys.argv[1]);import son_ag as g;from scipy.sparse.csgraph import dijkstra;from scipy import ndimage as nd
 E=lambda k,d:float(os.environ.get(k,d));KOM,CU0,TG,DG,VC,VT,VD=E('KOM',150),E('CU0',5450),E('TG',1600),E('DG',3050),E('VC',1.2),E('VT',4),E('VD',5)
 Y,Nn=np.load(sys.argv[1]),np.load(sys.argv[2]);K,la,lo,halk=Y['K'],Y['la'],Y['lo'],Y['halk'];H,W=K.shape
@@ -16,7 +16,7 @@ def geri(v):o=np.full((H,W),np.nan);o[ki,kj]=v;return o
 def yak(sec,lim=np.inf):
     d,_,s=dijkstra(G,directed=True,indices=np.unique(md[sec]),min_only=True,return_predecessors=True,limit=lim);return geri(d[kd]),geri(np.where(np.isfinite(d[kd]),s[kd],-1))
 Zk=np.load(os.environ['ATLAS_GECICI']+'/ortam.npz');zz=nd.uniform_filter(np.where(Zk['kara'],np.maximum(Zk['Z'],0),0).astype(np.float32),5)[np.ix_(np.abs(Zk['lat'][:,None]-la).argmin(0),np.abs(Zk['lon'][:,None]-lo).argmin(0))]
-dag=zz>=3000;cs=np.cos(np.radians(la));KM=22.02;kiyi=nd.distance_transform_edt(~K)*KM<=30
+dag=zz>=3000;cs=np.cos(np.radians(la));KM=22.02;kiyi=nd.distance_transform_edt(~K)*KM<=E("DENIZ",30)
 ob=lambda ad:Zk[ad][np.ix_(np.abs(Zk['lat'][:,None]-la).argmin(0),np.abs(Zk['lon'][:,None]-lo).argmin(0))]
 LAT=K&(ob('Tk')>=18)&(ob('Py')>=E('LATP',1000)) if E('LATERIT',1) else np.zeros((H,W),bool) # laterit demiri yerel: sıcak, yağışlı kuşak
 def cephe(t0,hiz):
