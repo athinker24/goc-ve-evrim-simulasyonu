@@ -76,6 +76,13 @@ Sahibi: "2 ve 3 kuzeyden kara ile tamamen ayrı. Ama bu dünyada denizler bol ve
 
 Kıyı Yeryüzü'nden daha çok değil: karanın %23'ü denize 100 km'den yakın (Yeryüzü için [%21](https://sciencedaily.com/releases/2014/07/140702122430.htm) deniyor; ölçüler aynı olmayabilir). Fark denizin yerinde: halkların ortasında. Denize 100 km'den yakın nüfus 1'de %54, 3'te %48, 2'de %35; 6'da %20, 11'de %8, 10'da %4.
 
+**Çöl.** Sahibi: "Kuzey Güney arasında büyük çöller de var". Köppen BW, atlasın aylık iklimiyle (`deniz_col.py`):
+
+- Kıstağın %97'si çöl, ortanca yağış 104 mm. Çöl batıda 17° ile 32° K arasında karanın %39 ile 68'i; doğuda, 1 ile 7 arasında, 26° ile 29° K'de %92 ile 95'i.
+- Güneyden (2 ve 3) kuzeye (6, 10, 11) hangi kara yolu seçilirse seçilsin en az 325 km kesintisiz, nehirsiz çöl var.
+- Taşıma ağı çölü ayrıca pahalı saymıyor (yalnız kum 3 kat): eksik. Çöl 3 kat pahalı alınırsa 2 ile 11 arası kara yolu 3.470 yerine 4.200. Deniz ve nehir yolu etkilenmiyor. Denizcilik adımında düzeltilecek.
+- Çölü aşacak yük hayvanı dev deve, onaylı listede 7 ve 8'de; güneyde yok.
+
 ## Ne kadar sağlam
 
 - **Yer sağlam:** denenen altı ayarın hepsinde bakır, tunç ve demir önce 11'in güneyinde.
