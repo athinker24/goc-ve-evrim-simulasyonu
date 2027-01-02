@@ -1,6 +1,6 @@
 # Son 2.000 yıl 2: kasabalar ve yollar
 
-**Durum: öneri, onay bekliyor (1 Ocak 2027).** Başlangıç anı: 2.000 yıl önce. Kasaba yerleri elle seçilmedi.
+**Durum: onaylandı (2 Ocak 2027).** Sahibi: "Onaylıyorum, maden ve zanaat adımına geç". Başlangıç anı: 2.000 yıl önce. Kasaba yerleri elle seçilmedi.
 
 **1 Ocak 2027: güncel halk sınırlarıyla baştan koşuldu.** Sahibi: "güncellenmiş halklarla birlikte baştan bir daha yap". Halk bölüşümü, tarım, nüfus, kasaba hepsi yeniden; sayılar o koşudan. Değişen: 4 yalnız ada (karşı kıyı 2'ye ve 3'e), dağ içindeki kapalı hücreler artık 1'e yazılmıyor. Kasabaların yeri ve büyüklüğü aynı, ikisi 4'ten 2'ye geçti. Ayrıntı: `son2000-01`, "Güncel halk sınırı".
 
